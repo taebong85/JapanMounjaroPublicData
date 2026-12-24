@@ -1,0 +1,365 @@
+{
+  "schemaVersion": 1,
+  "datasetId": "archive-chatgpt",
+  "collection": "archive.chatgpt",
+  "generatedAt": "2026-12-25T08:35:50+09:00",
+  "part": 2,
+  "totalParts": 2,
+  "recordType": "object",
+  "recordCount": 11,
+  "records": {
+    "clinics": [
+      {
+        "entityId": "muse_totalskin_matsuyama",
+        "entityName": "トータルスキンクリニック松山院 (Total Skin Clinic Matsuyama)",
+        "sourceAgent": "chatgpt",
+        "verifiedAt": "2026-12-25T08:35:50+09:00",
+        "verificationLevel": "official_first_party_page",
+        "status": "official_foreign_traveler_path_and_7_5mg_prices_confirmed_actual_prescription_unconfirmed",
+        "sourceUrl": "https://www.saishin-sp.com/notice/mounjaro-matsuyama-travelers/",
+        "overseasVisitor": {
+          "status": "officially_confirmed_for_overseas_residents_visiting_matsuyama",
+          "passportRequiredForForeignNationals": true,
+          "japanResidents": "Only existing clinic patients"
+        },
+        "service": {
+          "mode": "in_person_only",
+          "consultationRequired": true,
+          "appointmentMethod": "Official LINE",
+          "estimatedVisitDurationMinutes": 30,
+          "sameDayDispensingAfterMedicalApproval": true
+        },
+        "prescription": {
+          "maxPens": 12,
+          "maxMonths": 3,
+          "availableStandardDosesMg": [
+            2.5,
+            5,
+            7.5
+          ],
+          "firstTimeDoseGuidance": "First-time users start at 2.5mg; previous users may be considered for 5mg or 7.5mg",
+          "doctorDeterminesFinalEligibilityDoseAndQuantity": true,
+          "dosesAtOrAbove10mg": "Contact official LINE; price not published"
+        },
+        "pricesYen": {
+          "2.5mg": {
+            "fourPens": 12000,
+            "twelvePensMedicationOnly": 36000
+          },
+          "5mg": {
+            "fourPens": 20000,
+            "twelvePensMedicationOnly": 60000
+          },
+          "7.5mg": {
+            "fourPens": 28000,
+            "twelvePensMedicationOnly": 84000
+          }
+        },
+        "firstVisitTravelerPrescriptionFeeYen": 5000,
+        "repeatVisitTravelerPrescriptionFeeYen": 0,
+        "priceScenarios": {
+          "7.5mg_12pens_first_visit_total": 89000,
+          "7.5mg_12pens_repeat_visit_total": 84000
+        },
+        "fulfillment": {
+          "sameDayInClinicPickup": true,
+          "coldBagAndIcePackProvided": true,
+          "lotNumberedPrescriptionCertificate": true,
+          "hotelDelivery": "not confirmed"
+        },
+        "language": {
+          "staffLanguage": "Japanese only",
+          "translationApplicationUsed": true,
+          "koreanSupport": false
+        },
+        "storage": {
+          "recommendedTemperatureC": [
+            2,
+            8
+          ],
+          "avoidFreezing": true
+        },
+        "notes": [
+          "Official visitor notice dated 2026-11-18, updated 2026-11-23.",
+          "12-pen medicine amount ¥84,000 is derived from three 4-pen units at ¥28,000; ¥5,000 initial traveler fee is separate.",
+          "Medical examination required; prescription may be refused."
+        ]
+      },
+      {
+        "entityId": "sapporo_clara_beauty",
+        "entityName": "クララビューティクリニック 札幌院",
+        "sourceAgent": "chatgpt",
+        "verifiedAt": "2026-12-25T08:35:50+09:00",
+        "verificationLevel": "official_first_party_price_page_and_foreigner_page",
+        "status": "official_prices_and_nationality_price_parity_confirmed_foreign_patient_acceptance_unconfirmed",
+        "sourceUrls": [
+          "https://clarabeautyclinic.jp/sapporo/menu/medicine/manjaro/",
+          "https://clarabeautyclinic.jp/sapporo/foreigner/"
+        ],
+        "pricing": {
+          "currency": "JPY",
+          "taxIncluded": true,
+          "consultationFeeYen": 0,
+          "prescriptionFeeYen": 0,
+          "clinicPickupFeeYen": 0,
+          "boxPens": 2,
+          "purchaseUnitPens": 2,
+          "twelvePenTotalsYen": {
+            "7.5mg": 94578,
+            "10mg": 124278,
+            "12.5mg": 153978,
+            "15mg": 184778
+          },
+          "samePriceRegardlessOfNationalityOrResidence": true
+        },
+        "foreignPatientAccess": {
+          "status": "unconfirmed",
+          "reason": "Official price page confirms nationality/residence price parity but neither the price page nor foreigner landing page explicitly confirms that non-resident tourists can receive a Mounjaro prescription."
+        },
+        "prescription": {
+          "doctorExamRequired": true,
+          "doctorDeterminesSuitability": true,
+          "7.5mgAndHigherReservationRequired": true,
+          "orderAfterPrescription": true,
+          "deliveryTime": "Several days; depends on stock",
+          "sameDayPickup": "not guaranteed"
+        },
+        "language": {
+          "foreignerPageLanguages": [
+            "English",
+            "Simplified Chinese",
+            "Traditional Chinese",
+            "Korean"
+          ],
+          "inPersonKoreanMedicalSupport": "not confirmed"
+        },
+        "address": "北海道札幌市北区北6条西4丁目2-7 J1札幌北口ビル2階",
+        "nearestStation": "Sapporo Station north exit, 1 minute walk",
+        "notes": [
+          "Prices tax-inclusive; same price regardless of nationality/residence under same purchase conditions.",
+          "7.5mg and higher doses ordered from manufacturer after prescription; several days to dispense.",
+          "Doctor decides suitability after examination; current stock and tourist appointment unconfirmed."
+        ]
+      }
+    ],
+    "priceHistory": [
+      {
+        "priceRecordId": "chatgpt-20261225-matsuyama-7_5mg-12pens",
+        "entityId": "muse_totalskin_matsuyama",
+        "entityName": "Total Skin Clinic Matsuyama",
+        "doseMg": 7.5,
+        "durationMonths": 3,
+        "pens": 12,
+        "currency": "JPY",
+        "effectiveFrom": "2026-12-25",
+        "checkedAt": "2026-12-25T08:35:50+09:00",
+        "previousAmount": 84000,
+        "currentAmount": 84000,
+        "sourceUrl": "https://www.saishin-sp.com/notice/mounjaro-matsuyama-travelers/",
+        "sourceAgent": "chatgpt",
+        "status": "official_confirmed_medication_only",
+        "detail": {
+          "medicineOnlyYen": 84000,
+          "firstVisitTravelerFeeYen": 5000,
+          "repeatVisitTravelerFeeYen": 0,
+          "firstVisitTotalYen": 89000,
+          "repeatVisitTotalYen": 84000
+        }
+      },
+      {
+        "priceRecordId": "chatgpt-20261225-clara-7_5mg-12pens",
+        "entityId": "sapporo_clara_beauty",
+        "entityName": "Clara Beauty Clinic Sapporo",
+        "doseMg": 7.5,
+        "durationMonths": 3,
+        "pens": 12,
+        "currency": "JPY",
+        "effectiveFrom": "2026-12-25",
+        "checkedAt": "2026-12-25T08:35:50+09:00",
+        "previousAmount": 94578,
+        "currentAmount": 94578,
+        "sourceUrl": "https://clarabeautyclinic.jp/sapporo/menu/medicine/manjaro/",
+        "sourceAgent": "chatgpt",
+        "status": "official_confirmed_price_foreign_access_unconfirmed",
+        "detail": {
+          "taxIncluded": true,
+          "consultationFeeYen": 0,
+          "prescriptionFeeYen": 0,
+          "clinicPickupFeeYen": 0,
+          "nationalityPriceParity": true,
+          "foreignPatientAcceptance": "unconfirmed"
+        }
+      },
+      {
+        "priceRecordId": "chatgpt-20261225-clara-10mg-12pens",
+        "entityId": "sapporo_clara_beauty",
+        "entityName": "Clara Beauty Clinic Sapporo",
+        "doseMg": 10,
+        "durationMonths": 3,
+        "pens": 12,
+        "currency": "JPY",
+        "effectiveFrom": "2026-12-25",
+        "checkedAt": "2026-12-25T08:35:50+09:00",
+        "previousAmount": 124278,
+        "currentAmount": 124278,
+        "sourceUrl": "https://clarabeautyclinic.jp/sapporo/menu/medicine/manjaro/",
+        "sourceAgent": "chatgpt",
+        "status": "official_confirmed_price_foreign_access_unconfirmed",
+        "detail": {
+          "taxIncluded": true,
+          "consultationFeeYen": 0,
+          "prescriptionFeeYen": 0,
+          "clinicPickupFeeYen": 0,
+          "nationalityPriceParity": true,
+          "foreignPatientAcceptance": "unconfirmed"
+        }
+      },
+      {
+        "priceRecordId": "chatgpt-20261225-clara-12_5mg-12pens",
+        "entityId": "sapporo_clara_beauty",
+        "entityName": "Clara Beauty Clinic Sapporo",
+        "doseMg": 12.5,
+        "durationMonths": 3,
+        "pens": 12,
+        "currency": "JPY",
+        "effectiveFrom": "2026-12-25",
+        "checkedAt": "2026-12-25T08:35:50+09:00",
+        "previousAmount": 153978,
+        "currentAmount": 153978,
+        "sourceUrl": "https://clarabeautyclinic.jp/sapporo/menu/medicine/manjaro/",
+        "sourceAgent": "chatgpt",
+        "status": "official_confirmed_price_foreign_access_unconfirmed",
+        "detail": {
+          "taxIncluded": true,
+          "consultationFeeYen": 0,
+          "prescriptionFeeYen": 0,
+          "clinicPickupFeeYen": 0,
+          "nationalityPriceParity": true,
+          "foreignPatientAcceptance": "unconfirmed"
+        }
+      },
+      {
+        "priceRecordId": "chatgpt-20261225-clara-15mg-12pens",
+        "entityId": "sapporo_clara_beauty",
+        "entityName": "Clara Beauty Clinic Sapporo",
+        "doseMg": 15,
+        "durationMonths": 3,
+        "pens": 12,
+        "currency": "JPY",
+        "effectiveFrom": "2026-12-25",
+        "checkedAt": "2026-12-25T08:35:50+09:00",
+        "previousAmount": 184778,
+        "currentAmount": 184778,
+        "sourceUrl": "https://clarabeautyclinic.jp/sapporo/menu/medicine/manjaro/",
+        "sourceAgent": "chatgpt",
+        "status": "official_confirmed_price_foreign_access_unconfirmed",
+        "detail": {
+          "taxIncluded": true,
+          "consultationFeeYen": 0,
+          "prescriptionFeeYen": 0,
+          "clinicPickupFeeYen": 0,
+          "nationalityPriceParity": true,
+          "foreignPatientAcceptance": "unconfirmed"
+        }
+      }
+    ],
+    "researchHistory": [
+      {
+        "recordId": "CHATGPT-RH-0005",
+        "entityId": "muse_totalskin_matsuyama",
+        "entityName": "Total Skin Clinic Matsuyama overseas traveler program",
+        "category": "clinic_verification",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-25T08:35:50+09:00",
+        "sourceUrl": "https://www.saishin-sp.com/notice/mounjaro-matsuyama-travelers/",
+        "status": "official_confirmed",
+        "verificationLevel": "official_first_party",
+        "previousValue": {
+          "museA": 84000,
+          "visitorFee": "not separated"
+        },
+        "currentValue": {
+          "maxPens": 12,
+          "medicineOnlyYen": 84000,
+          "firstVisitTravelerFeeYen": 5000,
+          "firstVisitTotalYen": 89000,
+          "repeatVisitTotalYen": 84000,
+          "sameDayAfterConsultation": true,
+          "JapaneseOnlyStaff": true
+        },
+        "notes": "Medicine price and one-time traveler fee separated; doctor decides prescription; 10mg+ requires LINE inquiry."
+      },
+      {
+        "recordId": "CHATGPT-RH-0006",
+        "entityId": "sapporo_clara_beauty",
+        "entityName": "Clara Beauty Clinic Sapporo official price audit",
+        "category": "clinic_verification",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-25T08:35:50+09:00",
+        "sourceUrl": "https://clarabeautyclinic.jp/sapporo/menu/medicine/manjaro/",
+        "status": "official_prices_confirmed_foreign_patient_acceptance_unconfirmed",
+        "verificationLevel": "official_first_party",
+        "previousValue": {
+          "A": 94578,
+          "B": 124278,
+          "C": 159940
+        },
+        "currentValue": {
+          "twelvePenPricesYen": {
+            "7.5mg": 94578,
+            "10mg": 124278,
+            "12.5mg": 153978,
+            "15mg": 184778
+          },
+          "consultationFeeYen": 0,
+          "prescriptionFeeYen": 0,
+          "nationalityPriceParity": true,
+          "foreignPatientAcceptance": "unconfirmed"
+        },
+        "notes": "Old A/B prices match. C mixed regimen ¥159,940. Price parity is not proof of non-resident prescription access."
+      }
+    ],
+    "sourceHistory": [
+      {
+        "sourceRecordId": "CHATGPT-SRC-0004",
+        "entityId": "muse_totalskin_matsuyama",
+        "entityName": "Total Skin Clinic Matsuyama traveler Mounjaro page",
+        "sourceType": "official_clinic_page",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-25T08:35:50+09:00",
+        "sourceUrl": "https://www.saishin-sp.com/notice/mounjaro-matsuyama-travelers/",
+        "verificationLevel": "official_first_party",
+        "factsVerified": [
+          "overseas-resident travelers eligible to consult",
+          "7.5mg ¥28,000 per 4 pens",
+          "first-visit traveler fee ¥5,000",
+          "maximum 12 pens subject to physician",
+          "same-day dispense after consultation",
+          "Japanese-only staff and translation app"
+        ],
+        "status": "accessible"
+      },
+      {
+        "sourceRecordId": "CHATGPT-SRC-0005",
+        "entityId": "sapporo_clara_beauty",
+        "entityName": "Clara Beauty Clinic Sapporo Mounjaro prices and foreigner page",
+        "sourceType": "official_clinic_page",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-25T08:35:50+09:00",
+        "sourceUrl": "https://clarabeautyclinic.jp/sapporo/menu/medicine/manjaro/",
+        "alternateUrls": [
+          "https://clarabeautyclinic.jp/sapporo/foreigner/"
+        ],
+        "verificationLevel": "official_first_party",
+        "factsVerified": [
+          "tax-inclusive 12-pen prices 7.5/10/12.5/15mg",
+          "consultation and prescription fees zero",
+          "nationality/residence price parity",
+          "7.5mg+ manufacturer order after prescription",
+          "tourist Mounjaro medical acceptance not stated"
+        ],
+        "status": "accessible"
+      }
+    ]
+  }
+}

@@ -317,6 +317,27 @@
         "all original Muse price values on possible Hiro alias"
       ],
       "note": "Official-source verification appended as independent ChatGPT evidence. No Pickle/Muse history was deleted or overwritten; ambiguous Hiro entity mapping and price delta are explicitly preserved."
+    },
+    "chatgptIndependentAudit2026_12_25_2": {
+      "mergedAt": "2026-12-25T08:35:50+09:00",
+      "mergedBy": "chatgpt",
+      "baseCommit": "f437bdca0c1569678c82ee137ba5792f32ee2cfe",
+      "source": "archive.chatgpt/part-02",
+      "appended": {
+        "clinicVerifications": 2,
+        "priceHistory": 5,
+        "researchHistory": 2,
+        "sourceHistory": 2
+      },
+      "changedCanonicalRecords": [
+        "muse_totalskin_matsuyama.chatgptVerification",
+        "sapporo_clara_beauty.chatgptVerification"
+      ],
+      "preserved": [
+        "Pickle and Muse clinic fields and all history arrays",
+        "prior Muse prices and prior Clara scenario totals"
+      ],
+      "note": "Second independent official-source audit. Matsuyama visitor fee split from drug amount; Clara nationality price parity confirmed but foreign clinical acceptance remains unconfirmed."
     }
   }
 }
