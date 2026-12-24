@@ -1,0 +1,528 @@
+{
+ "schemaVersion": "1.0.0",
+ "kind": "japan-mounjaro-public-data-split",
+ "dataset": "JapanMounjaroPublicData",
+ "repository": "taebong85/JapanMounjaroPublicData",
+ "branch": "main",
+ "generatedAt": "2026-12-24T20:43:20+09:00",
+ "chunkRule": {
+  "maxBytes": 1048576,
+  "strictLessThanMaxBytes": true,
+  "targetBytes": 900000,
+  "encoding": "utf-8",
+  "note": "모든 data/**/*.json 파일은 1,048,576 bytes 미만. 단일 파일 1MB 초과/HTTP 413 회피용 분할 구조."
+ },
+ "source": {
+  "path": "japan-mounjaro-public-sync.json",
+  "bytes": 7841634,
+  "sha256": "3868de12b8450b175733194634a4a5d05a8f874b5224142ed0302e7edb0f638b",
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-24T20:50:00+09:00",
+  "baseCommit": "b1134b07a5a81256d09c01d6d8f509a6228ba260",
+  "note": "기존 단일 JSON은 삭제·수정하지 않고 그대로 유지한다(호환용)."
+ },
+ "totals": {
+  "clinics": 216,
+  "clinicsPriced": 115,
+  "clinicsMainComparisonIncluded": 115,
+  "clinicsUnpriced": 101,
+  "clinicCostStatusCounts": {
+   "전체 총비용 산정 완료": 9,
+   "일부 비용 미확인": 106,
+   "병원 약값 미확인": 101
+  },
+  "completedTotalCostClinics": 9,
+  "completedTotalCostClinicIds": [
+   "baba_totalcare",
+   "geunal_clinic",
+   "kagoshima_mitsui_chuo",
+   "mill_clinic_osaka",
+   "mirai_medical_hakata",
+   "pertica_ginza",
+   "sapporo_odori_park_mens",
+   "slim_clinic",
+   "soma_clinic"
+  ],
+  "routes": 73,
+  "history": {
+   "pickle": {
+    "researchHistory": 347,
+    "priceHistory": 155,
+    "sourceHistory": 217,
+    "clinics": 193,
+    "routes": 49,
+    "sources": 50
+   },
+   "muse": {
+    "researchHistory": 202,
+    "priceHistory": 198,
+    "sourceHistory": 15,
+    "clinics": 38,
+    "routes": 23
+   },
+   "topLevelMuseMirror": {
+    "researchHistory": 202,
+    "priceHistory": 198,
+    "sourceHistory": 15
+   }
+  },
+  "onlineClinicsWithPickupOptimizationFields": 71,
+  "onlineClinicsWithVerifiedPickupCity": 2
+ },
+ "unpricedClinics": {
+  "lightPath": "data/unpriced-clinics/unpriced-clinics.json",
+  "count": 101,
+  "fields": [
+   "id",
+   "name",
+   "officialUrl",
+   "unpricedReason",
+   "lastCheckedDate"
+  ],
+  "fullRecordsPath": "data/archive/unpriced-clinics-full/",
+  "note": "메인 총비용·최저가 순위에서 제외. 전체 원본 레코드는 data/archive/unpriced-clinics-full/에 100% 보존."
+ },
+ "structure": {
+  "manifest": "data/manifest.json",
+  "clinics": [
+   "data/clinics/part-01.json",
+   "data/clinics/part-02.json",
+   "data/clinics/part-03.json"
+  ],
+  "unpricedClinicsLight": "data/unpriced-clinics/unpriced-clinics.json",
+  "unpricedClinicsFull": [
+   "data/archive/unpriced-clinics-full/part-01.json",
+   "data/archive/unpriced-clinics-full/part-02.json"
+  ],
+  "routes": [
+   "data/routes/part-01.json"
+  ],
+  "prices": {
+   "pickle": [
+    "data/prices/pickle-priceHistory/part-01.json"
+   ],
+   "muse": [
+    "data/prices/muse-priceHistory/part-01.json"
+   ]
+  },
+  "pickleHistory": [
+   "data/pickle-history/clinics/part-01.json",
+   "data/pickle-history/exportSummary.json",
+   "data/pickle-history/meta.json",
+   "data/pickle-history/priorMuseCommitView.json",
+   "data/pickle-history/researchHistory/part-01.json",
+   "data/pickle-history/routes/part-01.json",
+   "data/pickle-history/sourceHistory/part-01.json",
+   "data/pickle-history/sources/part-01.json"
+  ],
+  "museHistory": [
+   "data/muse-history/clinics/part-01.json",
+   "data/muse-history/meta.json",
+   "data/muse-history/priceHistory/part-01.json",
+   "data/muse-history/researchHistory/part-01.json",
+   "data/muse-history/routes/part-01.json",
+   "data/muse-history/sourceHistory/part-01.json"
+  ],
+  "archive": [
+   "data/archive/lodgingLodgingBackfill2026_12_24.json",
+   "data/archive/mergeMetadata.json",
+   "data/archive/onlinePickupBackfill2026_12_24.json",
+   "data/archive/root-meta.json",
+   "data/archive/travelCostBackfill.json"
+  ],
+  "sources": "data/archive/sources.json",
+  "mergeMetadata": "data/archive/mergeMetadata.json",
+  "travelCostBackfill": "data/archive/travelCostBackfill.json",
+  "rootMeta": "data/archive/root-meta.json"
+ },
+ "legacyCompatibility": {
+  "singleJsonPath": "japan-mounjaro-public-sync.json",
+  "singleJsonRetained": true,
+  "singleJsonUnchanged": true,
+  "singleJsonBytes": 7841634,
+  "singleJsonSha256": "3868de12b8450b175733194634a4a5d05a8f874b5224142ed0302e7edb0f638b",
+  "appReadsSingleJsonOnly": true,
+  "manifestSplitLoadingSupportedByApp": false,
+  "note": "소비자가 단일 JSON만 읽는 구조여도 기존 파일이 그대로 있어 깨지지 않는다. data/는 추가 전용(append-only) 분할 구조다."
+ },
+ "files": [
+  {
+   "path": "data/archive/lodgingLodgingBackfill2026_12_24.json",
+   "collection": "lodgingLodgingBackfill2026_12_24",
+   "datasetId": "archive",
+   "sourcePath": "lodgingLodgingBackfill2026_12_24",
+   "recordType": "object",
+   "part": 1,
+   "totalParts": 1,
+   "recordCount": 5,
+   "bytes": 7123,
+   "sha256": "3fff3da6bded926d0bf1ac3a833948832e3789359f317b01d19cf8aaf3699046"
+  },
+  {
+   "path": "data/archive/mergeMetadata.json",
+   "collection": "mergeMetadata",
+   "datasetId": "archive",
+   "sourcePath": "mergeMetadata",
+   "recordType": "object",
+   "part": 1,
+   "totalParts": 1,
+   "recordCount": 16,
+   "bytes": 15715,
+   "sha256": "43c3c2ce0c7c89151d7766dbb9327a483bb2ddae4be3c634556c2debf8160a37"
+  },
+  {
+   "path": "data/archive/onlinePickupBackfill2026_12_24.json",
+   "collection": "onlinePickupBackfill2026_12_24",
+   "datasetId": "archive",
+   "sourcePath": "onlinePickupBackfill2026_12_24",
+   "recordType": "object",
+   "part": 1,
+   "totalParts": 1,
+   "recordCount": 6,
+   "bytes": 1004,
+   "sha256": "fb7cdd920f0eb2a523db58bead3c0ec6a6d287ca43154d2c98d1137b300d7fd5"
+  },
+  {
+   "path": "data/archive/root-meta.json",
+   "collection": "root-meta",
+   "datasetId": "archive",
+   "sourcePath": "schemaVersion, generatedAt",
+   "recordType": "object",
+   "part": 1,
+   "totalParts": 1,
+   "recordCount": 2,
+   "bytes": 200,
+   "sha256": "a898bfa4e5415f8439789108033dc79fc89fcd26ada1fdf4bd7047c3941d9369"
+  },
+  {
+   "path": "data/archive/sources.json",
+   "collection": "sources",
+   "datasetId": "archive",
+   "sourcePath": "sources",
+   "recordType": "object",
+   "part": 1,
+   "totalParts": 1,
+   "recordCount": 2,
+   "bytes": 1921,
+   "sha256": "c6111e07c60504641c512d0afcd0f179555eba1cecfac6417a2ed1ef80477628"
+  },
+  {
+   "path": "data/archive/travelCostBackfill.json",
+   "collection": "travelCostBackfill",
+   "datasetId": "archive",
+   "sourcePath": "travelCostBackfill",
+   "recordType": "object",
+   "part": 1,
+   "totalParts": 1,
+   "recordCount": 9,
+   "bytes": 96885,
+   "sha256": "413e4bda3b0ee5a502a2c3b3447e152f3cde7fe60bff0bc2449c9877f13a7143"
+  },
+  {
+   "path": "data/archive/unpriced-clinics-full/part-01.json",
+   "collection": "archive.unpricedClinicsFull",
+   "datasetId": "archive-unpriced-clinics-full",
+   "sourcePath": "clinics[costStatus == '병원 약값 미확인'] (전체 원본 레코드)",
+   "recordType": "array",
+   "part": 1,
+   "totalParts": 2,
+   "recordCount": 50,
+   "bytes": 895662,
+   "sha256": "18c090f13b72229be63033ddf3568691eb8782709f30379dbddf03be67bd6df9"
+  },
+  {
+   "path": "data/archive/unpriced-clinics-full/part-02.json",
+   "collection": "archive.unpricedClinicsFull",
+   "datasetId": "archive-unpriced-clinics-full",
+   "sourcePath": "clinics[costStatus == '병원 약값 미확인'] (전체 원본 레코드)",
+   "recordType": "array",
+   "part": 2,
+   "totalParts": 2,
+   "recordCount": 51,
+   "bytes": 840437,
+   "sha256": "385b6fa9c4077c1ee6845c0e4b1299e70ffa99a740a1e33b192233f5977c4fd7"
+  },
+  {
+   "path": "data/clinics/part-01.json",
+   "collection": "clinics.priced",
+   "datasetId": "clinics",
+   "sourcePath": "clinics[costStatus != '병원 약값 미확인']",
+   "recordType": "array",
+   "part": 1,
+   "totalParts": 3,
+   "recordCount": 49,
+   "bytes": 895662,
+   "sha256": "1296c213be2807a8adc97ce2c8ef53fa54d1b44f0e6ad97d3ef30ace92f1b185"
+  },
+  {
+   "path": "data/clinics/part-02.json",
+   "collection": "clinics.priced",
+   "datasetId": "clinics",
+   "sourcePath": "clinics[costStatus != '병원 약값 미확인']",
+   "recordType": "array",
+   "part": 2,
+   "totalParts": 3,
+   "recordCount": 52,
+   "bytes": 888328,
+   "sha256": "f93496040470a76dc48a8096868f644267feb023eb7ad0689eab5d7ba264f903"
+  },
+  {
+   "path": "data/clinics/part-03.json",
+   "collection": "clinics.priced",
+   "datasetId": "clinics",
+   "sourcePath": "clinics[costStatus != '병원 약값 미확인']",
+   "recordType": "array",
+   "part": 3,
+   "totalParts": 3,
+   "recordCount": 14,
+   "bytes": 253486,
+   "sha256": "6d6b207feae876372843bc1583e169970d19968e81fe05ca379c4cfc31236a0e"
+  },
+  {
+   "path": "data/muse-history/clinics/part-01.json",
+   "collection": "muse.clinics",
+   "datasetId": "muse-history",
+   "sourcePath": "archive.muse.clinics",
+   "recordType": "array",
+   "part": 1,
+   "totalParts": 1,
+   "recordCount": 38,
+   "bytes": 17195,
+   "sha256": "45168585c44917d351a414d2698c307c69fdc765256124a69484d80b3482609f"
+  },
+  {
+   "path": "data/muse-history/meta.json",
+   "collection": "muse.meta",
+   "datasetId": "muse-history",
+   "sourcePath": "archive.muse.<meta>",
+   "recordType": "object",
+   "part": 1,
+   "totalParts": 1,
+   "recordCount": 2,
+   "bytes": 4006,
+   "sha256": "9ffb6e6247414db12388fb4bd90d50a7498132f5634abdec4793024a3d42451c"
+  },
+  {
+   "path": "data/muse-history/priceHistory/part-01.json",
+   "collection": "muse.priceHistory",
+   "datasetId": "muse-history",
+   "sourcePath": "archive.muse.priceHistory",
+   "recordType": "array",
+   "part": 1,
+   "totalParts": 1,
+   "recordCount": 198,
+   "bytes": 48790,
+   "sha256": "e5da51893aa7ea35d7f5754fcb118d74e5ab7769cb1540ceb8d7fad210074b43",
+   "mirrors": [
+    {
+     "sourcePath": "priceHistory"
+    }
+   ],
+   "note": "최상위 priceHistory(뮤즈 배열)와 내용이 완전히 동일(레거시 최상위 호환 미러). data/prices/muse-priceHistory.json과 동일 내용."
+  },
+  {
+   "path": "data/muse-history/researchHistory/part-01.json",
+   "collection": "muse.researchHistory",
+   "datasetId": "muse-history",
+   "sourcePath": "archive.muse.researchHistory",
+   "recordType": "array",
+   "part": 1,
+   "totalParts": 1,
+   "recordCount": 202,
+   "bytes": 124689,
+   "sha256": "2a5008b0b356adf5c3a654ba4f2f0e478e980dd5cc8a2be01a34e8bd0ef5e116",
+   "mirrors": [
+    {
+     "sourcePath": "researchHistory"
+    }
+   ],
+   "note": "최상위 researchHistory(뮤즈 배열)와 내용이 완전히 동일(레거시 최상위 호환 미러)."
+  },
+  {
+   "path": "data/muse-history/routes/part-01.json",
+   "collection": "muse.routes",
+   "datasetId": "muse-history",
+   "sourcePath": "archive.muse.routes",
+   "recordType": "array",
+   "part": 1,
+   "totalParts": 1,
+   "recordCount": 23,
+   "bytes": 7523,
+   "sha256": "06ead9a0215140df6a16ebbd83fff9cd62f099a2a4d2203c2be58597263bafcb"
+  },
+  {
+   "path": "data/muse-history/sourceHistory/part-01.json",
+   "collection": "muse.sourceHistory",
+   "datasetId": "muse-history",
+   "sourcePath": "archive.muse.sourceHistory",
+   "recordType": "array",
+   "part": 1,
+   "totalParts": 1,
+   "recordCount": 15,
+   "bytes": 36210,
+   "sha256": "6e74112a4f5aa265d38bf41f852364bdac9c0f2a4a3fae32f3d773be725ecb29",
+   "mirrors": [
+    {
+     "sourcePath": "sourceHistory"
+    }
+   ],
+   "note": "최상위 sourceHistory(뮤즈 배열)와 내용이 완전히 동일(레거시 최상위 호환 미러)."
+  },
+  {
+   "path": "data/pickle-history/clinics/part-01.json",
+   "collection": "pickle.clinics",
+   "datasetId": "pickle-history",
+   "sourcePath": "archive.pickle.clinics",
+   "recordType": "array",
+   "part": 1,
+   "totalParts": 1,
+   "recordCount": 193,
+   "bytes": 350761,
+   "sha256": "11f86fc74a6030a33c1e54964f5c59f93f67d7b928cc62fe1b3475737e5f6fe2"
+  },
+  {
+   "path": "data/pickle-history/exportSummary.json",
+   "collection": "pickle.exportSummary",
+   "datasetId": "pickle-history",
+   "sourcePath": "archive.pickle.exportSummary",
+   "recordType": "object",
+   "part": 1,
+   "totalParts": 1,
+   "recordCount": 10,
+   "bytes": 7980,
+   "sha256": "2e0fd97140ed100ae9058d3fb82781abbae5e07568345a012f109806c7c4d549"
+  },
+  {
+   "path": "data/pickle-history/meta.json",
+   "collection": "pickle.meta",
+   "datasetId": "pickle-history",
+   "sourcePath": "archive.pickle.<meta>",
+   "recordType": "object",
+   "part": 1,
+   "totalParts": 1,
+   "recordCount": 10,
+   "bytes": 4248,
+   "sha256": "15368f4a0d0218dce2bc3078f4eafffcdd36d1765c387485627fa9558de70241"
+  },
+  {
+   "path": "data/pickle-history/priorMuseCommitView.json",
+   "collection": "pickle.priorMuseCommitView",
+   "datasetId": "pickle-history",
+   "sourcePath": "archive.pickle.priorMuseCommitView",
+   "recordType": "object",
+   "part": 1,
+   "totalParts": 1,
+   "recordCount": 10,
+   "bytes": 96185,
+   "sha256": "0914cfe31b49d1e23ae79cdc34cbf0b916cc761c4070f4da303810156c736259"
+  },
+  {
+   "path": "data/pickle-history/researchHistory/part-01.json",
+   "collection": "pickle.researchHistory",
+   "datasetId": "pickle-history",
+   "sourcePath": "archive.pickle.researchHistory",
+   "recordType": "array",
+   "part": 1,
+   "totalParts": 1,
+   "recordCount": 347,
+   "bytes": 295355,
+   "sha256": "6e6f9675c46fabb6b8c9f08a3dab9c556c0361f45d4a3f766fc3564b116f6322"
+  },
+  {
+   "path": "data/pickle-history/routes/part-01.json",
+   "collection": "pickle.routes",
+   "datasetId": "pickle-history",
+   "sourcePath": "archive.pickle.routes",
+   "recordType": "array",
+   "part": 1,
+   "totalParts": 1,
+   "recordCount": 49,
+   "bytes": 101300,
+   "sha256": "764a0d9bf07dba790749dd0e667e49d92fb2c8fdb95acff2ccf16f22e4b0f0ca"
+  },
+  {
+   "path": "data/pickle-history/sourceHistory/part-01.json",
+   "collection": "pickle.sourceHistory",
+   "datasetId": "pickle-history",
+   "sourcePath": "archive.pickle.sourceHistory",
+   "recordType": "array",
+   "part": 1,
+   "totalParts": 1,
+   "recordCount": 217,
+   "bytes": 119839,
+   "sha256": "a944124dba6fea53e6a07736d492cc9edae50f54c06e88ce1fe547b1e4f7dea7"
+  },
+  {
+   "path": "data/pickle-history/sources/part-01.json",
+   "collection": "pickle.sources",
+   "datasetId": "pickle-history",
+   "sourcePath": "archive.pickle.sources",
+   "recordType": "array",
+   "part": 1,
+   "totalParts": 1,
+   "recordCount": 50,
+   "bytes": 12274,
+   "sha256": "1b7a11a2ed3e95575dec01aa2823e055c5cc0932536abbf8b4ccbbbdae65276d"
+  },
+  {
+   "path": "data/prices/muse-priceHistory/part-01.json",
+   "collection": "prices.muse.priceHistory",
+   "datasetId": "prices",
+   "sourcePath": "priceHistory",
+   "recordType": "array",
+   "part": 1,
+   "totalParts": 1,
+   "recordCount": 198,
+   "bytes": 48791,
+   "sha256": "ab6edcb9e80fb77b0510f5ad1f9461960ae2cc9b402a35af64079054d7a24b5f",
+   "mirrors": [
+    {
+     "sourcePath": "archive.muse.priceHistory",
+     "canonicalSha256": "4f10609466c8f5bd890201c85db1e7c7e2d998d7c7837965ee4d4eb8b7a42137"
+    }
+   ],
+   "note": "최상위 priceHistory(뮤즈 배열). archive.muse.priceHistory와 내용이 완전히 동일(레거시 최상위 호환 미러)."
+  },
+  {
+   "path": "data/prices/pickle-priceHistory/part-01.json",
+   "collection": "prices.pickle.priceHistory",
+   "datasetId": "prices",
+   "sourcePath": "archive.pickle.priceHistory",
+   "recordType": "array",
+   "part": 1,
+   "totalParts": 1,
+   "recordCount": 155,
+   "bytes": 152265,
+   "sha256": "a02303a433c8368b9064df62b956a5bbdb731ad37a6b829d39eb9185ada50e95"
+  },
+  {
+   "path": "data/routes/part-01.json",
+   "collection": "routes",
+   "datasetId": "routes",
+   "sourcePath": "routes",
+   "recordType": "array",
+   "part": 1,
+   "totalParts": 1,
+   "recordCount": 73,
+   "bytes": 153544,
+   "sha256": "36f0c06fac7ce861af3da148f3a58a6bd1d861873c47dbcdf25335716c19b23e"
+  },
+  {
+   "path": "data/unpriced-clinics/unpriced-clinics.json",
+   "collection": "unpriced-clinics.light",
+   "datasetId": "unpriced-clinics",
+   "sourcePath": "clinics[costStatus == '병원 약값 미확인'] (경량 5필드)",
+   "recordType": "array",
+   "part": 1,
+   "totalParts": 1,
+   "recordCount": 101,
+   "bytes": 33832,
+   "sha256": "7cf83ad97c3496dd28d0450878bfda9ad1dc42920d84dccd5653b3eed379b924",
+   "note": "메인 비용 비교 제외 병원의 경량 목록. 전체 원본 레코드는 data/archive/unpriced-clinics-full/ 에 100% 보존."
+  }
+ ],
+ "fileCount": 29,
+ "totalBytes": 5511210,
+ "maxFileBytes": 895662,
+ "maxFilePath": "data/archive/unpriced-clinics-full/part-01.json"
+}
