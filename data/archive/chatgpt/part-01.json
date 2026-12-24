@@ -1,0 +1,479 @@
+{
+  "schemaVersion": 1,
+  "datasetId": "archive-chatgpt",
+  "collection": "archive.chatgpt",
+  "generatedAt": "2026-12-25T08:30:56+09:00",
+  "part": 1,
+  "totalParts": 1,
+  "recordType": "object",
+  "recordCount": 14,
+  "records": {
+    "clinics": [
+      {
+        "entityId": "mill_clinic_osaka",
+        "entityName": "MIL CLINIC OSAKA",
+        "region": "오사카부 오사카시 주오구",
+        "sourceAgent": "chatgpt",
+        "verifiedAt": "2026-12-25T08:30:56+09:00",
+        "status": "official_service_confirmed_stock_and_prescription_unconfirmed",
+        "verificationLevel": "official_first_party_page",
+        "sourceUrls": [
+          "https://milc.info/mnj/inbmnj/inbmnj-ja.html",
+          "https://milc.info/mnj/inbmnj/inbmnj-en.html"
+        ],
+        "foreignNonResident": {
+          "status": "officially_confirmed",
+          "detail": "Nationality is unrestricted; Japanese non-residents may receive a prescription following passport identity verification."
+        },
+        "consultation": {
+          "inPerson": {
+            "appointmentRequired": true,
+            "feeYen": null,
+            "feeStatus": "not_listed_on_visitor_page"
+          },
+          "online": {
+            "platform": "Google Meet",
+            "languages": [
+              "Japanese",
+              "English"
+            ],
+            "consultationFeeYen": 0,
+            "passportIdentityCheck": true
+          }
+        },
+        "dosesAnd12Pens": {
+          "boxDefinition": "1 box = 2 pens",
+          "bulk6Boxes12Pens": true,
+          "doctorDeterminesPrescription": true,
+          "stockDependent": true,
+          "maxBulkBoxes": 24,
+          "note": "Published 12-pen price is not a prescription guarantee; the doctor determines dose and quantity."
+        },
+        "medicinePrices12PensYen": {
+          "7.5mg": 88000,
+          "10mg": 118000,
+          "12.5mg": 157000
+        },
+        "mixedScenarioC": {
+          "description": "10mg for 1 month + 12.5mg for 2 months",
+          "medicineTotalYen": 146000,
+          "calculation": "2 boxes × ¥20,000 + 4 boxes × ¥26,500"
+        },
+        "delivery": {
+          "hotelColdDelivery": true,
+          "carrier": "Sagawa Express refrigerated courier",
+          "coverage": "Hotels throughout Japan",
+          "hotelConsentRequired": true,
+          "recommendedLeadTime": "Complete consultation and payment about 1 week before receipt",
+          "deliveryFeeYen": null,
+          "remoteAreaSurchargeYen": 1500,
+          "remoteAreaSurchargeAppliesTo": [
+            "Hokkaido",
+            "Okinawa"
+          ],
+          "sameDayDelivery": "Possible only in eligible areas/conditions; not guaranteed",
+          "inPersonPickup": "Same-day if prescription approved and stock available"
+        },
+        "deposits": {
+          "usualDepositNotRequiredCondition": "Fewer than 10 boxes and all doses below 12.5mg",
+          "contactClinicBeforeVisitCondition": "10+ boxes or any dose at least 12.5mg",
+          "indicativeDepositYenRange": [
+            10000,
+            40000
+          ],
+          "cancellationNote": "Deposit generally applied as cancellation fee if reservation cancelled or quantity reduced."
+        },
+        "payment": {
+          "onlineCardLimitYenPerTransaction": 100000,
+          "splitPaymentsAllowed": true,
+          "acceptedCards": [
+            "Visa",
+            "Mastercard"
+          ],
+          "onSiteLimit": "No equivalent ¥100,000 limit stated",
+          "qrPaymentsAccepted": false
+        },
+        "certificate": {
+          "englishPrescriptionCertificateAvailable": true,
+          "feeYen": null
+        },
+        "evidenceNotes": [
+          "Inbound visitor price table is tax-inclusive.",
+          "12-pen totals are explicitly listed in the 6-box column.",
+          "Current stock and actual appointment were not checked."
+        ]
+      },
+      {
+        "entityId": "hiro_clinic_nationwide",
+        "entityName": "ヒロクリニック (Hiro Clinic)",
+        "region": "일본 전국 10개원",
+        "sourceAgent": "chatgpt",
+        "possibleExistingRecordIds": [
+          "muse_hiro_hakata"
+        ],
+        "verifiedAt": "2026-12-25T08:30:56+09:00",
+        "verificationLevel": "official_first_party_pages",
+        "status": "official_visitor_service_and_prices_confirmed_prescription_unconfirmed",
+        "sourceUrls": [
+          "https://www.hiro-clinic.or.jp/diet/ko/mounjaro/",
+          "https://www.hiro-clinic.or.jp/diet/en/price/"
+        ],
+        "clinicGroupName": "ヒロクリニック (Hiro Clinic)",
+        "locations": "일본 전국 10개 클리닉, including Hakata Ekimae and Osaka Ekimae",
+        "koreanSupport": "전국 클리닉에서 실시간 한국어 번역 진료 가능",
+        "foreignVisitor": {
+          "status": "officially_confirmed",
+          "note": "안내 페이지가 일본 거주자 또는 일본 방문 중인 환자를 대상으로 명시."
+        },
+        "consultation": {
+          "patientMustAttend": true,
+          "onlineOrInPerson": true,
+          "foreignVisitorConsultationFeeYen": 3300,
+          "sameFeeForNewAndFollowup": true,
+          "sameFeeForOnlineAndInPerson": true,
+          "paymentCurrency": "JPY"
+        },
+        "prescription": {
+          "maxPensPerPrescription": 12,
+          "doctorDeterminesWhetherDoseAndQuantity": true,
+          "firstTimePatientMayReceiveFewer": true,
+          "moreThan12RequiresAnotherConsultation": true
+        },
+        "medicinePrice12PensYen": {
+          "7.5mg": {
+            "medicineYen": 105600,
+            "visitorConsultationFeeYen": 3300,
+            "totalBeforeDeliveryYen": 108900
+          },
+          "10mg": {
+            "medicineYen": 130800,
+            "visitorConsultationFeeYen": 3300,
+            "totalBeforeDeliveryYen": 134100
+          }
+        },
+        "delivery": {
+          "clinicPickupFeeYen": 0,
+          "refrigeratedJapanDomesticDeliveryYen": 1650,
+          "hokkaidoOkinawaDeliveryYen": 2200,
+          "parcelOfficeHoldPickup": false,
+          "hotelDelivery": true,
+          "hotelMustApproveReceiptBeforeBooking": true,
+          "overseasShipping": false
+        },
+        "travelCertificate": {
+          "englishCertificateYen": 11000
+        },
+        "stock": {
+          "status": "changes_daily",
+          "7.5mgAnd10mg": "Reserve consultation before asking the clinic to check/hold stock."
+        },
+        "storage": "Keep refrigerated at 2–8°C; do not freeze.",
+        "priceNote": "English price page states base medicine price includes standard consultation; visitor page adds ¥3,300 foreign-resident/visitor consultation fee."
+      }
+    ],
+    "priceHistory": [
+      {
+        "priceRecordId": "chatgpt-20261225-mil-7_5mg-12pens",
+        "entityId": "mill_clinic_osaka",
+        "entityName": "MIL CLINIC OSAKA",
+        "doseMg": 7.5,
+        "durationMonths": 3,
+        "pens": 12,
+        "currency": "JPY",
+        "effectiveFrom": "2026-12-25",
+        "checkedAt": "2026-12-25T08:30:56+09:00",
+        "previousAmount": null,
+        "currentAmount": 88000,
+        "detail": {
+          "taxIncluded": true,
+          "boxCount": 6,
+          "boxContentsPens": 2,
+          "consultationFeeYen": null,
+          "priceBasis": "visitor 6-box/12-pen price; medicine only; in-person fee not listed"
+        },
+        "sourceUrl": "https://milc.info/mnj/inbmnj/inbmnj-ja.html",
+        "sourceAgent": "chatgpt",
+        "status": "official_confirmed"
+      },
+      {
+        "priceRecordId": "chatgpt-20261225-mil-10mg-12pens",
+        "entityId": "mill_clinic_osaka",
+        "entityName": "MIL CLINIC OSAKA",
+        "doseMg": 10,
+        "durationMonths": 3,
+        "pens": 12,
+        "currency": "JPY",
+        "effectiveFrom": "2026-12-25",
+        "checkedAt": "2026-12-25T08:30:56+09:00",
+        "previousAmount": null,
+        "currentAmount": 118000,
+        "detail": {
+          "taxIncluded": true,
+          "boxCount": 6,
+          "boxContentsPens": 2,
+          "consultationFeeYen": null,
+          "priceBasis": "visitor 6-box/12-pen price; medicine only; in-person fee not listed"
+        },
+        "sourceUrl": "https://milc.info/mnj/inbmnj/inbmnj-ja.html",
+        "sourceAgent": "chatgpt",
+        "status": "official_confirmed"
+      },
+      {
+        "priceRecordId": "chatgpt-20261225-mil-12_5mg-12pens",
+        "entityId": "mill_clinic_osaka",
+        "entityName": "MIL CLINIC OSAKA",
+        "doseMg": 12.5,
+        "durationMonths": 3,
+        "pens": 12,
+        "currency": "JPY",
+        "effectiveFrom": "2026-12-25",
+        "checkedAt": "2026-12-25T08:30:56+09:00",
+        "previousAmount": null,
+        "currentAmount": 157000,
+        "detail": {
+          "taxIncluded": true,
+          "boxCount": 6,
+          "boxContentsPens": 2,
+          "consultationFeeYen": null,
+          "priceBasis": "visitor 6-box/12-pen price; contact clinic in advance for 12.5mg+ stock/deposit"
+        },
+        "sourceUrl": "https://milc.info/mnj/inbmnj/inbmnj-ja.html",
+        "sourceAgent": "chatgpt",
+        "status": "official_confirmed"
+      },
+      {
+        "priceRecordId": "chatgpt-20261225-hiro-7_5mg-12pens",
+        "entityId": "hiro_clinic_nationwide",
+        "entityName": "Hiro Clinic",
+        "doseMg": 7.5,
+        "durationMonths": 3,
+        "pens": 12,
+        "currency": "JPY",
+        "effectiveFrom": "2026-12-25",
+        "checkedAt": "2026-12-25T08:30:56+09:00",
+        "previousAmount": 116600,
+        "currentAmount": 108900,
+        "detail": {
+          "medicineYen": 105600,
+          "visitorConsultationFeeYen": 3300,
+          "deliveryFeeYen": 0,
+          "clinicPickup": true,
+          "taxIncluded": true,
+          "previousMuseAmountDifferenceYen": 7700,
+          "discrepancyCause": "unresolved"
+        },
+        "sourceUrl": "https://www.hiro-clinic.or.jp/diet/ko/mounjaro/",
+        "sourceAgent": "chatgpt",
+        "status": "official_confirmed_with_prior_record_discrepancy"
+      },
+      {
+        "priceRecordId": "chatgpt-20261225-hiro-10mg-12pens",
+        "entityId": "hiro_clinic_nationwide",
+        "entityName": "Hiro Clinic",
+        "doseMg": 10,
+        "durationMonths": 3,
+        "pens": 12,
+        "currency": "JPY",
+        "effectiveFrom": "2026-12-25",
+        "checkedAt": "2026-12-25T08:30:56+09:00",
+        "previousAmount": 141800,
+        "currentAmount": 134100,
+        "detail": {
+          "medicineYen": 130800,
+          "visitorConsultationFeeYen": 3300,
+          "deliveryFeeYen": 0,
+          "clinicPickup": true,
+          "taxIncluded": true,
+          "previousMuseAmountDifferenceYen": 7700,
+          "discrepancyCause": "unresolved"
+        },
+        "sourceUrl": "https://www.hiro-clinic.or.jp/diet/ko/mounjaro/",
+        "sourceAgent": "chatgpt",
+        "status": "official_confirmed_with_prior_record_discrepancy"
+      }
+    ],
+    "researchHistory": [
+      {
+        "recordId": "CHATGPT-RH-0001",
+        "entityId": "mill_clinic_osaka",
+        "entityName": "MIL CLINIC OSAKA inbound visitor program",
+        "category": "clinic_verification",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-25T08:30:56+09:00",
+        "sourceUrl": "https://milc.info/mnj/inbmnj/inbmnj-ja.html",
+        "status": "official_confirmed",
+        "verificationLevel": "official_first_party",
+        "previousValue": {
+          "foreignVisitorStatus": "방문 전 확인 필요",
+          "priceA": 88000,
+          "priceB": 118000,
+          "priceC": 146000
+        },
+        "currentValue": {
+          "foreignNonResidentAccepted": true,
+          "passportIdentityCheck": true,
+          "price12PensYen": {
+            "7.5mg": 88000,
+            "10mg": 118000,
+            "12.5mg": 157000
+          },
+          "mixedScenarioC": {
+            "totalYen": 146000
+          },
+          "hotelColdDelivery": true,
+          "clinicPickupIfStock": true
+        },
+        "notes": "Actual stock, appointment and prescription remain unconfirmed."
+      },
+      {
+        "recordId": "CHATGPT-RH-0002",
+        "entityId": "hiro_clinic_nationwide",
+        "entityName": "Hiro Clinic foreign visitor pathway",
+        "category": "clinic_verification",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-25T08:30:56+09:00",
+        "sourceUrl": "https://www.hiro-clinic.or.jp/diet/ko/mounjaro/",
+        "status": "official_confirmed_with_discrepancy",
+        "verificationLevel": "official_first_party",
+        "previousValue": {
+          "existingMuseAlias": "muse_hiro_hakata",
+          "priceA": 116600,
+          "priceB": 141800
+        },
+        "currentValue": {
+          "maxPensPerPrescription": 12,
+          "foreignVisitorConsultationFeeYen": 3300,
+          "koreanTranslationAvailable": true,
+          "price12PensIncludingVisitorConsultationYen": {
+            "7.5mg": 108900,
+            "10mg": 134100
+          },
+          "clinicPickupFeeYen": 0
+        },
+        "notes": "Existing Muse record may refer to same Hakata branch but not proven; prior price values are preserved, 7,700-yen gap on both strengths unresolved."
+      },
+      {
+        "recordId": "CHATGPT-RH-0003",
+        "entityId": "muse_hiro_hakata",
+        "entityName": "Hiro Hakata record identity review",
+        "category": "entity_resolution",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-25T08:30:56+09:00",
+        "sourceUrl": "https://www.hiro-clinic.or.jp/diet/ko/mounjaro/",
+        "status": "possible_duplicate_not_merged",
+        "verificationLevel": "medium",
+        "previousValue": {
+          "id": "muse_hiro_hakata",
+          "name": "Hiro Hakata",
+          "city": "뮤즈 과거 조사",
+          "prices": {
+            "a": 116600,
+            "b": 141800
+          }
+        },
+        "currentValue": {
+          "possibleMatch": "Hiro Clinic Hakata Ekimae",
+          "linkageConfidence": "medium",
+          "valuesOverwritten": false
+        },
+        "notes": "Alias and Hakata hint suggest a possible match, but missing branch address/source prevent definitive merge."
+      },
+      {
+        "recordId": "CHATGPT-RH-0004",
+        "entityId": "route_air_sel_osa_flex_20270215_28",
+        "entityName": "Seoul–Osaka flexible-date flight sample",
+        "category": "flight_cost_sample",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-25T08:30:56+09:00",
+        "sourceUrl": "https://kr.trip.com/flights/showfarefirst?dcity=SEL&acity=OSA&ddate=2027-02-15&class=Y&triptype=RT&quantity=1&childqty=0&babyqty=0&topflightno=7C1395%2CMM701&rdate=2027-02-17&sort=price&locale=ko-KR&curr=KRW&from=chatgpt&allianceid=8006699&sid=302809151&ouid=v1%2FpLEeWEwIAjgDgIhtle4pH7s1wxH0LjX9B4Tbro32SKTYYFZwtbEgYz",
+        "status": "partial_not_used_for_daytrip_total",
+        "verificationLevel": "live_search_sample_limited",
+        "currentValue": {
+          "priceKrw": 282100,
+          "options": [
+            {
+              "outbound": "2027-02-15 19:10 ICN–KIX",
+              "airline": "Jeju Air",
+              "flightNo": "7C1395",
+              "return": "2027-02-17 07:40 KIX–ICN",
+              "returnAirline": "Peach",
+              "returnFlightNo": "MM701"
+            },
+            {
+              "outbound": "2027-02-16 13:10 GMP–KIX",
+              "airline": "Peach",
+              "flightNo": "MM738",
+              "return": "2027-02-17 07:40 KIX–ICN"
+            },
+            {
+              "outbound": "2027-02-16 15:05 ICN–KIX",
+              "airline": "Peach",
+              "flightNo": "MM706",
+              "return": "2027-02-17 07:40 KIX–ICN"
+            }
+          ]
+        },
+        "notes": "Three surfaced options were KRW 282,100, but all returned on 2027-02-17 after outbound 2027-02-15/16. No same-day round-trip established; not used in the day-trip ranking."
+      }
+    ],
+    "sourceHistory": [
+      {
+        "sourceRecordId": "CHATGPT-SRC-0001",
+        "entityId": "mill_clinic_osaka",
+        "entityName": "MIL CLINIC OSAKA visitor program",
+        "sourceType": "official_clinic_page",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-25T08:30:56+09:00",
+        "sourceUrl": "https://milc.info/mnj/inbmnj/inbmnj-ja.html",
+        "alternateUrls": [
+          "https://milc.info/mnj/inbmnj/inbmnj-en.html"
+        ],
+        "verificationLevel": "official_first_party",
+        "factsVerified": [
+          "non-resident eligibility/passport check",
+          "12-pen visitor prices",
+          "online consultation languages/fee",
+          "hotel cold delivery and clinic pickup",
+          "deposit/stock/payment conditions"
+        ],
+        "status": "accessible"
+      },
+      {
+        "sourceRecordId": "CHATGPT-SRC-0002",
+        "entityId": "hiro_clinic_nationwide",
+        "entityName": "Hiro Clinic Mounjaro visitor page and prices",
+        "sourceType": "official_clinic_page",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-25T08:30:56+09:00",
+        "sourceUrl": "https://www.hiro-clinic.or.jp/diet/ko/mounjaro/",
+        "alternateUrls": [
+          "https://www.hiro-clinic.or.jp/diet/en/price/"
+        ],
+        "verificationLevel": "official_first_party",
+        "factsVerified": [
+          "visitor consultation fee ¥3,300",
+          "max 12 pens subject to physician judgment",
+          "12-pen prices",
+          "pickup/hotel delivery",
+          "Korean translation support"
+        ],
+        "status": "accessible"
+      },
+      {
+        "sourceRecordId": "CHATGPT-SRC-0003",
+        "entityId": "route_air_sel_osa_flex_20270215_28",
+        "entityName": "Trip.com Seoul–Osaka live fare sample",
+        "sourceType": "flight_inventory_search",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-25T08:30:56+09:00",
+        "sourceUrl": "https://kr.trip.com/flights/showfarefirst?dcity=SEL&acity=OSA&ddate=2027-02-15&class=Y&triptype=RT&quantity=1&childqty=0&babyqty=0&topflightno=7C1395%2CMM701&rdate=2027-02-17&sort=price&locale=ko-KR&curr=KRW&from=chatgpt&allianceid=8006699&sid=302809151&ouid=v1%2FpLEeWEwIAjgDgIhtle4pH7s1wxH0LjX9B4Tbro32SKTYYFZwtbEgYz",
+        "verificationLevel": "live_search_sample_limited",
+        "factsVerified": [
+          "three returned options at KRW 282,100",
+          "none was same-day round-trip"
+        ],
+        "status": "sample_only"
+      }
+    ]
+  }
+}
