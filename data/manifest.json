@@ -4,7 +4,7 @@
   "dataset": "JapanMounjaroPublicData",
   "repository": "taebong85/JapanMounjaroPublicData",
   "branch": "main",
-  "generatedAt": "2026-12-25T00:25:07.062Z",
+  "generatedAt": "2026-12-25T09:49:00+09:00",
   "chunkRule": {
     "maxBytes": 1048576,
     "strictLessThanMaxBytes": true,
@@ -394,8 +394,8 @@
       "part": 1,
       "totalParts": 1,
       "recordCount": 193,
-      "bytes": 350761,
-      "sha256": "11f86fc74a6030a33c1e54964f5c59f93f67d7b928cc62fe1b3475737e5f6fe2"
+      "bytes": 350147,
+      "sha256": "c3bf79209041821b8ba1677b15fd96cd36abf253ac94ca77fecd56f5b40cc456"
     },
     {
       "path": "data/pickle-history/exportSummary.json",
@@ -406,8 +406,8 @@
       "part": 1,
       "totalParts": 1,
       "recordCount": 10,
-      "bytes": 7681,
-      "sha256": "c4b94cdde4736c6db86f3e7ccd722b20f2248a18ff531de7e59cde2978d06b69"
+      "bytes": 7391,
+      "sha256": "6f562353b5fe416d9b7b88d6570b18b927c7545ea1762decdc0e217836dac844"
     },
     {
       "path": "data/pickle-history/meta.json",
@@ -478,8 +478,8 @@
       "part": 1,
       "totalParts": 1,
       "recordCount": 49,
-      "bytes": 12017,
-      "sha256": "acf753fafad7e67577a35e3b3db9a8619ec25303a5230cbb09c3331de65b3249"
+      "bytes": 9897,
+      "sha256": "fb23548d570ae32c3c568f45d8b9c3c20f15e6ec6f34d58109a814ae1561daf9"
     },
     {
       "path": "data/prices/muse-priceHistory/part-01.json",
@@ -961,5 +961,38 @@
     "japanRoutesPreserved": 73,
     "note": "중국 제외 정리 완료. 제외 데이터 재병합 금지. 일본 병원·경로·가격 값은 변경하지 않았다.",
     "singleJson": "stub-replaced; full cleaned single (5586374 bytes) rejected with HTTP 413"
+  },
+  "stats": {
+    "privacyCheck": {
+      "patternsChecked": [
+        "email",
+        "koreanMobile",
+        "residentRegistrationNumber",
+        "explicitPersonalNoteContent",
+        "privateWorkspacePath"
+      ],
+      "mergedFileMatchCounts": {
+        "email": 0,
+        "koreanMobile": 0,
+        "residentRegistrationNumber": 0,
+        "explicitPersonalNoteContent": 0,
+        "privateWorkspacePath": 0
+      },
+      "splitFilesMatchCounts": {
+        "email": 0,
+        "koreanMobile": 0,
+        "residentRegistrationNumber": 0,
+        "explicitPersonalNoteContent": 0,
+        "privateWorkspacePath": 0
+      },
+      "splitFilesScanned": 32,
+      "publicJsonFilesScanned": 60,
+      "legacyFilesScanned": 28,
+      "personalNoteItemsRemovedPerClinicArchiveCopy": 4,
+      "factualClinicNotesPreservedPerClinicArchiveCopy": 46,
+      "privateWorkspacePathReferencesGeneralizedPerCopy": 62,
+      "result": "pass",
+      "note": "counts only; no matched values recorded. Public-accessible legacy backups were included. Clinic, route, price and research-history records were preserved; only personal-use note items and private internal workspace paths were removed or generalized."
+    }
   }
 }
