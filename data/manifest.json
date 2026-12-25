@@ -4,7 +4,7 @@
   "dataset": "JapanMounjaroPublicData",
   "repository": "taebong85/JapanMounjaroPublicData",
   "branch": "main",
-  "generatedAt": "2026-12-25T09:00:53+09:00",
+  "generatedAt": "2026-12-25T00:25:07.062Z",
   "chunkRule": {
     "maxBytes": 1048576,
     "strictLessThanMaxBytes": true,
@@ -73,7 +73,10 @@
       }
     },
     "onlineClinicsWithPickupOptimizationFields": 71,
-    "onlineClinicsWithVerifiedPickupCity": 2
+    "onlineClinicsWithVerifiedPickupCity": 2,
+    "clinicsAnyDosePriced": 186,
+    "clinicsPartialPriceOnly": 71,
+    "clinicsFullyUnpriced": 31
   },
   "unpricedClinics": {
     "lightPath": "data/unpriced-clinics/unpriced-clinics.json",
@@ -182,7 +185,7 @@
       "totalParts": 1,
       "recordCount": 19,
       "bytes": 21192,
-      "sha256": "bbc19abd92816023685011004a13b3d08461d1093085f355200304945169a6e7"
+      "sha256": "a8e8c40c60bd8af4e076796631238a7c5144050432e50aa9c99a4876467f5da6"
     },
     {
       "path": "data/archive/onlinePickupBackfill2026_12_24.json",
@@ -254,7 +257,7 @@
       "totalParts": 2,
       "recordCount": 52,
       "bytes": 843490,
-      "sha256": "4c16d870dc7df48d5fc01a891cd80f2ef1b729b7198cc07d5667d0d64350cf38"
+      "sha256": "b16e8c7e878626d2826ffaf9366f55aa8946128270d8479de7af17d530369bec"
     },
     {
       "path": "data/clinics/part-01.json",
@@ -531,7 +534,7 @@
       "totalParts": 1,
       "recordCount": 102,
       "bytes": 34257,
-      "sha256": "9eedf4e55dbc0590d3b9143ee2e9be766587e509ed81c96a66175eec653a8be5",
+      "sha256": "7695ccd3bc8e2c26824800151c678622e9d7aa02deb41df7b2821d32fbadacd4",
       "note": "메인 비용 비교 제외 병원의 경량 목록. 전체 원본 레코드는 data/archive/unpriced-clinics-full/ 에 100% 보존."
     },
     {
@@ -541,7 +544,7 @@
       "sourcePath": "archive.chatgpt",
       "recordType": "object",
       "part": 1,
-      "totalParts": 1,
+      "totalParts": 3,
       "recordCount": 14,
       "bytes": 18489,
       "sha256": "b6dfa96c2bcb76cd470072ab4bba8acef4e28ce9a6a1d3342631c21b3a34888c"
@@ -553,7 +556,7 @@
       "sourcePath": "archive.chatgpt",
       "recordType": "object",
       "part": 2,
-      "totalParts": 2,
+      "totalParts": 3,
       "recordCount": 11,
       "bytes": 13972,
       "sha256": "f71ca39824ca852f79d2c54146feec93adef578f9ab3a066d0cb78e0ddfabac7"
