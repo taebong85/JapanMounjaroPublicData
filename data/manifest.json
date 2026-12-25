@@ -185,7 +185,7 @@
       "totalParts": 1,
       "recordCount": 19,
       "bytes": 21192,
-      "sha256": "a8e8c40c60bd8af4e076796631238a7c5144050432e50aa9c99a4876467f5da6"
+      "sha256": "fd4872b1a3ff0c99fe01f49ba4a28c3f327243c61d87416d29e9f76b2049d254"
     },
     {
       "path": "data/archive/onlinePickupBackfill2026_12_24.json",
@@ -257,7 +257,7 @@
       "totalParts": 2,
       "recordCount": 52,
       "bytes": 843490,
-      "sha256": "b16e8c7e878626d2826ffaf9366f55aa8946128270d8479de7af17d530369bec"
+      "sha256": "7e892341affd0a5c28ecb05c2c9274e30a2816a55127078b68e74ec1400a9a62"
     },
     {
       "path": "data/clinics/part-01.json",
@@ -534,7 +534,7 @@
       "totalParts": 1,
       "recordCount": 102,
       "bytes": 34257,
-      "sha256": "7695ccd3bc8e2c26824800151c678622e9d7aa02deb41df7b2821d32fbadacd4",
+      "sha256": "2d8d8e4ea0a4634ddd2de4155bd987284662dcfafac0b748e2bf6eb2a87217d3",
       "note": "메인 비용 비교 제외 병원의 경량 목록. 전체 원본 레코드는 data/archive/unpriced-clinics-full/ 에 100% 보존."
     },
     {
