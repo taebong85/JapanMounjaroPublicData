@@ -338,6 +338,31 @@
         "prior Muse prices and prior Clara scenario totals"
       ],
       "note": "Second independent official-source audit. Matsuyama visitor fee split from drug amount; Clara nationality price parity confirmed but foreign clinical acceptance remains unconfirmed."
+    },
+    "chatgptIndependentAudit2026_12_25_3": {
+      "mergedAt": "2026-12-25T09:00:53+09:00",
+      "mergedBy": "chatgpt",
+      "baseCommit": "19040ea4af36702f53e0d53a3dc30c252450de42",
+      "source": "archive.chatgpt/part-03",
+      "appended": {
+        "clinicVerifications": 3,
+        "priceHistory": 3,
+        "researchHistory": 5,
+        "sourceHistory": 5,
+        "newUnpricedClinics": 1
+      },
+      "changedCanonicalRecords": [
+        "muse_hiro_hakata.chatgptHotelDeliveryUpdate",
+        "muse_yamamoto_yonago.chatgptEligibilityUpdate",
+        "tottori_yamamoto_yonago.chatgptEligibilityUpdate",
+        "beans_ikebukuro"
+      ],
+      "preserved": [
+        "all Pickle/Muse arrays and historical values",
+        "Hiro prior price discrepancy annotations",
+        "Yamamoto historical price figures"
+      ],
+      "note": "Official hotel receipt service, overseas prescribing suspension, Beans Clinic visitor details and government carry-in/prescribing guidance were appended. Korea's customs allowance is not a 12-pen prescription entitlement."
     }
   }
 }

@@ -4,7 +4,7 @@
   "dataset": "JapanMounjaroPublicData",
   "repository": "taebong85/JapanMounjaroPublicData",
   "branch": "main",
-  "generatedAt": "2026-12-25T08:35:50+09:00",
+  "generatedAt": "2026-12-25T09:00:53+09:00",
   "chunkRule": {
     "maxBytes": 1048576,
     "strictLessThanMaxBytes": true,
@@ -22,14 +22,14 @@
     "note": "단일 JSON 전체 정리본은 커넥터 용량 한도(HTTP 413)로 업로드 불가하여 안내용 스텁으로 교체한다. 일본 전체 데이터는 data/manifest.json 분할 구조에 보존."
   },
   "totals": {
-    "clinics": 216,
+    "clinics": 217,
     "clinicsPriced": 115,
     "clinicsMainComparisonIncluded": 115,
-    "clinicsUnpriced": 101,
+    "clinicsUnpriced": 102,
     "clinicCostStatusCounts": {
       "전체 총비용 산정 완료": 9,
       "일부 비용 미확인": 106,
-      "병원 약값 미확인": 101
+      "병원 약값 미확인": 102
     },
     "completedTotalCostClinics": 9,
     "completedTotalCostClinicIds": [
@@ -66,10 +66,10 @@
         "sourceHistory": 15
       },
       "chatgpt": {
-        "clinicVerifications": 4,
-        "priceHistory": 10,
-        "researchHistory": 6,
-        "sourceHistory": 5
+        "clinicVerifications": 7,
+        "priceHistory": 13,
+        "researchHistory": 11,
+        "sourceHistory": 10
       }
     },
     "onlineClinicsWithPickupOptimizationFields": 71,
@@ -77,7 +77,7 @@
   },
   "unpricedClinics": {
     "lightPath": "data/unpriced-clinics/unpriced-clinics.json",
-    "count": 101,
+    "count": 102,
     "fields": [
       "id",
       "name",
@@ -136,7 +136,8 @@
       "data/archive/root-meta.json",
       "data/archive/travelCostBackfill.json",
       "data/archive/chatgpt/part-01.json",
-      "data/archive/chatgpt/part-02.json"
+      "data/archive/chatgpt/part-02.json",
+      "data/archive/chatgpt/part-03.json"
     ],
     "sources": "data/archive/sources.json",
     "mergeMetadata": "data/archive/mergeMetadata.json",
@@ -144,7 +145,8 @@
     "rootMeta": "data/archive/root-meta.json",
     "archiveChatgpt": [
       "data/archive/chatgpt/part-01.json",
-      "data/archive/chatgpt/part-02.json"
+      "data/archive/chatgpt/part-02.json",
+      "data/archive/chatgpt/part-03.json"
     ]
   },
   "legacyCompatibility": {
@@ -178,9 +180,9 @@
       "recordType": "object",
       "part": 1,
       "totalParts": 1,
-      "recordCount": 18,
-      "bytes": 20115,
-      "sha256": "482805c2e57d9bce0050590e7158638469b541a9712b1cf1c97ea1d1b92e40fa"
+      "recordCount": 19,
+      "bytes": 21192,
+      "sha256": "bbc19abd92816023685011004a13b3d08461d1093085f355200304945169a6e7"
     },
     {
       "path": "data/archive/onlinePickupBackfill2026_12_24.json",
@@ -250,9 +252,9 @@
       "recordType": "array",
       "part": 2,
       "totalParts": 2,
-      "recordCount": 51,
-      "bytes": 840437,
-      "sha256": "385b6fa9c4077c1ee6845c0e4b1299e70ffa99a740a1e33b192233f5977c4fd7"
+      "recordCount": 52,
+      "bytes": 843490,
+      "sha256": "4c16d870dc7df48d5fc01a891cd80f2ef1b729b7198cc07d5667d0d64350cf38"
     },
     {
       "path": "data/clinics/part-01.json",
@@ -275,8 +277,8 @@
       "part": 2,
       "totalParts": 3,
       "recordCount": 52,
-      "bytes": 895764,
-      "sha256": "76a24c6db9ac9d869ea352761e43066810acd33c590f6526207b241182482565"
+      "bytes": 898661,
+      "sha256": "dcc5e05ddde662cfcaf3ad6513458a8c353e4aa51e3bab5dbc2372be087e5f29"
     },
     {
       "path": "data/clinics/part-03.json",
@@ -527,9 +529,9 @@
       "recordType": "array",
       "part": 1,
       "totalParts": 1,
-      "recordCount": 101,
-      "bytes": 33832,
-      "sha256": "7cf83ad97c3496dd28d0450878bfda9ad1dc42920d84dccd5653b3eed379b924",
+      "recordCount": 102,
+      "bytes": 34257,
+      "sha256": "9eedf4e55dbc0590d3b9143ee2e9be766587e509ed81c96a66175eec653a8be5",
       "note": "메인 비용 비교 제외 병원의 경량 목록. 전체 원본 레코드는 data/archive/unpriced-clinics-full/ 에 100% 보존."
     },
     {
@@ -542,7 +544,7 @@
       "totalParts": 1,
       "recordCount": 14,
       "bytes": 18489,
-      "sha256": "89dd497dc1009d1de04dd9ab722d5482aa287e9f452c5b6cf94aa8ce1753174f"
+      "sha256": "b6dfa96c2bcb76cd470072ab4bba8acef4e28ce9a6a1d3342631c21b3a34888c"
     },
     {
       "path": "data/archive/chatgpt/part-02.json",
@@ -554,11 +556,23 @@
       "totalParts": 2,
       "recordCount": 11,
       "bytes": 13972,
-      "sha256": "212cffd077ca6f06f3b349080378133f766223bff8d3f0a616df1d9061911e74"
+      "sha256": "f71ca39824ca852f79d2c54146feec93adef578f9ab3a066d0cb78e0ddfabac7"
+    },
+    {
+      "path": "data/archive/chatgpt/part-03.json",
+      "collection": "archive.chatgpt",
+      "datasetId": "archive-chatgpt",
+      "sourcePath": "archive.chatgpt",
+      "recordType": "object",
+      "part": 3,
+      "totalParts": 3,
+      "recordCount": 16,
+      "bytes": 13222,
+      "sha256": "27611309fc7de2acd73db0d6ed39513403f0c13f9b1e4c4e57041ecd1604bebd"
     }
   ],
-  "fileCount": 31,
-  "totalBytes": 5533380,
+  "fileCount": 32,
+  "totalBytes": 5554054,
   "maxFileBytes": 899324,
   "maxFilePath": "data/clinics/part-01.json",
   "museRecheck": {
