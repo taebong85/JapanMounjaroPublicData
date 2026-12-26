@@ -43,7 +43,7 @@
 | `minikuri` | ミニクリ | Already rechecked in PR #3; retain official 7.5mg/12 ¥67,200; tax, consult and cold shipping included. Hotel/office pickup and nonresident eligibility unconfirmed. [공식/확인 URL](https://mini-cli.com/) |
 | `muse_buffalo_kyoto_kobe` | Buffalo ED Clinic | Official page describes online-only Mounjaro; 5mg×4 ¥20,000, 7.5mg×4 ¥30,000, 10mg×4 ¥37,000; cold shipping ¥1,300. 12-pen totals would be arithmetic derivations only. Male-only service; nonresident eligibility unconfirmed. [공식/확인 URL](https://buffalo-clinic.jp/mounjaro) |
 | `muse_eastcl_kanazawa` | イースト駅前クリニック 金沢院 | Official chain page lists 2.5mg×4 ¥19,200, 5mg×4 ¥37,800, 7.5mg×4 ¥68,200, 10mg×4 ¥97,600; consult fee ¥0 in published price info. 12-pen value is derived only; foreign visitor conditions unconfirmed. [공식/확인 URL](https://www.eastcl.com/kanazawa/medical-diet/) |
-| `muse_gbc_gifu` | GBC Gifu | Official Korean FAQ price update: 7.5mg×12 ¥99,800 (medicine only); clinic consultation ¥8,000; cold hotel delivery ¥5,000 or clinic pickup no shipping. Online/visitor handling supports passport-based consultation; hotel pre-acceptance required. [공식/확인 URL](https://gbc-gifu.com/ko/mounjaro-faq/) |
+| `muse_gbc_gifu` | GBC Gifu | Official Korean price table (Nov 2026 basis; latest page crawled recently): 7.5mg×12 ¥74,800 and 10mg×12 ¥99,800 (medicine only, tax included). Onsite consultation ¥3,000; online consultation ¥8,000; Japan domestic cold delivery ¥5,000 (post-office pickup ¥8,000). The previous ¥107,800 must not be used as the 7.5mg medicine-only price. Confirm whether a 2026-12 page revision supersedes the 2026-11 table before changing canonical totals; visitor/hotel acceptance details require matching current FAQ. [공식/확인 URL](https://gbc-gifu.com/ko/mounjaro-faq/) |
 | `muse_hiro_hakata` | Hiro Clinic Hakata | Official visitor guidance: 7.5mg×12 = ¥105,600 based on ¥8,800 per pen; visitor consultation ¥3,300; cold hotel delivery ¥1,650 (Hokkaido/Okinawa ¥2,200); clinic pickup free. Hotel acceptance must be confirmed; prescription quantity is doctor-decided. [공식/확인 URL](https://www.hiro-clinic.or.jp/diet/ko/mounjaro/) |
 | `muse_ikegawa_ehime` | Ikegawa Clinic Ehime alias | Same provider as 池川内科・神経内科 record; preserve historic alias ID, but avoid duplicate provider count. Use current official visitor prices/fees under ehime_ikegawa_clinic. [공식/확인 URL](https://www.ikegawa-clinic.com/mounjaro/) |
 | `muse_mulbell` | マルベルクリニック東京 | Official price page: 7.5mg 12 pens ¥113,520 (tax included). Page includes multiple dose/quantity tiers; foreign visitor acceptance and consultation/shipping treatment require separate confirmation. [공식/확인 URL](https://mulbell.online/campaigns/mounjaro-new-price/) |
@@ -80,7 +80,7 @@
 - Mankuri 가격표: https://mankuri.com/ — 7.5mg/10mg 12펜 포함 공식 요금표.
 - Buffalo: https://buffalo-clinic.jp/mounjaro — 7.5mg 4펜 ¥30,000, 10mg 4펜 ¥37,000, 냉장 배송 ¥1,300, 온라인 한정.
 - JWC visitor page: https://care.bw-med.clinic/ja/pages/mounjaro-japan-travelers — 호텔/공항/영업소 수령 안내.
-- GBC Gifu: https://gbc-gifu.com/ko/mounjaro-faq/ — 최신 가격표 및 진료/호텔 배송 비용.
+- GBC Gifu price/FAQ: https://gbc-gifu.com/ko/mounjaro-price/ and https://gbc-gifu.com/ko/mounjaro-faq/ — 2026-11 가격표와 진료/배송 비용. 7.5mg 12펜 ¥74,800, 10mg 12펜 ¥99,800; 7.5mg의 기존 ¥107,800은 약값만의 가격으로 취급하지 않는다.
 - Hiro Clinic: https://www.hiro-clinic.or.jp/diet/ko/hotel-pickup/ — 호텔 수령 안내.
 - Ikegawa Clinic: https://www.ikegawa-clinic.com/mounjaro/ — 방문객 안내와 가격/배송.
 - Koyomi: https://koyomi-clinic.com/ — 2026-12-21 재개 공지(12-14부터 주문).
