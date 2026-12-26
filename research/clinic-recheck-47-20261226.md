@@ -37,7 +37,7 @@
 | `kireipas_online` | キレイパスオンライン | Official current price page: 7.5mg single 12-pack ¥138,470; recurring 3-month 12-pack ¥120,410; ¥550 shipping; tax included. Visitor/nonresident and hotel receipt conditions not published in the reviewed page. [공식/확인 URL](https://online.kireipass.jp/diet/prod02-mounjaro/) |
 | `kizaki_dental_kumamoto` | きざき歯科（熊本） | Prior record has online-to-hotel cold delivery claim, but official clinic/source and current visitor prescription conditions not sufficiently verified. Keep old price as historical candidate only pending exact official source. 공식 URL 및 현재 조건 미확인 |
 | `kochi_akebono` | あけぼのクリニック | Existing source is a third-party partner listing with East Ekimae prices; clinic's own published Mounjaro handling is not confirmed. Do not represent chain price as clinic-specific official price. 공식 URL 및 현재 조건 미확인 |
-| `koyomi_clinic` | こよみクリニック | Correct prior status: new Mounjaro orders resumed from 2026-12-14, per official 2026-12-21 notice. Some prices revised; verify 12-pen plan against the updated official price table before changing totals. Tsushima delivery excluded. [공식/확인 URL](https://koyomi-clinic.com/) |
+| `koyomi_clinic` | こよみクリニック | Correct prior status: new Mounjaro orders resumed from 2026-12-14, per official 2026-12-21 notice. Current collection shows 7.5mg 4 pens ¥27,000 and 7.5mg 3-month/12 pens ¥79,500; 10mg 12 pens ¥121,500 and 12.5mg 12 pens ¥151,500. The current order-resume notice says prices changed on Dec14; Tsushima delivery remains suspended and order surges may pause orders again. Nonresident visitor policy must be checked on separate travel guidance. [공식/확인 URL](https://koyomi-clinic.com/) |
 | `mankuri` | マンクリ | Official current pricing: 7.5mg 12 pens ¥79,470; 10mg 12 pens ¥102,040; consult and shipping included, tax included; available doses through 10mg only. Nonresident traveller eligibility remains unconfirmed. [공식/확인 URL](https://mankuri.com/) |
 | `marugoto_beauty` | まるごとビューティー | Already rechecked in PR #3; retain official 7.5mg/12 ¥70,500, 10mg/12 ¥92,500, mixed 10mg×4 +12.5mg×8 ¥114,500; tax, consult and shipping included. [공식/확인 URL](https://marugotoclinic.jp/beauty.html) |
 | `minikuri` | ミニクリ | Already rechecked in PR #3; retain official 7.5mg/12 ¥67,200; tax, consult and cold shipping included. Hotel/office pickup and nonresident eligibility unconfirmed. [공식/확인 URL](https://mini-cli.com/) |
@@ -88,7 +88,7 @@
 - GBC Gifu price/FAQ: https://gbc-gifu.com/ko/mounjaro-price/ and https://gbc-gifu.com/ko/mounjaro-faq/ — 2026-11 가격표와 진료/배송 비용. 7.5mg 12펜 ¥74,800, 10mg 12펜 ¥99,800; 7.5mg의 기존 ¥107,800은 약값만의 가격으로 취급하지 않는다.
 - Hiro Clinic: https://www.hiro-clinic.or.jp/diet/ko/hotel-pickup/ — 호텔 수령 안내.
 - Ikegawa Clinic: https://www.ikegawa-clinic.com/mounjaro/ — 방문객 안내와 가격/배송.
-- Koyomi: https://koyomi-clinic.com/ — 2026-12-21 재개 공지(12-14부터 주문).
+- Koyomi: https://koyomi-clinic.com/blogs/news/mounjaro-order-resume-202612 — 2026-12-21 재개 공지(12-14부터 주문); https://koyomi-clinic.com/products/%E3%83%9E%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%AD-3%E3%83%B6%E6%9C%88%E5%88%86-75mg — 7.5mg 12펜 ¥79,500.
 - KABUKURI: https://sayaka-biyou-clinic.com/mounjaro/ — 비거주자 처방 제한 관련 안내.
 - Tamaki Aozora: https://tamaki-aozora.ne.jp/ — 2026-11-20 감량 목적 Mounjaro 불가 공지.
 - Tokyo Biyo: https://www.tkc110.jp/price/slim.html — 그룹 가격표(7.5mg 4펜 첫회 ¥41,000 / 재진 ¥36,000, 필수 채혈 ¥3,300). 각 지점이 동일하게 처방하는지 및 해외 방문객 진료는 별도 확인.
