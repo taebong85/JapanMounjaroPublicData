@@ -4,7 +4,7 @@
   "dataset": "JapanMounjaroPublicData",
   "repository": "taebong85/JapanMounjaroPublicData",
   "branch": "main",
-  "generatedAt": "2026-12-26T12:55:00+09:00",
+  "generatedAt": "2026-12-26T13:00:00+09:00",
   "chunkRule": {
     "maxBytes": 1048576,
     "strictLessThanMaxBytes": true,
@@ -214,7 +214,7 @@
       "totalParts": 4,
       "recordCount": 80,
       "bytes": 60026,
-      "sha256": "1fadd6aaf64e290398f4cf4aa58bb106364dcc9f0219b5de562db664f43569aa"
+      "sha256": "beba00c0dbc4e0060e4c0e3cc40e4335220555ad3a78d9fd70032b4986a8d021"
     },
     {
       "path": "data/archive/lodgingLodgingBackfill2026_12_24.json",
@@ -321,8 +321,8 @@
       "part": 1,
       "totalParts": 3,
       "recordCount": 49,
-      "bytes": 931437,
-      "sha256": "57acdaa6b9ccf17907982c6a8fd265446d8c473d5a4d69d834438ef0b10db685"
+      "bytes": 932175,
+      "sha256": "5292eb40f393d4b5c04ad6418216eedeca8f31e1e09a4367b2627352b79cb0c0"
     },
     {
       "path": "data/clinics/part-02.json",
@@ -333,8 +333,8 @@
       "part": 2,
       "totalParts": 3,
       "recordCount": 52,
-      "bytes": 910575,
-      "sha256": "8248fa50070709b2e43578d3fae190f1af97bf9d3e334e3ba66c73f25bd58abf"
+      "bytes": 910701,
+      "sha256": "f76884b4c2b5214720b0f3eb723e416c4febb24f9b54b80cfb42bd66e63c1103"
     },
     {
       "path": "data/clinics/part-03.json",
@@ -345,8 +345,8 @@
       "part": 3,
       "totalParts": 3,
       "recordCount": 15,
-      "bytes": 264008,
-      "sha256": "6930131b7350c67aa78352328cb9d73c4d8b6bc0d1130214b006b7c0f208a993"
+      "bytes": 264160,
+      "sha256": "d136646f44a0b6762f6d7b4200e7fd293820bfcaa2d0659cf961e9bd59157032"
     },
     {
       "path": "data/muse-history/clinics/part-01.json",
@@ -604,8 +604,8 @@
     }
   ],
   "fileCount": 34,
-  "totalBytes": 5845108,
-  "maxFileBytes": 931437,
+  "totalBytes": 5846124,
+  "maxFileBytes": 932175,
   "maxFilePath": "data/clinics/part-01.json",
   "museRecheck": {
     "note": "Muse recheck split (2026-12-24) merged alongside Pickle split; Pickle manifest fields above are preserved unchanged. Muse files use non-conflicting paths; only data/manifest.json was shared and is now this integrated manifest.",
@@ -974,9 +974,9 @@
   },
   "lastCheck": {
     "checkId": "2026-12-26-11",
-    "checkedAt": "2026-12-26T12:55:00+09:00",
+    "checkedAt": "2026-12-26T13:00:00+09:00",
     "fxJpyKrw100": 826.79,
-    "note": "2026-12-26 12:55 KST — 47개 부분 비용 미확인 클리닉을 최신 main 기준으로 재조사. 기존 48개 status3 일부 비용 미확인 중 PR#1에서 이미 공식 재확인한 BAO CLINIC을 제외한 47 IDs를 개별 gptVerification에 기록. PR#1 BAO/Ecru/MIL 아카이브와 PR#3 MiniKuri/Marugoto/MIL 가격검증을 통합 브랜치에 보존. CKK 12/12 최신 약값과 냉장배송/여행객 수령조건, Koyomi 12/25 해외방문객 4펜 제한, Mankuri·Auravita·Shibata·Shimura·GBC·Megacli·JWC 등 공식 요금 갱신, 중복업체 별칭과 지점 미확인 상태를 기록. 과거 Pickle/Muse 이력과 clinic count 보존. main 직접 병합은 하지 않음."
+    "note": "2026-12-26 13:00 KST — 기존 부분 비용 미확인 48곳 중 PR#1에서 이미 검증한 BAO를 제외한 47곳을 개별 재조사·주석화. PR#1 BAO/Ecru/MIL archive 이력과 PR#3 MiniKuri/Marugoto/MIL 공식 검증을 새 통합 브랜치에 보존. 최신 공식 가격, 배송/상담료 구분, 여행객 처방 가능 여부와 용량 제한, 지점별 취급, 중복 사업자 ID를 구분. 기존 Pickle/Muse 기록 및 모든 과거 이력 보존. JSON/manifest 바이트·SHA-256 재계산; main은 변경/병합하지 않음."
   },
   "chinaRemoval": {
     "appliedAt": "2026-12-25T08:04:01+09:00",
