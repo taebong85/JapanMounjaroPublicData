@@ -15,11 +15,12 @@
 3. KABUKURI는 2026-12-12 안내에서 해외 거주자에게 마운자로 처방은 불가하다고 안내한다. 젭바운드 대체는 이번 Mounjaro 데이터에 포함하지 않는다.
 4. たまき青空病院은 2026-11-20 공식 공지에서 감량 목적 마운자로 처방을 하지 않는다고 안내한다. 과거 용량별 가격은 이력으로 보존하되 감량용 후보에서 제외한다.
 5. 시무라 피부과는 한국 방문객 전용 페이지와 통역·예약 절차를 제공한다. 일반 가격표와 다른 여행객 요금이므로 7.5mg 12펜 ¥137,280, 10mg 12펜 ¥179,520, 초진료 ¥3,300을 기준으로 별도 기록해야 한다. 의사가 수량을 최종 결정한다.
-6. こよみクリニック은 2026-12-14부터 신규 마운자로 주문을 재개했다는 2026-12-21 공식 공지가 있어, 과거 접수 중지 표시는 폐기하고 최신 주문 가능 상태를 반영해야 한다. 다만 가격 개정 이후 12펜 표의 현행성은 재확인이 필요하다.
-7. Kireipass의 현재 공식 가격표에는 7.5mg 12펜 단품 ¥138,470 / 3개월 정기 ¥120,410, 배송료 ¥550, 세금 포함이 표시되어 있다. 비거주자 이용 조건은 미확인이다.
-8. Mankuri 공식 페이지는 7.5mg 12펜 ¥79,470, 10mg 12펜 ¥102,040, 진찰·배송료 0엔 및 세금 포함으로 표시하며 최대 취급 용량은 10mg이다. 외국인 비거주자 이용은 미확인이다.
-9. JAPAN WEB CLINIC/JWC/Webcuri는 같은 운영 서비스로 취급되는 별칭이다. 별도 기록 ID는 이력 때문에 보존하되 업체 수·가격 후보를 중복 집계하지 않는다.
-10. Ikegawa Clinic 본원과 Muse 별칭도 동일 사업자다. 기록 ID는 보존하고 업체 중복 집계를 막는다.
+6. 스킨랩 클리닉 도쿄는 여행객을 위한 1회 진료/호텔 수령을 명시한다. 7.5mg 12펜 ¥110,400, 10mg 12펜 ¥128,400(진료 포함), 냉장 배송 ¥2,500, 직접 수령 무료. 정기배송은 일본 거주자 대상이므로 여행객 3개월 비용에 정기 구독을 적용하지 않는다.
+7. こよみクリニック은 2026-12-14부터 신규 마운자로 주문을 재개했다는 2026-12-21 공식 공지가 있어, 과거 접수 중지 표시는 폐기하고 최신 주문 가능 상태를 반영해야 한다. 다만 가격 개정 이후 12펜 표의 현행성은 재확인이 필요하다.
+8. Kireipass의 현재 공식 가격표에는 7.5mg 12펜 단품 ¥138,470 / 3개월 정기 ¥120,410, 배송료 ¥550, 세금 포함이 표시되어 있다. 비거주자 이용 조건은 미확인이다.
+9. Mankuri 공식 페이지는 7.5mg 12펜 ¥79,470, 10mg 12펜 ¥102,040, 진찰·배송료 0엔 및 세금 포함으로 표시하며 최대 취급 용량은 10mg이다. 외국인 비거주자 이용은 미확인이다.
+10. JAPAN WEB CLINIC/JWC/Webcuri는 같은 운영 서비스로 취급되는 별칭이다. 별도 기록 ID는 이력 때문에 보존하되 업체 수·가격 후보를 중복 집계하지 않는다.
+11. Ikegawa Clinic 본원과 Muse 별칭도 동일 사업자다. 기록 ID는 보존하고 업체 중복 집계를 막는다.
 
 ## 병원별 재조사표
 
@@ -27,7 +28,7 @@
 |---|---|---|
 | `akita_tokyo_biyo` | 東京美容外科 秋田院 | Aomori/Akita branch product availability and overseas visitor eligibility unconfirmed; group price list only. 공식 URL 및 현재 조건 미확인 |
 | `aomori_tokyo_biyo` | 東京美容外科 青森院 | Same group-wide price list; branch-level Mounjaro availability and overseas visitor eligibility unconfirmed. 공식 URL 및 현재 조건 미확인 |
-| `auravita` | Auravita / あしたのクリニック | Official product pages contain multiple plans and an out-of-stock product state; old A/B/C candidate totals cannot be treated as current bookable price. Need product-plan/stock confirmation. 공식 URL 및 현재 조건 미확인 |
+| `auravita` | Auravita / あしたのクリニック | Official current rate table: 7.5mg 12 pens ¥82,500; 10mg 12 pens ¥108,000; 12.5mg 12 pens ¥138,000; consultation and shipping ¥0, tax included. The currently displayed selected product shows 'Out of stock' on the page, so treat the published rate table as current price information but actual order availability as unconfirmed. Nonresident traveller eligibility and hotel-address acceptance are not specified. 공식 URL 및 현재 조건 미확인 |
 | `ckk_online` | CKK ONLINE CLINIC | Official pages updated 2026-11-20 (FAQ) and 2026-12-12 (price table): 7.5mg×12 ¥64,500 medicine + ¥2,000 cold shipping = ¥66,500; 10mg×12 ¥82,500 + ¥2,000 = ¥84,500; tax included; consult ¥0. Foreign passports accepted and foreign nationality does not restrict consultation. Hotel delivery is explicitly supported if the hotel agrees in advance; Yamato/Japan Post office cold-storage pickup can be arranged after dispatch via tracking. Only receipt PDF is issued; prescription certificates/medical statements are unavailable. Actual prescription for nonresident travellers remains subject to doctor confirmation. [공식/확인 URL](https://ckk-onlineclinic.tokyo/?page_id=26) |
 | `dmm_online` | DMMオンラインクリニック | Official terms require the user to be physically located in Japan for the online consultation and state that consultations are not conducted for users outside Japan. This is not the same as a Japan-residency requirement: a visitor physically in Japan is not automatically excluded. Domestic shipping only; home or Yamato office delivery appears in the official help, while hotel receipt and foreign-visitor prescription policy remain unconfirmed. Latest secondary price references show 7.5mg 4-pen monthly ¥45,200 plus ¥550 shipping, but do not update canonical price until fully revalidated on the official price page. [공식/확인 URL](https://www.m-onlineclinic.com/) |
 | `ehime_ikegawa_clinic` | 池川内科・神経内科 | Official visitor guidance supports foreign visitors; 7.5mg 4 pens ¥37,500 (12 pens ¥112,500 is multiplication, not a published bundle); first English consult ¥5,500, follow-up ¥2,200/¥5,500; cold delivery ¥1,000–2,500; hotel receipt subject to hotel consent. [공식/확인 URL](https://www.ikegawa-clinic.com/mounjaro/) |
@@ -61,8 +62,8 @@
 | `online_clinic_fore` | クリニックフォア | Official page: 7.5mg 3-month bundle ¥179,520 (12 pens); initial consult ¥1,650 and shipping ¥550 are extra (eligible online re-visits may have consult free). Domestic online delivery to home; foreign nonresident/hotel delivery not established. [공식/확인 URL](https://www.clinicfor.life/telemedicine/diet/mounjaro/) |
 | `online_kabukuri` | カブクリ | Official pricing includes consult, medicine and cold shipping; however official guidance dated 2026-12-12 says nonresidents/foreign visitors cannot receive Mounjaro and are directed to Zepbound instead. Exclude from Mounjaro visitor ranking; preserve resident prices as historical/current resident-only values. [공식/확인 URL](https://sayaka-biyou-clinic.com/mounjaro/) |
 | `online_megacli` | メガクリ | Official Megacli price page (published 2026-08 price schedule): 7.5mg 90-day plan ¥76,870 and 10mg 90-day plan ¥91,780; consultation included, cold shipping ¥2,200 extra. Price table has a published 2026-08-01 basis and no current availability/visitor acceptance statement; confirm price/stock before order. 공식 URL 및 현재 조건 미확인 |
-| `online_ouchide` | おうちでクリニック | Previous regional/partner listing gives monthly four-pen prices and cold shipping ¥1,100, but a direct official clinic page and current visitor policy were not verified. Keep all existing prices as historical candidates only. 공식 URL 및 현재 조건 미확인 |
-| `online_rebakuri` | レバクリ | Existing historical pricing appears to come from a third-party comparison page; current official Levaclinic pricing is not yet matched to this record. Prior ¥550 shipping requires official recheck. Do not promote this to verified price or visitor-eligible status. 공식 URL 및 현재 조건 미확인 |
+| `online_ouchide` | おうちでクリニック | Official site homepage states order/consultation acceptance for Mounjaro resumed on 2026-12-19 and standard delivery is ¥550 nationwide. The currently rendered homepage does not expose the full Mounjaro dose table in readable text; keep prior dose price values as historical candidates until the current checkout/price list is confirmed. Hotel receipt and nonresident traveller eligibility remain unconfirmed. 공식 URL 및 현재 조건 미확인 |
+| `online_rebakuri` | レバクリ | Historical candidate prices currently lack a sufficiently matched primary price page; keep as unverified. Do not promote the price or visitor eligibility until the exact current operator, full checkout amount and delivery conditions are confirmed. 공식 URL 및 현재 조건 미확인 |
 | `online_sugukuru` | スグクルクリニック | Official operating clinic page (2026-12-07 source-check) shows 7.5mg 12 pens ¥120,000, consultation ¥0, 3-month subscription delivery free; one-time purchase shipping ¥600. A ¥3,000 first-order coupon is shown through 2026-12-31 and must be separated from standard price. Official source does not establish nonresident traveller eligibility; do not rank until confirmed. [공식/확인 URL](https://sugukuru-clinic.com/mounjaro/) |
 | `skinlab_tokyo` | SkinLab Tokyo | Existing source URL absent in canonical record. Historical 7.5mg/10mg totals are not accepted as current until the exact operator and official page are identified. 공식 URL 및 현재 조건 미확인 |
 | `tokushima_tamaki_aozora` | たまき青空病院 | Official 2026-11-20 notice says Mounjaro is not prescribed for weight-loss purposes; Zepbound is used for obesity treatment. Exclude from Mounjaro weight-loss candidate set while retaining historical dose prices. [공식/확인 URL](https://tamaki-aozora.ne.jp/) |
@@ -79,6 +80,10 @@
 - CKK price list: https://ckk-onlineclinic.tokyo/?page_id=16 — 7.5mg 12펜 ¥64,500 + 냉장배송 ¥2,000, 10mg 12펜 ¥82,500 + 냉장배송 ¥2,000 (2026-12-12 갱신).
 - CKK 운영 법인 변경 공지: https://ckk-onlineclinic.tokyo/?page_id=13 — 2026-08-17 운영 주체 변경.
 - Kireipass 가격표: https://online.kireipass.jp/diet/prod02-mounjaro/ — 7.5mg 12펜 단품/정기 가격 및 배송료.
+- Auravita: https://auravita.tokyo/pages/mou-seedlp — 7.5mg 12펜 ¥82,500, 10mg 12펜 ¥108,000, 12.5mg 12펜 ¥138,000; 진찰·배송 ¥0. 현재 선택된 웹 주문 상태는 Out of stock로 표시되어 실제 재고는 미확인.
+- Skin Lab Clinic visitor guide: https://skinlabtokyo.com/guide/zepbound-japan-tourist — 여행객 대상 온라인 진료/호텔 배송 또는 고탄다 직접 수령, 7.5mg12 ¥110,400, 10mg12 ¥128,400(진료 포함). 법정거래 공지 https://skinlabtokyo.com/legal/tokushoho — 냉장 배송 ¥2,500, 선택 증명서 ¥4,000, 정기배송은 일본 거주자 대상.
+- Ouchide Clinic: https://ouchide.clinic/ — 2026-12-19 마운자로 진료·추가주문 접수 재개 공지, 전국 표준 배송 ¥550. 페이지가 JavaScript app으로 요금표는 정적 텍스트에서 추출되지 않아 기존 dose price values remain historical until confirmed.
+- Sasa Central Beauty: https://www.sazacentralbeauty.com/ — 2.5mg 4본 ¥19,800, 5mg ¥7,700/pen, 7.5mg ¥12,000/pen, first injection instruction ¥3,300; tax and consult fee not clearly listed.
 - DMM 이용약관: https://clinic.dmm.com/terms — 온라인 진료는 일본 국내에 위치한 이용자를 대상으로 하며 해외에 있는 이용자에 대한 온라인 진료는 불가.
 - Mankuri 가격표: https://mankuri.com/ — 7.5mg/10mg 12펜 포함 공식 요금표.
 - Buffalo: https://buffalo-clinic.jp/mounjaro — 7.5mg 4펜 ¥30,000, 10mg 4펜 ¥37,000, 냉장 배송 ¥1,300, 온라인 한정.
