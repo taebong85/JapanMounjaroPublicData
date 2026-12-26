@@ -67,7 +67,7 @@
 | `online_sugukuru` | スグクルクリニック | Official operating clinic page (2026-12-07 source-check) shows 7.5mg 12 pens ¥120,000, consultation ¥0, 3-month subscription delivery free; one-time purchase shipping ¥600. A ¥3,000 first-order coupon is shown through 2026-12-31 and must be separated from standard price. Official source does not establish nonresident traveller eligibility; do not rank until confirmed. [공식/확인 URL](https://sugukuru-clinic.com/mounjaro/) |
 | `skinlab_tokyo` | SkinLab Tokyo | Existing source URL absent in canonical record. Historical 7.5mg/10mg totals are not accepted as current until the exact operator and official page are identified. 공식 URL 및 현재 조건 미확인 |
 | `tokushima_tamaki_aozora` | たまき青空病院 | Official 2026-11-20 notice says Mounjaro is not prescribed for weight-loss purposes; Zepbound is used for obesity treatment. Exclude from Mounjaro weight-loss candidate set while retaining historical dose prices. [공식/확인 URL](https://tamaki-aozora.ne.jp/) |
-| `tottori_kurayoshi_endoscopy` | 倉吉シティ内視鏡クリニック | Official clinic page: 7.5mg×4 ¥50,000/month, but explicitly no 3-month plan is listed; initial consultation ¥0, follow-up ¥1,100, delivery ¥0 (price schedule revision 2025-08-05). Do not synthesize ¥150,000 as an official 3-month bundle. Foreign visitor eligibility remains unconfirmed. 공식 URL 및 현재 조건 미확인 |
+| `tottori_kurayoshi_endoscopy` | 倉吉シティ内視鏡クリニック | Official price table explicitly lists 7.5mg×4 pens at ¥50,000 for 1 month, ¥100,000 for 2 months and ¥150,000 for 3 months (12 pens); this is a published 3-month price, not a derived ×3 estimate. Initial consultation ¥0, follow-up ¥1,100, shipping ¥0; price table revision 2025-08-05. Foreign visitor eligibility remains unconfirmed. [공식/확인 URL](https://kc-endocl.com/online/diet/) |
 | `tottori_yorozu_clinic` | よろずクリニック | Official price page (updated 2026-06-17): 2.5mg×4 ¥22,500, 5mg×4 ¥35,000, 7.5mg×4 ¥50,000 tax included. This is a one-month amount, not a three-month bundle; no 12-pen/3-month price is published. Consultation and test fees may be charged separately; visitor eligibility is not confirmed. [공식/확인 URL](https://yorozu-cl.com/beauty/menu/2270/) |
 | `ub_clinic_online` | UBクリニックオンライン | Prior PDF contains price values but is hosted on an app-like static domain; operator identity, current PDF version, nonresident policy and official delivery fees need renewed validation. 공식 URL 및 현재 조건 미확인 |
 | `webcuri` | ウェブクリ | Likely alias of the JAPAN WEB CLINIC/JWC service; preserve old record ID but avoid separate provider count. Verify before collapsing any IDs. 공식 URL 및 현재 조건 미확인 |
@@ -100,7 +100,7 @@
 - Tamaki Aozora: https://tamaki-aozora.ne.jp/ — 2026-11-20 감량 목적 Mounjaro 불가 공지.
 - Tokyo Biyo: https://www.tkc110.jp/price/slim.html — 그룹 가격표(2.5mg 4펜 첫회 ¥24,000 / 재진 ¥19,000, 5mg 첫회 ¥33,000 / 재진 ¥28,000, 7.5mg 첫회 ¥41,000 / 재진 ¥36,000, 필수 채혈 ¥3,300). 아키타·아오모리·시모노세키 지점 페이지에 마운자로가 직접 명시되지 않아 각 지점의 실제 취급은 미확인.
 - Kitakami Ekimae Naika: https://kitakami-naika.com/medical-diet/ — 7.5mg 3개월 ¥109,800, 진료/온라인 플랫폼/배송비 분리.
-- Kurayoshi City Endoscopy Clinic: https://kc-endocl.com/online/diet/ — 7.5mg 3개월 ¥150,000, 초진 ¥0, 재진 ¥1,100, 배송 ¥0; 2025-08-05 가격 개정.
+- Kurayoshi City Endoscopy Clinic: https://kc-endocl.com/online/diet/ — 공식 표에 7.5mg×4펜 1개월 ¥50,000 / 2개월 ¥100,000 / 3개월 ¥150,000이 직접 기재됨(12펜, 2025-08-05 가격 개정). 초진 ¥0, 재진 ¥1,100, 배송 ¥0. 외국인 비거주자 처방 가능 여부는 미확인.
 - Akiba Skin: https://www.akibaskinclinic.jp/price/diet-ladysthinhair.html — 용량별 단가/초진·재진 비용.
 - Shirakawa Naika: https://www.shirakawanaika.com/pmc/ — 용량별 가격, 초회 상담/검사 비용.
 - Shibata Hirata: https://hiratanaika.com/private/ — 2.5mg×4 ¥18,000, 5mg×4 ¥33,000, 7.5mg×4 ¥48,000, 10mg×4 ¥63,000; 초진 ¥3,300, 재진 ¥1,650, 쿨배송 ¥1,200; BMI>25 기준 및 미용 목적 처방 불가.
@@ -117,7 +117,7 @@
 - 12펜 금액을 단가×3으로 산출한 경우 `derived`로 표시하며 공식 12펜 묶음가와 구분한다.
 - optional certificate/blood test는 선택/조건부 항목으로 분리하고 필수 base total에 자동 추가하지 않는다.
 - 기존 Pickle/Muse/ChatGPT 가격 및 이력은 삭제/덮어쓰지 않고, 최신 확인값은 별도 검증 메모와 근거 URL로 추가한다.
-- 현재 문서는 조사 중간 스냅샷이다. 공식 근거가 충분하지 않은 항목은 완료로 표시하지 않으며, 다음 개정에서 항목별 최종 확정 후 dataset JSON 및 manifest에 반영한다.
+- 본 보고서는 47개 대상 재조사 결과를 clinic JSON의 `gptVerification` 필드에 반영한 완료본이다. 다만 각 항목의 공식 가격·재고·처방량·외국인 비거주자 적격성은 근거가 확인된 범위까지만 확정했으며, 미확인 항목은 후보 최저가 산정에서 확정값으로 취급하지 않는다.
 
 
 ## 추가 최신 공식 확인 및 잔여 보류 사항
@@ -128,3 +128,10 @@
 - No Name Beauty and Kizaki Dental Kumamoto: primary provider identity / current product price / visitor delivery claim has not been sufficiently corroborated; keep as unverified historical records.
 - JWC 7.5mg12 ¥90,900 / 10mg12 ¥115,500 was current page checked Dec 21; price includes video consultation and refrigerated shipping. Aliases must not produce 3 separate ranking items.
 - Tokyo Beauty Clinic Yamaguchi page confirms clinic location in Shimonoseki, but does not show Mounjaro in its branch-specific service list; group-level prices cannot be assigned to this branch without confirmation.
+
+
+## 타임스탬프 정밀도 및 정정 기록
+
+- 현재 시각 조회보다 미래로 입력되었거나 시각이 누락된 이번 조사 기록의 정확한 시각은 검증할 수 없으므로, 원래 입력값은 `reportedCheckedAt`/`reportedVerifiedAt`에 보존하고 검증 가능한 날짜만 유지한다.
+- 구라요시 클리닉은 이번 검수에서 공식 페이지의 1·2·3개월 요금표를 직접 확인했으며, 해당 재확인 시각을 별도로 기록한다.
+- 날짜만 남긴 항목을 특정 시각에 다시 검증했다고 해석하지 않는다. 각 항목의 신뢰도와 미확인 조건은 개별 `gptVerification.status` 및 요약에 따른다.
