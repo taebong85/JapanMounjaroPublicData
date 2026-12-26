@@ -13,12 +13,13 @@
 1. CKK는 2026-08-17 운영 의료기관 변경 후 현재 서비스가 계속 운영 중이며, 가격표는 2026-12-12 갱신되었다. 7.5mg 12펜 약값 ¥64,500 + 냉장배송 ¥2,000 = ¥66,500, 10mg 12펜은 ¥82,500 + ¥2,000 = ¥84,500. 외국 여권을 인정하고 호텔 배송도 가능하나 호텔의 사전 동의가 필요하다. 영업소 수령은 발송 후 운송장으로 신청할 수 있다. 처방증명서/진료명세서는 발급하지 않고 영수증 PDF만 발급한다. 비거주 여행객에 대한 실제 처방 가능 여부는 의사 확인이 필요하다.
 2. DMM은 일본 국내 거주/체류자를 서비스 이용자로 정의하고 일본 국내 배송만 제공하므로, 한국 거주자가 일본 방문 중 이용하는 여행객 후보와 구분해야 한다.
 3. KABUKURI는 2026-12-12 안내에서 해외 거주자에게 마운자로 처방은 불가하다고 안내한다. 젭바운드 대체는 이번 Mounjaro 데이터에 포함하지 않는다.
-4. たまき青空病院은 2026-11-20 공식 공지에서 감량 목적 마운자로 처방을 하지 않는다고 안내한다. 과거 용량별 가격은 이력으로 보존하되 여행객 감량용 후보에서 제외한다.
-5. こよみクリニック은 2026-12-14부터 신규 마운자로 주문을 재개했다는 2026-12-21 공식 공지가 있어, 과거 접수 중지 표시는 폐기하고 최신 주문 가능 상태를 반영해야 한다. 다만 가격 개정 이후 12펜 표의 현행성은 재확인이 필요하다.
-6. Kireipass의 현재 공식 가격표에는 7.5mg 12펜 단품 ¥138,470 / 3개월 정기 ¥120,410, 배송료 ¥550, 세금 포함이 표시되어 있다. 비거주자 이용 조건은 미확인이다.
-7. Mankuri 공식 페이지는 7.5mg 12펜 ¥79,470, 10mg 12펜 ¥102,040, 진찰·배송료 0엔 및 세금 포함으로 표시하며 최대 취급 용량은 10mg이다. 외국인 비거주자 이용은 미확인이다.
-8. JAPAN WEB CLINIC/JWC/Webcuri는 같은 운영 서비스로 취급되는 별칭이다. 별도 기록 ID는 이력 때문에 보존하되 업체 수·가격 후보를 중복 집계하지 않는다.
-9. Ikegawa Clinic 본원과 Muse 별칭도 동일 사업자다. 기록 ID는 보존하고 업체 중복 집계를 막는다.
+4. たまき青空病院은 2026-11-20 공식 공지에서 감량 목적 마운자로 처방을 하지 않는다고 안내한다. 과거 용량별 가격은 이력으로 보존하되 감량용 후보에서 제외한다.
+5. 시무라 피부과는 한국 방문객 전용 페이지와 통역·예약 절차를 제공한다. 일반 가격표와 다른 여행객 요금이므로 7.5mg 12펜 ¥137,280, 10mg 12펜 ¥179,520, 초진료 ¥3,300을 기준으로 별도 기록해야 한다. 의사가 수량을 최종 결정한다.
+6. こよみクリニック은 2026-12-14부터 신규 마운자로 주문을 재개했다는 2026-12-21 공식 공지가 있어, 과거 접수 중지 표시는 폐기하고 최신 주문 가능 상태를 반영해야 한다. 다만 가격 개정 이후 12펜 표의 현행성은 재확인이 필요하다.
+7. Kireipass의 현재 공식 가격표에는 7.5mg 12펜 단품 ¥138,470 / 3개월 정기 ¥120,410, 배송료 ¥550, 세금 포함이 표시되어 있다. 비거주자 이용 조건은 미확인이다.
+8. Mankuri 공식 페이지는 7.5mg 12펜 ¥79,470, 10mg 12펜 ¥102,040, 진찰·배송료 0엔 및 세금 포함으로 표시하며 최대 취급 용량은 10mg이다. 외국인 비거주자 이용은 미확인이다.
+9. JAPAN WEB CLINIC/JWC/Webcuri는 같은 운영 서비스로 취급되는 별칭이다. 별도 기록 ID는 이력 때문에 보존하되 업체 수·가격 후보를 중복 집계하지 않는다.
+10. Ikegawa Clinic 본원과 Muse 별칭도 동일 사업자다. 기록 ID는 보존하고 업체 중복 집계를 막는다.
 
 ## 병원별 재조사표
 
@@ -65,8 +66,8 @@
 | `online_sugukuru` | スグクルクリニック | Official operating clinic page (2026-12-07 source-check) shows 7.5mg 12 pens ¥120,000, consultation ¥0, 3-month subscription delivery free; one-time purchase shipping ¥600. A ¥3,000 first-order coupon is shown through 2026-12-31 and must be separated from standard price. Official source does not establish nonresident traveller eligibility; do not rank until confirmed. [공식/확인 URL](https://sugukuru-clinic.com/mounjaro/) |
 | `skinlab_tokyo` | SkinLab Tokyo | Existing source URL absent in canonical record. Historical 7.5mg/10mg totals are not accepted as current until the exact operator and official page are identified. 공식 URL 및 현재 조건 미확인 |
 | `tokushima_tamaki_aozora` | たまき青空病院 | Official 2026-11-20 notice says Mounjaro is not prescribed for weight-loss purposes; Zepbound is used for obesity treatment. Exclude from Mounjaro weight-loss candidate set while retaining historical dose prices. [공식/확인 URL](https://tamaki-aozora.ne.jp/) |
-| `tottori_kurayoshi_endoscopy` | 倉吉シティ内視鏡クリニック | Official clinic page confirms 7.5mg×4 ¥50,000/month and 3 months ¥150,000; initial consultation ¥0, follow-up ¥1,100, delivery ¥0. Page shows 2025-08-05 price revision; current pricing should be reconfirmed before purchase. Foreign visitor eligibility remains unconfirmed. 공식 URL 및 현재 조건 미확인 |
-| `tottori_yorozu_clinic` | よろずクリニック | Official price page: 2.5mg×4 ¥22,500, 5mg×4 ¥35,000, 7.5mg×4 ¥50,000 tax included; other initial visit/blood test/delivery fees may apply and must be confirmed. Visitor eligibility unconfirmed. [공식/확인 URL](https://yorozu-cl.com/beauty/menu/2270/) |
+| `tottori_kurayoshi_endoscopy` | 倉吉シティ内視鏡クリニック | Official clinic page: 7.5mg×4 ¥50,000/month, but explicitly no 3-month plan is listed; initial consultation ¥0, follow-up ¥1,100, delivery ¥0 (price schedule revision 2025-08-05). Do not synthesize ¥150,000 as an official 3-month bundle. Foreign visitor eligibility remains unconfirmed. 공식 URL 및 현재 조건 미확인 |
+| `tottori_yorozu_clinic` | よろずクリニック | Official price page (updated 2026-06-17): 2.5mg×4 ¥22,500, 5mg×4 ¥35,000, 7.5mg×4 ¥50,000 tax included. This is a one-month amount, not a three-month bundle; no 12-pen/3-month price is published. Consultation and test fees may be charged separately; visitor eligibility is not confirmed. [공식/확인 URL](https://yorozu-cl.com/beauty/menu/2270/) |
 | `ub_clinic_online` | UBクリニックオンライン | Prior PDF contains price values but is hosted on an app-like static domain; operator identity, current PDF version, nonresident policy and official delivery fees need renewed validation. 공식 URL 및 현재 조건 미확인 |
 | `webcuri` | ウェブクリ | Likely alias of the JAPAN WEB CLINIC/JWC service; preserve old record ID but avoid separate provider count. Verify before collapsing any IDs. 공식 URL 및 현재 조건 미확인 |
 | `yamagata_kida_naika` | きだ内科クリニック | Official blog: 2.5mg×4 ¥15,400, 5mg×4 ¥26,400, 7.5mg×4 ¥35,200, 10mg×4 ¥42,900, 12.5mg×4 ¥50,600, 15mg×4 ¥58,300; initial consult ¥2,200, follow-up ¥1,100; first blood/urine panel ¥5,000–10,000 (may be waived with recent exam). In-person; visitor status unconfirmed. [공식/확인 URL](https://kida-clinic.jp/blog/104156) |
@@ -96,7 +97,9 @@
 - Kurayoshi City Endoscopy Clinic: https://kc-endocl.com/online/diet/ — 7.5mg 3개월 ¥150,000, 초진 ¥0, 재진 ¥1,100, 배송 ¥0; 2025-08-05 가격 개정.
 - Akiba Skin: https://www.akibaskinclinic.jp/price/diet-ladysthinhair.html — 용량별 단가/초진·재진 비용.
 - Shirakawa Naika: https://www.shirakawanaika.com/pmc/ — 용량별 가격, 초회 상담/검사 비용.
-- Shibata Hirata: https://hiratanaika.com/private/ — 현행 가격 및 쿨배송.
+- Shibata Hirata: https://hiratanaika.com/private/ — 2.5mg×4 ¥18,000, 5mg×4 ¥33,000, 7.5mg×4 ¥48,000, 10mg×4 ¥63,000; 초진 ¥3,300, 재진 ¥1,650, 쿨배송 ¥1,200; BMI>25 기준 및 미용 목적 처방 불가.
+- Shimura Skin Clinic Korean visitor page: https://www.shimuraskinclinic.jp/beauty/diet/GLP1KOREA.html — 한국 방문객 통역·예약 절차 및 여행객 전용 가격표(7.5mg 12펜 ¥137,280, 10mg 12펜 ¥179,520, 초진 ¥3,300, 재진 ¥1,100). 의사 판단에 따라 수량 변동 가능.
+- Yorozu Clinic: https://yorozu-cl.com/beauty/menu/2270/ — 2.5mg×4 ¥22,500, 5mg×4 ¥35,000, 7.5mg×4 ¥50,000(1개월 기준, 3개월 묶음 없음).
 - Honda Naika: https://www.hondanaika.jp/medical_diet/ — 세전 가격 및 초진·검사 비용.
 - Yamashita Clinic: https://ycl.jp/internal/obesity/ — 용량별 가격과 초진/채혈 비용.
 - Yorozu Clinic: https://yorozu-cl.com/beauty/menu/2270/ — 용량별 가격표.
