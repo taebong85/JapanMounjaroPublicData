@@ -10,7 +10,7 @@
 
 ## 요약: 현재 확인된 주요 정정
 
-1. CKK는 2026-08-17 사업 양도 공지 및 현재 FAQ가 존재한다. 외국 국적 및 여권 본인확인을 허용하고, 진찰료 ¥0, 3개월분 배송비 ¥2,000, 처방증명서·명세서는 발급하지 않고 영수증 PDF만 발급한다. 이는 2026-12-10 중단 기록을 최신 상태로 간주하지 말아야 함을 뜻한다. 다만 일본 국내 배송만 안내되어 한국으로 직접 발송은 확인되지 않았고, 호텔/영업소 수령은 수령지별 확인이 필요하다.
+1. CKK는 2026-08-17 운영 의료기관 변경 후 현재 서비스가 계속 운영 중이며, 가격표는 2026-12-12 갱신되었다. 7.5mg 12펜 약값 ¥64,500 + 냉장배송 ¥2,000 = ¥66,500, 10mg 12펜은 ¥82,500 + ¥2,000 = ¥84,500. 외국 여권을 인정하고 호텔 배송도 가능하나 호텔의 사전 동의가 필요하다. 영업소 수령은 발송 후 운송장으로 신청할 수 있다. 처방증명서/진료명세서는 발급하지 않고 영수증 PDF만 발급한다. 비거주 여행객에 대한 실제 처방 가능 여부는 의사 확인이 필요하다.
 2. DMM은 일본 국내 거주/체류자를 서비스 이용자로 정의하고 일본 국내 배송만 제공하므로, 한국 거주자가 일본 방문 중 이용하는 여행객 후보와 구분해야 한다.
 3. KABUKURI는 2026-12-12 안내에서 해외 거주자에게 마운자로 처방은 불가하다고 안내한다. 젭바운드 대체는 이번 Mounjaro 데이터에 포함하지 않는다.
 4. たまき青空病院은 2026-11-20 공식 공지에서 감량 목적 마운자로 처방을 하지 않는다고 안내한다. 과거 용량별 가격은 이력으로 보존하되 여행객 감량용 후보에서 제외한다.
@@ -27,7 +27,7 @@
 | `akita_tokyo_biyo` | 東京美容外科 秋田院 | Aomori/Akita branch product availability and overseas visitor eligibility unconfirmed; group price list only. 공식 URL 및 현재 조건 미확인 |
 | `aomori_tokyo_biyo` | 東京美容外科 青森院 | Same group-wide price list; branch-level Mounjaro availability and overseas visitor eligibility unconfirmed. 공식 URL 및 현재 조건 미확인 |
 | `auravita` | Auravita / あしたのクリニック | Official product pages contain multiple plans and an out-of-stock product state; old A/B/C candidate totals cannot be treated as current bookable price. Need product-plan/stock confirmation. 공식 URL 및 현재 조건 미확인 |
-| `ckk_online` | CKK ONLINE CLINIC | Current official FAQ: foreign nationals may consult; foreign passport accepted; video consultation; consultation fee ¥0; 3-month delivery ¥2,000; receipt PDF only; Japanese domestic delivery. Hotel/office pickup and nonresident acceptance still not conclusively stated. [공식/확인 URL](https://ckk-onlineclinic.tokyo/?page_id=26) |
+| `ckk_online` | CKK ONLINE CLINIC | Official pages updated 2026-11-20 (FAQ) and 2026-12-12 (price table): 7.5mg×12 ¥64,500 medicine + ¥2,000 cold shipping = ¥66,500; 10mg×12 ¥82,500 + ¥2,000 = ¥84,500; tax included; consult ¥0. Foreign passports accepted and foreign nationality does not restrict consultation. Hotel delivery is explicitly supported if the hotel agrees in advance; Yamato/Japan Post office cold-storage pickup can be arranged after dispatch via tracking. Only receipt PDF is issued; prescription certificates/medical statements are unavailable. Actual prescription for nonresident travellers remains subject to doctor confirmation. [공식/확인 URL](https://ckk-onlineclinic.tokyo/?page_id=26) |
 | `dmm_online` | DMMオンラインクリニック | Official terms require the user to be physically located in Japan for the online consultation and state that consultations are not conducted for users outside Japan. This is not the same as a Japan-residency requirement: a visitor physically in Japan is not automatically excluded. Domestic shipping only; home or Yamato office delivery appears in the official help, while hotel receipt and foreign-visitor prescription policy remain unconfirmed. Latest secondary price references show 7.5mg 4-pen monthly ¥45,200 plus ¥550 shipping, but do not update canonical price until fully revalidated on the official price page. [공식/확인 URL](https://www.m-onlineclinic.com/) |
 | `ehime_ikegawa_clinic` | 池川内科・神経内科 | Official visitor guidance supports foreign visitors; 7.5mg 4 pens ¥37,500 (12 pens ¥112,500 is multiplication, not a published bundle); first English consult ¥5,500, follow-up ¥2,200/¥5,500; cold delivery ¥1,000–2,500; hotel receipt subject to hotel consent. [공식/확인 URL](https://www.ikegawa-clinic.com/mounjaro/) |
 | `ishikawa_akiba_hifuka` | あきば皮膚科クリニック | Official clinic price page: 2.5mg ¥3,980/pen, 5mg ¥8,800/pen, 7.5mg ¥11,000/pen; initial consult ¥3,300, follow-up ¥1,100; online booking fee ¥1,100. 12-pen amount is derived only. Visitor eligibility unconfirmed. [공식/확인 URL](https://www.akibaskinclinic.jp/price/diet-ladysthinhair.html) |
@@ -74,7 +74,8 @@
 
 ## 공식 근거 링크 (현재 확인분)
 
-- CKK FAQ: https://ckk-onlineclinic.tokyo/?page_id=26 — 외국 국적/여권, 무료 진찰, 배송료 및 서류 발급 범위.
+- CKK FAQ: https://ckk-onlineclinic.tokyo/?page_id=26 — 외국 국적/여권, 무료 진찰, 호텔 배송, 영업소 수령 및 서류 발급 범위.
+- CKK price list: https://ckk-onlineclinic.tokyo/?page_id=16 — 7.5mg 12펜 ¥64,500 + 냉장배송 ¥2,000, 10mg 12펜 ¥82,500 + 냉장배송 ¥2,000 (2026-12-12 갱신).
 - CKK 운영 법인 변경 공지: https://ckk-onlineclinic.tokyo/?page_id=13 — 2026-08-17 운영 주체 변경.
 - Kireipass 가격표: https://online.kireipass.jp/diet/prod02-mounjaro/ — 7.5mg 12펜 단품/정기 가격 및 배송료.
 - DMM 이용약관: https://clinic.dmm.com/terms — 온라인 진료는 일본 국내에 위치한 이용자를 대상으로 하며 해외에 있는 이용자에 대한 온라인 진료는 불가.
