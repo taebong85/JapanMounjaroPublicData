@@ -1,9 +1,9 @@
 {
  "schemaVersion": "1.1",
- "datasetRevision": "1.1.1",
+ "datasetRevision": "1.1.2",
  "datasetId": "pickle-interpretation-ko-ja-v1.1-sources",
  "sourceAgent": "pickle",
- "generatedAt": "2026-12-27T21:30:07+09:00",
+ "generatedAt": "2026-12-27T22:14:55+09:00",
  "note": "실제 web_search/web_fetch(또는 curl)로 2026-12-27(KST)에 확인한 공식·일반 출처만 수록. 각 출처의 verificationMethod로 원문 직접 확인(direct_fetch)과 검색 결과 발췌(search_excerpt)를 구분. sourceUrl이 있는 레코드만 연결됨(pending 중 공식 URL 미확인 항목은 sourceUrl 빈 문자열).",
  "counts": {
   "total": 35,
@@ -17,8 +17,8 @@
    "pmda": 1
   },
   "byVerificationMethod": {
-   "direct_fetch": 13,
-   "search_excerpt": 22
+   "direct_fetch": 14,
+   "search_excerpt": 21
   }
  },
  "sources": [
@@ -87,15 +87,16 @@
   },
   {
    "sourceId": "SRC-005",
-   "title": "近畿厚生局「個人使用のために輸入する場合（郵送）」",
+   "title": "近畿厚生局「個人使用のために輸入する場合（郵送）」（更新日 2024-11-29）",
    "url": "https://kouseikyoku.mhlw.go.jp/kinki/iji/kojinyunyu_1.html",
    "sourceType": "mhlw",
-   "checkedAt": "2026-12-27T20:55:46+09:00",
-   "verificationMethod": "search_excerpt",
-   "verificationNote": "輸入確認申請の提出書類（申請書、商品説明書、処方箋写し、INVOICE等）を確認。",
+   "checkedAt": "2026-12-27T22:14:55+09:00",
+   "verificationMethod": "direct_fetch",
+   "verificationNote": "v1.1.2で本文を直接取得(web_fetch)して確認(이전 v1.1.1은 검색 결과 발췌). 適用範囲は日本へ医薬品を郵送・郵送による個人輸入（国際郵便・航空運送・海上運送）する場合の手続きで、旅行者が航空機で直接携帯して入国する持ち込み手続きではない。個人で持ち込める数量を超えている場合の提出書類（輸入確認申請書 2部・商品説明書 1部・処方箋（写）又は指示書（写）1部・仕入書（INVOICE）の写し1部・荷送り状の写し1部（国際郵便は税関からのはがきの写し）・返信用封筒1部。宛先が自宅以外は理由書1部を追加）を確認。",
    "usedInPhraseIds": [
     "PKL-INT-122"
-   ]
+   ],
+   "verificationMethodNote": "v1.1.2(2026-12-27 KST): web_fetch로 본문 직접 취득 성공 → direct_fetch로 승격(이전 v1.1.1: search_excerpt). 본문 확인: 제목 '個人使用のために輸入する場合（郵送）'(更新日 2024-11-29), 'A 個人で持ち込める数量を超えている場合' 제출 문서 'ア 輸入確認申請書：2部', 'イ 商品説明書：1部（品目ごとに1部必要）', 'ウ 処方箋（写）又は指示書（写）：1部', 'エ 仕入書（INVOICE）の写し：1部', 'オ 荷送り状の写し：1部（国際郵便の場合 税関からのはがきの写し）', 'カ 返信用封筒：1部'; 'B 宛先を自宅以外にした場合' 追加 문서 'ウ 理由書：1部'. 여행자 직접 휴대 입국 절차가 아닌 우편·우송 개인수입 서류 안내임을 확인."
   },
   {
    "sourceId": "SRC-006",
