@@ -32,21 +32,21 @@ https://www.customs.go.jp/english/c-answer_e/imtsukan/1806_e.htm
 
 8. **Peach Aviation — 의약품 기내 반입 FAQ**  
 https://cs.flypeach.com/hc/ko/articles/4659141575326-%EC%9D%98%EC%95%BD%ED%92%88%EC%9D%80-%EA%B8%B0%EB%82%B4%EB%B0%98%EC%9E%85-%EA%B0%80%EB%8A%A5%ED%95%9C%EA%B0%80%EC%9A%94  
-본인 사용 분량의 기내 반입, 처방전/진단서 사본 요구 가능, 기내 냉장고 보관 불가. Peach에 한정.
+기내 필요 분량의 의약품 반입, 처방전/진단서 사본 제시 요구 가능, 기내 냉장고 보관 불가. Peach에 한정.
 
-9a. **Peach Aviation — 의료 지원(자기주사기·사용한 바늘)**  
+9. **Peach Aviation — 의료 지원(자기주사기·사용한 바늘)**  
 https://www.flypeach.com/lm/ai/airports/special_support/medical  
 인슐린·에피펜 등 예시의 자기주사기 기내 반입·사용·위탁 조건, 본인 사용 조건, 공항·기내 냉장 불가 및 사용한 바늘 처리 안내. 마운자로 제품별 승인을 뜻하지 않음.
 
-9. **国土交通省 — 航空機内への持込み制限 FAQ（2007-05-07現在）**  
-https://www.mlit.go.jp/koku/03_information/13_motikomiseigen/faq.pdf  
-문서 자체에 2007-05-07 기준이라고 명시된 자료. 일반 보냉제와 의료용 냉각 약품용 보냉제 취급의 과거 정부 안내이며, 현재 항공사·공항별 운용의 보증 근거로 사용하지 않는다.
-
-11. **ANA — 医薬品の持ち込みが必要なお客様**  
+10. **ANA — 医薬品の持ち込みが必要なお客様**  
 https://www.ana.co.jp/ja/jp/guide/flight_service_info/assist/medical-medicine/  
 의약품 기내 반입·기내 냉장 불가와 국제선 약품 보냉용 보냉제(액체)의 식별 외장 또는 영문 의료기관 증명서 소지 권고. ANA의 안내이며 타 항공사 공통 규정이 아님.
 
-10. **厚生労働省 — 医薬品等を海外から購入しようとされる方へ**  
+11. **国土交通省 — 航空機内への持込み制限 FAQ（2007-05-07現在）**  
+https://www.mlit.go.jp/koku/03_information/13_motikomiseigen/faq.pdf  
+문서 자체에 2007-05-07 기준이라고 명시된 자료. 일반 보냉제와 의료용 냉각 약품용 보냉제 취급의 과거 정부 안내이며, 현재 항공사·공항별 운용의 보증 근거로 사용하지 않는다.
+
+12. **厚生労働省 — 医薬品等を海外から購入しようとされる方へ**  
 https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/kojinyunyu/index.html  
 일본 개인수입 절차와 관할 문의 안내. 제품별 출입국 가능 여부를 자동 승인하지 않음.
 
