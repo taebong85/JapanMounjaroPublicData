@@ -1,6 +1,6 @@
 # GPT 독립 통역 조사 공식 출처 목록 v1.1
 
-확인 시각: 2026-12-27T20:50:00+09:00 (KST)
+확인 시각: 2026-12-27T22:44:00+09:00 (KST)
 
 1. **PMDA — マンジャロ皮下注アテオス 電子添文**  
 https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12  
