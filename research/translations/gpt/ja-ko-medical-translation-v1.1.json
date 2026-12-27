@@ -510,7 +510,8 @@
       "additionalSourceUrls": [
         "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12",
         "https://medical.lilly.com/jp/mounjaro/mounjaro-package-insert"
-      ]
+      ],
+      "sourceUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12"
     },
     {
       "phraseId": "GTR-024",
@@ -651,7 +652,8 @@
       "formalityLevel": "polite",
       "japaneseReading": null,
       "sourceType": "authored_translation_usage",
-      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다."
+      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다.",
+      "sourceUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12"
     },
     {
       "phraseId": "GTR-030",
