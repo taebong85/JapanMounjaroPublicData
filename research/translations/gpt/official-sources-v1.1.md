@@ -70,3 +70,11 @@ https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/kojinyuny
 
 - `GTR-020` / `GPT-TEST-08`: Peach 일반 의약품 FAQ와 별도 의료 지원 안내를 함께 연결했습니다. 의료 지원 안내의 자기주사기 예시는 인슐린·에피펜이며, 마운자로의 제품별 승인을 뜻하지 않는다고 범위를 제한했습니다.
 - `GTR-021`: 2007-05-07 기준의 MLIT FAQ를 현행 기준처럼 읽지 않도록 오래된 자료임을 표시했습니다. 최신 ANA 안내를 주 출처로 추가하고, 항공사·공항별 최신 확인용 문장으로 분류하여 `verified_usage`로 조정했습니다. 특정 항공사 공통 규정이나 2～8℃ 유지 보장으로 해석하지 않습니다.
+
+13. **한국 관세청·식약처 — 자가 치료용 의약품 개인 휴대 반입 허용**  
+https://www.customs.go.kr/kcs/na/ntt/selectNttInfo.do?bbsId=1362&mi=2891&nttSn=10183043&nttSnUrl=9fb9787afeecb32cf250e3dcd7fc0d8b  
+등록 2026-11-11, 시행 2026-11-12. 한국 입국 시 정상 의료체계에서 처방·구매한 자가치료용 의약품 총 6병, 초과 시 용법상 3개월분(주 1회 GLP-1 자가주사 예시 12개) 안내. 일본 입국·출국 또는 항공사 기내 반입 규정과 구분.
+
+14. **인천공항본부세관 — 자가 치료용 의약품 개인 휴대 반입 허용에 따른 안내**  
+https://www.customs.go.kr/incheon_airport/na/ntt/selectNttInfo.do?bbsId=2961&mi=12612&nttSn=10183523&nttSnUrl=ab4440206c518a9b2724795ab74c8880  
+등록 2026-11-16. 한국 입국 시 총 6병·초과 시 3개월분, 마운자로 프리필드펜주 3개월분 12개 예시 및 마약류·오남용우려의약품 등 별도 통관요건 안내.
