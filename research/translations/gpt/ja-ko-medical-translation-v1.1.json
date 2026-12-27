@@ -24,11 +24,12 @@
       "verificationStatus": "verified_official",
       "checkedAt": "2026-12-27T20:50:00+09:00",
       "sourceAgent": "gpt",
-      "translationDirection": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12",
+      "translationDirection": "ko_to_ja",
       "formalityLevel": "polite",
       "japaneseReading": null,
       "sourceType": "official_regulatory_or_manufacturer",
-      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다."
+      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다.",
+      "sourceUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12"
     },
     {
       "phraseId": "GTR-002",
@@ -44,7 +45,7 @@
       "verificationStatus": "verified_official",
       "checkedAt": "2026-12-27T20:50:00+09:00",
       "sourceAgent": "gpt",
-      "translationDirection": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12",
+      "translationDirection": "ko_to_ja",
       "formalityLevel": "polite",
       "japaneseReading": null,
       "sourceType": "official_regulatory_or_manufacturer",
@@ -52,7 +53,8 @@
       "additionalSourceUrls": [
         "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12",
         "https://medical.lilly.com/jp/mounjaro/mounjaro-package-insert"
-      ]
+      ],
+      "sourceUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12"
     },
     {
       "phraseId": "GTR-003",
@@ -68,7 +70,7 @@
       "verificationStatus": "verified_official",
       "checkedAt": "2026-12-27T20:50:00+09:00",
       "sourceAgent": "gpt",
-      "translationDirection": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12",
+      "translationDirection": "ko_to_ja",
       "formalityLevel": "polite",
       "japaneseReading": null,
       "sourceType": "official_regulatory_or_manufacturer",
@@ -76,7 +78,8 @@
       "additionalSourceUrls": [
         "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12",
         "https://medical.lilly.com/jp/mounjaro/mounjaro-package-insert"
-      ]
+      ],
+      "sourceUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12"
     },
     {
       "phraseId": "GTR-004",
@@ -92,7 +95,7 @@
       "verificationStatus": "verified_official",
       "checkedAt": "2026-12-27T20:50:00+09:00",
       "sourceAgent": "gpt",
-      "translationDirection": "https://medical.lilly.com/jp/mounjaro/mounjaro-package-insert",
+      "translationDirection": "ko_to_ja",
       "formalityLevel": "polite",
       "japaneseReading": null,
       "sourceType": "official_regulatory_or_manufacturer",
@@ -100,7 +103,8 @@
       "additionalSourceUrls": [
         "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12",
         "https://medical.lilly.com/jp/mounjaro/mounjaro-package-insert"
-      ]
+      ],
+      "sourceUrl": "https://medical.lilly.com/jp/mounjaro/mounjaro-package-insert"
     },
     {
       "phraseId": "GTR-005",
@@ -116,11 +120,12 @@
       "verificationStatus": "verified_usage",
       "checkedAt": "2026-12-27T20:50:00+09:00",
       "sourceAgent": "gpt",
-      "translationDirection": "https://www.mhlw.go.jp/stf/index_0024_00004.html",
+      "translationDirection": "ko_to_ja",
       "formalityLevel": "polite",
       "japaneseReading": null,
       "sourceType": "authored_translation_usage",
-      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다."
+      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다.",
+      "sourceUrl": "https://www.mhlw.go.jp/stf/index_0024_00004.html"
     },
     {
       "phraseId": "GTR-006",
@@ -136,11 +141,12 @@
       "verificationStatus": "verified_usage",
       "checkedAt": "2026-12-27T20:50:00+09:00",
       "sourceAgent": "gpt",
-      "translationDirection": "https://www.mhlw.go.jp/stf/index_0024_00004.html",
+      "translationDirection": "ko_to_ja",
       "formalityLevel": "polite",
       "japaneseReading": null,
       "sourceType": "authored_translation_usage",
-      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다."
+      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다.",
+      "sourceUrl": "https://www.mhlw.go.jp/stf/index_0024_00004.html"
     },
     {
       "phraseId": "GTR-007",
@@ -156,11 +162,12 @@
       "verificationStatus": "verified_usage",
       "checkedAt": "2026-12-27T20:50:00+09:00",
       "sourceAgent": "gpt",
-      "translationDirection": "https://www.mhlw.go.jp/stf/index_0024_00004.html",
+      "translationDirection": "ko_to_ja",
       "formalityLevel": "polite",
       "japaneseReading": null,
       "sourceType": "authored_translation_usage",
-      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다."
+      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다.",
+      "sourceUrl": "https://www.mhlw.go.jp/stf/index_0024_00004.html"
     },
     {
       "phraseId": "GTR-008",
@@ -176,11 +183,12 @@
       "verificationStatus": "verified_usage",
       "checkedAt": "2026-12-27T20:50:00+09:00",
       "sourceAgent": "gpt",
-      "translationDirection": "https://www.mhlw.go.jp/stf/index_0024_00004.html",
+      "translationDirection": "ko_to_ja",
       "formalityLevel": "polite",
       "japaneseReading": null,
       "sourceType": "authored_translation_usage",
-      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다."
+      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다.",
+      "sourceUrl": "https://www.mhlw.go.jp/stf/index_0024_00004.html"
     },
     {
       "phraseId": "GTR-009",
@@ -196,11 +204,12 @@
       "verificationStatus": "verified_usage",
       "checkedAt": "2026-12-27T20:50:00+09:00",
       "sourceAgent": "gpt",
-      "translationDirection": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12",
+      "translationDirection": "ko_to_ja",
       "formalityLevel": "polite",
       "japaneseReading": null,
       "sourceType": "authored_translation_usage",
-      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다."
+      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다.",
+      "sourceUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12"
     },
     {
       "phraseId": "GTR-010",
@@ -216,11 +225,12 @@
       "verificationStatus": "verified_usage",
       "checkedAt": "2026-12-27T20:50:00+09:00",
       "sourceAgent": "gpt",
-      "translationDirection": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12",
+      "translationDirection": "ko_to_ja",
       "formalityLevel": "polite",
       "japaneseReading": null,
       "sourceType": "authored_translation_usage",
-      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다."
+      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다.",
+      "sourceUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12"
     },
     {
       "phraseId": "GTR-011",
@@ -236,11 +246,12 @@
       "verificationStatus": "verified_usage",
       "checkedAt": "2026-12-27T20:50:00+09:00",
       "sourceAgent": "gpt",
-      "translationDirection": "https://www.mhlw.go.jp/stf/index_0024_00004.html",
+      "translationDirection": "ko_to_ja",
       "formalityLevel": "polite",
       "japaneseReading": null,
       "sourceType": "authored_translation_usage",
-      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다."
+      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다.",
+      "sourceUrl": "https://www.mhlw.go.jp/stf/index_0024_00004.html"
     },
     {
       "phraseId": "GTR-012",
@@ -256,11 +267,12 @@
       "verificationStatus": "verified_usage",
       "checkedAt": "2026-12-27T20:50:00+09:00",
       "sourceAgent": "gpt",
-      "translationDirection": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12",
+      "translationDirection": "ko_to_ja",
       "formalityLevel": "polite",
       "japaneseReading": null,
       "sourceType": "authored_translation_usage",
-      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다."
+      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다.",
+      "sourceUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12"
     },
     {
       "phraseId": "GTR-013",
@@ -276,11 +288,12 @@
       "verificationStatus": "verified_usage",
       "checkedAt": "2026-12-27T20:50:00+09:00",
       "sourceAgent": "gpt",
-      "translationDirection": "https://medical.lilly.com/jp/answers/172188",
+      "translationDirection": "ko_to_ja",
       "formalityLevel": "polite",
       "japaneseReading": null,
       "sourceType": "authored_translation_usage",
-      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다."
+      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다.",
+      "sourceUrl": "https://medical.lilly.com/jp/answers/172188"
     },
     {
       "phraseId": "GTR-014",
@@ -296,7 +309,7 @@
       "verificationStatus": "verified_official",
       "checkedAt": "2026-12-27T20:50:00+09:00",
       "sourceAgent": "gpt",
-      "translationDirection": "https://medical.lilly.com/jp/answers/171808",
+      "translationDirection": "ko_to_ja",
       "formalityLevel": "polite",
       "japaneseReading": null,
       "sourceType": "official_regulatory_or_manufacturer",
@@ -304,7 +317,8 @@
       "additionalSourceUrls": [
         "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12",
         "https://medical.lilly.com/jp/mounjaro/mounjaro-package-insert"
-      ]
+      ],
+      "sourceUrl": "https://medical.lilly.com/jp/answers/171808"
     },
     {
       "phraseId": "GTR-015",
@@ -320,11 +334,12 @@
       "verificationStatus": "verified_usage",
       "checkedAt": "2026-12-27T20:50:00+09:00",
       "sourceAgent": "gpt",
-      "translationDirection": "https://www.mhlw.go.jp/stf/index_0024_00004.html",
+      "translationDirection": "ko_to_ja",
       "formalityLevel": "polite",
       "japaneseReading": null,
       "sourceType": "authored_translation_usage",
-      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다."
+      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다.",
+      "sourceUrl": "https://www.mhlw.go.jp/stf/index_0024_00004.html"
     },
     {
       "phraseId": "GTR-016",
@@ -340,11 +355,12 @@
       "verificationStatus": "verified_usage",
       "checkedAt": "2026-12-27T20:50:00+09:00",
       "sourceAgent": "gpt",
-      "translationDirection": "https://www.mhlw.go.jp/stf/index_0024_00004.html",
+      "translationDirection": "ko_to_ja",
       "formalityLevel": "polite",
       "japaneseReading": null,
       "sourceType": "authored_translation_usage",
-      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다."
+      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다.",
+      "sourceUrl": "https://www.mhlw.go.jp/stf/index_0024_00004.html"
     },
     {
       "phraseId": "GTR-017",
@@ -360,11 +376,12 @@
       "verificationStatus": "verified_usage",
       "checkedAt": "2026-12-27T20:50:00+09:00",
       "sourceAgent": "gpt",
-      "translationDirection": "https://cs.flypeach.com/hc/ko/articles/4659141575326-%EC%9D%98%EC%95%BD%ED%92%88%EC%9D%80-%EA%B8%B0%EB%82%B4%EB%B0%98%EC%9E%85-%EA%B0%80%EB%8A%A5%ED%95%9C%EA%B0%80%EC%9A%94",
+      "translationDirection": "ko_to_ja",
       "formalityLevel": "polite",
       "japaneseReading": null,
       "sourceType": "authored_translation_usage",
-      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다."
+      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다.",
+      "sourceUrl": "https://cs.flypeach.com/hc/ko/articles/4659141575326-%EC%9D%98%EC%95%BD%ED%92%88%EC%9D%80-%EA%B8%B0%EB%82%B4%EB%B0%98%EC%9E%85-%EA%B0%80%EB%8A%A5%ED%95%9C%EA%B0%80%EC%9A%94"
     },
     {
       "phraseId": "GTR-018",
@@ -380,11 +397,12 @@
       "verificationStatus": "verified_usage",
       "checkedAt": "2026-12-27T20:50:00+09:00",
       "sourceAgent": "gpt",
-      "translationDirection": "https://www.mhlw.go.jp/stf/index_0024_00004.html",
+      "translationDirection": "ko_to_ja",
       "formalityLevel": "polite",
       "japaneseReading": null,
       "sourceType": "authored_translation_usage",
-      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다."
+      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다.",
+      "sourceUrl": "https://www.mhlw.go.jp/stf/index_0024_00004.html"
     },
     {
       "phraseId": "GTR-019",
@@ -400,11 +418,12 @@
       "verificationStatus": "verified_usage",
       "checkedAt": "2026-12-27T20:50:00+09:00",
       "sourceAgent": "gpt",
-      "translationDirection": "https://www.mhlw.go.jp/stf/index_0024_00004.html",
+      "translationDirection": "ko_to_ja",
       "formalityLevel": "polite",
       "japaneseReading": null,
       "sourceType": "authored_translation_usage",
-      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다."
+      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다.",
+      "sourceUrl": "https://www.mhlw.go.jp/stf/index_0024_00004.html"
     },
     {
       "phraseId": "GTR-020",
@@ -420,11 +439,12 @@
       "verificationStatus": "verified_official",
       "checkedAt": "2026-12-27T20:50:00+09:00",
       "sourceAgent": "gpt",
-      "translationDirection": "https://cs.flypeach.com/hc/ko/articles/4659141575326-%EC%9D%98%EC%95%BD%ED%92%88%EC%9D%80-%EA%B8%B0%EB%82%B4%EB%B0%98%EC%9E%85-%EA%B0%80%EB%8A%A5%ED%95%9C%EA%B0%80%EC%9A%94",
+      "translationDirection": "ko_to_ja",
       "formalityLevel": "polite",
       "japaneseReading": null,
       "sourceType": "official_regulatory_or_manufacturer",
-      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다."
+      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다.",
+      "sourceUrl": "https://cs.flypeach.com/hc/ko/articles/4659141575326-%EC%9D%98%EC%95%BD%ED%92%88%EC%9D%80-%EA%B8%B0%EB%82%B4%EB%B0%98%EC%9E%85-%EA%B0%80%EB%8A%A5%ED%95%9C%EA%B0%80%EC%9A%94"
     },
     {
       "phraseId": "GTR-021",
@@ -440,11 +460,12 @@
       "verificationStatus": "verified_official",
       "checkedAt": "2026-12-27T20:50:00+09:00",
       "sourceAgent": "gpt",
-      "translationDirection": "https://www.mlit.go.jp/koku/03_information/13_motikomiseigen/faq.pdf",
+      "translationDirection": "ko_to_ja",
       "formalityLevel": "polite",
       "japaneseReading": null,
       "sourceType": "official_regulatory_or_manufacturer",
-      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다."
+      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다.",
+      "sourceUrl": "https://www.mlit.go.jp/koku/03_information/13_motikomiseigen/faq.pdf"
     },
     {
       "phraseId": "GTR-022",
@@ -460,11 +481,12 @@
       "verificationStatus": "pending",
       "checkedAt": "2026-12-27T20:50:00+09:00",
       "sourceAgent": "gpt",
-      "translationDirection": "https://www.mhlw.go.jp/content/001601120.pdf#page=30",
+      "translationDirection": "ko_to_ja",
       "formalityLevel": "polite",
       "japaneseReading": null,
       "sourceType": "authored_translation_usage",
-      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다."
+      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다.",
+      "sourceUrl": "https://www.mhlw.go.jp/content/001601120.pdf#page=30"
     },
     {
       "phraseId": "GTR-023",
@@ -504,7 +526,7 @@
       "verificationStatus": "verified_official",
       "checkedAt": "2026-12-27T20:50:00+09:00",
       "sourceAgent": "gpt",
-      "translationDirection": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12",
+      "translationDirection": "ko_to_ja",
       "formalityLevel": "polite",
       "japaneseReading": null,
       "sourceType": "official_regulatory_or_manufacturer",
@@ -512,7 +534,8 @@
       "additionalSourceUrls": [
         "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12",
         "https://medical.lilly.com/jp/mounjaro/mounjaro-package-insert"
-      ]
+      ],
+      "sourceUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12"
     },
     {
       "phraseId": "GTR-025",
@@ -528,7 +551,7 @@
       "verificationStatus": "verified_official",
       "checkedAt": "2026-12-27T20:50:00+09:00",
       "sourceAgent": "gpt",
-      "translationDirection": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12",
+      "translationDirection": "ko_to_ja",
       "formalityLevel": "polite",
       "japaneseReading": null,
       "sourceType": "official_regulatory_or_manufacturer",
@@ -536,7 +559,8 @@
       "additionalSourceUrls": [
         "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12",
         "https://medical.lilly.com/jp/mounjaro/mounjaro-package-insert"
-      ]
+      ],
+      "sourceUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12"
     },
     {
       "phraseId": "GTR-026",
@@ -552,7 +576,7 @@
       "verificationStatus": "verified_official",
       "checkedAt": "2026-12-27T20:50:00+09:00",
       "sourceAgent": "gpt",
-      "translationDirection": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12",
+      "translationDirection": "ja_to_ko",
       "formalityLevel": "polite",
       "japaneseReading": null,
       "sourceType": "official_regulatory_or_manufacturer",
@@ -560,7 +584,8 @@
       "additionalSourceUrls": [
         "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12",
         "https://medical.lilly.com/jp/mounjaro/mounjaro-package-insert"
-      ]
+      ],
+      "sourceUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12"
     },
     {
       "phraseId": "GTR-027",
@@ -576,7 +601,7 @@
       "verificationStatus": "verified_official",
       "checkedAt": "2026-12-27T20:50:00+09:00",
       "sourceAgent": "gpt",
-      "translationDirection": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12",
+      "translationDirection": "ja_to_ko",
       "formalityLevel": "polite",
       "japaneseReading": null,
       "sourceType": "official_regulatory_or_manufacturer",
@@ -584,7 +609,8 @@
       "additionalSourceUrls": [
         "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12",
         "https://medical.lilly.com/jp/mounjaro/mounjaro-package-insert"
-      ]
+      ],
+      "sourceUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12"
     },
     {
       "phraseId": "GTR-028",
@@ -600,11 +626,12 @@
       "verificationStatus": "verified_usage",
       "checkedAt": "2026-12-27T20:50:00+09:00",
       "sourceAgent": "gpt",
-      "translationDirection": "https://www.mhlw.go.jp/stf/index_0024_00004.html",
+      "translationDirection": "ja_to_ko",
       "formalityLevel": "polite",
       "japaneseReading": null,
       "sourceType": "authored_translation_usage",
-      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다."
+      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다.",
+      "sourceUrl": "https://www.mhlw.go.jp/stf/index_0024_00004.html"
     },
     {
       "phraseId": "GTR-029",
@@ -640,11 +667,12 @@
       "verificationStatus": "verified_usage",
       "checkedAt": "2026-12-27T20:50:00+09:00",
       "sourceAgent": "gpt",
-      "translationDirection": "https://www.mhlw.go.jp/stf/index_0024_00004.html",
+      "translationDirection": "ja_to_ko",
       "formalityLevel": "polite",
       "japaneseReading": null,
       "sourceType": "authored_translation_usage",
-      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다."
+      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다.",
+      "sourceUrl": "https://www.mhlw.go.jp/stf/index_0024_00004.html"
     }
   ],
   "practicalTests": [
