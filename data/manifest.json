@@ -4,7 +4,7 @@
   "dataset": "JapanMounjaroPublicData",
   "repository": "taebong85/JapanMounjaroPublicData",
   "branch": "main",
-  "generatedAt": "2026-12-27T04:14:59.472Z",
+  "generatedAt": "2026-12-27T04:15:44.148Z",
   "chunkRule": {
     "maxBytes": 1048576,
     "strictLessThanMaxBytes": true,
@@ -57,10 +57,10 @@
         "sourceHistory": 22
       },
       "chatgpt": {
-        "clinicVerifications": 55,
-        "priceHistory": 25,
-        "researchHistory": 11,
-        "sourceHistory": 15,
+        "clinicVerifications": 62,
+        "priceHistory": 38,
+        "researchHistory": 22,
+        "sourceHistory": 25,
         "featureSupportClinics": 4,
         "changeEvents": 13,
         "featureSupportSnapshots": 4
@@ -983,11 +983,11 @@
   },
   "lastCheck": {
     "checkId": "2026-12-27-1240-v1-expansion",
-    "checkedAt": "2026-12-27T04:14:59.472Z",
+    "checkedAt": "2026-12-27T04:15:44.148Z",
     "fxJpyKrw100": 826.79,
     "branch": "pickle/expand-v1-2026-12-27-1240",
     "baseMain": "f33cc5d23301536f25bb4d648aff67a4961472d6 (initial) → 200a43199d2685171dc6fd12ff1e79581192052d (merged origin/main: Muse 2026-12-27 12:42 check)",
-    "note": "GPT PR #12 integrated without replacing Pickle/Muse team evidence; detailed GPT field snapshots retained in archive; Muse counters synchronized.",
+    "note": "GPT aggregate history counters corrected across all archive parts; Muse total and stats counters synchronized.",
     "previousCheckId": "2026-12-27-0800-regular",
     "previousCheckedAt": "2026-12-27T08:26:46+09:00",
     "changedFiles": [
@@ -1020,7 +1020,21 @@
     "integratedPullRequests": [
       12,
       13
-    ]
+    ],
+    "chatgptHistoryCounts": {
+      "clinicVerifications": 62,
+      "priceHistory": 38,
+      "researchHistory": 22,
+      "sourceHistory": 25,
+      "featureSupportClinics": 4,
+      "changeEvents": 13,
+      "featureSupportSnapshots": 4
+    },
+    "museHistoryCounts": {
+      "researchHistory": 282,
+      "priceHistory": 278,
+      "sourceHistory": 22
+    }
   },
   "chinaRemoval": {
     "appliedAt": "2026-12-25T08:04:01+09:00",
@@ -1121,15 +1135,15 @@
         "legacyClinicCountCorrectedFrom": 216,
         "legacyClinicCountCorrectedTo": 218,
         "gptClinicVerificationsAppended": 4,
-        "gptClinicVerificationsTotal": 55
+        "gptClinicVerificationsTotal": 62
       },
       "note": "기존 합계와 이력은 삭제하지 않았고, 전체비용 완료 표기는 결제 전 검색운임·일정 불일치·미확인 이동/처방 조건으로 모두 부분 비용으로 낮췄다. 운임·가격·병원 조건은 비교 후보 소계로 유지."
     },
     "chatgptHistoryCounts": {
-      "clinicVerifications": 55,
-      "priceHistory": 25,
-      "researchHistory": 11,
-      "sourceHistory": 15,
+      "clinicVerifications": 62,
+      "priceHistory": 38,
+      "researchHistory": 22,
+      "sourceHistory": 25,
       "featureSupportClinics": 4,
       "changeEvents": 13,
       "featureSupportSnapshots": 4
