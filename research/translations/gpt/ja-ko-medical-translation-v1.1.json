@@ -1,0 +1,820 @@
+{
+  "schemaVersion": "1.1",
+  "datasetId": "gpt-ja-ko-medical-translation-v1.1",
+  "collection": "translations.gpt",
+  "team": "gpt",
+  "sourceAgent": "gpt",
+  "generatedAt": "2026-12-27T20:50:00+09:00",
+  "mergedAt": null,
+  "checkedAt": "2026-12-27T20:50:00+09:00",
+  "recordCount": 30,
+  "testCount": 10,
+  "records": [
+    {
+      "phraseId": "GTR-001",
+      "category": "제품명·성분",
+      "korean": "마운자로의 일본어 제품명과 성분명을 확인하고 싶습니다.",
+      "japanese": "マンジャロの販売名と一般名を確認したいです。",
+      "alternativeJapanese": [
+        "マンジャロの製品名と一般名を教えていただけますか。"
+      ],
+      "usageNote": "일본 제품명 マンジャロ, 일반명 チルゼパチド. 제품명과 성분명 구분.",
+      "context": "제품 확인",
+      "riskLevel": "low",
+      "verificationStatus": "verified_official",
+      "checkedAt": "2026-12-27T20:50:00+09:00",
+      "sourceAgent": "gpt",
+      "translationDirection": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12",
+      "formalityLevel": "polite",
+      "japaneseReading": null,
+      "sourceType": "official_regulatory_or_manufacturer",
+      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다."
+    },
+    {
+      "phraseId": "GTR-002",
+      "category": "용량 규격",
+      "korean": "2.5mg, 5mg, 7.5mg, 10mg, 12.5mg, 15mg 규격이 있습니까?",
+      "japanese": "2.5mg、5mg、7.5mg、10mg、12.5mg、15mgの規格はありますか。",
+      "alternativeJapanese": [
+        "各規格の取り扱いがありますか。"
+      ],
+      "usageNote": "숫자·mg 단위를 그대로 보존. 규격과 병원별 재고는 별개.",
+      "context": "규격 문의",
+      "riskLevel": "critical",
+      "verificationStatus": "verified_official",
+      "checkedAt": "2026-12-27T20:50:00+09:00",
+      "sourceAgent": "gpt",
+      "translationDirection": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12",
+      "formalityLevel": "polite",
+      "japaneseReading": null,
+      "sourceType": "official_regulatory_or_manufacturer",
+      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다."
+    },
+    {
+      "phraseId": "GTR-003",
+      "category": "투여 주기",
+      "korean": "일본 첨부문서에는 주 1회 투여라고 되어 있습니다. 제 처방 지시를 확인해 주시겠습니까?",
+      "japanese": "日本の電子添文では週1回投与とされています。私の処方指示を確認していただけますか。",
+      "alternativeJapanese": [
+        "日本の添付文書には週1回とありますが、私個人の投与指示を確認したいです。"
+      ],
+      "usageNote": "週1回와 毎日/1日1回 혼동 금지. 라벨은 환자별 처방을 대체하지 않음.",
+      "context": "투여 주기",
+      "riskLevel": "critical",
+      "verificationStatus": "verified_official",
+      "checkedAt": "2026-12-27T20:50:00+09:00",
+      "sourceAgent": "gpt",
+      "translationDirection": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12",
+      "formalityLevel": "polite",
+      "japaneseReading": null,
+      "sourceType": "official_regulatory_or_manufacturer",
+      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다."
+    },
+    {
+      "phraseId": "GTR-004",
+      "category": "키트 수량",
+      "korean": "한 상자에는 몇 키트가 들어 있습니까?",
+      "japanese": "1箱には何キット入っていますか。",
+      "alternativeJapanese": [
+        "1箱あたりのキット数を教えてください。"
+      ],
+      "usageNote": "일본 공식 포장 표기는 0.5mL×2キット. ペン/本과 キット를 임의로 동일시하지 않음.",
+      "context": "포장 단위",
+      "riskLevel": "high",
+      "verificationStatus": "verified_official",
+      "checkedAt": "2026-12-27T20:50:00+09:00",
+      "sourceAgent": "gpt",
+      "translationDirection": "https://medical.lilly.com/jp/mounjaro/mounjaro-package-insert",
+      "formalityLevel": "polite",
+      "japaneseReading": null,
+      "sourceType": "official_regulatory_or_manufacturer",
+      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다."
+    },
+    {
+      "phraseId": "GTR-005",
+      "category": "처방 가능 여부",
+      "korean": "마운자로를 처방할 수 있는지 의사의 진료를 받고 싶습니다.",
+      "japanese": "マンジャロを処方できるかどうか、医師の診察を受けたいです。",
+      "alternativeJapanese": [
+        "マンジャロの処方について医師に相談したいです。"
+      ],
+      "usageNote": "진료 가능과 처방 가능은 다름. 처방 판단은 의사에게 남김.",
+      "context": "처방 문의",
+      "riskLevel": "high",
+      "verificationStatus": "verified_usage",
+      "checkedAt": "2026-12-27T20:50:00+09:00",
+      "sourceAgent": "gpt",
+      "translationDirection": "https://www.mhlw.go.jp/stf/index_0024_00004.html",
+      "formalityLevel": "polite",
+      "japaneseReading": null,
+      "sourceType": "authored_translation_usage",
+      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다."
+    },
+    {
+      "phraseId": "GTR-006",
+      "category": "외국인·비거주자",
+      "korean": "저는 일본 비거주 단기 방문객입니다. 진료를 받을 수 있습니까?",
+      "japanese": "私は日本に居住していない短期滞在者ですが、診察を受けることはできますか。",
+      "alternativeJapanese": [
+        "日本在住ではない旅行者でも受診できますか。"
+      ],
+      "usageNote": "외국인 진료·비거주자 진료·마운자로 처방은 각각 별도 확인.",
+      "context": "자격 문의",
+      "riskLevel": "high",
+      "verificationStatus": "verified_usage",
+      "checkedAt": "2026-12-27T20:50:00+09:00",
+      "sourceAgent": "gpt",
+      "translationDirection": "https://www.mhlw.go.jp/stf/index_0024_00004.html",
+      "formalityLevel": "polite",
+      "japaneseReading": null,
+      "sourceType": "authored_translation_usage",
+      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다."
+    },
+    {
+      "phraseId": "GTR-007",
+      "category": "초진 예약",
+      "korean": "초진 예약을 하고 싶습니다. 가능한 날짜와 시간을 알려 주십시오.",
+      "japanese": "初診の予約を取りたいです。予約可能な日付と時間を教えてください。",
+      "alternativeJapanese": [
+        "初めて受診するため、予約できる日時を教えていただけますか。"
+      ],
+      "usageNote": "예약 요청 문구이며 예약 확정 아님.",
+      "context": "예약",
+      "riskLevel": "medium",
+      "verificationStatus": "verified_usage",
+      "checkedAt": "2026-12-27T20:50:00+09:00",
+      "sourceAgent": "gpt",
+      "translationDirection": "https://www.mhlw.go.jp/stf/index_0024_00004.html",
+      "formalityLevel": "polite",
+      "japaneseReading": null,
+      "sourceType": "authored_translation_usage",
+      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다."
+    },
+    {
+      "phraseId": "GTR-008",
+      "category": "예약 확정",
+      "korean": "이 메시지로 예약이 확정된 것입니까?",
+      "japanese": "このメッセージをもって予約は確定していますか。",
+      "alternativeJapanese": [
+        "予約が確定したかどうか確認したいです。"
+      ],
+      "usageNote": "예약 접수·희망일 전달과 확정 통지 구분.",
+      "context": "예약 상태",
+      "riskLevel": "medium",
+      "verificationStatus": "verified_usage",
+      "checkedAt": "2026-12-27T20:50:00+09:00",
+      "sourceAgent": "gpt",
+      "translationDirection": "https://www.mhlw.go.jp/stf/index_0024_00004.html",
+      "formalityLevel": "polite",
+      "japaneseReading": null,
+      "sourceType": "authored_translation_usage",
+      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다."
+    },
+    {
+      "phraseId": "GTR-009",
+      "category": "재고",
+      "korean": "희망하는 용량의 재고가 현재 있습니까?",
+      "japanese": "希望する規格の在庫は現在ありますか。",
+      "alternativeJapanese": [
+        "希望用量の在庫状況を確認していただけますか。"
+      ],
+      "usageNote": "재고 문의는 처방 승인·실제 수령 보장이 아님.",
+      "context": "재고",
+      "riskLevel": "high",
+      "verificationStatus": "verified_usage",
+      "checkedAt": "2026-12-27T20:50:00+09:00",
+      "sourceAgent": "gpt",
+      "translationDirection": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12",
+      "formalityLevel": "polite",
+      "japaneseReading": null,
+      "sourceType": "authored_translation_usage",
+      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다."
+    },
+    {
+      "phraseId": "GTR-010",
+      "category": "처방 수량",
+      "korean": "처방할 수 있는 키트 수량은 진료 후 의사가 결정합니까?",
+      "japanese": "処方可能なキット数は診察後に医師が決定しますか。",
+      "alternativeJapanese": [
+        "処方できる数量について、医師の判断が必要でしょうか。"
+      ],
+      "usageNote": "재고와 처방량 별도. 희망 수량은 처방 확정이 아님.",
+      "context": "처방량",
+      "riskLevel": "high",
+      "verificationStatus": "verified_usage",
+      "checkedAt": "2026-12-27T20:50:00+09:00",
+      "sourceAgent": "gpt",
+      "translationDirection": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12",
+      "formalityLevel": "polite",
+      "japaneseReading": null,
+      "sourceType": "authored_translation_usage",
+      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다."
+    },
+    {
+      "phraseId": "GTR-011",
+      "category": "당일 진료",
+      "korean": "오늘 진료를 받을 수 있습니까?",
+      "japanese": "本日、診察を受けることはできますか。",
+      "alternativeJapanese": [
+        "今日の診察は可能でしょうか。"
+      ],
+      "usageNote": "당일 진료와 당일 수령은 별도.",
+      "context": "당일 진료",
+      "riskLevel": "medium",
+      "verificationStatus": "verified_usage",
+      "checkedAt": "2026-12-27T20:50:00+09:00",
+      "sourceAgent": "gpt",
+      "translationDirection": "https://www.mhlw.go.jp/stf/index_0024_00004.html",
+      "formalityLevel": "polite",
+      "japaneseReading": null,
+      "sourceType": "authored_translation_usage",
+      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다."
+    },
+    {
+      "phraseId": "GTR-012",
+      "category": "당일 수령",
+      "korean": "진료 후 오늘 약을 수령할 수 있습니까?",
+      "japanese": "診察後、本日中に薬を受け取ることはできますか。",
+      "alternativeJapanese": [
+        "本日中の院内受取は可能でしょうか。"
+      ],
+      "usageNote": "재고·처방·조제·운영시간을 별도 확인.",
+      "context": "당일 수령",
+      "riskLevel": "high",
+      "verificationStatus": "verified_usage",
+      "checkedAt": "2026-12-27T20:50:00+09:00",
+      "sourceAgent": "gpt",
+      "translationDirection": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12",
+      "formalityLevel": "polite",
+      "japaneseReading": null,
+      "sourceType": "authored_translation_usage",
+      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다."
+    },
+    {
+      "phraseId": "GTR-013",
+      "category": "호텔 배송",
+      "korean": "호텔로 배송할 수 있습니까? 프런트에서 수령 가능한지도 확인하고 싶습니다.",
+      "japanese": "ホテルへの配送は可能でしょうか。フロントで受け取れるかも確認したいです。",
+      "alternativeJapanese": [
+        "宿泊先のホテル宛てに送っていただくことはできますか。"
+      ],
+      "usageNote": "호텔 배송·프런트 수령·냉장 운송은 각각 별개.",
+      "context": "배송",
+      "riskLevel": "high",
+      "verificationStatus": "verified_usage",
+      "checkedAt": "2026-12-27T20:50:00+09:00",
+      "sourceAgent": "gpt",
+      "translationDirection": "https://medical.lilly.com/jp/answers/172188",
+      "formalityLevel": "polite",
+      "japaneseReading": null,
+      "sourceType": "authored_translation_usage",
+      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다."
+    },
+    {
+      "phraseId": "GTR-014",
+      "category": "냉장 운송",
+      "korean": "배송 중 2~8℃가 유지됩니까? 동결되지 않도록 관리됩니까?",
+      "japanese": "配送中は2～8℃が維持されますか。凍結しないように管理されていますか。",
+      "alternativeJapanese": [
+        "冷蔵配送の温度管理と凍結防止について教えてください。"
+      ],
+      "usageNote": "2~8℃와 동결 금지를 보존. 보냉백만으로 콜드체인 확정 불가.",
+      "context": "콜드체인",
+      "riskLevel": "critical",
+      "verificationStatus": "verified_official",
+      "checkedAt": "2026-12-27T20:50:00+09:00",
+      "sourceAgent": "gpt",
+      "translationDirection": "https://medical.lilly.com/jp/answers/171808",
+      "formalityLevel": "polite",
+      "japaneseReading": null,
+      "sourceType": "official_regulatory_or_manufacturer",
+      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다."
+    },
+    {
+      "phraseId": "GTR-015",
+      "category": "진찰료",
+      "korean": "초진료와 재진료는 각각 얼마입니까?",
+      "japanese": "初診料と再診料はそれぞれいくらですか。",
+      "alternativeJapanese": [
+        "初診時と再診時の診察料を教えてください。"
+      ],
+      "usageNote": "초진·재진료 구분. 세금과 추가 비용은 별도 확인.",
+      "context": "비용",
+      "riskLevel": "medium",
+      "verificationStatus": "verified_usage",
+      "checkedAt": "2026-12-27T20:50:00+09:00",
+      "sourceAgent": "gpt",
+      "translationDirection": "https://www.mhlw.go.jp/stf/index_0024_00004.html",
+      "formalityLevel": "polite",
+      "japaneseReading": null,
+      "sourceType": "authored_translation_usage",
+      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다."
+    },
+    {
+      "phraseId": "GTR-016",
+      "category": "추가 비용",
+      "korean": "약값과 진찰료 외에 필수로 드는 비용이 있습니까?",
+      "japanese": "薬剤費と診察料のほかに、必ずかかる費用はありますか。",
+      "alternativeJapanese": [
+        "追加で必要な費用はありますか。"
+      ],
+      "usageNote": "필수 비용과 발생할 수 있는 비용을 혼동하지 않음.",
+      "context": "비용",
+      "riskLevel": "medium",
+      "verificationStatus": "verified_usage",
+      "checkedAt": "2026-12-27T20:50:00+09:00",
+      "sourceAgent": "gpt",
+      "translationDirection": "https://www.mhlw.go.jp/stf/index_0024_00004.html",
+      "formalityLevel": "polite",
+      "japaneseReading": null,
+      "sourceType": "authored_translation_usage",
+      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다."
+    },
+    {
+      "phraseId": "GTR-017",
+      "category": "증명서",
+      "korean": "영문 처방전 또는 의약품 증명서를 발급받을 수 있습니까?",
+      "japanese": "英文の処方箋、または薬剤証明書を発行していただけますか。",
+      "alternativeJapanese": [
+        "英文の処方内容が分かる書類を発行できますか。"
+      ],
+      "usageNote": "診断書·処方箋·薬剤証明書는 서로 다른 서류일 수 있음.",
+      "context": "증명서",
+      "riskLevel": "medium",
+      "verificationStatus": "verified_usage",
+      "checkedAt": "2026-12-27T20:50:00+09:00",
+      "sourceAgent": "gpt",
+      "translationDirection": "https://cs.flypeach.com/hc/ko/articles/4659141575326-%EC%9D%98%EC%95%BD%ED%92%88%EC%9D%80-%EA%B8%B0%EB%82%B4%EB%B0%98%EC%9E%85-%EA%B0%80%EB%8A%A5%ED%95%9C%EA%B0%80%EC%9A%94",
+      "formalityLevel": "polite",
+      "japaneseReading": null,
+      "sourceType": "authored_translation_usage",
+      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다."
+    },
+    {
+      "phraseId": "GTR-018",
+      "category": "취소·변경",
+      "korean": "예약 취소 또는 변경 시 수수료가 발생합니까?",
+      "japanese": "予約をキャンセルまたは変更する場合、手数料はかかりますか。",
+      "alternativeJapanese": [
+        "キャンセル料や変更手数料について教えてください。"
+      ],
+      "usageNote": "취소료와 변경 수수료 구분.",
+      "context": "취소",
+      "riskLevel": "medium",
+      "verificationStatus": "verified_usage",
+      "checkedAt": "2026-12-27T20:50:00+09:00",
+      "sourceAgent": "gpt",
+      "translationDirection": "https://www.mhlw.go.jp/stf/index_0024_00004.html",
+      "formalityLevel": "polite",
+      "japaneseReading": null,
+      "sourceType": "authored_translation_usage",
+      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다."
+    },
+    {
+      "phraseId": "GTR-019",
+      "category": "결제",
+      "korean": "사용할 수 있는 결제 방법과 결제 시점을 알려 주십시오.",
+      "japanese": "利用できる支払方法と支払いのタイミングを教えてください。",
+      "alternativeJapanese": [
+        "支払い方法と決済時期を確認したいです。"
+      ],
+      "usageNote": "결제수단과 결제시점, 선결제/현장결제 구분.",
+      "context": "결제",
+      "riskLevel": "medium",
+      "verificationStatus": "verified_usage",
+      "checkedAt": "2026-12-27T20:50:00+09:00",
+      "sourceAgent": "gpt",
+      "translationDirection": "https://www.mhlw.go.jp/stf/index_0024_00004.html",
+      "formalityLevel": "polite",
+      "japaneseReading": null,
+      "sourceType": "authored_translation_usage",
+      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다."
+    },
+    {
+      "phraseId": "GTR-020",
+      "category": "기내 반입",
+      "korean": "처방받은 주사약과 처방전 사본을 기내에 가지고 탈 수 있습니까?",
+      "japanese": "処方された注射薬と処方箋のコピーを機内に持ち込めますか。",
+      "alternativeJapanese": [
+        "処方薬を機内持ち込み手荷物として携行できますか。"
+      ],
+      "usageNote": "Peach 정책에 한정. 다른 항공사로 일반화하지 않음.",
+      "context": "항공",
+      "riskLevel": "high",
+      "verificationStatus": "verified_official",
+      "checkedAt": "2026-12-27T20:50:00+09:00",
+      "sourceAgent": "gpt",
+      "translationDirection": "https://cs.flypeach.com/hc/ko/articles/4659141575326-%EC%9D%98%EC%95%BD%ED%92%88%EC%9D%80-%EA%B8%B0%EB%82%B4%EB%B0%98%EC%9E%85-%EA%B0%80%EB%8A%A5%ED%95%9C%EA%B0%80%EC%9A%94",
+      "formalityLevel": "polite",
+      "japaneseReading": null,
+      "sourceType": "official_regulatory_or_manufacturer",
+      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다."
+    },
+    {
+      "phraseId": "GTR-021",
+      "category": "보냉제",
+      "korean": "의약품을 냉각하기 위한 보냉제를 약과 함께 신고하고 싶습니다.",
+      "japanese": "医薬品を冷却するための保冷剤を、薬と一緒に申告したいです。",
+      "alternativeJapanese": [
+        "薬の温度管理に使う保冷剤の持込み条件を確認したいです。"
+      ],
+      "usageNote": "일반 겔류 제한과 의료용 보냉제 취급은 구분. 항공사별 확인.",
+      "context": "보냉제",
+      "riskLevel": "high",
+      "verificationStatus": "verified_official",
+      "checkedAt": "2026-12-27T20:50:00+09:00",
+      "sourceAgent": "gpt",
+      "translationDirection": "https://www.mlit.go.jp/koku/03_information/13_motikomiseigen/faq.pdf",
+      "formalityLevel": "polite",
+      "japaneseReading": null,
+      "sourceType": "official_regulatory_or_manufacturer",
+      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다."
+    },
+    {
+      "phraseId": "GTR-022",
+      "category": "세관",
+      "korean": "본인 치료 목적으로 처방받은 약을 가지고 출입국할 때 신고나 서류 제출이 필요합니까?",
+      "japanese": "自分の治療目的で処方された薬を携帯して出入国する場合、申告や書類の提出が必要ですか。",
+      "alternativeJapanese": [
+        "個人使用の処方薬について、必要な税関手続きを確認したいです。"
+      ],
+      "usageNote": "일본 입국 개인수입과 일본 출국·한국 입국은 별도 규정. 제품별 적용 미확인.",
+      "context": "세관",
+      "riskLevel": "high",
+      "verificationStatus": "pending",
+      "checkedAt": "2026-12-27T20:50:00+09:00",
+      "sourceAgent": "gpt",
+      "translationDirection": "https://www.mhlw.go.jp/content/001601120.pdf#page=30",
+      "formalityLevel": "polite",
+      "japaneseReading": null,
+      "sourceType": "authored_translation_usage",
+      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다."
+    },
+    {
+      "phraseId": "GTR-023",
+      "category": "미사용 보관",
+      "korean": "사용 전 제품은 빛을 피해서 2~8℃에 보관해야 합니까?",
+      "japanese": "未使用の製品は、遮光して2～8℃で保存する必要がありますか。",
+      "alternativeJapanese": [
+        "使用前の保管条件を確認したいです。"
+      ],
+      "usageNote": "동결 회피도 함께 안내.",
+      "context": "보관",
+      "riskLevel": "critical",
+      "verificationStatus": "verified_official",
+      "checkedAt": "2026-12-27T20:50:00+09:00",
+      "sourceAgent": "gpt",
+      "translationDirection": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12",
+      "formalityLevel": "polite",
+      "japaneseReading": null,
+      "sourceType": "official_regulatory_or_manufacturer",
+      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다."
+    },
+    {
+      "phraseId": "GTR-024",
+      "category": "실온 예외",
+      "korean": "실온 보관은 30℃ 이하, 외箱에 넣은 채 21일 이내라는 조건입니까?",
+      "japanese": "室温保存は、30℃を超えない場所で外箱に入れたまま21日以内という条件ですか。",
+      "alternativeJapanese": [
+        "室温で保管する場合の条件を確認したいです。"
+      ],
+      "usageNote": "30℃ 이하·외箱 유지·21일 이내 세 조건 모두 보존.",
+      "context": "보관",
+      "riskLevel": "critical",
+      "verificationStatus": "verified_official",
+      "checkedAt": "2026-12-27T20:50:00+09:00",
+      "sourceAgent": "gpt",
+      "translationDirection": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12",
+      "formalityLevel": "polite",
+      "japaneseReading": null,
+      "sourceType": "official_regulatory_or_manufacturer",
+      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다."
+    },
+    {
+      "phraseId": "GTR-025",
+      "category": "동결 금지",
+      "korean": "얼었던 제품은 사용하지 말라는 의미입니까?",
+      "japanese": "凍結した製品は使用しない、という意味ですか。",
+      "alternativeJapanese": [
+        "凍結した場合は使用できないという理解でよいですか。"
+      ],
+      "usageNote": "凍結した場合は使用しない의 부정형 유지.",
+      "context": "동결",
+      "riskLevel": "critical",
+      "verificationStatus": "verified_official",
+      "checkedAt": "2026-12-27T20:50:00+09:00",
+      "sourceAgent": "gpt",
+      "translationDirection": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12",
+      "formalityLevel": "polite",
+      "japaneseReading": null,
+      "sourceType": "official_regulatory_or_manufacturer",
+      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다."
+    },
+    {
+      "phraseId": "GTR-026",
+      "category": "일본어→한국어 주기",
+      "korean": "週1回投与してください。",
+      "japanese": "주 1회 투여하십시오.",
+      "alternativeJapanese": [
+        "주 1회 투여하라는 뜻입니다."
+      ],
+      "usageNote": "週1回를 주 1회로 보존. 매일 투여로 오역 금지.",
+      "context": "투여",
+      "riskLevel": "critical",
+      "verificationStatus": "verified_official",
+      "checkedAt": "2026-12-27T20:50:00+09:00",
+      "sourceAgent": "gpt",
+      "translationDirection": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12",
+      "formalityLevel": "polite",
+      "japaneseReading": null,
+      "sourceType": "official_regulatory_or_manufacturer",
+      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다."
+    },
+    {
+      "phraseId": "GTR-027",
+      "category": "일본어→한국어 부정",
+      "korean": "凍結した場合は使用しないでください。",
+      "japanese": "얼었을 경우에는 사용하지 마십시오.",
+      "alternativeJapanese": [
+        "동결된 경우 사용하지 말라는 지시입니다."
+      ],
+      "usageNote": "しないでください 부정형 누락/반전은 critical.",
+      "context": "동결",
+      "riskLevel": "critical",
+      "verificationStatus": "verified_official",
+      "checkedAt": "2026-12-27T20:50:00+09:00",
+      "sourceAgent": "gpt",
+      "translationDirection": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12",
+      "formalityLevel": "polite",
+      "japaneseReading": null,
+      "sourceType": "official_regulatory_or_manufacturer",
+      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다."
+    },
+    {
+      "phraseId": "GTR-028",
+      "category": "일본어→한국어 조건부",
+      "korean": "医師の判断により処方できない場合があります。",
+      "japanese": "의사의 판단에 따라 처방할 수 없는 경우가 있습니다.",
+      "alternativeJapanese": [
+        "의사의 판단에 따라 처방이 불가능할 수도 있다는 뜻입니다."
+      ],
+      "usageNote": "조건부 부정 가능성. 처방 가능 또는 무조건 불가로 단정 금지.",
+      "context": "처방",
+      "riskLevel": "high",
+      "verificationStatus": "verified_usage",
+      "checkedAt": "2026-12-27T20:50:00+09:00",
+      "sourceAgent": "gpt",
+      "translationDirection": "https://www.mhlw.go.jp/stf/index_0024_00004.html",
+      "formalityLevel": "polite",
+      "japaneseReading": null,
+      "sourceType": "authored_translation_usage",
+      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다."
+    },
+    {
+      "phraseId": "GTR-029",
+      "category": "일본어→한국어 재고",
+      "korean": "在庫があっても、処方をお約束するものではありません。",
+      "japanese": "재고가 있더라도 처방을 보장하는 것은 아닙니다.",
+      "alternativeJapanese": [
+        "재고와 의사의 처방 결정은 별개라는 뜻입니다."
+      ],
+      "usageNote": "ても/ものではありません의 양보·부정 보존.",
+      "context": "재고",
+      "riskLevel": "high",
+      "verificationStatus": "verified_usage",
+      "checkedAt": "2026-12-27T20:50:00+09:00",
+      "sourceAgent": "gpt",
+      "translationDirection": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12",
+      "formalityLevel": "polite",
+      "japaneseReading": null,
+      "sourceType": "authored_translation_usage",
+      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다."
+    },
+    {
+      "phraseId": "GTR-030",
+      "category": "일본어→한국어 예약",
+      "korean": "予約を受け付けました。予約確定の連絡は別途お送りします。",
+      "japanese": "예약을 접수했습니다. 예약 확정 안내는 별도로 보내겠습니다.",
+      "alternativeJapanese": [
+        "접수 완료일 뿐 예약 확정은 아직 별도 통지 전이라는 뜻입니다."
+      ],
+      "usageNote": "受付와 確定 구분. 예약 확정으로 합쳐 번역하면 오류.",
+      "context": "예약",
+      "riskLevel": "medium",
+      "verificationStatus": "verified_usage",
+      "checkedAt": "2026-12-27T20:50:00+09:00",
+      "sourceAgent": "gpt",
+      "translationDirection": "https://www.mhlw.go.jp/stf/index_0024_00004.html",
+      "formalityLevel": "polite",
+      "japaneseReading": null,
+      "sourceType": "authored_translation_usage",
+      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다."
+    }
+  ],
+  "practicalTests": [
+    {
+      "testId": "GPT-TEST-01",
+      "category": "용량·키트",
+      "direction": "ko_to_ja",
+      "originalText": "7.5mg 제품 4키트를 원합니다. 한 키트에 7.5mg이 들어 있습니까?",
+      "translatedText": "7.5mgの製品を4キット希望しています。1キットに7.5mgが入っていますか。",
+      "backTranslation": "7.5mg 제품을 4키트 희망합니다. 1키트에 7.5mg이 들어 있습니까?",
+      "riskLevel": "critical",
+      "verificationStatus": "verified_official",
+      "sourceUrls": [
+        "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12",
+        "https://medical.lilly.com/jp/mounjaro/mounjaro-package-insert"
+      ],
+      "checkedAt": "2026-12-27T20:50:00+09:00",
+      "sourceAgent": "gpt",
+      "note": "희망 수량은 처방 확정이 아니며 キット 단위 유지."
+    },
+    {
+      "testId": "GPT-TEST-02",
+      "category": "처방 가능 여부",
+      "direction": "ko_to_ja",
+      "originalText": "일본 비거주 단기 방문객도 진료 후 마운자로 처방을 받을 수 있습니까?",
+      "translatedText": "日本に居住していない短期滞在者でも、診察後にマンジャロの処方を受けることはできますか。",
+      "backTranslation": "일본에 거주하지 않는 단기 체류자도 진료 후 마운자로 처방을 받을 수 있습니까?",
+      "riskLevel": "high",
+      "verificationStatus": "verified_usage",
+      "sourceUrls": [
+        "https://www.mhlw.go.jp/stf/index_0024_00004.html"
+      ],
+      "checkedAt": "2026-12-27T20:50:00+09:00",
+      "sourceAgent": "gpt",
+      "note": "외국인 진료와 비거주자 처방은 별도."
+    },
+    {
+      "testId": "GPT-TEST-03",
+      "category": "재고·수령",
+      "direction": "ko_to_ja",
+      "originalText": "재고가 있더라도 처방과 오늘 수령이 보장되는 것은 아닙니까?",
+      "translatedText": "在庫があっても、処方と本日中の受取が保証されるわけではありませんか。",
+      "backTranslation": "재고가 있어도 처방과 오늘 중 수령이 보장되는 것은 아닌가요?",
+      "riskLevel": "high",
+      "verificationStatus": "verified_usage",
+      "sourceUrls": [
+        "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12"
+      ],
+      "checkedAt": "2026-12-27T20:50:00+09:00",
+      "sourceAgent": "gpt",
+      "note": "재고·처방·당일 수령 분리."
+    },
+    {
+      "testId": "GPT-TEST-04",
+      "category": "외국인·예약",
+      "direction": "ko_to_ja",
+      "originalText": "일본 비거주 외국인 여행자입니다. 초진 예약을 신청할 수 있습니까?",
+      "translatedText": "日本に居住していない外国人旅行者です。初診の予約を申し込むことはできますか。",
+      "backTranslation": "일본에 거주하지 않는 외국인 여행자입니다. 초진 예약을 신청할 수 있습니까?",
+      "riskLevel": "high",
+      "verificationStatus": "verified_usage",
+      "sourceUrls": [
+        "https://www.mhlw.go.jp/stf/index_0024_00004.html"
+      ],
+      "checkedAt": "2026-12-27T20:50:00+09:00",
+      "sourceAgent": "gpt",
+      "note": "신청은 확정 아님."
+    },
+    {
+      "testId": "GPT-TEST-05",
+      "category": "당일 진료·수령",
+      "direction": "ko_to_ja",
+      "originalText": "오늘 진료가 가능합니까? 진료 후 오늘 약을 받을 수 있는지도 별도로 확인하고 싶습니다.",
+      "translatedText": "本日の診察は可能でしょうか。診察後、本日中に薬を受け取れるかどうかも別途確認したいです。",
+      "backTranslation": "오늘 진료가 가능할까요? 진료 후 오늘 중 약을 받을 수 있는지도 별도로 확인하고 싶습니다.",
+      "riskLevel": "high",
+      "verificationStatus": "verified_usage",
+      "sourceUrls": [
+        "https://www.mhlw.go.jp/stf/index_0024_00004.html",
+        "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12"
+      ],
+      "checkedAt": "2026-12-27T20:50:00+09:00",
+      "sourceAgent": "gpt",
+      "note": "진료와 수령을 각각 확인."
+    },
+    {
+      "testId": "GPT-TEST-06",
+      "category": "호텔 배송·결제",
+      "direction": "ko_to_ja",
+      "originalText": "호텔 배송이 가능합니까? 냉장 배송비와 결제 시점도 알려 주십시오.",
+      "translatedText": "ホテルへの配送は可能でしょうか。冷蔵配送の料金と支払いのタイミングも教えてください。",
+      "backTranslation": "호텔로 배송할 수 있나요? 냉장 배송 요금과 결제 시점도 알려주시겠습니까?",
+      "riskLevel": "high",
+      "verificationStatus": "verified_usage",
+      "sourceUrls": [
+        "https://medical.lilly.com/jp/answers/172188"
+      ],
+      "checkedAt": "2026-12-27T20:50:00+09:00",
+      "sourceAgent": "gpt",
+      "note": "배송 가능이 냉장 운송·프런트 수령 동의 뜻은 아님."
+    },
+    {
+      "testId": "GPT-TEST-07",
+      "category": "증명서",
+      "direction": "ko_to_ja",
+      "originalText": "영문 처방전과 의약품 증명서를 발급할 수 있습니까? 각각의 비용도 알려 주십시오.",
+      "translatedText": "英文の処方箋と薬剤証明書を発行できますか。それぞれの発行費用も教えてください。",
+      "backTranslation": "영문 처방전과 약품 증명서를 발급할 수 있습니까? 각각의 발급 비용도 알려주시겠습니까?",
+      "riskLevel": "medium",
+      "verificationStatus": "verified_usage",
+      "sourceUrls": [
+        "https://www.mhlw.go.jp/stf/index_0024_00004.html"
+      ],
+      "checkedAt": "2026-12-27T20:50:00+09:00",
+      "sourceAgent": "gpt",
+      "note": "진단서·처방전·약제 증명서는 별도일 수 있음."
+    },
+    {
+      "testId": "GPT-TEST-08",
+      "category": "기내 반입",
+      "direction": "ko_to_ja",
+      "originalText": "처방받은 주사약과 처방전 사본을 기내에 반입할 수 있습니까? 기내 냉장 보관은 불가능한가요?",
+      "translatedText": "処方された注射薬と処方箋のコピーを機内に持ち込めますか。機内で冷蔵保管することはできませんか。",
+      "backTranslation": "처방받은 주사약과 처방전 사본을 기내에 가져갈 수 있습니까? 기내에서 냉장 보관할 수는 없습니까?",
+      "riskLevel": "high",
+      "verificationStatus": "verified_official",
+      "sourceUrls": [
+        "https://cs.flypeach.com/hc/ko/articles/4659141575326-%EC%9D%98%EC%95%BD%ED%92%88%EC%9D%80-%EA%B8%B0%EB%82%B4%EB%B0%98%EC%9E%85-%EA%B0%80%EB%8A%A5%ED%95%9C%EA%B0%80%EC%9A%94"
+      ],
+      "checkedAt": "2026-12-27T20:50:00+09:00",
+      "sourceAgent": "gpt",
+      "note": "Peach 정책을 다른 항공사에 일반화하지 않음."
+    },
+    {
+      "testId": "GPT-TEST-09",
+      "category": "세관 신고",
+      "direction": "ko_to_ja",
+      "originalText": "본인 치료 목적으로 처방된 약을 휴대해 출입국할 때 어느 세관에 어떤 서류를 확인해야 합니까?",
+      "translatedText": "自分の治療目的で処方された薬を携帯して出入国する場合、どの税関にどの書類を確認すればよいですか。",
+      "backTranslation": "본인 치료 목적으로 처방된 약을 휴대해 출입국할 때 어느 세관에 어떤 서류를 확인해야 합니까?",
+      "riskLevel": "high",
+      "verificationStatus": "pending",
+      "sourceUrls": [
+        "https://www.mhlw.go.jp/content/001601120.pdf#page=30",
+        "https://www.customs.go.jp/english/c-answer_e/imtsukan/1806_e.htm",
+        "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/kojinyunyu/index.html"
+      ],
+      "checkedAt": "2026-12-27T20:50:00+09:00",
+      "sourceAgent": "gpt",
+      "note": "일본 입국 개인수입과 일본 출국·한국 입국 절차 혼동 금지."
+    },
+    {
+      "testId": "GPT-TEST-10",
+      "category": "냉장 보관·운송",
+      "direction": "ko_to_ja",
+      "originalText": "동결하지 않고 빛을 피해서 2~8℃로 운송할 수 있습니까? 제조사가 권장하는 운송 방법이 있습니까?",
+      "translatedText": "凍結させず、遮光して2～8℃で輸送できますか。メーカーが推奨する輸送方法はありますか。",
+      "backTranslation": "얼리지 않고 빛을 차단해 2~8℃로 운송할 수 있습니까? 제조사가 권장하는 운송 방법이 있습니까?",
+      "riskLevel": "critical",
+      "verificationStatus": "verified_official",
+      "sourceUrls": [
+        "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12",
+        "https://medical.lilly.com/jp/mounjaro/mounjaro-package-insert",
+        "https://medical.lilly.com/jp/answers/171808",
+        "https://medical.lilly.com/jp/answers/172188"
+      ],
+      "checkedAt": "2026-12-27T20:50:00+09:00",
+      "sourceAgent": "gpt",
+      "note": "제조사는 특정 운반 방법을 권장하지 않음. 보냉백은 온도 유지 보증이 아님."
+    }
+  ],
+  "validation": {
+    "requiredFields": [
+      "phraseId",
+      "category",
+      "korean",
+      "japanese",
+      "alternativeJapanese",
+      "usageNote",
+      "context",
+      "riskLevel",
+      "verificationStatus",
+      "sourceUrl",
+      "checkedAt",
+      "sourceAgent"
+    ],
+    "riskLevels": [
+      "low",
+      "medium",
+      "high",
+      "critical"
+    ],
+    "verificationStatuses": [
+      "verified_official",
+      "verified_usage",
+      "pending",
+      "conflicting",
+      "rejected"
+    ],
+    "sourceAgentFixed": "gpt",
+    "checkedAtTimezone": "+09:00"
+  },
+  "notes": [
+    "GPT 독립 작성. Pickle/Muse 결과 복사 없음.",
+    "공식 근거로 확인한 의학적 사실과 GPT 작성 회화문을 구분.",
+    "의료적 결정·처방·수령·통관을 번역만으로 확정하지 않음.",
+    "정적 문장 검증이며 음성인식·실시간 통역 런타임 테스트는 아님."
+  ]
+}
