@@ -1,0 +1,251 @@
+{
+  "schemaVersion": "1.0",
+  "designVersion": "translation-integration-v1.0",
+  "generatedFromMainCommit": "812c9a2320543af1253cb8764b87c2dd0a6857bf",
+  "sourceDatasets": {
+    "pickle": {
+      "sourceAgent": "pickle",
+      "phrasePath": "research/interpretation-v1.1/pickle/interpretation-phrases.json",
+      "phraseArrayPath": "records",
+      "testPath": "research/interpretation-v1.1/pickle/bidirectional-test-cases.json",
+      "testArrayPath": "testCases",
+      "sourceRegistryPath": "research/interpretation-v1.1/pickle/sources.json",
+      "sourceArrayPath": "sources",
+      "expectedCounts": {
+        "phrases": 143,
+        "tests": 32,
+        "sources": 35
+      },
+      "directionMap": {
+        "bidirectional": [
+          "ko_to_ja",
+          "ja_to_ko"
+        ],
+        "ko_to_ja": [
+          "ko_to_ja"
+        ],
+        "ja_to_ko": [
+          "ja_to_ko"
+        ]
+      },
+      "alternativeJapaneseNormalization": "array_preserve"
+    },
+    "muse": {
+      "sourceAgent": "muse",
+      "phrasePath": "research/interpretation-v1.1/muse/muse-interpreter-v1.1.3.json",
+      "phraseArrayPath": "phrases",
+      "validationPath": "research/interpretation-v1.1/muse/validation-v1.1.3.md",
+      "expectedCounts": {
+        "phrases": 55,
+        "structuredTests": null
+      },
+      "directionMap": {
+        "ko-ja": [
+          "ko_to_ja"
+        ],
+        "ja-ko": [
+          "ja_to_ko"
+        ]
+      },
+      "alternativeJapaneseNormalization": "string_to_single_item_array",
+      "note": "Validation Markdown is not a per-phrase test suite."
+    },
+    "gpt": {
+      "sourceAgent": "gpt",
+      "phrasePath": "research/translations/gpt/ja-ko-medical-translation-v1.1.json",
+      "phraseArrayPath": "records",
+      "testPath": "research/translations/gpt/ja-ko-medical-translation-v1.1.json",
+      "testArrayPath": "practicalTests",
+      "sourceRegistryPath": "research/translations/gpt/official-sources-v1.1.md",
+      "expectedCounts": {
+        "phrases": 30,
+        "tests": 10
+      },
+      "directionMap": {
+        "ko_to_ja": [
+          "ko_to_ja"
+        ],
+        "ja_to_ko": [
+          "ja_to_ko"
+        ]
+      },
+      "alternativeJapaneseNormalization": "array_preserve",
+      "note": "Practical tests currently have no phraseId links; do not infer phrase-level coverage."
+    }
+  },
+  "canonicalFields": {
+    "recordKey": "sourceAgent + ':' + phraseId",
+    "sourceAgent": "sourceAgent",
+    "sourcePhraseId": "phraseId",
+    "koreanText": "korean",
+    "japaneseText": "japanese",
+    "alternativeJapaneseTexts": "alternativeJapanese",
+    "directions": "normalized translationDirection",
+    "categoryGroup": "category map below",
+    "sourceCategory": "category",
+    "riskLevel": "riskLevel",
+    "verificationStatus": "verificationStatus",
+    "sourceType": "sourceType",
+    "sourceUrls": [
+      "sourceUrl",
+      "additionalSourceUrls"
+    ],
+    "japaneseReading": "japaneseReading",
+    "usageNote": "usageNote",
+    "context": "context",
+    "evidenceNote": "evidenceNote",
+    "checkedAt": "checkedAt",
+    "backTranslationKorean": "backTranslationKorean (optional, QA-only; never replaces koreanText)"
+  },
+  "categoryMap": {
+    "pickle": {
+      "hospital_medical_term": "hospital",
+      "clinic_conversation": "hospital",
+      "mounjaro_term": "mounjaro_safety",
+      "travel_airport": "travel_customs_airline",
+      "mistranslation_context": "caution_mistranslation"
+    },
+    "muse": {
+      "hospital_terms": "hospital",
+      "hospital_phrases": "hospital",
+      "ja_ko_reception": "hospital",
+      "ja_ko_fees": "hospital",
+      "ja_ko_prescription": "hospital",
+      "ja_ko_stock": "hospital",
+      "ja_ko_booking": "hospital",
+      "ja_ko_sameday": "hospital",
+      "ja_ko_delivery": "hospital",
+      "ja_ko_payment": "hospital",
+      "ja_ko_certificate": "hospital",
+      "mounjaro_terms": "mounjaro_safety",
+      "ja_ko_mounjaro_storage": "mounjaro_safety",
+      "travel_phrases": "travel_customs_airline",
+      "ja_ko_airline": "travel_customs_airline",
+      "mistranslation_caution": "caution_mistranslation"
+    },
+    "gpt": {
+      "제품명·성분": "mounjaro_safety",
+      "용량 규격": "mounjaro_safety",
+      "투여 주기": "mounjaro_safety",
+      "키트 수량": "mounjaro_safety",
+      "미사용 보관": "mounjaro_safety",
+      "실온 예외": "mounjaro_safety",
+      "동결 금지": "mounjaro_safety",
+      "냉장 운송": "mounjaro_safety",
+      "처방 가능 여부": "hospital",
+      "외국인·비거주자": "hospital",
+      "초진 예약": "hospital",
+      "예약 확정": "hospital",
+      "재고": "hospital",
+      "처방 수량": "hospital",
+      "당일 진료": "hospital",
+      "당일 수령": "hospital",
+      "진찰료": "hospital",
+      "추가 비용": "hospital",
+      "증명서": "hospital",
+      "취소·변경": "hospital",
+      "결제": "hospital",
+      "호텔 배송": "hospital",
+      "기내 반입": "travel_customs_airline",
+      "보냉제": "travel_customs_airline",
+      "세관": "travel_customs_airline",
+      "일본어→한국어 주기": "caution_mistranslation",
+      "일본어→한국어 부정": "caution_mistranslation",
+      "일본어→한국어 조건부": "caution_mistranslation",
+      "일본어→한국어 재고": "caution_mistranslation",
+      "일본어→한국어 예약": "caution_mistranslation"
+    },
+    "fallback": "other"
+  },
+  "statusPolicy": {
+    "productionAllowed": [
+      "verified_official",
+      "verified_usage"
+    ],
+    "researchOnly": [
+      "pending",
+      "conflicting",
+      "rejected"
+    ],
+    "unknownStatus": "exclude",
+    "requireNonEmptyKoreanAndJapanese": true,
+    "requireAtLeastOneHttpsSource": true,
+    "requireKnownDirection": true,
+    "requireKnownRiskLevel": true
+  },
+  "riskPolicy": {
+    "low": "normal",
+    "medium": "normal",
+    "high": "show_warning_and_usage_note",
+    "critical": "show_source_text_side_by_side_and_require_user_confirmation_before_audio_or_copy",
+    "numericNegationAndConditions": "preserve_verbatim"
+  },
+  "exactPairGrouping": {
+    "keys": [
+      "normalized koreanText",
+      "normalized japaneseText"
+    ],
+    "normalization": [
+      "Unicode NFKC",
+      "trim leading/trailing whitespace",
+      "collapse repeated whitespace"
+    ],
+    "preserve": [
+      "punctuation",
+      "numbers",
+      "units",
+      "negation",
+      "conditions"
+    ],
+    "storage": "never merge or delete source records; group presentation only"
+  },
+  "uiDefaults": {
+    "mode": "production_only",
+    "directions": [
+      "ko_to_ja",
+      "ja_to_ko"
+    ],
+    "sourceAgents": [
+      "pickle",
+      "muse",
+      "gpt"
+    ],
+    "showAllTeams": true,
+    "researchMode": false
+  },
+  "inputSnapshot": {
+    "pickle": {
+      "status": {
+        "verified_official": 74,
+        "verified_usage": 62,
+        "pending": 3,
+        "conflicting": 2,
+        "rejected": 2
+      },
+      "approved": 136
+    },
+    "muse": {
+      "status": {
+        "verified_official": 13,
+        "pending": 42
+      },
+      "approved": 13,
+      "constructedExampleCount": 20,
+      "constructedExampleSourceUrlMissing": 18
+    },
+    "gpt": {
+      "status": {
+        "verified_official": 11,
+        "verified_usage": 18,
+        "pending": 1
+      },
+      "approved": 29
+    },
+    "totals": {
+      "rawRecords": 228,
+      "approvedCandidates": 178,
+      "researchOnly": 50,
+      "exactCrossTeamPairMatches": 5
+    }
+  }
+}
