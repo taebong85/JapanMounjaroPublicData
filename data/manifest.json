@@ -4,7 +4,7 @@
   "dataset": "JapanMounjaroPublicData",
   "repository": "taebong85/JapanMounjaroPublicData",
   "branch": "main",
-  "generatedAt": "2026-12-27T04:15:44.148Z",
+  "generatedAt": "2026-12-27T15:44:25+09:00",
   "chunkRule": {
     "maxBytes": 1048576,
     "strictLessThanMaxBytes": true,
@@ -36,13 +36,13 @@
     "routes": 73,
     "history": {
       "pickle": {
-        "researchHistory": 373,
+        "researchHistory": 383,
         "priceHistory": 156,
-        "sourceHistory": 252,
+        "sourceHistory": 300,
         "clinics": 193,
         "routes": 49,
         "sources": 49,
-        "changeEvents": 80
+        "changeEvents": 181
       },
       "muse": {
         "researchHistory": 282,
@@ -152,6 +152,9 @@
     ],
     "changeEvents": [
       "data/pickle-history/changeEvents/part-01.json"
+    ],
+    "travelPrep": [
+      "data/travel-prep/part-01.json"
     ]
   },
   "legacyCompatibility": {
@@ -317,9 +320,9 @@
       "recordType": "array",
       "part": 1,
       "totalParts": 3,
-      "recordCount": 43,
-      "bytes": 1039107,
-      "sha256": "33357881e3b966b370359b2d3376a4b43c18e7fab27a71ef5bd248138c3e0fe8"
+      "recordCount": 38,
+      "bytes": 1001333,
+      "sha256": "2a10504d56e1e860c538c2bdc013ef6eb7da49ec34edab43757bae2c5632187b"
     },
     {
       "path": "data/clinics/part-02.json",
@@ -329,9 +332,9 @@
       "recordType": "array",
       "part": 2,
       "totalParts": 3,
-      "recordCount": 58,
-      "bytes": 1042705,
-      "sha256": "4e595cd26ca00faea0b55096b8e36f9e2ac2c8f504b18eb71ea53a8381f523e7"
+      "recordCount": 47,
+      "bytes": 1033502,
+      "sha256": "6748db933f210c546e144f960a111ac2628394d9765c1c7c87465a4434f2de93"
     },
     {
       "path": "data/clinics/part-03.json",
@@ -341,9 +344,9 @@
       "recordType": "array",
       "part": 3,
       "totalParts": 3,
-      "recordCount": 15,
-      "bytes": 319924,
-      "sha256": "8fca86b5a0975c116a9c417093f7125618eec00fb3ac933f50ba380b988fa187"
+      "recordCount": 31,
+      "bytes": 629801,
+      "sha256": "8f3a96cff7963cb3583278a6401a664aea3de2912fc54aaa50064787b5f5623b"
     },
     {
       "path": "data/muse-history/clinics/part-01.json",
@@ -443,9 +446,9 @@
       "recordType": "array",
       "part": 1,
       "totalParts": 1,
-      "recordCount": 80,
-      "bytes": 44402,
-      "sha256": "966f62447b204db183455505ece37123f592b3c35248b03a00109c8263c57eb5"
+      "recordCount": 181,
+      "bytes": 104721,
+      "sha256": "b1f2217f713d77e0ad0341b7d8b548716cce71b5daa234c4db013f020ef1a77a"
     },
     {
       "path": "data/pickle-history/clinics/part-01.json",
@@ -503,9 +506,9 @@
       "recordType": "array",
       "part": 1,
       "totalParts": 1,
-      "recordCount": 373,
-      "bytes": 362677,
-      "sha256": "5dc5aaeb73d6ff5effd3da9c185fec01e0dc15e1e51cefb2487124c154328d30"
+      "recordCount": 383,
+      "bytes": 377656,
+      "sha256": "141a1e045eb49317c455264ad331f8f1f257405ed17e585338e7402ecd0fc8d7"
     },
     {
       "path": "data/pickle-history/routes/part-01.json",
@@ -527,9 +530,9 @@
       "recordType": "array",
       "part": 1,
       "totalParts": 1,
-      "recordCount": 252,
-      "bytes": 138695,
-      "sha256": "d8c7895ed05232426ff4fddc5ffd1908d4403816f4e6a07110c55a7ffcfe0ba9"
+      "recordCount": 300,
+      "bytes": 165826,
+      "sha256": "795a37b5a78e41a7c82a80462c64cfa1442249ef16ab7b40eda28a869edf3cab"
     },
     {
       "path": "data/pickle-history/sources/part-01.json",
@@ -595,8 +598,20 @@
       "part": 1,
       "totalParts": 1,
       "recordCount": 38,
-      "bytes": 166421,
-      "sha256": "db368a5f7e97a185a3ba0c01e3b27e5c5e1b6dc86a91148be6721a3552438ec2"
+      "bytes": 191144,
+      "sha256": "5becc3519bb37adbafeb98ca245fbfe0465e637a121578a729d83208d16b0f93"
+    },
+    {
+      "path": "data/travel-prep/part-01.json",
+      "collection": "travelPrep",
+      "datasetId": "travel-prep",
+      "sourcePath": "travelPrep",
+      "recordType": "array",
+      "part": 1,
+      "totalParts": 1,
+      "recordCount": 5,
+      "bytes": 17399,
+      "sha256": "850b4daf6171de0b463c796b5a4db2578fda0f0cba274d5bb3284661bfd90a86"
     },
     {
       "path": "data/unpriced-clinics/unpriced-clinics.json",
@@ -612,9 +627,9 @@
       "note": "메인 비용 비교 제외 병원의 경량 목록. 전체 원본 레코드는 data/archive/unpriced-clinics-full/ 에 100% 보존."
     }
   ],
-  "fileCount": 35,
-  "totalBytes": 6635977,
-  "maxFileBytes": 1042705,
+  "fileCount": 36,
+  "totalBytes": 7043428,
+  "maxFileBytes": 1033502,
   "maxFilePath": "data/clinics/part-02.json",
   "museRecheck": {
     "note": "Muse recheck split (2026-12-24) merged alongside Pickle split; Pickle manifest fields above are preserved unchanged. Muse files use non-conflicting paths; only data/manifest.json was shared and is now this integrated manifest.",
@@ -982,14 +997,14 @@
     ]
   },
   "lastCheck": {
-    "checkId": "2026-12-27-1240-v1-expansion",
-    "checkedAt": "2026-12-27T04:15:44.148Z",
+    "checkId": "2026-12-27-1535-v1.1-expansion",
+    "checkedAt": "2026-12-27T15:44:25+09:00",
     "fxJpyKrw100": 826.79,
-    "branch": "pickle/expand-v1-2026-12-27-1240",
-    "baseMain": "f33cc5d23301536f25bb4d648aff67a4961472d6 (initial) → 200a43199d2685171dc6fd12ff1e79581192052d (merged origin/main: Muse 2026-12-27 12:42 check)",
-    "note": "GPT aggregate history counters corrected across all archive parts; Muse total and stats counters synchronized.",
-    "previousCheckId": "2026-12-27-0800-regular",
-    "previousCheckedAt": "2026-12-27T08:26:46+09:00",
+    "branch": "pickle/expand-v1.1-2026-12-27-1535",
+    "baseMain": "3816e8e389b1550168d6fc6357b241134eeb4190",
+    "note": "2026-12-27 v1.1 기능 확장 연동 조사 (PR 브랜치 제출, main 직접 푸시 아님) — ① 기존 14곳 v1.1 보완(featureSupport 10·expectedCostBreakdown 4·transportSchedule 4·lodgingOptions 3) + 신규 12곳 contact·booking·businessHours·featureSupport·expectedCostBreakdown·transportSchedule 추가. ② 교통 transportSchedule 38/38 구조화(잔여 25건 추가). ③ 교토 1박 숙박 신규 실조회(트립닷컴 2027-02-17~18 성인 1명, 4곳) + 기존 12/24 조회분 도쿄·후쿠오카·가고시마 병원 연결 — inRoomFridge·medicationStorageSuitability 분리. ④ 신규 컬렉션 data/travel-prep/part-01.json(냉장 운송·항공·세관 공식 안내 5 records). ⑤ changeEvents 기존 80건 보존 + 101건 append(누계 181). researchHistory 373→383(RH-0372~0381), sourceHistory 252→300(+48). 가격 변동 0(priceHistory 156 유지). ⑥ 기존 키·값 변경 0, 삭제 0, Muse·GPT namespace 기존 필드 변경 0, 제외 대상 0.",
+    "previousCheckId": "2026-12-27-1240-v1-expansion",
+    "previousCheckedAt": "2026-12-27T04:15:44.148Z",
     "changedFiles": [
       "data/clinics/part-01.json",
       "data/clinics/part-02.json",
@@ -997,43 +1012,27 @@
       "data/pickle-history/changeEvents/part-01.json",
       "data/pickle-history/researchHistory/part-01.json",
       "data/pickle-history/sourceHistory/part-01.json",
-      "data/transport-deals/part-01.json"
+      "data/transport-deals/part-01.json",
+      "data/travel-prep/part-01.json"
     ],
     "counts": {
-      "pickleResearchHistory": 373,
+      "pickleResearchHistory": 383,
       "picklePriceHistory": 156,
-      "pickleSourceHistory": 252,
-      "pickleChangeEvents": 80,
+      "pickleSourceHistory": 300,
+      "pickleChangeEvents": 181,
       "museResearchHistory": 282,
       "musePriceHistory": 278,
       "museSourceHistory": 22,
       "chatgpt": [
-        58,
-        34,
-        20,
-        21
+        62,
+        38,
+        22,
+        25
       ],
       "clinics": 218,
       "routes": 73,
-      "transportDeals": 38
-    },
-    "integratedPullRequests": [
-      12,
-      13
-    ],
-    "chatgptHistoryCounts": {
-      "clinicVerifications": 62,
-      "priceHistory": 38,
-      "researchHistory": 22,
-      "sourceHistory": 25,
-      "featureSupportClinics": 4,
-      "changeEvents": 13,
-      "featureSupportSnapshots": 4
-    },
-    "museHistoryCounts": {
-      "researchHistory": 282,
-      "priceHistory": 278,
-      "sourceHistory": 22
+      "transportDeals": 38,
+      "travelPrep": 5
     }
   },
   "chinaRemoval": {
@@ -1092,10 +1091,10 @@
       "병원 약값 미확인": 102
     },
     "pickleHistoryCounts": {
-      "researchHistory": 373,
+      "researchHistory": 383,
       "priceHistory": 156,
-      "sourceHistory": 252,
-      "changeEvents": 80
+      "sourceHistory": 300,
+      "changeEvents": 181
     },
     "museHistoryCounts": {
       "researchHistory": 282,
@@ -1153,8 +1152,8 @@
     "file": "data/transport-deals/part-01.json",
     "collection": "transportDeals",
     "recordCount": 38,
-    "bytes": 166421,
-    "sha256": "db368a5f7e97a185a3ba0c01e3b27e5c5e1b6dc86a91148be6721a3552438ec2",
+    "bytes": 191144,
+    "sha256": "5becc3519bb37adbafeb98ca245fbfe0465e637a121578a729d83208d16b0f93",
     "window": {
       "from": "2027-02-15",
       "to": "2027-03-03",
@@ -1217,5 +1216,14 @@
       "routes": 73,
       "transportDeals": 38
     }
+  },
+  "travelPrep": {
+    "file": "data/travel-prep/part-01.json",
+    "collection": "travelPrep",
+    "recordCount": 5,
+    "bytes": 17399,
+    "sha256": "850b4daf6171de0b463c796b5a4db2578fda0f0cba274d5bb3284661bfd90a86",
+    "checkedAt": "2026-12-27T15:44:25+09:00",
+    "note": "v1.1 냉장 운송·여행 준비 공식 조사(제조사 보관·항공사 기내 반입·한국/일본 세관·후생노동성). 미확인 항목은 각 레코드 unverified[]에 명시."
   }
 }
