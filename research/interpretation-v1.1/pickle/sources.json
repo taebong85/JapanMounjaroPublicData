@@ -1,0 +1,490 @@
+{
+ "schemaVersion": "1.1",
+ "datasetId": "pickle-interpretation-ko-ja-v1.1-sources",
+ "sourceAgent": "pickle",
+ "generatedAt": "2026-12-27T20:55:46+09:00",
+ "note": "실제 web_search/web_fetch로 2026-12-27(KST)에 확인한 공식·일반 출처만 수록. sourceUrl이 있는 레코드만 연결됨(pending 중 공식 URL 미확인 항목은 sourceUrl 빈 문자열).",
+ "counts": {
+  "total": 33,
+  "bySourceType": {
+   "airline": 7,
+   "customs": 4,
+   "manufacturer": 1,
+   "mhlw": 5,
+   "official_clinic": 11,
+   "official_public": 4,
+   "pmda": 1
+  }
+ },
+ "sources": [
+  {
+   "sourceId": "SRC-001",
+   "title": "日本イーライリリー「マンジャロ（チルゼパチド）電子化された添付文書（ウェブ版）」（2026年12月改訂 第12版）",
+   "url": "https://medical.lilly.com/jp/mounjaro/mounjaro-package-insert",
+   "sourceType": "manufacturer",
+   "checkedAt": "2026-12-27T20:55:46+09:00",
+   "verificationNote": "添付文書(2026年12月 第12版)を直接取得。販売名・一般名・貯法・有効期間・用法用量・取扱い上の注意・規制区分を確認。",
+   "usedInPhraseIds": [
+    "PKL-INT-029",
+    "PKL-INT-032",
+    "PKL-INT-034",
+    "PKL-INT-035",
+    "PKL-INT-036",
+    "PKL-INT-037",
+    "PKL-INT-038",
+    "PKL-INT-039",
+    "PKL-INT-040",
+    "PKL-INT-041",
+    "PKL-INT-042",
+    "PKL-INT-043",
+    "PKL-INT-044",
+    "PKL-INT-050",
+    "PKL-INT-138"
+   ]
+  },
+  {
+   "sourceId": "SRC-002",
+   "title": "PMDA 医療用医薬品情報 マンジャロ皮下注アテオス（医療関係者向け）",
+   "url": "https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/2499422G1024_1",
+   "sourceType": "pmda",
+   "checkedAt": "2026-12-27T20:55:46+09:00",
+   "verificationNote": "PMDA検索ページを確認。一般名「チルゼパチド」、製造販売元 日本イーライリリー、販売名6規格。",
+   "usedInPhraseIds": [
+    "PKL-INT-030"
+   ]
+  },
+  {
+   "sourceId": "SRC-003",
+   "title": "厚生労働省「医薬品等の個人輸入について」",
+   "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/kojinyunyu/topics/tp010401-1.html",
+   "sourceType": "mhlw",
+   "checkedAt": "2026-12-27T20:55:46+09:00",
+   "verificationNote": "税関確認のみで個人輸入できる数量（毒薬・劇薬・処方箋薬は1ヶ月分以内等）、自己使用限定、譲渡禁止を確認。",
+   "usedInPhraseIds": [
+    "PKL-INT-111"
+   ]
+  },
+  {
+   "sourceId": "SRC-004",
+   "title": "厚生労働省「Q&A for those who are importing medicines into Japan」（英語）",
+   "url": "https://www.mhlw.go.jp/content/001686827.pdf",
+   "sourceType": "mhlw",
+   "checkedAt": "2026-12-27T20:55:46+09:00",
+   "verificationNote": "Q1〜Q8: 処方薬1ヶ月分・自己注射薬と注射器の取扱い・輸入確認証の必要書類（処方箋、航空券写し等）を確認。",
+   "usedInPhraseIds": [
+    "PKL-INT-109",
+    "PKL-INT-110"
+   ]
+  },
+  {
+   "sourceId": "SRC-005",
+   "title": "近畿厚生局「個人使用のために輸入する場合（郵送）」",
+   "url": "https://kouseikyoku.mhlw.go.jp/kinki/iji/kojinyunyu_1.html",
+   "sourceType": "mhlw",
+   "checkedAt": "2026-12-27T20:55:46+09:00",
+   "verificationNote": "輸入確認申請の提出書類（申請書、商品説明書、処方箋写し、INVOICE等）を確認。",
+   "usedInPhraseIds": [
+    "PKL-INT-122"
+   ]
+  },
+  {
+   "sourceId": "SRC-006",
+   "title": "近畿厚生局「Procedures of Bringing Medicines into Japan」",
+   "url": "https://kouseikyoku.mhlw.go.jp/kinki/iji/forigners.html",
+   "sourceType": "mhlw",
+   "checkedAt": "2026-12-27T20:55:46+09:00",
+   "verificationNote": "「Prescription medicines can be brought in up to 1 month's supply ... without any application procedures」を確認（2026/12/10更新）。",
+   "usedInPhraseIds": [
+    "PKL-INT-107"
+   ]
+  },
+  {
+   "sourceId": "SRC-007",
+   "title": "厚生労働省「海外渡航先への医薬品の携帯による持ち込み・持ち出しの手続きについて」",
+   "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/yakubuturanyou/index_00005.html",
+   "sourceType": "mhlw",
+   "checkedAt": "2026-12-27T20:55:46+09:00",
+   "verificationNote": "本来の容器のまま持参、必要量を超えない、郵送を避ける等の共通事項を確認。",
+   "usedInPhraseIds": [
+    "PKL-INT-112"
+   ]
+  },
+  {
+   "sourceId": "SRC-008",
+   "title": "税関 Japan Customs「9005 海外旅行者向け（医薬品・化粧品等）」",
+   "url": "https://www.customs.go.jp/tetsuzuki/c-answer/sonota/9005_jr.htm",
+   "sourceType": "customs",
+   "checkedAt": "2026-12-27T20:55:46+09:00",
+   "verificationNote": "個人輸入の税関確認の範囲（処方せん薬1ヶ月分以内等）を確認。",
+   "usedInPhraseIds": [
+    "PKL-INT-108"
+   ]
+  },
+  {
+   "sourceId": "SRC-009",
+   "title": "税関「入国（帰国）時における『携帯品・別送品申告書』の提出について」",
+   "url": "https://www.customs.go.jp/kaigairyoko/shinkokusho.htm",
+   "sourceType": "customs",
+   "checkedAt": "2026-12-27T20:55:46+09:00",
+   "verificationNote": "全入国者に携帯品・別送品申告書の提出、Visit Japan Web電子申告の推奨を確認。",
+   "usedInPhraseIds": [
+    "PKL-INT-106"
+   ]
+  },
+  {
+   "sourceId": "SRC-010",
+   "title": "税関「7102 携帯品の税関への申告手続（カスタムスアンサー）」",
+   "url": "https://www.customs.go.jp/tetsuzuki/c-answer/keitaibetsuso/7102_jr.htm",
+   "sourceType": "customs",
+   "checkedAt": "2026-12-27T20:55:46+09:00",
+   "verificationNote": "申告書A面チェック・検査時提出、旅券等の提示を求められることを確認。",
+   "usedInPhraseIds": [
+    "PKL-INT-104"
+   ]
+  },
+  {
+   "sourceId": "SRC-011",
+   "title": "税関「携帯品・別送品申告書」（税関様式C第5360号）",
+   "url": "https://www.customs.go.jp/kaisei/youshiki/form_C/C5360.pdf",
+   "sourceType": "customs",
+   "checkedAt": "2026-12-27T20:55:46+09:00",
+   "verificationNote": "様式PDFを確認。韓国語版・英語版等も用意。免税範囲と申告事項を確認。",
+   "usedInPhraseIds": [
+    "PKL-INT-105"
+   ]
+  },
+  {
+   "sourceId": "SRC-012",
+   "title": "国土交通省「国際線の航空機客室内への液体物持込制限について」",
+   "url": "https://www.mlit.go.jp/koku/15_bf_000006.html",
+   "sourceType": "official_public",
+   "checkedAt": "2026-12-27T20:55:46+09:00",
+   "verificationNote": "液体物100ml以下容器・1L透明袋・1人1袋、医薬品等の例外を確認。",
+   "usedInPhraseIds": [
+    "PKL-INT-120"
+   ]
+  },
+  {
+   "sourceId": "SRC-013",
+   "title": "国土交通省「量的制限の対象となる液体物のリスト」",
+   "url": "https://www.mlit.go.jp/common/001105372.pdf",
+   "sourceType": "official_public",
+   "checkedAt": "2026-12-27T20:55:46+09:00",
+   "verificationNote": "医薬品類は例外扱いだが検査員への申し出が必要、保冷材は要冷蔵薬と同梱の場合に限る旨を確認。",
+   "usedInPhraseIds": [
+    "PKL-INT-100",
+    "PKL-INT-101"
+   ]
+  },
+  {
+   "sourceId": "SRC-014",
+   "title": "国土交通省「国際線の客室内への液体物持込制限について」（概要PDF）",
+   "url": "https://www.mlit.go.jp/common/001175649.pdf",
+   "sourceType": "official_public",
+   "checkedAt": "2026-12-27T20:55:46+09:00",
+   "verificationNote": "100ml以下容器、1Lジッパー付透明袋、1人1袋、医薬品等は適用除外（機内必要量・処方箋写し等の提示）を確認。",
+   "usedInPhraseIds": [
+    "PKL-INT-099"
+   ]
+  },
+  {
+   "sourceId": "SRC-015",
+   "title": "関西国際空港「液体物持込制限品」",
+   "url": "https://www.kansai-airport.or.jp/flight/route/liquid",
+   "sourceType": "official_public",
+   "checkedAt": "2026-12-27T20:55:46+09:00",
+   "verificationNote": "関西発国際線の液体物制限、医薬品・ベビーミルク等は持込可能、袋は本人用意を確認。",
+   "usedInPhraseIds": [
+    "PKL-INT-119"
+   ]
+  },
+  {
+   "sourceId": "SRC-016",
+   "title": "Peach Aviation「機内持ち込み手荷物について」",
+   "url": "https://www.flypeach.com/lm/ai/airports/baggage/carry_on_bag",
+   "sourceType": "airline",
+   "checkedAt": "2026-12-27T20:55:46+09:00",
+   "verificationNote": "国内線の化粧品・医薬品は1容器0.5kg/0.5L以下・1人2kg/2Lまで、国際線は100ml以下・1L袋、医薬品は機内必要分・処方箋写し等の提示、機内冷蔵庫に医薬品保管不可を確認。",
+   "usedInPhraseIds": [
+    "PKL-INT-097",
+    "PKL-INT-098",
+    "PKL-INT-102",
+    "PKL-INT-113"
+   ]
+  },
+  {
+   "sourceId": "SRC-017",
+   "title": "Peach FAQ「医薬品は機内持ち込みできますか」",
+   "url": "https://cs.flypeach.com/hc/ja/articles/4659141575326",
+   "sourceType": "airline",
+   "checkedAt": "2026-12-27T20:55:46+09:00",
+   "verificationNote": "医薬品は飛行中または空港で自身が服用する分量に限り持込可、処方薬は診断書類・処方箋写し等の提示を求める場合あり、機内冷蔵庫保管不可を確認。",
+   "usedInPhraseIds": [
+    "PKL-INT-096"
+   ]
+  },
+  {
+   "sourceId": "SRC-018",
+   "title": "Peach FAQ「飲み物や化粧水などの液体物は機内持ち込みできますか」",
+   "url": "https://cs.flypeach.com/hc/ja/articles/4659163038110",
+   "sourceType": "airline",
+   "checkedAt": "2026-12-27T20:55:46+09:00",
+   "verificationNote": "国際線100ml(g)以下・1L透明袋・1人1袋を確認。",
+   "usedInPhraseIds": [
+    "PKL-INT-121"
+   ]
+  },
+  {
+   "sourceId": "SRC-019",
+   "title": "에어서울「수하물/유실물 안내（운송제한 물품）」",
+   "url": "https://flyairseoul.com/CM/ko/destinations05.do",
+   "sourceType": "airline",
+   "checkedAt": "2026-12-27T20:55:46+09:00",
+   "verificationNote": "국제선 기내 100ml 이내, 의약품 등은 여행 일정에 맞는 적정량 기내 휴대 가능, 의료용품은 항공사 사전 승인, 0.5L/2L 제한을 확인.",
+   "usedInPhraseIds": [
+    "PKL-INT-115"
+   ]
+  },
+  {
+   "sourceId": "SRC-020",
+   "title": "제주항공「운송제한 물품」",
+   "url": "https://www.jejuair.net/ko/linkService/boardingProcessGuide/transportLimitation.do",
+   "sourceType": "airline",
+   "checkedAt": "2026-12-27T20:55:46+09:00",
+   "verificationNote": "자가 주사제를 포함한 전문의약품은 공항 당국 규정에 따라 기내 반입 수량 제한·처방전 등 증빙서류 제시 요구 가능, 최종 판단은 보안검색 기준임을 확인.",
+   "usedInPhraseIds": [
+    "PKL-INT-116"
+   ]
+  },
+  {
+   "sourceId": "SRC-021",
+   "title": "제주항공「항공기 반입금지 물품 안내」PDF",
+   "url": "https://static.jejuair.net/cms/images/file_upload/20250526102245342.pdf",
+   "sourceType": "airline",
+   "checkedAt": "2026-12-27T20:55:46+09:00",
+   "verificationNote": "국제선 액체류 100ml 이하·1L 지퍼백, 의약품 등은 항공여정에 필요한 용량 한도 반입 허용·처방전 등 증빙서류 제시를 확인.",
+   "usedInPhraseIds": [
+    "PKL-INT-117"
+   ]
+  },
+  {
+   "sourceId": "SRC-022",
+   "title": "에어부산「운송제한 물품」",
+   "url": "https://www.airbusan.com/content/common/service/baggage/restriction",
+   "sourceType": "airline",
+   "checkedAt": "2026-12-27T20:55:46+09:00",
+   "verificationNote": "국제선 액체류 100ml 이하·1L 지퍼백, 의약품·당뇨병 환자용 등은 적정량 기내 휴대 가능, 괌 노선 의약품은 영문 소견서 등 준비 문구도 확인.",
+   "usedInPhraseIds": [
+    "PKL-INT-118"
+   ]
+  },
+  {
+   "sourceId": "SRC-023",
+   "title": "ばばトータルケアクリニック「自由診療」（マンジャロ注射）",
+   "url": "https://baba-totalcareclinic.com/private-practice/",
+   "sourceType": "official_clinic",
+   "checkedAt": "2026-12-27T20:55:46+09:00",
+   "verificationNote": "直接取得。初診2,200円・再診1,100円、各用量1箱2本組の税込価格、7.5mgまでは当日お持ち帰り、10mg以上は在庫なしでLINE事前相談、対面診察必須（オンライン・電話診療なし）、当日在庫切れ時は後日来院かクール便着払い、電話注文不可、返金不可を確認。",
+   "usedInPhraseIds": [
+    "PKL-INT-001",
+    "PKL-INT-002",
+    "PKL-INT-003",
+    "PKL-INT-004",
+    "PKL-INT-006",
+    "PKL-INT-012",
+    "PKL-INT-016",
+    "PKL-INT-021",
+    "PKL-INT-022",
+    "PKL-INT-025",
+    "PKL-INT-033",
+    "PKL-INT-053",
+    "PKL-INT-064",
+    "PKL-INT-065",
+    "PKL-INT-068",
+    "PKL-INT-069",
+    "PKL-INT-082",
+    "PKL-INT-083",
+    "PKL-INT-125",
+    "PKL-INT-131",
+    "PKL-INT-132",
+    "PKL-INT-133",
+    "PKL-INT-134"
+   ]
+  },
+  {
+   "sourceId": "SRC-024",
+   "title": "ばばトータルケアクリニック お知らせ「【ダイエット・マンジャロ注射をご希望の方へ】」（2024-12-19）",
+   "url": "https://baba-totalcareclinic.com/2175/",
+   "sourceType": "official_clinic",
+   "checkedAt": "2026-12-27T20:55:46+09:00",
+   "verificationNote": "直接取得。2.5mgから開始必須、他院からの5mg以上希望は使用証明書類の持参が必要、持参なしは販売できかねます、対面診察必須、注文分のみ買い付けで在庫なし、受診当日はお渡しできずクール便配送（2,000円）を確認。",
+   "usedInPhraseIds": [
+    "PKL-INT-088",
+    "PKL-INT-089",
+    "PKL-INT-124",
+    "PKL-INT-136",
+    "PKL-INT-137"
+   ]
+  },
+  {
+   "sourceId": "SRC-025",
+   "title": "ばばトータルケアクリニック お知らせ「日本人のマンジャロ10㎎以上の予約について」（2026-11-12）",
+   "url": "https://baba-totalcareclinic.com/2414/",
+   "sourceType": "official_clinic",
+   "checkedAt": "2026-12-27T20:55:46+09:00",
+   "verificationNote": "直接取得。日本人の10mg以上希望者は在庫関係の事情で『一旦予約なしで対応』することとなった旨を確認。",
+   "usedInPhraseIds": [
+    "PKL-INT-027"
+   ]
+  },
+  {
+   "sourceId": "SRC-026",
+   "title": "ばばトータルケアクリニック お知らせ「2026年1月1日からの外国在住の方のマンジャロ予約開始のご案内」（2025-12-31）",
+   "url": "https://baba-totalcareclinic.com/2296/",
+   "sourceType": "official_clinic",
+   "checkedAt": "2026-12-27T20:55:46+09:00",
+   "verificationNote": "直接取得。外国在住者向けに新しい予約ツールを案内、予約ツールのトラブルはLINEで連絡、を確認。",
+   "usedInPhraseIds": [
+    "PKL-INT-094",
+    "PKL-INT-095"
+   ]
+  },
+  {
+   "sourceId": "SRC-027",
+   "title": "スリムクリニック（슬림클리닉）韓国語公式サイト",
+   "url": "https://kr.slim-clinic.beauty/",
+   "sourceType": "official_clinic",
+   "checkedAt": "2026-12-27T20:55:46+09:00",
+   "verificationNote": "検索結果で確認。韓国語予約・当日受取、処方証明書3,300円（必須・英文可）、診察ありなら診察料0円・処方なしなら5,500円、変更・キャンセル無料、1か月分4本（3か月12本、6か月24本）を確認。",
+   "usedInPhraseIds": [
+    "PKL-INT-045"
+   ]
+  },
+  {
+   "sourceId": "SRC-028",
+   "title": "スリムクリニック「방문 전 안내 · 자주 묻는 질문」（2026-12-20更新）",
+   "url": "https://kr.slim-clinic.beauty/guide/",
+   "sourceType": "official_clinic",
+   "checkedAt": "2026-12-27T20:55:46+09:00",
+   "verificationNote": "検索結果で確認。韓国から旅行者も予約・処方可（日本滞在日に予約、診察後当日受取）、予約は予約番号（英数6桁）、同伴者も各自予約、提携クリニックは看板名が異なる、事前問診票、韓国語は院長・通訳案内、処方証明書必須、保険適用外、外国人の追加料金なし、『한국 반입은 3개월분(12개)까지』案内を確認。",
+   "usedInPhraseIds": [
+    "PKL-INT-007",
+    "PKL-INT-008",
+    "PKL-INT-009",
+    "PKL-INT-010",
+    "PKL-INT-011",
+    "PKL-INT-013",
+    "PKL-INT-015",
+    "PKL-INT-018",
+    "PKL-INT-019",
+    "PKL-INT-026",
+    "PKL-INT-048",
+    "PKL-INT-049",
+    "PKL-INT-054",
+    "PKL-INT-055",
+    "PKL-INT-056",
+    "PKL-INT-057",
+    "PKL-INT-058",
+    "PKL-INT-059",
+    "PKL-INT-060",
+    "PKL-INT-061",
+    "PKL-INT-062",
+    "PKL-INT-063",
+    "PKL-INT-074",
+    "PKL-INT-075",
+    "PKL-INT-076",
+    "PKL-INT-077",
+    "PKL-INT-078",
+    "PKL-INT-079",
+    "PKL-INT-080",
+    "PKL-INT-081",
+    "PKL-INT-084",
+    "PKL-INT-085",
+    "PKL-INT-086",
+    "PKL-INT-087",
+    "PKL-INT-090",
+    "PKL-INT-091",
+    "PKL-INT-092",
+    "PKL-INT-093",
+    "PKL-INT-114",
+    "PKL-INT-123",
+    "PKL-INT-126",
+    "PKL-INT-128",
+    "PKL-INT-129",
+    "PKL-INT-130",
+    "PKL-INT-135"
+   ]
+  },
+  {
+   "sourceId": "SRC-029",
+   "title": "まるごとビューティー（医療法人社団かなた）公式サイト「メディカルダイエット」",
+   "url": "https://marugotoclinic.jp/beauty.html",
+   "sourceType": "official_clinic",
+   "checkedAt": "2026-12-27T20:55:46+09:00",
+   "verificationNote": "直接取得。1箱2キット(2本)単位（1本のみ販売なし）、診察料・送料・税込、完全予約制、LINEで24時間受付、診察・発送は土日祝休み、決済完了後3営業日以内発送、処方確定後の返品・交換・キャンセル不可、定期解約は次回発送日の5日前まで、①クレジットカード②PayPay（単品・都度）を確認。",
+   "usedInPhraseIds": [
+    "PKL-INT-014",
+    "PKL-INT-020",
+    "PKL-INT-031",
+    "PKL-INT-139"
+   ]
+  },
+  {
+   "sourceId": "SRC-030",
+   "title": "クリニーク大阪心斎橋「マンジャロ」",
+   "url": "https://clinique-osaka-shinsaibashi.com/diet/mounjaro.html",
+   "sourceType": "official_clinic",
+   "checkedAt": "2026-12-27T20:55:46+09:00",
+   "verificationNote": "直接取得。2.5mg 1本7,700円（税込）・4本28,600円、5.0mg 1本13,200円・4本50,600円、『処方制限なく処方できます』、採血と医師の診断が必要、他院3か月以内の採血結果持参で当日処方可、痩身目的は完全自由診療、保管方法・副作用・投与忘れのFAQを確認。",
+   "usedInPhraseIds": [
+    "PKL-INT-028",
+    "PKL-INT-051",
+    "PKL-INT-052",
+    "PKL-INT-140",
+    "PKL-INT-141"
+   ]
+  },
+  {
+   "sourceId": "SRC-031",
+   "title": "心斎橋Aiクリニック「GLP-1（マンジャロ・リベルサス）」",
+   "url": "https://saclinic.net/glp-1/",
+   "sourceType": "official_clinic",
+   "checkedAt": "2026-12-27T20:55:46+09:00",
+   "verificationNote": "直接取得。診療時間10:00~19:00・水曜休診、LINE予約（「マンジャロ希望」と送信）、症状により処方できない場合あり、発送予定日は診療日より3日以内、配送業者ヤマト運輸、支払は代金引換（現金・クレジット）、配送料 クール便2,000円、を確認。",
+   "usedInPhraseIds": [
+    "PKL-INT-023",
+    "PKL-INT-024"
+   ]
+  },
+  {
+   "sourceId": "SRC-032",
+   "title": "MIL CLINIC OSAKA「マンジャロ(GLP-1) 大阪・心斎橋」",
+   "url": "https://mil-clinic.com/lp/mounjaro/",
+   "sourceType": "official_clinic",
+   "checkedAt": "2026-12-27T20:55:46+09:00",
+   "verificationNote": "直接取得。診察料無料、送料2,200円〜（6箱以下2,200円/7箱以上3,300円）、来院時は送料無料（定期便配送プランは来院受取でも送料必要）、保冷剤・保冷バッグ無償、『在庫状況により後日お渡しとなる場合があります』、訪日外国人サービス（パスポート確認で処方可、オンライン診療は日本語・英語、ホテルへ冷蔵配送・ホテルへの事前連絡、予約金制度、沖縄・北海道除く）を確認。",
+   "usedInPhraseIds": [
+    "PKL-INT-005",
+    "PKL-INT-046",
+    "PKL-INT-047",
+    "PKL-INT-066",
+    "PKL-INT-067",
+    "PKL-INT-070",
+    "PKL-INT-071",
+    "PKL-INT-127",
+    "PKL-INT-142"
+   ]
+  },
+  {
+   "sourceId": "SRC-033",
+   "title": "ばばトータルケアクリニック お知らせ一覧",
+   "url": "https://baba-totalcareclinic.com/news/",
+   "sourceType": "official_clinic",
+   "checkedAt": "2026-12-27T20:55:46+09:00",
+   "verificationNote": "検索結果で確認。2026.12.04『マンジャロ5㎎と12.5㎎の在庫切れ』等の在庫切れ告知と、外国在住者向け予約ページへのリンクを確認。",
+   "usedInPhraseIds": [
+    "PKL-INT-017"
+   ]
+  }
+ ]
+}

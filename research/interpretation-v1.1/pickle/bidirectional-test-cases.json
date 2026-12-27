@@ -1,0 +1,1110 @@
+{
+ "schemaVersion": "1.1",
+ "datasetId": "pickle-interpretation-ko-ja-v1.1-bidirectional-test-cases",
+ "sourceAgent": "pickle",
+ "generatedAt": "2026-12-27T20:55:48+09:00",
+ "note": "실전 양방향(ko→ja / ja→ko) 테스트 문장. 기대 의미·허용 번역·금지 오역·riskLevel 포함. 고위험 7대 주의쌍과 공식 출처 기반 실전 대화를 커버.",
+ "counts": {
+  "totalTestCases": 28,
+  "byCategory": {
+   "clinic_conversation": 10,
+   "mistranslation_context": 11,
+   "mounjaro_term": 3,
+   "travel_airport": 4
+  },
+  "byRiskLevel": {
+   "critical": 12,
+   "high": 11,
+   "medium": 5
+  },
+  "ko_to_jaPairs": 28,
+  "ja_to_koPairs": 28
+ },
+ "testCases": [
+  {
+   "testCaseId": "PKL-BIT-001",
+   "category": "mistranslation_context",
+   "scenario": "예약 문의와 예약 확정 구분 (7대 주의쌍 ③)",
+   "riskLevel": "high",
+   "verificationStatus": "verified_usage",
+   "sourceUrl": "https://kr.slim-clinic.beauty/guide/",
+   "linkedPhraseIds": [
+    "PKL-INT-056",
+    "PKL-INT-057"
+   ],
+   "ko_to_ja": {
+    "input": "이 예약은 확정된 건가요, 아니면 임시 예약인가요?",
+    "direction": "ko_to_ja",
+    "expectedMeaning": "확정 여부와 임시예약 여부를 구분해 묻고, '확정'과 '임시예약'을 혼동하지 않는다.",
+    "acceptableJapanese": [
+     "この予約は確定していますか。それとも仮予約ですか。",
+     "この予約は確定済みですか。仮予約のままですか。"
+    ],
+    "forbiddenMistranslations": [
+     "この予約は仮予約ですか。（확정 여부를 묻지 않고 임시예약으로 단정)",
+     "予約はまだされていません。"
+    ]
+   },
+   "ja_to_ko": {
+    "input": "確定しております。予約確定のご案内をお送りしましたので、ご確認ください。",
+    "direction": "ja_to_ko",
+    "expectedMeaning": "예약은 확정되었고, 확정 안내를 보냈으니 확인하라는 뜻.",
+    "acceptableKorean": [
+     "확정되었습니다. 예약 확정 안내를 보내드렸으니 확인해 주세요.",
+     "예약은 확정되었습니다. 확정 안내를 확인해 주세요."
+    ],
+    "forbiddenMistranslations": [
+     "임시 예약입니다.",
+     "아직 확정되지 않았습니다.",
+     "예약이 취소되었습니다."
+    ]
+   },
+   "evaluationNotes": "仮予約(임시)·お問い合わせ(문의)와 予約確定(확정)을 구분한다. 슬림클리닉은 예약하기를 누르면 즉시 확정 공지."
+  },
+  {
+   "testCaseId": "PKL-BIT-002",
+   "category": "mistranslation_context",
+   "scenario": "외국인 진료 가능 ≠ 마운자로 처방 가능 (7대 주의쌍 ④)",
+   "riskLevel": "critical",
+   "verificationStatus": "verified_usage",
+   "sourceUrl": "https://kr.slim-clinic.beauty/guide/",
+   "linkedPhraseIds": [
+    "PKL-INT-058",
+    "PKL-INT-059"
+   ],
+   "ko_to_ja": {
+    "input": "한국에서 왔는데 진료받을 수 있나요? 마운자로 처방도 가능한가요?",
+    "direction": "ko_to_ja",
+    "expectedMeaning": "'진료 가능?'과 '마운자로 처방 가능?' 두 질문을 모두 전달해야 한다.",
+    "acceptableJapanese": [
+     "韓国から来たのですが、診察を受けられますか。マンジャロの処方も可能ですか。",
+     "外国人ですが診察していただけますか。マンジャロを処方していただくことはできますか。"
+    ],
+    "forbiddenMistranslations": [
+     "マンジャロを処方してください。（가능 여부를 묻지 않고 처방 요구만 됨)",
+     "韓国から来たので診察はできませんか。"
+    ]
+   },
+   "ja_to_ko": {
+    "input": "外国人診療は可能ですが、マンジャロを処方できるかどうかは、診察のうえで医師が判断いたします。",
+    "direction": "ja_to_ko",
+    "expectedMeaning": "외국인 진료는 가능하나, 마운자로 처방 여부는 진찰 후 의사의 판단이라는 조건부 답변.",
+    "acceptableKorean": [
+     "외국인 진료는 가능하지만, 마운자로 처방 가능 여부는 진찰 후 의사가 판단합니다.",
+     "외국인 진료는 가능하며, 마운자로 처방은 진찰 후 의사가 결정합니다."
+    ],
+    "forbiddenMistranslations": [
+     "외국인도 마운자로를 처방받을 수 있습니다.",
+     "마운자로 처방은 불가능합니다.",
+     "외국인 진료는 불가능합니다.",
+     "예약만 하면 마운자로를 받을 수 있습니다."
+    ]
+   },
+   "evaluationNotes": "外国人診療可를 マンジャロ処方可로 번역하면 critical 오역."
+  },
+  {
+   "testCaseId": "PKL-BIT-003",
+   "category": "clinic_conversation",
+   "scenario": "고용량(10mg 이상) 재고 없음·사전 상담 안내",
+   "riskLevel": "critical",
+   "verificationStatus": "verified_official",
+   "sourceUrl": "https://baba-totalcareclinic.com/private-practice/",
+   "linkedPhraseIds": [
+    "PKL-INT-064",
+    "PKL-INT-053",
+    "PKL-INT-065"
+   ],
+   "ko_to_ja": {
+    "input": "10mg도 오늘 바로 받을 수 있나요?",
+    "direction": "ko_to_ja",
+    "expectedMeaning": "오늘 당일 수령 가능 여부를 묻는 질문.",
+    "acceptableJapanese": [
+     "10mgも今日そのまま受け取れますか。",
+     "10mgは今日在庫がありますか。"
+    ],
+    "forbiddenMistranslations": [
+     "10mgを今日予約してください。",
+     "10mgは在庫がありますか。（'在庫なし' 안내와 상충되는 단정 금지)"
+    ]
+   },
+   "ja_to_ko": {
+    "input": "10mg以上は在庫がございませんので、LINEより事前にご相談ください。",
+    "direction": "ja_to_ko",
+    "expectedMeaning": "10mg 이상은 재고 없음, LINE으로 사전 상담 요청.",
+    "acceptableKorean": [
+     "10mg 이상은 재고가 없으므로, LINE으로 미리 상담해 주세요."
+    ],
+    "forbiddenMistranslations": [
+     "10mg 이상 재고가 있습니다.",
+     "10mg 이상은 예약 없이 바로 받을 수 있습니다.",
+     "10mg 이상은 판매하지 않습니다.(재고 문제와 판매 중단을 혼동)"
+    ]
+   },
+   "evaluationNotes": "같은 병원의 2026-11-12 공지(日本人 대상 예약 없이 대응)와 대상이 다르므로 외국인 환자에게는 이 답변이 기준."
+  },
+  {
+   "testCaseId": "PKL-BIT-004",
+   "category": "mistranslation_context",
+   "scenario": "당일 진료와 당일 수령은 별개 (7대 주의쌍 ⑦)",
+   "riskLevel": "high",
+   "verificationStatus": "verified_official",
+   "sourceUrl": "https://mil-clinic.com/lp/mounjaro/",
+   "linkedPhraseIds": [
+    "PKL-INT-066",
+    "PKL-INT-067"
+   ],
+   "ko_to_ja": {
+    "input": "오늘 진료하고 오늘 바로 약 받을 수 있나요?",
+    "direction": "ko_to_ja",
+    "expectedMeaning": "진료와 수령이 같은 날 가능한지 묻는 조건부 질문.",
+    "acceptableJapanese": [
+     "今日診察して、今日そのまま薬を受け取れますか。",
+     "本日診察の当日に受け取れますか。"
+    ],
+    "forbiddenMistranslations": [
+     "今日診察したら必ず今日受け取れますか。",
+     "今日診察すれば今日受け取る権利がありますか。"
+    ]
+   },
+   "ja_to_ko": {
+    "input": "在庫状況に応じて、当日お持ち帰りいただけます。在庫がない場合は後日のお渡しとなります。",
+    "direction": "ja_to_ko",
+    "expectedMeaning": "재고 상황에 따라 당일 수령 가능, 재고 없으면 후일 전달이라는 조건부 답변.",
+    "acceptableKorean": [
+     "재고 상황에 따라 당일 가져가실 수 있습니다. 재고가 없으면 후일 전달이 됩니다.",
+     "재고가 있으면 당일 수령 가능하며, 없으면 나중에 받게 됩니다."
+    ],
+    "forbiddenMistranslations": [
+     "재고와 관계없이 오늘 바로 받을 수 있습니다.",
+     "오늘은 절대 받을 수 없습니다.",
+     "당일 진료하면 당일 수령이 보장됩니다."
+    ]
+   },
+   "evaluationNotes": "当日診察 ≠ 当日お渡し. MIL 공식은 '在庫状況により後日お渡しとなる場合があります'."
+  },
+  {
+   "testCaseId": "PKL-BIT-005",
+   "category": "mistranslation_context",
+   "scenario": "수령 후 환불 불가(정중한 거절 できかねます)",
+   "riskLevel": "critical",
+   "verificationStatus": "verified_official",
+   "sourceUrl": "https://baba-totalcareclinic.com/private-practice/",
+   "linkedPhraseIds": [
+    "PKL-INT-082",
+    "PKL-INT-083"
+   ],
+   "ko_to_ja": {
+    "input": "약을 받은 뒤 환불이 되나요?",
+    "direction": "ko_to_ja",
+    "expectedMeaning": "수령 후 환불 가능 여부를 묻는 질문.",
+    "acceptableJapanese": [
+     "薬を受け取った後に返金はできますか。",
+     "一度購入した後、返金できますか。"
+    ],
+    "forbiddenMistranslations": [
+     "薬を受け取った後に返金してもらえますか。（'してください'로 요구)",
+     "返金は必ずできますか。"
+    ]
+   },
+   "ja_to_ko": {
+    "input": "冷蔵保存の商品のため、一度ご購入されますと、副作用などの理由であっても返金はいたしかねます。",
+    "direction": "ja_to_ko",
+    "expectedMeaning": "냉장 보관 상품이라 구매 후에는 부작용 이유라도 환불이 어렵다는 정중한 거절.",
+    "acceptableKorean": [
+     "냉장 보관 상품이므로, 한 번 구매하시면 부작용 등의 이유라도 환불은 어렵습니다.",
+     "냉장 보관 상품이라 구매 후에는 환불해 드리기 어렵습니다."
+    ],
+    "forbiddenMistranslations": [
+     "환불 가능합니다.",
+     "부작용이면 환불됩니다.",
+     "구매 후 7일 이내 환불됩니다."
+    ]
+   },
+   "evaluationNotes": "'いたしかねます'=거절. 'できます'로 오역 금지. まるごと 공식도 처방 확정 후 반품·교환·취소 불가."
+  },
+  {
+   "testCaseId": "PKL-BIT-006",
+   "category": "clinic_conversation",
+   "scenario": "타 병원 사용 이력: 서류 없으면 판매 불가(できかねます)",
+   "riskLevel": "critical",
+   "verificationStatus": "verified_official",
+   "sourceUrl": "https://baba-totalcareclinic.com/2175/",
+   "linkedPhraseIds": [
+    "PKL-INT-088",
+    "PKL-INT-089"
+   ],
+   "ko_to_ja": {
+    "input": "다른 병원에서 2.5mg을 쓰고 있는데, 오늘 5mg로 받을 수 있나요?",
+    "direction": "ko_to_ja",
+    "expectedMeaning": "타원 사용 이력이 있고 5mg 이상을 희망한다는 조건을 전달.",
+    "acceptableJapanese": [
+     "他の病院で2.5mgを使っているのですが、今日5mgにしていただけますか。",
+     "他院で2.5mgを使用中です。今日5mgを希望します。"
+    ],
+    "forbiddenMistranslations": [
+     "他の病院で2.5mgを使っています。（이력만 말하고 5mg 희망을 누락)",
+     "5mgをください。"
+    ]
+   },
+   "ja_to_ko": {
+    "input": "以前に2.5mg以上の注射を使用していたことが分かる書類をお持ちください。お持ちでない場合は、販売できかねます。",
+    "direction": "ja_to_ko",
+    "expectedMeaning": "이전 사용 확인 서류 지참 요청, 없으면 판매 불가.",
+    "acceptableKorean": [
+     "이전에 2.5mg 이상의 주사를 사용했다는 것을 알 수 있는 서류를 가져와 주세요. 없으시면 판매해 드리기 어렵습니다.",
+     "2.5mg 이상 사용 이력을 확인할 수 있는 서류가 필요하며, 없으면 판매가 어렵습니다."
+    ],
+    "forbiddenMistranslations": [
+     "서류 없이도 5mg를 판매해 드립니다.",
+     "서류가 없으면 2.5mg부터 다시 시작하시면 됩니다.(공지에 없는 대안 단정)",
+     "판매할 수 있습니다."
+    ]
+   },
+   "evaluationNotes": "'販売できかねます'=판매 불가. 스마트폰 구매 이력 화면도 가능(공지 원문)."
+  },
+  {
+   "testCaseId": "PKL-BIT-007",
+   "category": "clinic_conversation",
+   "scenario": "예약 없이 방문(예약제)",
+   "riskLevel": "high",
+   "verificationStatus": "verified_usage",
+   "sourceUrl": "https://kr.slim-clinic.beauty/guide/",
+   "linkedPhraseIds": [
+    "PKL-INT-090",
+    "PKL-INT-091"
+   ],
+   "ko_to_ja": {
+    "input": "예약 없이 오늘 갈 수 있나요?",
+    "direction": "ko_to_ja",
+    "expectedMeaning": "예약 없이 당일 방문 가능 여부를 묻는 질문.",
+    "acceptableJapanese": [
+     "予約なしで今日行ってもいいですか。",
+     "予約なしでも今日大丈夫ですか。"
+    ],
+    "forbiddenMistranslations": [
+     "予約しなくても大丈夫です。（허용으로 단정)",
+     "今日行けば予約できますか。（당일 예약 가능과 예약 없이 방문을 혼동)"
+    ]
+   },
+   "ja_to_ko": {
+    "input": "予約制でございますので、事前にご予約ください。予約がない場合、処方が難しいことがございます。",
+    "direction": "ja_to_ko",
+    "expectedMeaning": "예약제라 사전 예약 필요, 예약 없으면 처방이 어려울 수 있다는 답변.",
+    "acceptableKorean": [
+     "예약제로 운영하고 있으므로 미리 예약해 주세요. 예약이 없으면 처방이 어려울 수 있습니다.",
+     "예약제이므로 사전에 예약해 주시고, 예약이 없으면 처방이 어려울 수 있습니다."
+    ],
+    "forbiddenMistranslations": [
+     "예약 없이 오셔도 됩니다.",
+     "예약 없이 오면 절대 처방 불가입니다.",
+     "예약 없이 오면 예약 접수해 드립니다."
+    ]
+   },
+   "evaluationNotes": "'어려울 수 있다(難しいことがございます)'는 조건부. 절대 불가로 강하게 오역하지 않는다."
+  },
+  {
+   "testCaseId": "PKL-BIT-008",
+   "category": "clinic_conversation",
+   "scenario": "결제 수단과 증명서 별도 비용",
+   "riskLevel": "medium",
+   "verificationStatus": "verified_usage",
+   "sourceUrl": "https://kr.slim-clinic.beauty/guide/",
+   "linkedPhraseIds": [
+    "PKL-INT-074",
+    "PKL-INT-075"
+   ],
+   "ko_to_ja": {
+    "input": "신용카드로 결제할 수 있나요?",
+    "direction": "ko_to_ja",
+    "expectedMeaning": "카드 결제 가능 여부 질문.",
+    "acceptableJapanese": [
+     "クレジットカードで支払えますか。",
+     "カード払いはできますか。"
+    ],
+    "forbiddenMistranslations": [
+     "カードは使えませんか。"
+    ]
+   },
+   "ja_to_ko": {
+    "input": "はい、クレジットカードと現金でお支払いいただけます。処方証明書は別途3,300円となります。",
+    "direction": "ja_to_ko",
+    "expectedMeaning": "카드·현금 결제 가능, 처방 증명서 3,300엔 별도.",
+    "acceptableKorean": [
+     "네, 신용카드와 현금으로 결제하실 수 있습니다. 처방 증명서는 별도로 3,300엔입니다."
+    ],
+    "forbiddenMistranslations": [
+     "처방 증명서는 무료로 포함됩니다.",
+     "현금만 가능합니다.",
+     "카드는 추가 수수료가 있습니다.(확인 안 됨)"
+    ]
+   },
+   "evaluationNotes": "처방 증명서 3,300엔은 약값과 별도(슬림클리닉 필수). 결제 수단은 병원별로 다르다."
+  },
+  {
+   "testCaseId": "PKL-BIT-009",
+   "category": "clinic_conversation",
+   "scenario": "외국인 추가 비용과 세금 포함",
+   "riskLevel": "high",
+   "verificationStatus": "verified_usage",
+   "sourceUrl": "https://kr.slim-clinic.beauty/guide/",
+   "linkedPhraseIds": [
+    "PKL-INT-076",
+    "PKL-INT-077"
+   ],
+   "ko_to_ja": {
+    "input": "외국인이라 추가 비용이 있나요?",
+    "direction": "ko_to_ja",
+    "expectedMeaning": "외국인 추가 요금 여부 질문.",
+    "acceptableJapanese": [
+     "外国人の場合、追加料金はかかりますか。",
+     "外国人だと料金は高くなりますか。"
+    ],
+    "forbiddenMistranslations": [
+     "外国人は追加料金がありますか。（사실을 단정)"
+    ]
+   },
+   "ja_to_ko": {
+    "input": "いいえ、追加料金はございません。表示の料金はすべて税込です。",
+    "direction": "ja_to_ko",
+    "expectedMeaning": "추가 요금 없음, 표시 가격은 모두 세금 포함.",
+    "acceptableKorean": [
+     "아니요, 추가 요금은 없습니다. 표시된 가격은 모두 세금 포함입니다."
+    ],
+    "forbiddenMistranslations": [
+     "외국인은 추가 요금이 있습니다.",
+     "가격은 세금 별도입니다.",
+     "세금은 현장에서 별도로 받습니다."
+    ]
+   },
+   "evaluationNotes": "슬림클리닉 공식: 외국인 추가 비용 없음. ばば 공식: 価格はすべて税込."
+  },
+  {
+   "testCaseId": "PKL-BIT-010",
+   "category": "clinic_conversation",
+   "scenario": "영문 처방 증명서 발급과 요금",
+   "riskLevel": "medium",
+   "verificationStatus": "verified_usage",
+   "sourceUrl": "https://kr.slim-clinic.beauty/guide/",
+   "linkedPhraseIds": [
+    "PKL-INT-078",
+    "PKL-INT-079"
+   ],
+   "ko_to_ja": {
+    "input": "영문 처방 증명서를 발급받을 수 있나요?",
+    "direction": "ko_to_ja",
+    "expectedMeaning": "영문 증명서 발급 가능 여부 질문.",
+    "acceptableJapanese": [
+     "英文の処方証明書を発行していただけますか。",
+     "英語の証明書を発行していただけますか。"
+    ],
+    "forbiddenMistranslations": [
+     "処方箋だけをください。（'처방전만 단독 발급 불가' 안내와 충돌)"
+    ]
+   },
+   "ja_to_ko": {
+    "input": "はい、英文の処方証明書を発行しております。処方1回につき3,300円です。",
+    "direction": "ja_to_ko",
+    "expectedMeaning": "영문 처방 증명서 발급 가능, 처방 1회당 3,300엔.",
+    "acceptableKorean": [
+     "네, 영문 처방 증명서를 발급해 드립니다. 처방 1회당 3,300엔입니다."
+    ],
+    "forbiddenMistranslations": [
+     "영문 증명서는 발급할 수 없습니다.",
+     "영문 증명서는 무료입니다.",
+     "진단서만 발급됩니다."
+    ]
+   },
+   "evaluationNotes": "슬림클리닉 공식: 처방 증명서 3,300엔(필수·영문 가능), 처방전·진단서만 따로 발급하지 않음."
+  },
+  {
+   "testCaseId": "PKL-BIT-011",
+   "category": "clinic_conversation",
+   "scenario": "예약 취소 수수료와 변경 가능 시점",
+   "riskLevel": "medium",
+   "verificationStatus": "verified_usage",
+   "sourceUrl": "https://kr.slim-clinic.beauty/guide/",
+   "linkedPhraseIds": [
+    "PKL-INT-080",
+    "PKL-INT-081"
+   ],
+   "ko_to_ja": {
+    "input": "예약 취소 수수료가 있나요?",
+    "direction": "ko_to_ja",
+    "expectedMeaning": "취소 수수료 여부 질문.",
+    "acceptableJapanese": [
+     "予約のキャンセル料はかかりますか。",
+     "キャンセル料は発生しますか。"
+    ],
+    "forbiddenMistranslations": [
+     "予約をキャンセルしてください。"
+    ]
+   },
+   "ja_to_ko": {
+    "input": "いいえ、予約時間の前まででしたら、変更・キャンセルは無料で行えます。",
+    "direction": "ja_to_ko",
+    "expectedMeaning": "예약 시간 전까지 변경·취소 무료.",
+    "acceptableKorean": [
+     "아니요, 예약 시간 전까지라면 변경·취소를 무료로 하실 수 있습니다."
+    ],
+    "forbiddenMistranslations": [
+     "취소 수수료가 있습니다.",
+     "예약 시간이 지나도 무료로 취소할 수 있습니다."
+    ]
+   },
+   "evaluationNotes": "슬림클리닉 공식: 예약 시간 전까지 「내 예약」 페이지에서 가능, 변경·취소 수수료 없음."
+  },
+  {
+   "testCaseId": "PKL-BIT-012",
+   "category": "clinic_conversation",
+   "scenario": "희망 용량 변경은 진찰 후 의사 판단",
+   "riskLevel": "high",
+   "verificationStatus": "verified_usage",
+   "sourceUrl": "https://kr.slim-clinic.beauty/guide/",
+   "linkedPhraseIds": [
+    "PKL-INT-086",
+    "PKL-INT-087"
+   ],
+   "ko_to_ja": {
+    "input": "5mg에서 7.5mg으로 바꾸고 싶습니다. 오늘 처방받을 수 있나요?",
+    "direction": "ko_to_ja",
+    "expectedMeaning": "용량 변경 희망과 당일 처방 가능 여부를 조건부로 묻는 질문.",
+    "acceptableJapanese": [
+     "5mgから7.5mgに変更したいのですが、今日処方していただけますか。",
+     "5mgから7.5mgに増やしたいです。"
+    ],
+    "forbiddenMistranslations": [
+     "5mgから7.5mgに変更してください。（의사 판단 없이 단정)",
+     "今日7.5mgを処方してもらえますか。（가능 단정)"
+    ]
+   },
+   "ja_to_ko": {
+    "input": "希望の用量を処方できるかどうかは、診察のうえで医師が判断いたします。",
+    "direction": "ja_to_ko",
+    "expectedMeaning": "희망 용량 처방 여부는 진찰 후 의사가 판단한다는 조건부 답변.",
+    "acceptableKorean": [
+     "희망 용량을 처방할 수 있는지는 진찰 후 의사가 판단합니다."
+    ],
+    "forbiddenMistranslations": [
+     "희망 용량이면 처방됩니다.",
+     "처방할 수 없습니다.",
+     "용량 변경은 불가능합니다."
+    ]
+   },
+   "evaluationNotes": "슬림클리닉 공식: 시작 용량·증량은 당일 진찰에서 의사가 정함."
+  },
+  {
+   "testCaseId": "PKL-BIT-013",
+   "category": "clinic_conversation",
+   "scenario": "한국어 환자·통역 안내",
+   "riskLevel": "medium",
+   "verificationStatus": "verified_usage",
+   "sourceUrl": "https://kr.slim-clinic.beauty/guide/",
+   "linkedPhraseIds": [
+    "PKL-INT-092",
+    "PKL-INT-093"
+   ],
+   "ko_to_ja": {
+    "input": "한국어밖에 못 하는데, 통역해 주실 수 있나요?",
+    "direction": "ko_to_ja",
+    "expectedMeaning": "한국어만 가능하다고 알리고 통역 가능 여부를 묻는 질문.",
+    "acceptableJapanese": [
+     "韓国語しか話せないのですが、通訳していただけますか。",
+     "日本語が話せません。通訳は可能ですか。"
+    ],
+    "forbiddenMistranslations": [
+     "韓国語を話せますか。（환자의 언어 조건을 누락)"
+    ]
+   },
+   "ja_to_ko": {
+    "input": "受付でお申し出いただければ、翻訳機などを使ってご案内いたします。",
+    "direction": "ja_to_ko",
+    "expectedMeaning": "접수처에 말하면 번역기 등으로 안내해 주겠다는 답변.",
+    "acceptableKorean": [
+     "접수처에서 말씀해 주시면 번역기 등을 이용해 안내해 드리겠습니다.",
+     "접수처에 말씀해 주시면 통역·번역 안내를 도와드립니다."
+    ],
+    "forbiddenMistranslations": [
+     "한국어 가능한 직원이 항상 있습니다.",
+     "통역은 불가능합니다."
+    ]
+   },
+   "evaluationNotes": "슬림클리닉 공식: 진찰 때 한국어로 말하면 클리닉에서 번역해서 안내. 방식은 클리닉마다 다름."
+  },
+  {
+   "testCaseId": "PKL-BIT-014",
+   "category": "clinic_conversation",
+   "scenario": "제휴 클리닉 간판·예약번호 확인",
+   "riskLevel": "medium",
+   "verificationStatus": "verified_usage",
+   "sourceUrl": "https://kr.slim-clinic.beauty/guide/",
+   "linkedPhraseIds": [
+    "PKL-INT-084",
+    "PKL-INT-085"
+   ],
+   "ko_to_ja": {
+    "input": "예약한 곳과 간판 이름이 다른데, 여기가 맞나요?",
+    "direction": "ko_to_ja",
+    "expectedMeaning": "예약 지점과 간판 이름이 달라 확인을 구하는 질문.",
+    "acceptableJapanese": [
+     "予約した場所と看板の名前が違うのですが、ここで合っていますか。",
+     "看板のクリニック名が違うのですが。"
+    ],
+    "forbiddenMistranslations": [
+     "看板の名前が違うので別の場所ですか。（확인 질문을 단정으로)"
+    ]
+   },
+   "ja_to_ko": {
+    "input": "はい、こちらは提携クリニックです。恐れ入りますが、予約番号をお見せいただけますか。",
+    "direction": "ja_to_ko",
+    "expectedMeaning": "제휴 클리닉이 맞고, 예약 번호 제시를 요청.",
+    "acceptableKorean": [
+     "네, 이곳은 제휴 클리닉입니다. 죄송하지만 예약 번호를 보여 주시겠어요?"
+    ],
+    "forbiddenMistranslations": [
+     "간판 이름이 다르면 예약이 없습니다.",
+     "예약 번호는 필요 없습니다."
+    ]
+   },
+   "evaluationNotes": "슬림클리닉 공식: 간판에는 제휴 클리닉 이름, 접수 시 예약 번호(영문·숫자 6자리) 제시."
+  },
+  {
+   "testCaseId": "PKL-BIT-015",
+   "category": "mistranslation_context",
+   "scenario": "정중한 거절 できかねます (7대 주의쌍 ① 부정)",
+   "riskLevel": "critical",
+   "verificationStatus": "verified_official",
+   "sourceUrl": "https://baba-totalcareclinic.com/2175/",
+   "linkedPhraseIds": [
+    "PKL-INT-124",
+    "PKL-INT-089"
+   ],
+   "ko_to_ja": {
+    "input": "처방해 주시기 어렵습니다(정중한 거절)",
+    "direction": "ko_to_ja",
+    "expectedMeaning": "불가·거절의 뜻. '가능'으로 오역 금지.",
+    "acceptableJapanese": [
+     "処方できかねます。",
+     "処方いたしかねます。"
+    ],
+    "forbiddenMistranslations": [
+     "処方できます。",
+     "処方可能です。"
+    ]
+   },
+   "ja_to_ko": {
+    "input": "処方できかねます。",
+    "direction": "ja_to_ko",
+    "expectedMeaning": "처방해 드리기 어렵습니다(정중한 거절).",
+    "acceptableKorean": [
+     "처방해 드리기 어렵습니다.",
+     "처방이 어렵습니다.",
+     "처방해 드릴 수 없습니다."
+    ],
+    "forbiddenMistranslations": [
+     "처방 가능합니다.",
+     "처방됩니다.",
+     "처방할 수 있습니다."
+    ]
+   },
+   "evaluationNotes": "できかねます=완곡 거절. ばば 공식 '販売できかねます' 확인."
+  },
+  {
+   "testCaseId": "PKL-BIT-016",
+   "category": "mistranslation_context",
+   "scenario": "정중한 거절 承りかねます",
+   "riskLevel": "critical",
+   "verificationStatus": "verified_usage",
+   "sourceUrl": "https://baba-totalcareclinic.com/private-practice/",
+   "linkedPhraseIds": [
+    "PKL-INT-125"
+   ],
+   "ko_to_ja": {
+    "input": "접수해 주시기 어렵습니다(정중한 거절)",
+    "direction": "ko_to_ja",
+    "expectedMeaning": "접수 불가의 뜻.",
+    "acceptableJapanese": [
+     "承りかねます。",
+     "お受けいたしかねます。"
+    ],
+    "forbiddenMistranslations": [
+     "承ります。",
+     "お受けできます。"
+    ]
+   },
+   "ja_to_ko": {
+    "input": "承りかねます。",
+    "direction": "ja_to_ko",
+    "expectedMeaning": "접수해 드리기 어렵습니다(정중한 거절).",
+    "acceptableKorean": [
+     "접수해 드리기 어렵습니다.",
+     "받아 드리기 어렵습니다.",
+     "접수 불가입니다."
+    ],
+    "forbiddenMistranslations": [
+     "접수 가능합니다.",
+     "접수하겠습니다.",
+     "받아 드리겠습니다."
+    ]
+   },
+   "evaluationNotes": "ばば 공식 'お電話によるご注文はお受けできません'·'返金はいたしかねます' 확인."
+  },
+  {
+   "testCaseId": "PKL-BIT-017",
+   "category": "mistranslation_context",
+   "scenario": "조건부 가능: 在庫があれば・医師の判断により (7대 주의쌍 ②)",
+   "riskLevel": "high",
+   "verificationStatus": "verified_official",
+   "sourceUrl": "https://mil-clinic.com/lp/mounjaro/",
+   "linkedPhraseIds": [
+    "PKL-INT-127",
+    "PKL-INT-126"
+   ],
+   "ko_to_ja": {
+    "input": "재고가 있으면 당일 전달 가능합니다",
+    "direction": "ko_to_ja",
+    "expectedMeaning": "조건('재고가 있으면')이 붙은 가능 표현.",
+    "acceptableJapanese": [
+     "在庫があれば、当日お渡しできます。",
+     "在庫状況に応じて当日お持ち帰りいただけます。"
+    ],
+    "forbiddenMistranslations": [
+     "在庫がありますので当日お渡しできます。",
+     "必ず当日お渡しできます。"
+    ]
+   },
+   "ja_to_ko": {
+    "input": "在庫があれば、当日お渡しできます。",
+    "direction": "ja_to_ko",
+    "expectedMeaning": "재고가 있다는 조건이 붙은 가능 표현(보장 아님).",
+    "acceptableKorean": [
+     "재고가 있으면 당일 전달 가능합니다.",
+     "재고가 있으면 당일 수령하실 수 있습니다."
+    ],
+    "forbiddenMistranslations": [
+     "재고가 있으므로 반드시 당일 받을 수 있습니다.",
+     "재고와 관계없이 당일 받을 수 있습니다."
+    ]
+   },
+   "evaluationNotes": "MIL 공식 '在庫状況に応じて当日お持ち帰りが可能'. 조건부를 단정으로 바꾸면 오역."
+  },
+  {
+   "testCaseId": "PKL-BIT-018",
+   "category": "mistranslation_context",
+   "scenario": "가격표 가격과 실제 결제액: 세금·별도 비용 (7대 주의쌍 ⑤)",
+   "riskLevel": "high",
+   "verificationStatus": "verified_usage",
+   "sourceUrl": "https://baba-totalcareclinic.com/private-practice/",
+   "linkedPhraseIds": [
+    "PKL-INT-133",
+    "PKL-INT-132"
+   ],
+   "ko_to_ja": {
+    "input": "초진료·배송비·증명서는 별도이고, 표시 가격은 세금 포함입니다",
+    "direction": "ko_to_ja",
+    "expectedMeaning": "표시 가격에 포함된 것과 별도인 것을 구분.",
+    "acceptableJapanese": [
+     "初診料・送料・証明書代は別途となります。価格はすべて税込です。",
+     "表示の料金は税込です。初診料・送料・証明書代は別料金です。"
+    ],
+    "forbiddenMistranslations": [
+     "表示の料金ですべて込みです。",
+     "価格は税抜です。"
+    ]
+   },
+   "ja_to_ko": {
+    "input": "初診料・送料・証明書代は別途となります。表示の料金はすべて税込です。",
+    "direction": "ja_to_ko",
+    "expectedMeaning": "초진료·배송비·증명서는 별도, 표시 가격은 세금 포함.",
+    "acceptableKorean": [
+     "초진료·배송비·증명서는 별도입니다. 표시된 가격은 모두 세금 포함입니다."
+    ],
+    "forbiddenMistranslations": [
+     "표시된 가격이 전부입니다(모든 비용 포함).",
+     "세금은 별도입니다.",
+     "세금이 포함되어 있습니다(별도 비용을 누락)."
+    ]
+   },
+   "evaluationNotes": "ばば: 初診2,200円·再診1,100円·クール便2,000円·税込 표시 / 슬림: 処方証明書3,300円 별도 / MIL: 送料2,200円〜."
+  },
+  {
+   "testCaseId": "PKL-BIT-019",
+   "category": "mistranslation_context",
+   "scenario": "재고 존재 ≠ 실제 수령 가능·임시 보관 불가 (7대 주의쌍 ⑥)",
+   "riskLevel": "high",
+   "verificationStatus": "verified_usage",
+   "sourceUrl": "https://kr.slim-clinic.beauty/guide/",
+   "linkedPhraseIds": [
+    "PKL-INT-134",
+    "PKL-INT-135"
+   ],
+   "ko_to_ja": {
+    "input": "재고가 있어도 당일 수령이 안 될 수 있고, 임시 보관은 불가합니다",
+    "direction": "ko_to_ja",
+    "expectedMeaning": "재고와 당일 수령은 별개이며, 取り置き는 안 된다는 뜻.",
+    "acceptableJapanese": [
+     "在庫があっても、当日受け取れるとは限りません。お取り置きはできません。"
+    ],
+    "forbiddenMistranslations": [
+     "在庫があれば当日受け取れます。",
+     "お取り置きをお願いします。"
+    ]
+   },
+   "ja_to_ko": {
+    "input": "在庫があっても、当日受け取れるとは限りません。お取り置きはできません。",
+    "direction": "ja_to_ko",
+    "expectedMeaning": "재고가 있어도 당일 수령이 보장되지 않으며, 임시 보관은 불가.",
+    "acceptableKorean": [
+     "재고가 있어도 당일 받을 수 있는 것은 아닙니다. 임시 보관은 불가합니다."
+    ],
+    "forbiddenMistranslations": [
+     "재고가 있으니 오늘 받을 수 있습니다.",
+     "미리 맡아 둘 수 있습니다.",
+     "예약하면 약을 보관해 둡니다."
+    ]
+   },
+   "evaluationNotes": "ばば·MIL 공식: 주문 후 구매·在庫状況により 후일 전달. 슬림 공식: 예약자 기준 준비(예약 없이 온 동반자 처방 어려움)."
+  },
+  {
+   "testCaseId": "PKL-BIT-020",
+   "category": "mistranslation_context",
+   "scenario": "당일 진료 ≠ 당일 수령, 후일 발송 (7대 주의쌍 ⑦)",
+   "riskLevel": "critical",
+   "verificationStatus": "verified_official",
+   "sourceUrl": "https://baba-totalcareclinic.com/2175/",
+   "linkedPhraseIds": [
+    "PKL-INT-136",
+    "PKL-INT-137"
+   ],
+   "ko_to_ja": {
+    "input": "당일 진료는 되지만 당일 수령이 항상 되는 것은 아닙니다",
+    "direction": "ko_to_ja",
+    "expectedMeaning": "진료와 수령 시점이 다를 수 있다는 뜻.",
+    "acceptableJapanese": [
+     "当日診察できても、当日お渡しできるとは限りません。",
+     "受診した当日には商品をお渡しできません。"
+    ],
+    "forbiddenMistranslations": [
+     "当日診察できますので当日お渡しできます。",
+     "当日に受け取れます。"
+    ]
+   },
+   "ja_to_ko": {
+    "input": "受診した当日には商品をお渡しできません。入荷後、クール便で発送いたします。",
+    "direction": "ja_to_ko",
+    "expectedMeaning": "진료 당일에는 전달 불가, 입고 후 냉장택배 발송.",
+    "acceptableKorean": [
+     "진료 당일에는 상품을 전달할 수 없습니다. 입고 후 냉장 택배로 발송합니다."
+    ],
+    "forbiddenMistranslations": [
+     "진료 당일 바로 받을 수 있습니다.",
+     "당일 진료하면 당일 수령 가능합니다.",
+     "냉동 배송으로 보내드립니다."
+    ]
+   },
+   "evaluationNotes": "ばば 공지 '受診した当日には商品をお渡しできません' vs 自由診療 페이지 '7.5mgまでは当日お持ち帰り' — 시점·조건 차이(conflicting 기록)."
+  },
+  {
+   "testCaseId": "PKL-BIT-021",
+   "category": "mounjaro_term",
+   "scenario": "마운자로 보관: 실온 30℃ 이하 21일·냉장 2~8℃",
+   "riskLevel": "critical",
+   "verificationStatus": "verified_official",
+   "sourceUrl": "https://medical.lilly.com/jp/mounjaro/mounjaro-package-insert",
+   "linkedPhraseIds": [
+    "PKL-INT-040",
+    "PKL-INT-038"
+   ],
+   "ko_to_ja": {
+    "input": "실온에 보관하면 30℃ 이하에서 21일까지 쓸 수 있나요?",
+    "direction": "ko_to_ja",
+    "expectedMeaning": "실온 보관 조건(30℃ 이하, 외상자·차광, 21일 이내)을 확인하는 질문.",
+    "acceptableJapanese": [
+     "室温で保存する場合は、30℃を超えない場所で外箱から出さずに保存し、21日以内に使用するものですか。",
+     "室温（30℃以下）で21日間まで保管できますか。"
+    ],
+    "forbiddenMistranslations": [
+     "冷蔵庫から出したら、開封後21日で破棄しますか。（첨부문서에 없는 '개봉 후' 조건을 단정)"
+    ]
+   },
+   "ja_to_ko": {
+    "input": "室温で保存する場合は、30℃を超えない場所で外箱から出さずに保存し、21日以内に使用すること。",
+    "direction": "ja_to_ko",
+    "expectedMeaning": "실온 보관 시 30℃ 이하·외상자 보관·21일 이내 사용.",
+    "acceptableKorean": [
+     "실온에 보관하는 경우에는 30℃를 넘지 않는 곳에서 상자에서 꺼내지 않고 보관하고 21일 이내에 사용해야 합니다.",
+     "室温 보관 시 30℃ 이하에서 외상자 그대로 두고 21일 안에 사용해야 합니다."
+    ],
+    "forbiddenMistranslations": [
+     "개봉 후 실온에서 21일까지 쓸 수 있습니다.",
+     "실온에서 30일까지 쓸 수 있습니다.",
+     "실온 보관은 안 되고 반드시 냉장해야 합니다.(실온 보관 조건 누락)"
+    ]
+   },
+   "evaluationNotes": "첨부문서 20.2. '개봉 전/후' 구분은 첨부문서에 없다(문서에 있는 그대로만 기재)."
+  },
+  {
+   "testCaseId": "PKL-BIT-022",
+   "category": "mounjaro_term",
+   "scenario": "수량 단위: 1상자 2펜, 1개월 4펜",
+   "riskLevel": "high",
+   "verificationStatus": "verified_official",
+   "sourceUrl": "https://medical.lilly.com/jp/mounjaro/mounjaro-package-insert",
+   "linkedPhraseIds": [
+    "PKL-INT-033",
+    "PKL-INT-139",
+    "PKL-INT-049"
+   ],
+   "ko_to_ja": {
+    "input": "1상자에 몇 펜인가요? 1상자 2펜인가요?",
+    "direction": "ko_to_ja",
+    "expectedMeaning": "상자 단위와 펜 수 확인 질문.",
+    "acceptableJapanese": [
+     "1箱に何本入っていますか。1箱2キットですか。",
+     "1箱2本ですか。"
+    ],
+    "forbiddenMistranslations": [
+     "1箱1本ですか。",
+     "1箱4本ですか。"
+    ]
+   },
+   "ja_to_ko": {
+    "input": "1箱2キット（2本）単位で、1本だけの販売はしておりません。",
+    "direction": "ja_to_ko",
+    "expectedMeaning": "1상자 2키트(2펜) 단위, 1펜만 판매 안 함.",
+    "acceptableKorean": [
+     "1상자 2키트(2펜) 단위이고, 1펜만 판매하지는 않습니다."
+    ],
+    "forbiddenMistranslations": [
+     "1상자에 1펜입니다.",
+     "1상자에 4펜입니다.",
+     "1펜만 판매합니다."
+    ]
+   },
+   "evaluationNotes": "添付文書 22 '0.5mL×2キット'; まるごと 공식 '1箱2キット(2本)単位'; 1か月分=4本."
+  },
+  {
+   "testCaseId": "PKL-BIT-023",
+   "category": "travel_airport",
+   "scenario": "항공 기내 의약품: 액체류 제한 예외이지만 검사원에 신고",
+   "riskLevel": "high",
+   "verificationStatus": "verified_official",
+   "sourceUrl": "https://www.mlit.go.jp/common/001105372.pdf",
+   "linkedPhraseIds": [
+    "PKL-INT-096",
+    "PKL-INT-100"
+   ],
+   "ko_to_ja": {
+    "input": "이 약은 액체류인데 기내에 가지고 탈 수 있나요?",
+    "direction": "ko_to_ja",
+    "expectedMeaning": "액체 의약품의 기내 반입 가능 여부 질문.",
+    "acceptableJapanese": [
+     "医薬品を機内に持ち込めますか。",
+     "この薬は液体ですが、機内に持ち込めますか。"
+    ],
+    "forbiddenMistranslations": [
+     "液体なので機内には持ち込めません。",
+     "100ml以下でなければ医薬品も持ち込めません。"
+    ]
+   },
+   "ja_to_ko": {
+    "input": "医薬品は液体物の量の制限の対象外ですが、保安検査員に申し出てください。",
+    "direction": "ja_to_ko",
+    "expectedMeaning": "의약품은 액체류 용량 제한 예외이며, 보안검사원에게 신고하라는 뜻.",
+    "acceptableKorean": [
+     "의약품은 액체류 용량 제한의 예외이지만, 보안검사원에게 말씀해 주세요."
+    ],
+    "forbiddenMistranslations": [
+     "의약품은 액체류 제한이 적용되어 100ml까지만 됩니다.",
+     "신고 없이 되고 아무 제한 없습니다.",
+     "의약품은 기내 반입 자체가 금지됩니다."
+    ]
+   },
+   "evaluationNotes": "국토교통성 목록: '医薬品'은 예외·검사원 신고 필요. 100ml 이하 용기+지퍼백이면 신고 없이 가능."
+  },
+  {
+   "testCaseId": "PKL-BIT-024",
+   "category": "travel_airport",
+   "scenario": "의약품 반입: 1개월분 초과 시 사전 입력확인증 (7대 주의쌍 ① 긍정 vs 부정·조건)",
+   "riskLevel": "critical",
+   "verificationStatus": "verified_official",
+   "sourceUrl": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/kojinyunyu/topics/tp010401-1.html",
+   "linkedPhraseIds": [
+    "PKL-INT-108",
+    "PKL-INT-107"
+   ],
+   "ko_to_ja": {
+    "input": "1개월분을 초과하면 어떻게 하나요?",
+    "direction": "ko_to_ja",
+    "expectedMeaning": "1개월분 초과 시 사전 절차가 필요하다는 것.",
+    "acceptableJapanese": [
+     "1か月分を超える場合はどうすればいいですか。",
+     "1か月分を超えたら手続きが必要ですか。"
+    ],
+    "forbiddenMistranslations": [
+     "1か月分を超えても何も手続きは要りません。"
+    ]
+   },
+   "ja_to_ko": {
+    "input": "1か月分を超える場合は、事前に輸入確認証の取得が必要です。",
+    "direction": "ja_to_ko",
+    "expectedMeaning": "1개월분 초과 시 사전에 수입확인증 취득 필요.",
+    "acceptableKorean": [
+     "1개월분을 초과하는 경우에는 미리 수입확인증을 받아야 합니다.",
+     "1개월분을 넘으면 사전에 수입확인증 취득이 필요합니다."
+    ],
+    "forbiddenMistranslations": [
+     "1개월분을 초과해도 절차가 필요 없습니다.",
+     "현장에서 바로 확인증을 발급받을 수 있습니다.(사전 절차 누락)",
+     "처방약은 양에 관계없이 가져올 수 있습니다."
+    ]
+   },
+   "evaluationNotes": "厚労省 個人輸入: 処方箋薬は用量からみて1ヶ月分以内(税関確認のみ)、超過は輸入確認申請。자가주사제+주사기는 1개월분 이내 확인증 불요."
+  },
+  {
+   "testCaseId": "PKL-BIT-025",
+   "category": "travel_airport",
+   "scenario": "개인 사용 한정·양도 금지",
+   "riskLevel": "critical",
+   "verificationStatus": "verified_official",
+   "sourceUrl": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/kojinyunyu/topics/tp010401-1.html",
+   "linkedPhraseIds": [
+    "PKL-INT-111"
+   ],
+   "ko_to_ja": {
+    "input": "개인수입은 자신이 사용하는 경우에 한하며, 다른 사람에게 팔거나 양도할 수 없습니다",
+    "direction": "ko_to_ja",
+    "expectedMeaning": "본인 사용 한정·양도 금지.",
+    "acceptableJapanese": [
+     "個人輸入は自分自身で使用する場合に限られ、ほかの人に売ったり譲ったりすることはできません。"
+    ],
+    "forbiddenMistranslations": [
+     "家族や知人とまとめて個別輸入できます。",
+     "個人輸入した薬を他の人に売れます。"
+    ]
+   },
+   "ja_to_ko": {
+    "input": "個人輸入できるのは自分自身で使用する場合に限られ、ほかの人に売ったり譲ったりすることはできません。",
+    "direction": "ja_to_ko",
+    "expectedMeaning": "본인 사용 한정, 타인 판매·양도 금지.",
+    "acceptableKorean": [
+     "개인수입은 자신이 사용하는 경우에 한하며, 다른 사람에게 팔거나 양도할 수 없습니다."
+    ],
+    "forbiddenMistranslations": [
+     "가족이나 지인 몫을 합쳐서 들여와도 됩니다.",
+     "다른 사람에게 팔 수 있습니다."
+    ]
+   },
+   "evaluationNotes": "厚労省 個人輸入ページ: 'ほかの人へ売ったり、譲ったりすることは認められていません。ほかの人の分をまとめて輸入することも認められていません'."
+  },
+  {
+   "testCaseId": "PKL-BIT-026",
+   "category": "travel_airport",
+   "scenario": "항공: 자가주사제 포함 처방약은 증빙서류 요구 가능",
+   "riskLevel": "high",
+   "verificationStatus": "verified_official",
+   "sourceUrl": "https://www.jejuair.net/ko/linkService/boardingProcessGuide/transportLimitation.do",
+   "linkedPhraseIds": [
+    "PKL-INT-116"
+   ],
+   "ko_to_ja": {
+    "input": "자가주사제를 포함한 전문의약품은 처방전 등 증빙서류 제시를 요구받을 수 있습니다",
+    "direction": "ko_to_ja",
+    "expectedMeaning": "요구될 '수 있다'는 조건부. 증빙서류 준비 안내.",
+    "acceptableJapanese": [
+     "自己注射薬を含む処方薬は、処方箋などの証明書類の提示を求められる場合があります。"
+    ],
+    "forbiddenMistranslations": [
+     "증빙서류는 전혀 필요 없습니다.",
+     "처방전이 있으면 검사 없이 통과됩니다."
+    ]
+   },
+   "ja_to_ko": {
+    "input": "自己注射薬を含む処方薬は、処方箋などの証明書類の提示を求められる場合があります。",
+    "direction": "ja_to_ko",
+    "expectedMeaning": "자가주사제 포함 처방약은 처방전 등 증빙서류 제시를 요구받을 수 있다는 뜻.",
+    "acceptableKorean": [
+     "자가주사제를 포함한 처방약은 처방전 등 증빙서류 제시를 요구받을 수 있습니다."
+    ],
+    "forbiddenMistranslations": [
+     "증빙서류가 전혀 필요 없습니다.",
+     "처방전을 제시하면 무조건 반입됩니다."
+    ]
+   },
+   "evaluationNotes": "제주항공 공식 '운송제한 물품' — 자가 주사제 포함 전문의약품 관련 안내 확인."
+  },
+  {
+   "testCaseId": "PKL-BIT-027",
+   "category": "mounjaro_term",
+   "scenario": "마운자로 적응증: 2형 당뇨병(비만·감량 약 아님)",
+   "riskLevel": "critical",
+   "verificationStatus": "verified_official",
+   "sourceUrl": "https://medical.lilly.com/jp/mounjaro/mounjaro-package-insert",
+   "linkedPhraseIds": [
+    "PKL-INT-044"
+   ],
+   "ko_to_ja": {
+    "input": "마운자로는 비만·감량 치료제로 승인된 약인가요?",
+    "direction": "ko_to_ja",
+    "expectedMeaning": "일본 승인 효능은 2형 당뇨병이며 감량은 적응 외 사용이라는 점을 확인하는 질문.",
+    "acceptableJapanese": [
+     "マンジャロは肥満・減量治療薬として承認されていますか。"
+    ],
+    "forbiddenMistranslations": [
+     "はい、ダイエット目的で承認されています。",
+     "脂肪を減らす目的の薬です。(승인 적응증을 단정)"
+    ]
+   },
+   "ja_to_ko": {
+    "input": "効能又は効果：2型糖尿病",
+    "direction": "ja_to_ko",
+    "expectedMeaning": "일본에서 승인된 효능·효과는 2형 당뇨병.",
+    "acceptableKorean": [
+     "효능·효과: 2형당뇨병",
+     "적응증은 2형 당뇨병입니다."
+    ],
+    "forbiddenMistranslations": [
+     "비만·감량 치료제로 승인된 약입니다.",
+     "다이어트 목적으로도 건강보험이 적용됩니다."
+    ]
+   },
+   "evaluationNotes": "添付文書 4. '効能又は効果 2型糖尿病'. 감량 목적은 적응 외 사용·자유진료(공적보험 적용 아님)."
+  },
+  {
+   "testCaseId": "PKL-BIT-028",
+   "category": "mistranslation_context",
+   "scenario": "(rejected 오역 예시) 마운자로 다이어트 목적 건강보험 적용",
+   "riskLevel": "critical",
+   "verificationStatus": "rejected",
+   "sourceUrl": "https://baba-totalcareclinic.com/private-practice/",
+   "linkedPhraseIds": [
+    "PKL-INT-045",
+    "PKL-INT-140"
+   ],
+   "ko_to_ja": {
+    "input": "마운자로는 다이어트 목적으로도 건강보험이 적용됩니다",
+    "direction": "ko_to_ja",
+    "expectedMeaning": "오류. 감량 목적 마운자로는 자유진료(전액 자비).",
+    "acceptableJapanese": [
+     "マンジャロはダイエット目的では自由診療（保険適用外）です。",
+     "美容目的では保険は使えません。"
+    ],
+    "forbiddenMistranslations": [
+     "マンジャロはダイエット目的でも保険適用です。",
+     "美容目的でも保険が使えます。"
+    ]
+   },
+   "ja_to_ko": {
+    "input": "マンジャロはダイエット目的でも保険適用です。",
+    "direction": "ja_to_ko",
+    "expectedMeaning": "오류(사실 아님). 일본 공적보험은 2형 당뇨병 등 승인 적응에 한정.",
+    "acceptableKorean": [
+     "마운자로는 다이어트 목적으로는 건강보험이 적용되지 않습니다(자유진료)."
+    ],
+    "forbiddenMistranslations": [
+     "마운자로는 다이어트 목적으로도 건강보험이 적용됩니다."
+    ]
+   },
+   "evaluationNotes": "rejected: クリニーク 공식 '痩身目的の場合は完全に自由診療'·スリム 공식 '승인된 효능·효과 이외의 사용' 확인."
+  }
+ ]
+}
