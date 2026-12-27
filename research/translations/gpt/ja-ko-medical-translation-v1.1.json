@@ -433,7 +433,7 @@
       "alternativeJapanese": [
         "処方薬を機内持ち込み手荷物として携行できますか。"
       ],
-      "usageNote": "Peach 정책에 한정. 다른 항공사로 일반화하지 않음.",
+      "usageNote": "Peach Aviation 한정. 일반 의약품 FAQ는 기내 필요 분량·처방전/진단서 제시 가능성·기내 냉장 불가를 안내한다. 별도 Peach 의료 지원 안내의 자기주사기 예시는 인슐린·에피펜이며, 이를 마운자로 제품의 별도 승인으로 해석하지 않는다. 다른 항공사로 일반화하지 않는다.",
       "context": "항공",
       "riskLevel": "high",
       "verificationStatus": "verified_official",
@@ -443,8 +443,11 @@
       "formalityLevel": "polite",
       "japaneseReading": null,
       "sourceType": "official_regulatory_or_manufacturer",
-      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다.",
-      "sourceUrl": "https://cs.flypeach.com/hc/ko/articles/4659141575326-%EC%9D%98%EC%95%BD%ED%92%88%EC%9D%80-%EA%B8%B0%EB%82%B4%EB%B0%98%EC%9E%85-%EA%B0%80%EB%8A%A5%ED%95%9C%EA%B0%80%EC%9A%94"
+      "evidenceNote": "Peach 공식 일반 의약품 안내는 기내 필요 분량의 반입과 처방전 사본·진단서 등 제시 가능성, 기내 냉장 불가를 안내한다. 추가 Peach 의료 지원 안내(https://www.flypeach.com/lm/ai/airports/special_support/medical)는 인슐린 주사·에피펜 등 자기주사기의 기내 반입·기내 사용·위탁 가능 및 본인 사용 조건을 명시하지만, 마운자로를 제품명으로 별도 승인한 근거는 아니다. 문장은 환자가 Peach에 반입 가능 여부를 문의하는 번역문이며, 다른 항공사에 적용하지 않는다.",
+      "sourceUrl": "https://cs.flypeach.com/hc/ko/articles/4659141575326-%EC%9D%98%EC%95%BD%ED%92%88%EC%9D%80-%EA%B8%B0%EB%82%B4%EB%B0%98%EC%9E%85-%EA%B0%80%EB%8A%A5%ED%95%9C%EA%B0%80%EC%9A%94",
+      "additionalSourceUrls": [
+        "https://www.flypeach.com/lm/ai/airports/special_support/medical"
+      ]
     },
     {
       "phraseId": "GTR-021",
@@ -454,18 +457,21 @@
       "alternativeJapanese": [
         "薬の温度管理に使う保冷剤の持込み条件を確認したいです。"
       ],
-      "usageNote": "일반 겔류 제한과 의료용 보냉제 취급은 구분. 항공사별 확인.",
+      "usageNote": "항공사·출발 공항에 최신 조건을 확인하기 위한 질문 문장이다. ANA는 국제선 약품 보냉용 보냉제(액체)의 경우 외장에 약품용임이 드러나거나, 약품이 보냉을 필요로 한다는 의료기관의 영문 증명서를 소지할 것을 권고한다. MLIT FAQ는 2007-05-07 기준의 오래된 정부 안내이므로 현재 모든 공항·항공사에서 동일하게 허용된다는 뜻이 아니다. 항공사별 규정을 별도로 확인한다.",
       "context": "보냉제",
       "riskLevel": "high",
-      "verificationStatus": "verified_official",
+      "verificationStatus": "verified_usage",
       "checkedAt": "2026-12-27T20:50:00+09:00",
       "sourceAgent": "gpt",
       "translationDirection": "ko_to_ja",
       "formalityLevel": "polite",
       "japaneseReading": null,
-      "sourceType": "official_regulatory_or_manufacturer",
-      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다.",
-      "sourceUrl": "https://www.mlit.go.jp/koku/03_information/13_motikomiseigen/faq.pdf"
+      "sourceType": "authored_translation_usage",
+      "evidenceNote": "ANA 공식 의료 지원 안내(https://www.ana.co.jp/ja/jp/guide/flight_service_info/assist/medical-medicine/)는 약품 보냉용 보냉제(액체)를 국제선에 가져갈 때 외장으로 약품용임을 식별하거나, 약품이 보냉을 필요로 한다는 의료기관 영문 증명서를 소지하도록 권고한다. 기내 약제 보관·냉장은 불가하며 자체 보냉 용기를 준비하도록 안내한다. 추가 참고 MLIT FAQ(https://www.mlit.go.jp/koku/03_information/13_motikomiseigen/faq.pdf)는 문서 자체에 '2007年5月7日現在'라고 명시된 오래된 정부 FAQ로, 의료용 보냉제를 약과 함께 '医薬品'으로 검사원에게 신청하는 일반 설명이 있으나 현행 항공사·공항의 승인을 보증하지 않는다. 이 레코드는 최신 절차를 묻는 번역 문장으로 유지하며, 특정 항공사의 허용이나 2～8℃ 유지 보장을 단정하지 않는다.",
+      "sourceUrl": "https://www.ana.co.jp/ja/jp/guide/flight_service_info/assist/medical-medicine/",
+      "additionalSourceUrls": [
+        "https://www.mlit.go.jp/koku/03_information/13_motikomiseigen/faq.pdf"
+      ]
     },
     {
       "phraseId": "GTR-022",
@@ -802,11 +808,12 @@
       "riskLevel": "high",
       "verificationStatus": "verified_official",
       "sourceUrls": [
-        "https://cs.flypeach.com/hc/ko/articles/4659141575326-%EC%9D%98%EC%95%BD%ED%92%88%EC%9D%80-%EA%B8%B0%EB%82%B4%EB%B0%98%EC%9E%85-%EA%B0%80%EB%8A%A5%ED%95%9C%EA%B0%80%EC%9A%94"
+        "https://cs.flypeach.com/hc/ko/articles/4659141575326-%EC%9D%98%EC%95%BD%ED%92%88%EC%9D%80-%EA%B8%B0%EB%82%B4%EB%B0%98%EC%9E%85-%EA%B0%80%EB%8A%A5%ED%95%9C%EA%B0%80%EC%9A%94",
+        "https://www.flypeach.com/lm/ai/airports/special_support/medical"
       ],
       "checkedAt": "2026-12-27T20:50:00+09:00",
       "sourceAgent": "gpt",
-      "note": "Peach 정책을 다른 항공사에 일반화하지 않음."
+      "note": "Peach 한정. 일반 의약품 FAQ와 별도 의료 지원 안내를 구분한다. 자기주사기 예시는 인슐린·에피펜이며 마운자로의 제품별 승인 근거가 아니다. 다른 항공사에 일반화하지 않는다."
     },
     {
       "testId": "GPT-TEST-09",
