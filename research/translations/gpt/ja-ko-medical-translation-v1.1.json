@@ -584,7 +584,7 @@
       "verificationStatus": "verified_usage",
       "checkedAt": "2026-12-27T20:50:00+09:00",
       "sourceAgent": "gpt",
-      "translationDirection": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12",
+      "translationDirection": "ja_to_ko",
       "formalityLevel": "polite",
       "japaneseReading": null,
       "sourceType": "authored_translation_usage",
@@ -697,10 +697,10 @@
     {
       "testId": "GPT-TEST-06",
       "category": "호텔 배송·결제",
-      "direction": "ko_to_ja",
-      "originalText": "호텔 배송이 가능합니까? 냉장 배송비와 결제 시점도 알려 주십시오.",
-      "translatedText": "ホテルへの配送は可能でしょうか。冷蔵配送の料金と支払いのタイミングも教えてください。",
-      "backTranslation": "호텔로 배송할 수 있나요? 냉장 배송 요금과 결제 시점도 알려주시겠습니까?",
+      "direction": "ja_to_ko",
+      "originalText": "ホテルへの配送は可能でしょうか。冷蔵配送の料金と支払いのタイミングも教えてください。",
+      "translatedText": "호텔로 배송할 수 있습니까? 냉장 배송 요금과 결제 시점도 알려 주십시오.",
+      "backTranslation": "호텔로 배송이 가능합니까? 냉장 배송 비용과 결제 시점을 알려주시겠습니까?",
       "riskLevel": "high",
       "verificationStatus": "verified_usage",
       "sourceUrls": [
@@ -713,10 +713,10 @@
     {
       "testId": "GPT-TEST-07",
       "category": "증명서",
-      "direction": "ko_to_ja",
-      "originalText": "영문 처방전과 의약품 증명서를 발급할 수 있습니까? 각각의 비용도 알려 주십시오.",
-      "translatedText": "英文の処方箋と薬剤証明書を発行できますか。それぞれの発行費用も教えてください。",
-      "backTranslation": "영문 처방전과 약품 증명서를 발급할 수 있습니까? 각각의 발급 비용도 알려주시겠습니까?",
+      "direction": "ja_to_ko",
+      "originalText": "英文の処方箋と薬剤証明書を発行できますか。それぞれの発行費用も教えてください。",
+      "translatedText": "영문 처방전과 의약품 증명서를 발급할 수 있습니까? 각각의 발급 비용도 알려 주십시오.",
+      "backTranslation": "영문 처방전과 약제 증명서를 발급할 수 있습니까? 각 발급 비용도 알려주시겠습니까?",
       "riskLevel": "medium",
       "verificationStatus": "verified_usage",
       "sourceUrls": [
@@ -729,10 +729,10 @@
     {
       "testId": "GPT-TEST-08",
       "category": "기내 반입",
-      "direction": "ko_to_ja",
-      "originalText": "처방받은 주사약과 처방전 사본을 기내에 반입할 수 있습니까? 기내 냉장 보관은 불가능한가요?",
-      "translatedText": "処方された注射薬と処方箋のコピーを機内に持ち込めますか。機内で冷蔵保管することはできませんか。",
-      "backTranslation": "처방받은 주사약과 처방전 사본을 기내에 가져갈 수 있습니까? 기내에서 냉장 보관할 수는 없습니까?",
+      "direction": "ja_to_ko",
+      "originalText": "処方された注射薬と処方箋のコピーを機内に持ち込めますか。機内で冷蔵保管することはできませんか。",
+      "translatedText": "처방받은 주사약과 처방전 사본을 기내에 반입할 수 있습니까? 기내에서 냉장 보관할 수는 없습니까?",
+      "backTranslation": "처방받은 주사약과 처방전 사본을 기내에 가지고 탈 수 있습니까? 기내 냉장 보관은 불가능한가요?",
       "riskLevel": "high",
       "verificationStatus": "verified_official",
       "sourceUrls": [
@@ -745,10 +745,10 @@
     {
       "testId": "GPT-TEST-09",
       "category": "세관 신고",
-      "direction": "ko_to_ja",
-      "originalText": "본인 치료 목적으로 처방된 약을 휴대해 출입국할 때 어느 세관에 어떤 서류를 확인해야 합니까?",
-      "translatedText": "自分の治療目的で処方された薬を携帯して出入国する場合、どの税関にどの書類を確認すればよいですか。",
-      "backTranslation": "본인 치료 목적으로 처방된 약을 휴대해 출입국할 때 어느 세관에 어떤 서류를 확인해야 합니까?",
+      "direction": "ja_to_ko",
+      "originalText": "自分の治療目的で処方された薬を携帯して出入国する場合、どの税関にどの書類を確認すればよいですか。",
+      "translatedText": "본인 치료 목적으로 처방된 약을 휴대해 출입국할 때 어느 세관에 어떤 서류를 확인해야 합니까?",
+      "backTranslation": "본인 치료 목적으로 처방받은 약을 가지고 출입국할 때 어떤 세관에 어떤 서류를 확인해야 합니까?",
       "riskLevel": "high",
       "verificationStatus": "pending",
       "sourceUrls": [
@@ -763,10 +763,10 @@
     {
       "testId": "GPT-TEST-10",
       "category": "냉장 보관·운송",
-      "direction": "ko_to_ja",
-      "originalText": "동결하지 않고 빛을 피해서 2~8℃로 운송할 수 있습니까? 제조사가 권장하는 운송 방법이 있습니까?",
-      "translatedText": "凍結させず、遮光して2～8℃で輸送できますか。メーカーが推奨する輸送方法はありますか。",
-      "backTranslation": "얼리지 않고 빛을 차단해 2~8℃로 운송할 수 있습니까? 제조사가 권장하는 운송 방법이 있습니까?",
+      "direction": "ja_to_ko",
+      "originalText": "凍結させず、遮光して2～8℃で輸送できますか。メーカーが推奨する輸送方法はありますか。",
+      "translatedText": "동결하지 않고 빛을 차단해 2~8℃로 운송할 수 있습니까? 제조사가 권장하는 운송 방법이 있습니까?",
+      "backTranslation": "얼리지 않고 빛을 피해서 2~8℃로 운송할 수 있습니까? 제조사가 추천하는 운반 방법이 있습니까?",
       "riskLevel": "critical",
       "verificationStatus": "verified_official",
       "sourceUrls": [
@@ -815,6 +815,7 @@
     "GPT 독립 작성. Pickle/Muse 결과 복사 없음.",
     "공식 근거로 확인한 의학적 사실과 GPT 작성 회화문을 구분.",
     "의료적 결정·처방·수령·통관을 번역만으로 확정하지 않음.",
-    "정적 문장 검증이며 음성인식·실시간 통역 런타임 테스트는 아님."
+    "정적 문장 검증이며 음성인식·실시간 통역 런타임 테스트는 아님.",
+    "실전 테스트 10건은 한국어→일본어 5건, 일본어→한국어 5건으로 양방향 구성."
   ]
 }
