@@ -318,8 +318,8 @@
       "part": 1,
       "totalParts": 3,
       "recordCount": 43,
-      "bytes": 1035355,
-      "sha256": "aa4d7ee875fc770d1614235b7612e170b97ae7644b3d1d276ca9b68fe078eb5b"
+      "bytes": 1039107,
+      "sha256": "33357881e3b966b370359b2d3376a4b43c18e7fab27a71ef5bd248138c3e0fe8"
     },
     {
       "path": "data/clinics/part-02.json",
@@ -342,8 +342,8 @@
       "part": 3,
       "totalParts": 3,
       "recordCount": 15,
-      "bytes": 319455,
-      "sha256": "b93b3d47e09dae5ccf72827b5044bae3b57e0120c80025e7d32e9f5f0256f5a1"
+      "bytes": 319924,
+      "sha256": "8fca86b5a0975c116a9c417093f7125618eec00fb3ac933f50ba380b988fa187"
     },
     {
       "path": "data/muse-history/clinics/part-01.json",
@@ -613,7 +613,7 @@
     }
   ],
   "fileCount": 35,
-  "totalBytes": 6631756,
+  "totalBytes": 6635977,
   "maxFileBytes": 1042705,
   "maxFilePath": "data/clinics/part-02.json",
   "museRecheck": {
