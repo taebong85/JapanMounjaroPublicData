@@ -1,0 +1,165 @@
+{
+  "schemaVersion": "1.0",
+  "designVersion": "translation-integration-v1.0",
+  "generatedFromMainCommit": "812c9a2320543af1253cb8764b87c2dd0a6857bf",
+  "note": "Expected behaviours for the future runtime normalizer/filter. These are acceptance tests, not evidence that app code has been implemented.",
+  "cases": [
+    {
+      "id": "NORM-001",
+      "source": "pickle:PKL-INT-001",
+      "assert": "directions",
+      "expected": [
+        "ko_to_ja",
+        "ja_to_ko"
+      ],
+      "reason": "Pickle bidirectional expands to two search directions without duplicating the source record."
+    },
+    {
+      "id": "NORM-002",
+      "source": "muse:muse-v1.1-001",
+      "assert": "directions",
+      "expected": [
+        "ko_to_ja"
+      ],
+      "reason": "Muse ko-ja is normalized."
+    },
+    {
+      "id": "NORM-003",
+      "source": "muse:muse-v1.1-001",
+      "assert": "alternativeJapaneseTexts",
+      "expected": [
+        "外国人の方の診療"
+      ],
+      "reason": "Muse scalar alternative becomes one-item array."
+    },
+    {
+      "id": "NORM-004",
+      "source": "gpt:GTR-001",
+      "assert": "directions",
+      "expected": [
+        "ko_to_ja"
+      ],
+      "reason": "GPT underscore enum is preserved."
+    },
+    {
+      "id": "GATE-001",
+      "source": "pickle:PKL-INT-143",
+      "assert": "productionEligible",
+      "expected": true,
+      "reason": "verified_official plus text, URL, known direction and risk allows display; critical confirmation guard still applies."
+    },
+    {
+      "id": "GATE-002",
+      "source": "muse:muse-v1.1-005",
+      "assert": "productionEligible",
+      "expected": false,
+      "reason": "pending is research-only even if the wording is usable."
+    },
+    {
+      "id": "GATE-003",
+      "source": "gpt:GTR-022",
+      "assert": "productionEligible",
+      "expected": false,
+      "reason": "pending is research-only even with reference URLs."
+    },
+    {
+      "id": "RISK-001",
+      "source": "gpt:GTR-024",
+      "assert": "audioRequiresConfirmation",
+      "expected": true,
+      "reason": "critical dosage/storage conditions require user confirmation before audio/copy."
+    },
+    {
+      "id": "READ-001",
+      "source": "gpt:GTR-001",
+      "assert": "japaneseReading",
+      "expected": null,
+      "reason": "Do not synthesize or invent missing reading data."
+    },
+    {
+      "id": "DUP-001",
+      "sources": [
+        "pickle:PKL-INT-001",
+        "muse:muse-v1.1-002"
+      ],
+      "assert": "sameExactPairPresentationGroup",
+      "expected": true,
+      "reason": "Exact Korean and Japanese pair can share one presentation group; both records and sources remain."
+    },
+    {
+      "id": "DUP-002",
+      "sources": [
+        "pickle:PKL-INT-002",
+        "muse:muse-v1.1-003"
+      ],
+      "assert": "sameExactPairPresentationGroup",
+      "expected": true,
+      "reason": "Exact pair grouping is view-only."
+    },
+    {
+      "id": "DUP-003",
+      "sources": [
+        "pickle:PKL-INT-013",
+        "muse:muse-v1.1-005"
+      ],
+      "assert": "sameExactPairPresentationGroup",
+      "expected": false,
+      "reason": "Same Korean idea but different Japanese wording; preserve distinct variants. Muse record remains excluded while pending."
+    },
+    {
+      "id": "TEST-001",
+      "source": "pickle:PKL-BIT-001",
+      "assert": "phraseTestLinks",
+      "expected": [
+        "pickle:PKL-INT-056",
+        "pickle:PKL-INT-057"
+      ],
+      "reason": "Use explicit linkedPhraseIds only."
+    },
+    {
+      "id": "TEST-002",
+      "source": "gpt:GPT-TEST-08",
+      "assert": "phraseTestLinks",
+      "expected": [],
+      "reason": "Do not infer phrase-level test coverage when no phraseId link exists."
+    },
+    {
+      "id": "COUNT-001",
+      "assert": "rawRecordCount",
+      "expected": 228,
+      "reason": "143 Pickle + 55 Muse + 30 GPT; raw team records are all preserved."
+    },
+    {
+      "id": "COUNT-002",
+      "assert": "productionCandidateCount",
+      "expected": 178,
+      "reason": "136 Pickle + 13 Muse + 29 GPT."
+    },
+    {
+      "id": "COUNT-003",
+      "assert": "researchOnlyCount",
+      "expected": 50,
+      "reason": "7 Pickle + 42 Muse + 1 GPT."
+    },
+    {
+      "id": "COUNT-004",
+      "assert": "exactCrossTeamPairMatches",
+      "expected": 5,
+      "reason": "Pickle and Muse exact primary Korean+Japanese pair matches; group only for presentation."
+    },
+    {
+      "id": "GATE-004",
+      "source": "pickle:PKL-INT-027",
+      "assert": "productionEligible",
+      "expected": false,
+      "reason": "This source record is explicitly conflicting and must remain research-only."
+    },
+    {
+      "id": "GATE-005",
+      "source": "pickle:PKL-INT-141",
+      "assert": "productionEligible",
+      "expected": false,
+      "reason": "This source record is explicitly rejected and must never be a normal translation output."
+    }
+  ]
+}
