@@ -45,16 +45,18 @@
         "changeEvents": 181
       },
       "muse": {
-        "researchHistory": 282,
-        "priceHistory": 278,
-        "sourceHistory": 22,
+        "researchHistory": 297,
+        "priceHistory": 293,
+        "sourceHistory": 23,
         "clinics": 36,
-        "routes": 21
+        "routes": 21,
+        "changeEvents": 15
       },
       "topLevelMuseMirror": {
-        "researchHistory": 282,
-        "priceHistory": 278,
-        "sourceHistory": 22
+        "researchHistory": 297,
+        "priceHistory": 293,
+        "sourceHistory": 23,
+        "changeEvents": 15
       },
       "chatgpt": {
         "clinicVerifications": 62,
@@ -124,7 +126,8 @@
       "data/muse-history/priceHistory/part-01.json",
       "data/muse-history/researchHistory/part-01.json",
       "data/muse-history/routes/part-01.json",
-      "data/muse-history/sourceHistory/part-01.json"
+      "data/muse-history/sourceHistory/part-01.json",
+      "data/muse-history/changeEvents/part-01.json"
     ],
     "archive": [
       "data/archive/lodgingLodgingBackfill2026_12_24.json",
@@ -349,6 +352,19 @@
       "sha256": "8f3a96cff7963cb3583278a6401a664aea3de2912fc54aaa50064787b5f5623b"
     },
     {
+      "path": "data/muse-history/changeEvents/part-01.json",
+      "collection": "muse.changeEvents",
+      "datasetId": "muse-history",
+      "sourcePath": "archive.muse.changeEvents",
+      "recordType": "array",
+      "part": 1,
+      "totalParts": 1,
+      "recordCount": 15,
+      "bytes": 8809,
+      "sha256": "6792e1d8b8386d3eba4204502e44ed8e52837a48fe66508a39609d22e0b7fd8a",
+      "note": "Muse 전용 append-only changeEvents (v1.1 신설)."
+    },
+    {
       "path": "data/muse-history/clinics/part-01.json",
       "collection": "muse.clinics",
       "datasetId": "muse-history",
@@ -380,9 +396,9 @@
       "recordType": "array",
       "part": 1,
       "totalParts": 1,
-      "recordCount": 278,
-      "bytes": 111704,
-      "sha256": "f394b77f942e308ecf110a96c3c0bcbfeadfbbbb490079d45ccb7ae207ba3728",
+      "recordCount": 293,
+      "bytes": 121650,
+      "sha256": "bf3dce51a5109e71cb0262e74d9fc74f6f517f14b8dcb5c81bb41bf2b128bb63",
       "mirrors": [
         {
           "sourcePath": "priceHistory"
@@ -398,9 +414,9 @@
       "recordType": "array",
       "part": 1,
       "totalParts": 1,
-      "recordCount": 282,
-      "bytes": 286234,
-      "sha256": "b5436e9a7534c11a44f81543474f4d883684d0069fe1a6191d2f93bacf44070d",
+      "recordCount": 297,
+      "bytes": 385889,
+      "sha256": "c464831d471e6f252c8beb25ffa457e704a66a5dfc5d9b16695e7515e2f0febd",
       "mirrors": [
         {
           "sourcePath": "researchHistory"
@@ -428,9 +444,9 @@
       "recordType": "array",
       "part": 1,
       "totalParts": 1,
-      "recordCount": 22,
-      "bytes": 40260,
-      "sha256": "22a4b11dc8fd063d6416a23129ed40f97e3e49e84d1800438ca68f524a7b299c",
+      "recordCount": 23,
+      "bytes": 41918,
+      "sha256": "2220c37ecf713bb44409337fe2a4636a99d34f455211ca3ffbeb020b8009bd4d",
       "mirrors": [
         {
           "sourcePath": "sourceHistory"
@@ -554,9 +570,9 @@
       "recordType": "array",
       "part": 1,
       "totalParts": 1,
-      "recordCount": 278,
-      "bytes": 111705,
-      "sha256": "87ba38b631cdef95fe4c84a6fb8a957ae2c5e66ebe1521d9faedb7dc6bdb412e",
+      "recordCount": 293,
+      "bytes": 121651,
+      "sha256": "e6906434755b0dcba4a5235d070fb89b9b639ea0a29e5baa0d23aeb7d5be4e50",
       "mirrors": [
         {
           "sourcePath": "archive.muse.priceHistory",
@@ -627,8 +643,8 @@
       "note": "메인 비용 비교 제외 병원의 경량 목록. 전체 원본 레코드는 data/archive/unpriced-clinics-full/ 에 100% 보존."
     }
   ],
-  "fileCount": 36,
-  "totalBytes": 7043428,
+  "fileCount": 37,
+  "totalBytes": 7173442,
   "maxFileBytes": 1033502,
   "maxFilePath": "data/clinics/part-02.json",
   "museRecheck": {
@@ -1001,7 +1017,7 @@
     "checkedAt": "2026-12-27T15:44:25+09:00",
     "fxJpyKrw100": 826.79,
     "branch": "pickle/expand-v1.1-2026-12-27-1535",
-    "baseMain": "3816e8e389b1550168d6fc6357b241134eeb4190",
+    "baseMain": "3816e8e389b1550168d6fc6357b241134eeb4190 → 1edf58f0f7d5c9fad317d868ec2d1e612ebaa01d (merged origin/main: Muse v1.1 2026-12-27 15:35 KST)",
     "note": "2026-12-27 v1.1 기능 확장 연동 조사 (PR 브랜치 제출, main 직접 푸시 아님) — ① 기존 14곳 v1.1 보완(featureSupport 10·expectedCostBreakdown 4·transportSchedule 4·lodgingOptions 3) + 신규 12곳 contact·booking·businessHours·featureSupport·expectedCostBreakdown·transportSchedule 추가. ② 교통 transportSchedule 38/38 구조화(잔여 25건 추가). ③ 교토 1박 숙박 신규 실조회(트립닷컴 2027-02-17~18 성인 1명, 4곳) + 기존 12/24 조회분 도쿄·후쿠오카·가고시마 병원 연결 — inRoomFridge·medicationStorageSuitability 분리. ④ 신규 컬렉션 data/travel-prep/part-01.json(냉장 운송·항공·세관 공식 안내 5 records). ⑤ changeEvents 기존 80건 보존 + 101건 append(누계 181). researchHistory 373→383(RH-0372~0381), sourceHistory 252→300(+48). 가격 변동 0(priceHistory 156 유지). ⑥ 기존 키·값 변경 0, 삭제 0, Muse·GPT namespace 기존 필드 변경 0, 제외 대상 0.",
     "previousCheckId": "2026-12-27-1240-v1-expansion",
     "previousCheckedAt": "2026-12-27T04:15:44.148Z",
@@ -1020,9 +1036,9 @@
       "picklePriceHistory": 156,
       "pickleSourceHistory": 300,
       "pickleChangeEvents": 181,
-      "museResearchHistory": 282,
-      "musePriceHistory": 278,
-      "museSourceHistory": 22,
+      "museResearchHistory": 297,
+      "musePriceHistory": 293,
+      "museSourceHistory": 23,
       "chatgpt": [
         62,
         38,
@@ -1033,6 +1049,12 @@
       "routes": 73,
       "transportDeals": 38,
       "travelPrep": 5
+    },
+    "museHistoryCounts": {
+      "researchHistory": 297,
+      "priceHistory": 293,
+      "sourceHistory": 23,
+      "changeEvents": 15
     }
   },
   "chinaRemoval": {
@@ -1152,8 +1174,8 @@
     "file": "data/transport-deals/part-01.json",
     "collection": "transportDeals",
     "recordCount": 38,
-    "bytes": 191144,
-    "sha256": "5becc3519bb37adbafeb98ca245fbfe0465e637a121578a729d83208d16b0f93",
+    "bytes": 166421,
+    "sha256": "db368a5f7e97a185a3ba0c01e3b27e5c5e1b6dc86a91148be6721a3552438ec2",
     "window": {
       "from": "2027-02-15",
       "to": "2027-03-03",
@@ -1184,7 +1206,7 @@
       "RH-0355"
     ]
   },
-  "reportedGeneratedAt": "2026-12-27T12:43:59+09:00",
+  "reportedGeneratedAt": "2026-12-27T15:44:25+09:00",
   "generatedAtPrecision": "second",
   "timestampPolicy": "When an exported clock time is later than the system-verified current time, preserve the originally reported value in reported* and retain only the verified calendar date. Exact times are asserted only when independently checked during this review.",
   "lastCorrection": {
