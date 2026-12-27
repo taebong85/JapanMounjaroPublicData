@@ -63,20 +63,6 @@
       "reason": "pending is research-only even with reference URLs."
     },
     {
-      "id": "GATE-004",
-      "source": "pickle:record-with-conflicting-status",
-      "assert": "productionEligible",
-      "expected": false,
-      "reason": "conflicting status is never normal output."
-    },
-    {
-      "id": "GATE-005",
-      "source": "pickle:record-with-unknown-status",
-      "assert": "productionEligible",
-      "expected": false,
-      "reason": "unknown status fails closed."
-    },
-    {
       "id": "RISK-001",
       "source": "gpt:GTR-024",
       "assert": "audioRequiresConfirmation",
@@ -160,6 +146,20 @@
       "assert": "exactCrossTeamPairMatches",
       "expected": 5,
       "reason": "Pickle and Muse exact primary Korean+Japanese pair matches; group only for presentation."
+    },
+    {
+      "id": "GATE-004",
+      "source": "pickle:PKL-INT-027",
+      "assert": "productionEligible",
+      "expected": false,
+      "reason": "This source record is explicitly conflicting and must remain research-only."
+    },
+    {
+      "id": "GATE-005",
+      "source": "pickle:PKL-INT-141",
+      "assert": "productionEligible",
+      "expected": false,
+      "reason": "This source record is explicitly rejected and must never be a normal translation output."
     }
   ]
 }
