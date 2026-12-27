@@ -4,7 +4,7 @@
   "dataset": "JapanMounjaroPublicData",
   "repository": "taebong85/JapanMounjaroPublicData",
   "branch": "main",
-  "generatedAt": "2026-12-27T15:44:25+09:00",
+  "generatedAt": "2026-12-27T16:26:37+09:00",
   "chunkRule": {
     "maxBytes": 1048576,
     "strictLessThanMaxBytes": true,
@@ -61,11 +61,11 @@
       "chatgpt": {
         "clinicVerifications": 62,
         "priceHistory": 38,
-        "researchHistory": 22,
-        "sourceHistory": 25,
+        "researchHistory": 26,
+        "sourceHistory": 33,
         "featureSupportClinics": 4,
-        "changeEvents": 13,
-        "featureSupportSnapshots": 4
+        "changeEvents": 15,
+        "featureSupportSnapshots": 5
       }
     },
     "onlineClinicsWithPickupOptimizationFields": 71,
@@ -130,15 +130,16 @@
       "data/muse-history/changeEvents/part-01.json"
     ],
     "archive": [
+      "data/archive/chatgpt/part-01.json",
+      "data/archive/chatgpt/part-02.json",
+      "data/archive/chatgpt/part-03.json",
+      "data/archive/chatgpt/part-04.json",
+      "data/archive/chatgpt/part-05.json",
       "data/archive/lodgingLodgingBackfill2026_12_24.json",
       "data/archive/mergeMetadata.json",
       "data/archive/onlinePickupBackfill2026_12_24.json",
       "data/archive/root-meta.json",
-      "data/archive/travelCostBackfill.json",
-      "data/archive/chatgpt/part-01.json",
-      "data/archive/chatgpt/part-02.json",
-      "data/archive/chatgpt/part-03.json",
-      "data/archive/chatgpt/part-04.json"
+      "data/archive/travelCostBackfill.json"
     ],
     "sources": "data/archive/sources.json",
     "mergeMetadata": "data/archive/mergeMetadata.json",
@@ -148,7 +149,8 @@
       "data/archive/chatgpt/part-01.json",
       "data/archive/chatgpt/part-02.json",
       "data/archive/chatgpt/part-03.json",
-      "data/archive/chatgpt/part-04.json"
+      "data/archive/chatgpt/part-04.json",
+      "data/archive/chatgpt/part-05.json"
     ],
     "transportDeals": [
       "data/transport-deals/part-01.json"
@@ -178,10 +180,10 @@
       "sourcePath": "archive.chatgpt",
       "recordType": "object",
       "part": 1,
-      "totalParts": 4,
+      "totalParts": 5,
       "recordCount": 14,
-      "bytes": 13451,
-      "sha256": "bc190547f68496e66f4ca5e8f8aefda099013850b4c836c93800f0dca796a1ba"
+      "bytes": 13450,
+      "sha256": "f5bff0771cea5c63c9aab43e2363263699b315276ac012bafee3127ca0576a6a"
     },
     {
       "path": "data/archive/chatgpt/part-02.json",
@@ -190,10 +192,10 @@
       "sourcePath": "archive.chatgpt",
       "recordType": "object",
       "part": 2,
-      "totalParts": 4,
+      "totalParts": 5,
       "recordCount": 11,
-      "bytes": 10234,
-      "sha256": "750b87f03149ccc99939f5e47957d33b729450b56c39c437bb4e9c549f2dcd0e"
+      "bytes": 10233,
+      "sha256": "0ff68139bd843f1441c2515b778b018e8bfc21281b555579fcfd30d7da4c6403"
     },
     {
       "path": "data/archive/chatgpt/part-03.json",
@@ -202,10 +204,10 @@
       "sourcePath": "archive.chatgpt",
       "recordType": "object",
       "part": 3,
-      "totalParts": 4,
+      "totalParts": 5,
       "recordCount": 16,
-      "bytes": 9998,
-      "sha256": "2423fe538c4b7f7f655102f66aa39b9070b10deb300e8865d054d96f988e5ab1"
+      "bytes": 9997,
+      "sha256": "ee9ff8d98f012f2da5078008dc47bbf317ebeccfdc5a7bbaa18add006e2a8e5e"
     },
     {
       "path": "data/archive/chatgpt/part-04.json",
@@ -214,10 +216,22 @@
       "sourcePath": "archive.chatgpt",
       "recordType": "object",
       "part": 4,
-      "totalParts": 4,
+      "totalParts": 5,
       "recordCount": 110,
       "bytes": 132722,
-      "sha256": "ba607ccb7007809ebf6f458d6f881c04ff020ff19664f4dc04281a3c00cf845b"
+      "sha256": "94123512df614f10bf484f10524257f66134b169095c25c8656a971f9eb94dd5"
+    },
+    {
+      "path": "data/archive/chatgpt/part-05.json",
+      "collection": "archive.chatgpt",
+      "datasetId": "archive-chatgpt",
+      "sourcePath": "archive.chatgpt",
+      "recordType": "object",
+      "part": 5,
+      "totalParts": 5,
+      "recordCount": 13,
+      "bytes": 17785,
+      "sha256": "db3c686787a33f4c39eb8e6998f8868f5d2a88c741fa7aa2b89152d5931ccb00"
     },
     {
       "path": "data/archive/lodgingLodgingBackfill2026_12_24.json",
@@ -643,8 +657,8 @@
       "note": "메인 비용 비교 제외 병원의 경량 목록. 전체 원본 레코드는 data/archive/unpriced-clinics-full/ 에 100% 보존."
     }
   ],
-  "fileCount": 37,
-  "totalBytes": 7173442,
+  "fileCount": 38,
+  "totalBytes": 7191224,
   "maxFileBytes": 1033502,
   "maxFilePath": "data/clinics/part-02.json",
   "museRecheck": {
@@ -1042,8 +1056,8 @@
       "chatgpt": [
         62,
         38,
-        22,
-        25
+        26,
+        33
       ],
       "clinics": 218,
       "routes": 73,
@@ -1055,6 +1069,15 @@
       "priceHistory": 293,
       "sourceHistory": 23,
       "changeEvents": 15
+    },
+    "chatgptHistoryCounts": {
+      "clinicVerifications": 62,
+      "priceHistory": 38,
+      "researchHistory": 26,
+      "sourceHistory": 33,
+      "featureSupportClinics": 4,
+      "changeEvents": 15,
+      "featureSupportSnapshots": 5
     }
   },
   "chinaRemoval": {
@@ -1119,9 +1142,9 @@
       "changeEvents": 181
     },
     "museHistoryCounts": {
-      "researchHistory": 282,
-      "priceHistory": 278,
-      "sourceHistory": 22
+      "researchHistory": 297,
+      "priceHistory": 293,
+      "sourceHistory": 23
     },
     "archiveCounts": {
       "pickleClinics": 193,
@@ -1163,11 +1186,11 @@
     "chatgptHistoryCounts": {
       "clinicVerifications": 62,
       "priceHistory": 38,
-      "researchHistory": 22,
-      "sourceHistory": 25,
+      "researchHistory": 26,
+      "sourceHistory": 33,
       "featureSupportClinics": 4,
-      "changeEvents": 13,
-      "featureSupportSnapshots": 4
+      "changeEvents": 15,
+      "featureSupportSnapshots": 5
     }
   },
   "transportDeals": {
@@ -1247,5 +1270,14 @@
     "sha256": "850b4daf6171de0b463c796b5a4db2578fda0f0cba274d5bb3284661bfd90a86",
     "checkedAt": "2026-12-27T15:44:25+09:00",
     "note": "v1.1 냉장 운송·여행 준비 공식 조사(제조사 보관·항공사 기내 반입·한국/일본 세관·후생노동성). 미확인 항목은 각 레코드 unverified[]에 명시."
+  },
+  "coordinatorIntegration": {
+    "checkedAt": "2026-12-27T16:26:37+09:00",
+    "baseCommit": "401b7bf66f142e56171d3d8df88d9ff1588e7b5e",
+    "sourcePullRequests": [
+      16,
+      17
+    ],
+    "note": "Pickle v1.1 PR #16 merged first; GPT v1.1 archive PR #17 records integrated onto the new main. GPT archive records in parts 01-04 preserved; part-05 appended. Shared manifest counters reconciled to the latest Pickle/Muse/GPT namespaces."
   }
 }
