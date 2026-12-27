@@ -1,29 +1,36 @@
 # 한↔일 양방향 통역 v1.1 — 분야별 조사 결과 요약 (Pickle 독립 조사)
 
 - 작성: Pickle 독립 조사 (`sourceAgent: pickle`)
-- 조사·확인 시각: 2026-12-27 (KST) / 데이터 생성 시각: 2026-12-27T20:55:46+09:00
+- 조사·확인 시각: 2026-12-27 (KST) / 데이터 생성 시각: 2026-12-27T21:30:07+09:00 / 데이터 개정: v1.1.1 (한·일 입국 규정 분리 보완)
 - 대상: 한국어↔일본어 양방향 통역 데이터 v1.1 (병원·마운자로·실전 회화·여행/공항·고위험 오역)
-- **방법**: 공식 출처(日本イーライリリー 添付文書·PMDA·후생노동성·근기후생국·일본 세관·국토교통성·간사이공항·피치항공·에어서울·제주항공·에어부산·일본 병원 공식 페이지)를 2026-12-27(KST)에 `web_fetch`/`web_search`로 직접 확인해 Pickle이 독립 작성. 다른 AI 팀 결과는 복사·참조하지 않음.
+- **방법**: 공식 출처(日本イーライリリー 添付文書·PMDA·후생노동성·근기후생국·일본 세관·국토교통성·간사이공항·피치항공·에어서울·제주항공·에어부산·일본 병원 공식 페이지·한국 관세청·인천공항본부세관)를 2026-12-27(KST)에 `web_fetch`/`web_search`/curl로 확인해 Pickle이 독립 작성. 다른 AI 팀 결과는 복사·참조하지 않음.
 - 개인정보(환자 이름·전화번호·예약번호·실제 병원 답변 원문) 없음. 의학적 처방·용량 권고 아님(첨부문서 기재 인용).
+
+### v1.1.1 보완 요약 (한·일 입국 규정 분리)
+
+- **한국 입국 규정 추가**: `PKL-INT-114`(기존 질문 문장 보존, 공식 근거·상태 갱신) + `PKL-INT-143`(신규 답변 문장). 근거는 관세청·식약처 공동 발표(2026-11-11 게시, 2026-11-12 시행)와 인천공항본부세관 안내(2026-11-16 게시)를 2026-12-27(KST) 직접 확인.
+- **일본 입국 기준 명시**: `PKL-INT-107`·`108`·`109`·`110`·`111`·`122` 6건의 한국어·일본어 문장과 `context`를 '일본 입국' 기준으로 수정. 한국 입국 레코드(`114`·`143`)는 `context`를 `한국 입국 세관·의약품 휴대 반입 안내 (일본 입국 기준과 별도)`로 구분.
+- **공식 출처 검증 수준**: `PKL-INT-011`·`017`·`049`의 출처 페이지 본문을 `web_fetch`로 직접 취득해 확인. `sources.json` 각 출처에 `verificationMethod`(`direct_fetch` | `search_excerpt` | `unavailable`) 명시.
+- **한국 입국 핵심 내용**: 자가 치료 목적·국내외 정상 의료체계 처방·구매(정식 허가 의약품) 의약품은 총 6병(6병 초과 시 의약품 용법상 3개월 복용량)까지 개인 휴대 반입 허용. 인천공항본부세관은 마운자로프리필드펜주 3개월분을 12개로 예시. 마약류 성분 함유 의약품·별도 통관 요건 의약품은 별도 규정.
 
 ## 1. 수량 요약
 
 | 구분 | 값 |
 |---|---|
-| 전체 레코드 | **142건** |
+| 전체 레코드 | **143건** |
 | · 병원 실전 회화 (Q↔A) (`clinic_conversation`) | 42 |
 | · 병원·의료 전문 용어 (`hospital_medical_term`) | 28 |
 | · 오역·문맥 주의 (고위험) (`mistranslation_context`) | 20 |
 | · 마운자로 전문 용어 (`mounjaro_term`) | 25 |
-| · 여행·공항 회화 (`travel_airport`) | 27 |
-| 통역 방향 | bidirectional 91, ja_to_ko 26, ko_to_ja 25 |
-| riskLevel | critical 21, high 67, low 12, medium 42 |
-| verificationStatus | conflicting 2, pending 4, rejected 2, verified_official 72, verified_usage 62 |
-| sourceType | airline 10, customs 3, general_usage 3, manufacturer 15, mhlw 7, official_clinic 98, official_public 5, pmda 1 |
+| · 여행·공항 회화 (`travel_airport`) | 28 |
+| 통역 방향 | bidirectional 91, ja_to_ko 26, ko_to_ja 26 |
+| riskLevel | critical 21, high 68, low 12, medium 42 |
+| verificationStatus | conflicting 2, pending 3, rejected 2, verified_official 74, verified_usage 62 |
+| sourceType | airline 10, customs 5, general_usage 3, manufacturer 15, mhlw 7, official_clinic 97, official_public 5, pmda 1 |
 | Q↔A 대화 세트(`dialoguePairId`) | **21세트** (질문 ko→ja 21 + 답변 ja→ko 21 = 42건) |
-| 출처(`sources.json`) | **33건** (airline 7, customs 4, manufacturer 1, mhlw 5, official_clinic 11, official_public 4, pmda 1) |
-| 양방향 테스트 케이스(`bidirectional-test-cases.json`) | **28건** (ko→ja 28 + ja→ko 28) |
-| JSON 크기 | 177407 bytes (1 MiB 미만) |
+| 출처(`sources.json`) | **35건** (airline 7, customs 6, manufacturer 1, mhlw 5, official_clinic 11, official_public 4, pmda 1) |
+| 양방향 테스트 케이스(`bidirectional-test-cases.json`) | **31건** (ko→ja 31 + ja→ko 31) |
+| JSON 크기 | 188891 bytes (1 MiB 미만) |
 
 ### verificationStatus 기준
 
@@ -338,14 +345,23 @@
   - riskLevel: medium / 검증: verified_official (공식 확인)
   - 근거: ばば お知らせ U_BABA_2296 직접 확인.
 
-### 2-4. 여행·공항 회화 (`travel_airport`, 27건)
+### 2-4. 여행·공항 회화 (`travel_airport`, 28건)
 
 - **기내 의약품**: Peach `医薬品は機内で必要な分のみ持ち込めます`, 처방약은 `処方箋の写し`·진단서류 제시를 요구받을 수 있음, **Peach는 기내 냉장고에 의약품 보관 불가**.
 - **액체류(국제선)**: 100ml 이하 용기 + 1리터 이하 지퍼 투명백 + 1인 1봉지. **医薬品은 lượng 제한 예외이나保安検査員に申し出る**; 100ml 이하 용기+지퍼백이면 일반 액체류처럼 신고 없이 가능. 보냉제는 要冷蔵薬과 동봉인 경우 예외.
 - **한국 저가항공**: 에어서울·제주항공·에어부산 모두 국제선 100ml/1L 기준, 의약품은 여행 일정에 맞는 적정량 허용. 제주항공은 **자가 주사제 포함 전문의약품은 처방전 등 증빙서류 제시 요구 가능, 최종 판단은 보안검색 기준**.
 - **세관**: 모든 입국자에게 `携帯品・別送品申告書` 제출, Visit Japan Web 전자 신고 권장.
-- **의약품 반입 규정(일본)**: 처방약은 용법·용량 기준 **1개월분 이내**는 신청 절차 없이(세관 확인), 초과 시 사전 **輸入確認証** 필요. 자기주사 의약품+주사기 세트도 1개월분 이내면 확인증 불요(주사기만 단독 수입 시 필요). 개인 사용 한정·양도 금지, 원래 용기 그대로.
-- **pending 2건**: 자가주사 주사바늘의 기내 반입(공식 페이지 직접 확인 못 함), 한국 반입 한도 3개월분(슬림클리닉 안내만 있고 한국 측 공식 규정 미확인).
+- **의약품 반입 규정(일본 입국 기준)**: 처방약은 용법·용량 기준 **1개월분 이내**는 신청 절차 없이(세관 확인), 초과 시 사전 **輸入確認証** 필요. 자기주사 의약품+주사기 세트도 1개월분 이내면 확인증 불요(주사기만 단독 수입 시 필요). 개인 사용 한정·양도 금지, 원래 용기 그대로. `PKL-INT-107`~`111`·`122`.
+- **한국 입국 규정(일본 입국 기준과 별도)**: 관세청·식약처 공동 발표(2026-11-11 게시, 2026-11-12 시행) 및 인천공항본부세관 안내(2026-11-16 게시) 직접 확인. 자가 치료 목적으로 정상적인 의료체계에 따라 처방 또는 구매한 의약품(관세청: 해당 국가 의약품 규제기관으로부터 정식 허가받은 의약품)은 **총 6병**(6병 초과 시 의약품 용법상 **3개월 복용량**)까지 개인 휴대 반입 가능. 인천공항본부세관은 **마운자로프리필드펜주 3개월분 = 12개**로 예시. 마약류 관리에 관한 법률상 마약류 성분 함유 의약품·오·남용우려의약품 등 별도 통관 요건 의약품은 별도 규정. `PKL-INT-114`(질문)·`PKL-INT-143`(답변).
+- **pending 1건**: 자가주사 주사바늘의 기내 반입(공식 페이지 직접 확인 못 함). v1.1의 '한국 반입 한도 3개월분' pending은 한국 관세청·인천공항본부세관 공식 확인으로 해소 → `PKL-INT-114` `verified_official` 승격.
+
+한국 입국 Q&A (PKL-INT-114 질문 → PKL-INT-143 답변):
+
+- **Q (ko→ja)** `PKL-INT-114` / `한국 입국 세관·의약품 휴대 반입 안내 (일본 입국 기준과 별도) | 환자 질문`: 한국 반입도 3개월분(12개)까지인가요? / 韓国への持ち込みも3か月分（12本）までですか。
+- **A (ko→ja)** `PKL-INT-143` / `한국 입국 세관·의약품 휴대 반입 안내 (일본 입국 기준과 별도) | 안내 문장`: 자가 치료 목적으로 정상적인 의료체계에 따라 처방 또는 구매한 의약품은 정해진 수량 범위에서 한국 입국 시 개인 휴대 반입할 수 있습니다. 6병을 초과하는 경우에는 의약품 용법에 따른 3개월 복용량까지 허용하며, 마운자로 프리필드펜주의 3개월분은 12개로 안내되어 있습니다.
+  - 日本語(번역): 自己治療を目的として、国内外の正規の医療体制に基づいて処方または購入した医薬品は、定められた数量の範囲内で韓国への入国時に携帯して持ち込むことができます。6本を超える場合は、薬の用法・用量に基づく3か月分まで認められており、マンジャロのプレフィルドペン注射剤は3か月分で12本と案内されています。
+  - 적용 조건·예외: 한국 입국 기준(관세청·식약처 공동 발표 2026-11-11, 시행 2026-11-12 / 인천공항본부세관 안내 2026-11-16). 적용 조건: ① 자가 치료 목적 ② 국내 또는 해외 정상 의료체계에 따라 처방 또는 구매(관세청: 해당 국가 의약품 규제기관으로부터 정식 허가받은 의약품) ③ 총 6병, 6병 초과 시 의약품 용법상 3개월 복용량(마운자로 프리필드펜주 3개월분 = 12개). 예외: 마약류 관리에 관한 법률상 마약류 성분 함유 의약품, 오·남용우려의약품 등 개별 법령상 별도 통관 요건이 적용되는 의약품은 이 안내의 대상이 아니며 별도 규정 적용. 일본 입국 기준(일본 후생노동성·관세청: 처방약 1개월분 이내, PKL-INT-107~111)과 별도. 일본어 문장은 한국어 공식 자료를 바탕으로 Pickle이 번역한 것이며 공식 일본어 원문이 아님. 실제 반입 전 최신 관세청 안내 확인.
+  - 근거: 2026-12-27(KST) 직접 확인한 한국 공식 공지 원문 기반. 인천공항본부세관 공지(2026.11.16 게시, web_fetch): '자가 치료 목적으로 국내 또는 해외 의료체계에 따라 처방받거나 약국 등에서 구입한 의약품'에 한하여 '정해진 수량 범위 내에서 개인 휴대 반입을 허용', '총 6병(6병 초과의 경우 의약품 용법상 3개월 복용량)까지 허용 (예시: 당뇨·비만치료제인 마운자로프리필드펜주의 경우, 3개월 복용량 기준 12개)'; 「마약류 관리에 관한 법률」에서 규정한 마약류 성분을 함유한 의약품은 제외; 「오·남용우려의약품 지정에 관한 규정」에 규정된 오·남용우려의약품 등 개별 법령에 따라 별도의 통관 요건이 요구되는 경우는 미해당. 관세청·식약처 공동 발표(2026.11.11 게시, curl 직접 취득): '11월 12일부터는 해당 국가의 정상 의료체계에 따라 의약품 규제기관으로부터 정식 허가받은 의약품을 처방·구매한 경우에는 「총 6병(6병을 초과하는 경우 의약품 용법상 3개월 복용량)」까지 개인 휴대 반입이 가능'; 예시 '1주에 1회, 1개를 자가주사하는 GLP-1 계열 비만치료제의 경우, 3개월 복용량은 12개'. 한국어 문장은 두 공지 내용을 정리한 것이며, 일본어 문장은 공식 일본어 원문이 아니라 한국어 공식 자료를 Pickle이 번역한 것임.
 
 ### 2-5. 오역·문맥 주의 (`mistranslation_context`, 20건)
 
@@ -361,7 +377,7 @@
 
 ## 3. 양방향 테스트 문장 요약
 
-상세: `bidirectional-test-cases.json` (28건, 카테고리별 clinic_conversation 10, mistranslation_context 11, mounjaro_term 3, travel_airport 4, riskLevel별 critical 12, high 11, medium 5). 각 케이스에 `ko_to_ja`와 `ja_to_ko`를 모두 담고 기대 의미·허용 번역·금지 오역을 명시.
+상세: `bidirectional-test-cases.json` (31건, 카테고리별 clinic_conversation 10, mistranslation_context 11, mounjaro_term 3, travel_airport 7, riskLevel별 critical 13, high 13, medium 5). 각 케이스에 `ko_to_ja`와 `ja_to_ko`를 모두 담고 기대 의미·허용 번역·금지 오역을 명시.
 
 | ID | 시나리오 | risk | 검증 |
 |---|---|---|---|
@@ -388,50 +404,57 @@
 | PKL-BIT-021 | 마운자로 보관: 실온 30℃ 이하 21일·냉장 2~8℃ | critical | verified_official |
 | PKL-BIT-022 | 수량 단위: 1상자 2펜, 1개월 4펜 | high | verified_official |
 | PKL-BIT-023 | 항공 기내 의약품: 액체류 제한 예외이지만 검사원에 신고 | high | verified_official |
-| PKL-BIT-024 | 의약품 반입: 1개월분 초과 시 사전 입력확인증 (7대 주의쌍 ① 긍정 vs 부정·조건) | critical | verified_official |
-| PKL-BIT-025 | 개인 사용 한정·양도 금지 | critical | verified_official |
+| PKL-BIT-024 | 일본 입국 의약품 반입: 1개월분 초과 시 사전 입력확인증 (7대 주의쌍 ① 긍정 vs 부정·조건) | critical | verified_official |
+| PKL-BIT-025 | 일본 입국 개인 사용 한정·양도 금지 | critical | verified_official |
 | PKL-BIT-026 | 항공: 자가주사제 포함 처방약은 증빙서류 요구 가능 | high | verified_official |
 | PKL-BIT-027 | 마운자로 적응증: 2형 당뇨병(비만·감량 약 아님) | critical | verified_official |
 | PKL-BIT-028 | (rejected 오역 예시) 마운자로 다이어트 목적 건강보험 적용 | critical | rejected |
+| PKL-BIT-029 | 한국 입국 의약품 휴대 반입 한도 — 6병/3개월·마운자로 3개월분 12개 (일본 입국 기준과 구분) | high | verified_official |
+| PKL-BIT-030 | 일본 입국 처방약 1개월분 기준 vs 한국 입국 6병·3개월 기준 구분 | critical | verified_official |
+| PKL-BIT-031 | 일본 입국 자가주사 의약품·주사기 1개월분 이내 확인증 불요 / 입력확인 신청 서류 | high | verified_official |
+
+- **한국 입국 의약품 규정**은 일본 입국 기준과 별도이므로 `high-risk-mistranslations.md` 8절 참조.
 
 ## 4. 출처 요약
 
-상세: `sources.json` (33건). 유형별: airline 7, customs 4, manufacturer 1, mhlw 5, official_clinic 11, official_public 4, pmda 1.
+상세: `sources.json` (35건, 유형별: airline 7, customs 6, manufacturer 1, mhlw 5, official_clinic 11, official_public 4, pmda 1; 확인 방식별: direct_fetch 13, search_excerpt 22).
 
-| sourceId | 유형 | 제목 | 사용 레코드 수 |
-|---|---|---|---|
-| SRC-001 | manufacturer | 日本イーライリリー「マンジャロ（チルゼパチド）電子化された添付文書（ウェブ版）」（2026年12月改訂 第12版） | 15 |
-| SRC-002 | pmda | PMDA 医療用医薬品情報 マンジャロ皮下注アテオス（医療関係者向け） | 1 |
-| SRC-003 | mhlw | 厚生労働省「医薬品等の個人輸入について」 | 1 |
-| SRC-004 | mhlw | 厚生労働省「Q&A for those who are importing medicines into Japan」（英語） | 2 |
-| SRC-005 | mhlw | 近畿厚生局「個人使用のために輸入する場合（郵送）」 | 1 |
-| SRC-006 | mhlw | 近畿厚生局「Procedures of Bringing Medicines into Japan」 | 1 |
-| SRC-007 | mhlw | 厚生労働省「海外渡航先への医薬品の携帯による持ち込み・持ち出しの手続きについて」 | 1 |
-| SRC-008 | customs | 税関 Japan Customs「9005 海外旅行者向け（医薬品・化粧品等）」 | 1 |
-| SRC-009 | customs | 税関「入国（帰国）時における『携帯品・別送品申告書』の提出について」 | 1 |
-| SRC-010 | customs | 税関「7102 携帯品の税関への申告手続（カスタムスアンサー）」 | 1 |
-| SRC-011 | customs | 税関「携帯品・別送品申告書」（税関様式C第5360号） | 1 |
-| SRC-012 | official_public | 国土交通省「国際線の航空機客室内への液体物持込制限について」 | 1 |
-| SRC-013 | official_public | 国土交通省「量的制限の対象となる液体物のリスト」 | 2 |
-| SRC-014 | official_public | 国土交通省「国際線の客室内への液体物持込制限について」（概要PDF） | 1 |
-| SRC-015 | official_public | 関西国際空港「液体物持込制限品」 | 1 |
-| SRC-016 | airline | Peach Aviation「機内持ち込み手荷物について」 | 4 |
-| SRC-017 | airline | Peach FAQ「医薬品は機内持ち込みできますか」 | 1 |
-| SRC-018 | airline | Peach FAQ「飲み物や化粧水などの液体物は機内持ち込みできますか」 | 1 |
-| SRC-019 | airline | 에어서울「수하물/유실물 안내（운송제한 물품）」 | 1 |
-| SRC-020 | airline | 제주항공「운송제한 물품」 | 1 |
-| SRC-021 | airline | 제주항공「항공기 반입금지 물품 안내」PDF | 1 |
-| SRC-022 | airline | 에어부산「운송제한 물품」 | 1 |
-| SRC-023 | official_clinic | ばばトータルケアクリニック「自由診療」（マンジャロ注射） | 23 |
-| SRC-024 | official_clinic | ばばトータルケアクリニック お知らせ「【ダイエット・マンジャロ注射をご希望の方へ】」（2024-12-19） | 5 |
-| SRC-025 | official_clinic | ばばトータルケアクリニック お知らせ「日本人のマンジャロ10㎎以上の予約について」（2026-11-12） | 1 |
-| SRC-026 | official_clinic | ばばトータルケアクリニック お知らせ「2026年1月1日からの外国在住の方のマンジャロ予約開始のご案内」（2025-12-31） | 2 |
-| SRC-027 | official_clinic | スリムクリニック（슬림클리닉）韓国語公式サイト | 1 |
-| SRC-028 | official_clinic | スリムクリニック「방문 전 안내 · 자주 묻는 질문」（2026-12-20更新） | 45 |
-| SRC-029 | official_clinic | まるごとビューティー（医療法人社団かなた）公式サイト「メディカルダイエット」 | 4 |
-| SRC-030 | official_clinic | クリニーク大阪心斎橋「マンジャロ」 | 5 |
-| SRC-031 | official_clinic | 心斎橋Aiクリニック「GLP-1（マンジャロ・リベルサス）」 | 2 |
-| SRC-032 | official_clinic | MIL CLINIC OSAKA「マンジャロ(GLP-1) 大阪・心斎橋」 | 9 |
-| SRC-033 | official_clinic | ばばトータルケアクリニック お知らせ一覧 | 1 |
+| sourceId | 유형 | 제목 | 확인 방식 | 사용 레코드 수 |
+|---|---|---|---|---|
+| SRC-001 | manufacturer | 日本イーライリリー「マンジャロ（チルゼパチド）電子化された添付文書（ウェブ版）」（2026年12月改訂 第12版） | direct_fetch | 15 |
+| SRC-002 | pmda | PMDA 医療用医薬品情報 マンジャロ皮下注アテオス（医療関係者向け） | search_excerpt | 1 |
+| SRC-003 | mhlw | 厚生労働省「医薬品等の個人輸入について」 | search_excerpt | 1 |
+| SRC-004 | mhlw | 厚生労働省「Q&A for those who are importing medicines into Japan」（英語） | search_excerpt | 2 |
+| SRC-005 | mhlw | 近畿厚生局「個人使用のために輸入する場合（郵送）」 | search_excerpt | 1 |
+| SRC-006 | mhlw | 近畿厚生局「Procedures of Bringing Medicines into Japan」 | search_excerpt | 1 |
+| SRC-007 | mhlw | 厚生労働省「海外渡航先への医薬品の携帯による持ち込み・持ち出しの手続きについて」 | search_excerpt | 1 |
+| SRC-008 | customs | 税関 Japan Customs「9005 海外旅行者向け（医薬品・化粧品等）」 | search_excerpt | 1 |
+| SRC-009 | customs | 税関「入国（帰国）時における『携帯品・別送品申告書』の提出について」 | search_excerpt | 1 |
+| SRC-010 | customs | 税関「7102 携帯品の税関への申告手続（カスタムスアンサー）」 | search_excerpt | 1 |
+| SRC-011 | customs | 税関「携帯品・別送品申告書」（税関様式C第5360号） | search_excerpt | 1 |
+| SRC-012 | official_public | 国土交通省「国際線の航空機客室内への液体物持込制限について」 | search_excerpt | 1 |
+| SRC-013 | official_public | 国土交通省「量的制限の対象となる液体物のリスト」 | search_excerpt | 2 |
+| SRC-014 | official_public | 国土交通省「国際線の客室内への液体物持込制限について」（概要PDF） | search_excerpt | 1 |
+| SRC-015 | official_public | 関西国際空港「液体物持込制限品」 | search_excerpt | 1 |
+| SRC-016 | airline | Peach Aviation「機内持ち込み手荷物について」 | search_excerpt | 4 |
+| SRC-017 | airline | Peach FAQ「医薬品は機内持ち込みできますか」 | search_excerpt | 1 |
+| SRC-018 | airline | Peach FAQ「飲み物や化粧水などの液体物は機内持ち込みできますか」 | search_excerpt | 1 |
+| SRC-019 | airline | 에어서울「수하물/유실물 안내（운송제한 물품）」 | search_excerpt | 1 |
+| SRC-020 | airline | 제주항공「운송제한 물품」 | search_excerpt | 1 |
+| SRC-021 | airline | 제주항공「항공기 반입금지 물품 안내」PDF | search_excerpt | 1 |
+| SRC-022 | airline | 에어부산「운송제한 물품」 | search_excerpt | 1 |
+| SRC-023 | official_clinic | ばばトータルケアクリニック「自由診療」（マンジャロ注射） | direct_fetch | 23 |
+| SRC-024 | official_clinic | ばばトータルケアクリニック お知らせ「【ダイエット・マンジャロ注射をご希望の方へ】」（2024-12-19） | direct_fetch | 5 |
+| SRC-025 | official_clinic | ばばトータルケアクリニック お知らせ「日本人のマンジャロ10㎎以上の予約について」（2026-11-12） | direct_fetch | 1 |
+| SRC-026 | official_clinic | ばばトータルケアクリニック お知らせ「2026年1月1日からの外国在住の方のマンジャロ予約開始のご案内」（2025-12-31） | direct_fetch | 2 |
+| SRC-027 | official_clinic | スリムクリニック（슬림클리닉）韓国語公式サイト | search_excerpt | 1 |
+| SRC-028 | official_clinic | スリムクリニック「방문 전 안내 · 자주 묻는 질문」（2026-12-20更新） | direct_fetch | 44 |
+| SRC-029 | official_clinic | まるごとビューティー（医療法人社団かなた）公式サイト「メディカルダイエット」 | direct_fetch | 4 |
+| SRC-030 | official_clinic | クリニーク大阪心斎橋「マンジャロ」 | direct_fetch | 5 |
+| SRC-031 | official_clinic | 心斎橋Aiクリニック「GLP-1（マンジャロ・リベルサス）」 | direct_fetch | 2 |
+| SRC-032 | official_clinic | MIL CLINIC OSAKA「マンジャロ(GLP-1) 大阪・心斎橋」 | direct_fetch | 9 |
+| SRC-033 | official_clinic | ばばトータルケアクリニック お知らせ一覧 | direct_fetch | 1 |
+| SRC-034 | customs | 관세청·식약처 공동 발표「식약처-관세청, 자가 치료용 의약품 개인 휴대 반입 허용」(2026-11-11 게시, 2026-11-12 시행) | direct_fetch | 1 |
+| SRC-035 | customs | 인천공항본부세관 공지「자가 치료용 의약품 개인 휴대 반입 허용에 따른 통관보류 물품 반환 안내」(2026-11-16 게시) | direct_fetch | 1 |
 
-모든 URL은 2026-12-27(KST)에 실제로 검색 또는 직접 취득해 확인한 주소만 수록했습니다. 지어낸 URL은 없습니다.
+모든 URL은 2026-12-27(KST)에 실제로 검색 또는 직접 취득해 확인한 주소만 수록했습니다. 지어낸 URL은 없습니다. `verificationMethod`: `direct_fetch` = 원문 페이지 본문 직접 취득, `search_excerpt` = 검색 결과 본문 발췌로만 확인, `unavailable` = 확인 불가(해당 없음).

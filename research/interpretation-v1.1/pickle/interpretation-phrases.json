@@ -1,44 +1,67 @@
 {
  "schemaVersion": "1.1",
+ "datasetRevision": "1.1.1",
  "datasetId": "pickle-interpretation-ko-ja-v1.1",
  "title": "한↔일 양방향 통역 데이터 v1.1 (Pickle 독립 조사)",
  "sourceAgent": "pickle",
- "generatedAt": "2026-12-27T20:55:46+09:00",
- "note": "Pickle 독립 조사. 공식 출처(제조사·PMDA·후생노동성·세관·국토교통성·공항·항공사·일본 병원 공식 페이지)를 2026-12-27(KST)에 직접 확인해 작성. 다른 AI 팀 결과를 복사하지 않음. 개인정보(환자 이름·전화번호·예약번호·실제 병원 답변 원문) 미포함. 의학적 처방·용량 권고가 아님.",
+ "generatedAt": "2026-12-27T21:30:07+09:00",
+ "note": "Pickle 독립 조사. 공식 출처(제조사·PMDA·후생노동성·세관·국토교통성·공항·항공사·일본 병원 공식 페이지)와 한국 관세청·인천공항본부세관 공지를 2026-12-27(KST)에 직접 확인해 작성. v1.1.1 보완: 한국 입국 의약품 휴대 반입 규정(PKL-INT-114 갱신, PKL-INT-143 신규) 추가, 일본 입국 기준 레코드(PKL-INT-107~111·122)에 '일본 입국' 명시, 공식 출처 확인 방식(sources.json verificationMethod) 구분. 다른 AI 팀 결과를 복사하지 않음. 개인정보(환자 이름·전화번호·예약번호·실제 병원 답변 원문) 미포함. 의학적 처방·용량 권고 아님.",
+ "koreaEntryRule": {
+  "note": "한국 입국 의약품 휴대 반입 규정은 일본 입국 기준과 별도. 공식 출처: 관세청·식약처 공동 발표(2026-11-11 게시, 2026-11-12 시행) 및 인천공항본부세관 안내(2026-11-16 게시).",
+  "phraseIds": [
+   "PKL-INT-114",
+   "PKL-INT-143"
+  ],
+  "sourceUrls": [
+   "https://www.customs.go.kr/kcs/na/ntt/selectNttInfo.do?bbsId=1362&mi=2891&nttSn=10183043&nttSnUrl=9fb9787afeecb32cf250e3dcd7fc0d8b",
+   "https://www.customs.go.kr/incheon_airport/na/ntt/selectNttInfo.do?bbsId=2961&mi=12612&nttSn=10183523&nttSnUrl=ab4440206c518a9b2724795ab74c8880"
+  ]
+ },
+ "japanEntryRule": {
+  "note": "일본 입국 기준(일본 후생노동성·관세청 개인 의약품 반입·개인 수입 안내). 한국 입국 기준과 별도.",
+  "phraseIds": [
+   "PKL-INT-107",
+   "PKL-INT-108",
+   "PKL-INT-109",
+   "PKL-INT-110",
+   "PKL-INT-111",
+   "PKL-INT-122"
+  ]
+ },
  "counts": {
-  "total": 142,
+  "total": 143,
   "byCategory": {
    "clinic_conversation": 42,
    "hospital_medical_term": 28,
    "mistranslation_context": 20,
    "mounjaro_term": 25,
-   "travel_airport": 27
+   "travel_airport": 28
   },
   "byDirection": {
    "bidirectional": 91,
    "ja_to_ko": 26,
-   "ko_to_ja": 25
+   "ko_to_ja": 26
   },
   "byRiskLevel": {
    "critical": 21,
-   "high": 67,
+   "high": 68,
    "low": 12,
    "medium": 42
   },
   "byVerificationStatus": {
    "conflicting": 2,
-   "pending": 4,
+   "pending": 3,
    "rejected": 2,
-   "verified_official": 72,
+   "verified_official": 74,
    "verified_usage": 62
   },
   "bySourceType": {
    "airline": 10,
-   "customs": 3,
+   "customs": 5,
    "general_usage": 3,
    "manufacturer": 15,
    "mhlw": 7,
-   "official_clinic": 98,
+   "official_clinic": 97,
    "official_public": 5,
    "pmda": 1
   },
@@ -285,8 +308,8 @@
    "formalityLevel": "polite_desu_masu",
    "japaneseReading": "ぱすぽーと / 파스포-토",
    "sourceType": "official_clinic",
-   "evidenceNote": "슬림클리닉 공식 FAQ: '여권을 꼭 가져와 주세요', 접수 시 '예약 번호 제시 · 여권 확인 · 문진표 내용 확인' 직접 확인.",
-   "checkedAt": "2026-12-27T20:55:46+09:00",
+   "evidenceNote": "슬림클리닉 공식 FAQ(2026-12-20 업데이트) '여권을 꼭 가져와 주세요'·접수 시 '예약 번호 제시 · 여권 확인 · 문진표 내용 확인'. v1.1.1(2026-12-27 KST) 재조사에서 https://kr.slim-clinic.beauty/guide/ 본문을 web_fetch로 직접 취득해 확인(이전 v1.1은 검색 결과 발췌).",
+   "checkedAt": "2026-12-27T21:30:07+09:00",
    "sourceAgent": "pickle"
   },
   {
@@ -420,8 +443,8 @@
    "formalityLevel": "polite_desu_masu",
    "japaneseReading": "ざいこぎれ / 자이코기레",
    "sourceType": "official_clinic",
-   "evidenceNote": "ばば 공식 お知らせ 목록의 '2026.12.04 重要 マンジャロ5㎎と12.5㎎の在庫切れ' 검색 결과 확인; 自由診療 페이지 '在庫がございません' 직접 확인.",
-   "checkedAt": "2026-12-27T20:55:46+09:00",
+   "evidenceNote": "ばば 공식 お知らせ一覧(https://baba-totalcareclinic.com/news/)의 '2026.12.04 重要 マンジャロ5㎎と12.5㎎の在庫切れ'; v1.1.1(2026-12-27 KST) 재조사에서 お知らせ一覧을 web_fetch로 직접 취득해 목록 첫 항목으로 확인(이전 v1.1은 검색 결과 발췌); 自由診療 페이지 '在庫がございません' 직접 확인.",
+   "checkedAt": "2026-12-27T21:30:07+09:00",
    "sourceAgent": "pickle"
   },
   {
@@ -1120,8 +1143,8 @@
    "formalityLevel": "polite_desu_masu",
    "japaneseReading": "いっかげつぶんは よんほん、さんかげつぶんは じゅうにほん / 잇카게츠분와 욘혼, 산카게츠분와 쥬-니혼",
    "sourceType": "official_clinic",
-   "evidenceNote": "슬림클리닉 공식 FAQ '마운자로는 주 1회 주사라서 1개월분은 4개예요(3개월분 12개, 6개월분 24개)' 확인; まるごと 가격표 '4本・12本・24本'.",
-   "checkedAt": "2026-12-27T20:55:46+09:00",
+   "evidenceNote": "슬림클리닉 공식 FAQ '1개월분은 몇 개인가요? 마운자로는 주 1회 주사라서 1개월분은 4개예요(3개월분 12개, 6개월분 24개)' — v1.1.1(2026-12-27 KST) 재조사에서 본문 web_fetch 직접 취득으로 확인(이전 v1.1은 검색 결과 발췌); まるごと 가격표 '4本・12本・24本'. 한국 입국 휴대 반입 기준에서도 마운자로 프리필드펜주 3개월 복용량은 12개로 안내(인천공항본부세관, PKL-INT-143 참조).",
+   "checkedAt": "2026-12-27T21:30:07+09:00",
    "sourceAgent": "pickle"
   },
   {
@@ -2402,107 +2425,111 @@
   {
    "phraseId": "PKL-INT-107",
    "category": "travel_airport",
-   "korean": "처방약은 용법·용량 기준 1개월분 이내라면 신청 절차 없이 반입할 수 있습니다.",
-   "japanese": "処方薬は、用法・用量からみて1か月分以内であれば、申請手続きなしで持ち込むことができます。",
+   "korean": "일본으로 입국할 때 처방약은 용법·용량 기준 1개월분 이내라면 신청 절차 없이 반입할 수 있습니다.",
+   "japanese": "日本へ入国する際、処方薬は用法・用量からみて1か月分以内であれば、申請手続きなしで持ち込むことができます。",
    "alternativeJapanese": [
-    "処方せん薬は1ヶ月分以内であれば、税関の確認のみで輸入できます。"
+    "日本へ入国する際の処方せん薬は1ヶ月分以内であれば、税関の確認のみで輸入できます。",
+    "処方薬は、用法・用量からみて1か月分以内であれば、申請手続きなしで持ち込むことができます。"
    ],
-   "usageNote": "일반 처방약 기준. 단, 의사 처방 없이 위험한 약 등은 별도. 近畿厚生局 영어 안내 원문 근거.",
-   "context": "공항·세관 | 의약품 반입",
+   "usageNote": "일본 입국 기준(일본 후생노동성·근기후생국 안내). 일반 처방약 기준이며 의사 처방 없이 위험한 약 등은 별도. 한국 입국 기준(PKL-INT-114·143: 총 6병/3개월 복용량)과 혼동 주의.",
+   "context": "일본 입국 세관·의약품 반입 (일본 기준) | 처방약 반입",
    "riskLevel": "high",
    "verificationStatus": "verified_official",
    "sourceUrl": "https://kouseikyoku.mhlw.go.jp/kinki/iji/forigners.html",
    "translationDirection": "bidirectional",
    "formalityLevel": "formal_written",
-   "japaneseReading": "しょほうやくは、ようほう・ようりょうからみていっかげつぶんいないであれば、しんせいてつづきなしでもちこむことができます / 쇼호-야쿠와, 요-호-·요-료-카라 미테 잇카게츠분 이나이데아레바, 신세이 테츠즈키 나시데 모치코무 코토가 데키마스",
+   "japaneseReading": "にほんへにゅうこくするさい、しょほうやくはようほう・ようりょうからみていっかげつぶんいないであれば、しんせいてつづきなしでもちこむことができます / 니혼에 뉴-코쿠스루 사이, 쇼호-야쿠와 요-호-·요-료-카라 미테 잇카게츠분 이나이데아레바, 신세이 테츠즈키 나시데 모치코무 코토가 데키마스",
    "sourceType": "mhlw",
-   "evidenceNote": "近畿厚生局 'Procedures of Bringing Medicines into Japan': 'Prescription medicines can be brought in up to 1 month's supply judging from dosage and usage without any application procedures' 확인; 厚労省 個人輸入ページ '処方箋薬：用法用量からみて1ヶ月分以内' 확인.",
-   "checkedAt": "2026-12-27T20:55:46+09:00",
+   "evidenceNote": "일본 입국 기준. 近畿厚生局 'Procedures of Bringing Medicines into Japan': 'Prescription medicines can be brought in up to 1 month's supply judging from dosage and usage without any application procedures' 확인(검색 결과 발췌); 厚労省 個人輸入ページ '処方箋薬：用法用量からみて1ヶ月分以内' 확인. 한국 입국 기준이 아님.",
+   "checkedAt": "2026-12-27T21:30:07+09:00",
    "sourceAgent": "pickle"
   },
   {
    "phraseId": "PKL-INT-108",
    "category": "travel_airport",
-   "korean": "1개월분을 초과하는 경우에는 미리 수입확인증을 받아야 합니다.",
-   "japanese": "1か月分を超える場合は、事前に輸入確認証の取得が必要です。",
+   "korean": "일본으로 입국할 때 1개월분을 초과하는 경우에는 미리 수입확인증을 받아야 합니다.",
+   "japanese": "日本へ入国する際、1か月分を超える場合は、事前に輸入確認証の取得が必要です。",
    "alternativeJapanese": [
-    "1ヶ月分を超える医薬品を持ち込むには、輸入確認証が必要です。"
+    "日本へ入国する際、1ヶ月分を超える医薬品を持ち込むには、輸入確認証が必要です。",
+    "1か月分を超える場合は、事前に輸入確認証の取得が必要です。"
    ],
-   "usageNote": "1개월분 초과 시 사전에 지방후생국(관할: 간사이공항은 近畿厚生局)에 입력확인 신청. 절차 없이 반입할 수 있다고 오역하지 말 것.",
-   "context": "공항·세관 | 의약품 반입",
+   "usageNote": "일본 입국 기준(일본 후생노동성·세관 9005 안내). 1개월분 초과 시 사전에 지방후생국(관할: 간사이공항은 近畿厚生局)에 수입확인 신청. 절차 없이 반입할 수 있다고 오역하지 말 것. 한국 입국 기준(총 6병/3개월 복용량, PKL-INT-114·143)과 별도.",
+   "context": "일본 입국 세관·의약품 반입 (일본 기준) | 처방약 반입",
    "riskLevel": "critical",
    "verificationStatus": "verified_official",
    "sourceUrl": "https://www.customs.go.jp/tetsuzuki/c-answer/sonota/9005_jr.htm",
    "translationDirection": "bidirectional",
    "formalityLevel": "formal_written",
-   "japaneseReading": "いっかげつぶんをこえるばあいは、じぜんにゆにゅうかくにんしょうのしゅとくがひつようです / 잇카게츠분오 코에루 바아이와, 지젠니 유뉴- 카쿠닌쇼-노 슈토쿠가 히츠요-데스",
+   "japaneseReading": "にほんへにゅうこくするさい、いっかげつぶんをこえるばあいは、じぜんにゆにゅうかくにんしょうのしゅとくがひつようです / 니혼에 뉴-코쿠스루 사이, 잇카게츠분오 코에루 바아이와, 지젠니 유뉴- 카쿠닌쇼-노 슈토쿠가 히츠요-데스",
    "sourceType": "mhlw",
-   "evidenceNote": "厚生労働省 個人輸入ページ '毒薬、劇薬又は処方箋薬：用法用量からみて1ヶ月分以内'·'上記の範囲を超えた個人輸入の場合、輸入確認の申請が必要' 확인; MHLW 英語Q&A Q2 확인.",
-   "checkedAt": "2026-12-27T20:55:46+09:00",
+   "evidenceNote": "일본 입국 기준. 厚生労働省 個人輸入ページ '毒薬、劇薬又は処方箋薬：用法用量からみて1ヶ月分以内'·'上記の範囲を超えた個人輸入の場合、輸入確認の申請が必要' 확인(검색 결과 발췌); MHLW 英語Q&A Q2 확인; 税関 9005 안내 확인. 한국 입국 기준이 아님.",
+   "checkedAt": "2026-12-27T21:30:07+09:00",
    "sourceAgent": "pickle"
   },
   {
    "phraseId": "PKL-INT-109",
    "category": "travel_airport",
-   "korean": "수입확인 신청에는 유효한 처방전(또는 의사의 증명서)과 항공권 사본 등 도착일·도착지·편명·성명을 알 수 있는 서류가 필요합니다.",
-   "japanese": "輸入確認の申請には、有効な処方箋（又は医師の証明書）と、航空券の写しなど到着日・到着地・便名・氏名が分かる書類が必要です。",
+   "korean": "일본으로 입국할 때 수입확인 신청에는 유효한 처방전(또는 의사의 증명서)과 항공권 사본 등 도착일·도착지·편명·성명을 알 수 있는 서류가 필요합니다.",
+   "japanese": "日本へ入国する際の輸入確認の申請には、有効な処方箋（又は医師の証明書）と、航空券の写しなど到着日・到着地・便名・氏名が分かる書類が必要です。",
    "alternativeJapanese": [
-    "輸入確認申請には処方箋と航空券の写しなどが必要です。"
+    "日本へ入国する際の輸入確認申請には処方箋と航空券の写しなどが必要です。",
+    "輸入確認の申請には、有効な処方箋（又は医師の証明書）と、航空券の写しなど到着日・到着地・便名・氏名が分かる書類が必要です。"
    ],
-   "usageNote": "신청 서류: ①환자·약·의사 이름이 적힌 유효한 처방전(또는 의사 증명서) ②도착일·도착지·편명·탑승자 성명이 적힌 항공사 발행 문서(항공권 사본 등).",
-   "context": "공항·세관 | 수입확인 신청",
+   "usageNote": "일본 입국 기준: 신청 서류 ①환자·약·의사 이름이 적힌 유효한 처방전(또는 의사 증명서) ②도착일·도착지·편명·탑승자 성명이 적힌 항공사 발행 문서(항공권 사본 등).",
+   "context": "일본 입국 세관·의약품 반입 (일본 기준) | 수입확인 신청",
    "riskLevel": "high",
    "verificationStatus": "verified_official",
    "sourceUrl": "https://www.mhlw.go.jp/content/001686827.pdf",
    "translationDirection": "bidirectional",
    "formalityLevel": "formal_written",
-   "japaneseReading": "ゆにゅうかくにんのしんせいには、ゆうこうなしょほうせん（またはいしのしょうめいしょ）と、こうくうけんのうつしなどとうちゃくび・とうちゃくち・びんめい・しめいがわかるしょるいがひつようです / 유뉴- 카쿠닌노 신세이니와, 유-코-나 쇼호-센(마타와 이시노 쇼-메이쇼)토, 코-쿠-켄노 우츠시 나도 토-챠쿠비·토-챠쿠치·빈메이·시메이가 와카루 쇼루이가 히츠요-데스",
+   "japaneseReading": "にほんへにゅうこくするさいのゆにゅうかくにんのしんせいには、ゆうこうなしょほうせん（またはいしのしょうめいしょ）と、こうくうけんのうつしなどとうちゃくび・とうちゃくち・びんめい・しめいがわかるしょるいがひつようです / 니혼에 뉴-코쿠스루 사이노 유뉴- 카쿠닌노 신세이니와, 유-코-나 쇼호-센(마타와 이시노 쇼-메이쇼)토, 코-쿠-켄노 우츠시 나도 토-챠쿠비·토-챠쿠치·빈메이·시메이가 와카루 쇼루이가 히츠요-데스",
    "sourceType": "mhlw",
-   "evidenceNote": "MHLW 英語Q&A Q5: 'A valid prescription (or a doctor's note)…' + 'A Document indicating 4 items of arrival date, arrival place, flight No., and passenger's name issued by airline' 확인.",
-   "checkedAt": "2026-12-27T20:55:46+09:00",
+   "evidenceNote": "일본 입국 기준. MHLW 英語Q&A Q5: 'A valid prescription (or a doctor's note)…' + 'A Document indicating 4 items of arrival date, arrival place, flight No., and passenger's name issued by airline' 확인(검색 결과 발췌). 한국 입국 기준이 아님.",
+   "checkedAt": "2026-12-27T21:30:07+09:00",
    "sourceAgent": "pickle"
   },
   {
    "phraseId": "PKL-INT-110",
    "category": "travel_airport",
-   "korean": "자기주사가 인정되는 의약품과 그에 사용하는 주사기는 용법·용량 기준 1개월분 이내라면 수입확인증이 필요 없습니다.",
-   "japanese": "自己注射が認められている医薬品と、そのために用いる注射器は、用法・用量からみて1か月分以内であれば輸入確認証は不要です。",
+   "korean": "일본으로 입국할 때 자기주사가 인정되는 의약품과 그에 사용하는 주사기는 용법·용량 기준 1개월분 이내라면 수입확인증이 필요 없습니다.",
+   "japanese": "日本へ入国する際、自己注射が認められている医薬品と、そのために用いる注射器は、用法・用量からみて1か月分以内であれば輸入確認証は不要です。",
    "alternativeJapanese": [
-    "インスリンなどの自己注射薬と注射器のセットは、1か月分以内なら輸入確認証は不要です。"
+    "日本へ入国する際、インスリンなどの自己注射薬と注射器のセットは、1か月分以内なら輸入確認証は不要です。",
+    "自己注射が認められている医薬品と、そのために用いる注射器は、用法・用量からみて1か月分以内であれば輸入確認証は不要です。"
    ],
-   "usageNote": "단, 주사기만 단독으로 수입하면 의료기기로 입력확인증 필요. '1개월분' 기준 확인.",
-   "context": "공항·세관 | 자가주사 의약품",
+   "usageNote": "일본 입국 기준: 단, 주사기만 단독으로 수입하면 의료기기로 수입확인증 필요. '1개월분' 기준 확인.",
+   "context": "일본 입국 세관·의약품 반입 (일본 기준) | 자가주사 의약품",
    "riskLevel": "critical",
    "verificationStatus": "verified_official",
    "sourceUrl": "https://www.mhlw.go.jp/content/001686827.pdf",
    "translationDirection": "bidirectional",
    "formalityLevel": "formal_written",
-   "japaneseReading": "じこちゅうしゃがみとめられているいやくひんと、そのためにちいるちゅうしゃきは、ようほう・ようりょうからみていっかげつぶんいないであればゆにゅうかくにんしょうはふようです / 지코 츄-샤가 미토메라레테이루 이야쿠힌토, 소노 타메니 모치이루 츄-샤키와, 요-호-·요-료-카라 미테 잇카게츠분 이나이데아레바 유뉴- 카쿠닌쇼-와 후요-데스",
+   "japaneseReading": "にほんへにゅうこくするさい、じこちゅうしゃがみとめられているいやくひんと、そのためにちいるちゅうしゃきは、ようほう・ようりょうからみていっかげつぶんいないであればゆにゅうかくにんしょうはふようです / 니혼에 뉴-코쿠스루 사이, 지코 츄-샤가 미토메라레테이루 이야쿠힌토, 소노 타메니 모치이루 츄-샤키와, 요-호-·요-료-카라 미테 잇카게츠분 이나이데아레바 유뉴- 카쿠닌쇼-와 후요-데스",
    "sourceType": "mhlw",
-   "evidenceNote": "MHLW 英語Q&A Q3: 'If you bring/send medicines with syringes for them (permissive self-injection like insulin) at the same time for less than 1 month supply, Certificate for Import Confirmation is not required… syringe only → apply' 확인; 近畿厚生局 PDF '自己注射が認められている医薬品と当該医薬品のために用いる注射器：1か月分以内' 확인.",
-   "checkedAt": "2026-12-27T20:55:46+09:00",
+   "evidenceNote": "일본 입국 기준. MHLW 英語Q&A Q3: 'If you bring/send medicines with syringes for them (permissive self-injection like insulin) at the same time for less than 1 month supply, Certificate for Import Confirmation is not required… syringe only → apply' 확인; 近畿厚生局 PDF '自己注射が認められている医薬品と当該医薬品のために用いる注射器：1か月分以内' 확인(검색 결과 발췌). 한국 입국 기준이 아님.",
+   "checkedAt": "2026-12-27T21:30:07+09:00",
    "sourceAgent": "pickle"
   },
   {
    "phraseId": "PKL-INT-111",
    "category": "travel_airport",
-   "korean": "개인수입은 자신이 사용하는 경우에 한하며, 다른 사람에게 팔거나 양도할 수 없습니다.",
-   "japanese": "個人輸入できるのは自分自身で使用する場合に限られ、ほかの人に売ったり譲ったりすることはできません。",
+   "korean": "일본으로 입국할 때 개인수입은 자신이 사용하는 경우에 한하며, 다른 사람에게 팔거나 양도할 수 없습니다.",
+   "japanese": "日本へ入国する際、個人輸入できるのは自分自身で使用する場合に限られ、ほかの人に売ったり譲ったりすることはできません。",
    "alternativeJapanese": [
-    "自分自身で使用する場合に限られています。",
+    "日本へ入国する際、自分自身で使用する場合に限られています。",
     "他の人へ売ったり譲ったりすることは認められていません。"
    ],
-   "usageNote": "가족 몫을 대신 받아도 안 됨(다른 사람 몫을 모아 수입 불가).",
-   "context": "공항·세관 | 의약품 반입",
+   "usageNote": "일본 입국 기준: 가족 몫을 대신 받아도 안 됨(다른 사람 몫을 모아 수입 불가). 한국 입국 기준과 별도.",
+   "context": "일본 입국 세관·의약품 반입 (일본 기준) | 개인 사용·양도 금지",
    "riskLevel": "critical",
    "verificationStatus": "verified_official",
    "sourceUrl": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/kojinyunyu/topics/tp010401-1.html",
    "translationDirection": "bidirectional",
    "formalityLevel": "formal_written",
-   "japaneseReading": "こじんゆにゅうできるのはじぶんじしんでしようするばあいにかぎられ、ほかのひとにうったりゆずったりすることはできません / 코진 유뉴- 데키루노와 지분 지신데 시요-스루 바아이니 카기라레, 호카노 히토니 웃타리 유즛타리 스루 코토와 데키마센",
+   "japaneseReading": "にほんへにゅうこくするさい、こじんゆにゅうできるのはじぶんじしんでしようするばあいにかぎられ、ほかのひとにうったりゆずったりすることはできません / 니혼에 뉴-코쿠스루 사이, 코진 유뉴- 데키루노와 지분 지신데 시요-스루 바아이니 카기라레, 호카노 히토니 웃타리 유즛타리 스루 코토와 데키마센",
    "sourceType": "mhlw",
-   "evidenceNote": "厚生労働省 個人輸入ページ '輸入者自身が自己の個人的な使用に供することが前提…ほかの人へ売ったり、譲ったりすることは認められていません。ほかの人の分をまとめて輸入することも認められていません' 직접 확인.",
-   "checkedAt": "2026-12-27T20:55:46+09:00",
+   "evidenceNote": "일본 입국 기준. 厚生労働省 個人輸入ページ '輸入者自身が自己の個人的な使用に供することが前提…ほかの人へ売ったり、譲ったりすることは認められていません。ほかの人の分をまとめて輸入することも認められていません' 확인(검색 결과 발췌). 한국 입국 기준이 아님.",
+   "checkedAt": "2026-12-27T21:30:07+09:00",
    "sourceAgent": "pickle"
   },
   {
@@ -2554,19 +2581,20 @@
    "korean": "한국 반입도 3개월분(12개)까지인가요?",
    "japanese": "韓国への持ち込みも3か月分（12本）までですか。",
    "alternativeJapanese": [
+    "韓国に入国する際も3か月分（12本）まで持ち込めますか。",
     "韓国に持ち込めるのは3か月分までですか。"
    ],
-   "usageNote": "슬림클리닉 한국어 공식 FAQ는 '한국 반입은 3개월분(12개)까지'라고 안내하지만, 한국 식약처·관세청 공식 기준을 이번 조사에서 확인하지 못했다. 한국 측 규정 확인 필요.",
-   "context": "환자 질문 | 한국 반입",
+   "usageNote": "한국 입국 기준(관세청·인천공항본부세관 공식, 일본 입국 기준과 별도): 자가 치료 목적으로 국내외 정상 의료체계에 따라 처방·구매한 의약품은 총 6병(6병 초과 시 의약품 용법상 3개월 복용량)까지 개인 휴대 반입 가능. 인천공항본부세관은 마운자로프리필드펜주 3개월 복용량을 12개로 예시. 마약류 성분 함유 의약품·별도 통관 요건 의약품은 별도 규정. 슬림클리닉 한국어 공식 FAQ도 '한국 반입은 3개월분(12개)까지'라고 안내.",
+   "context": "한국 입국 세관·의약품 휴대 반입 안내 (일본 입국 기준과 별도) | 환자 질문",
    "riskLevel": "high",
-   "verificationStatus": "pending",
-   "sourceUrl": "https://kr.slim-clinic.beauty/guide/",
+   "verificationStatus": "verified_official",
+   "sourceUrl": "https://www.customs.go.kr/kcs/na/ntt/selectNttInfo.do?bbsId=1362&mi=2891&nttSn=10183043&nttSnUrl=9fb9787afeecb32cf250e3dcd7fc0d8b",
    "translationDirection": "ko_to_ja",
    "formalityLevel": "polite_desu_masu",
    "japaneseReading": "かんこくへのもちこみもさんかげつぶん（じゅうにほん）までですか / 칸코쿠에노 모치코미모 산카게츠분(쥬-니혼) 마데데스카",
-   "sourceType": "official_clinic",
-   "evidenceNote": "슬림클리닉 공식 FAQ '한국 반입은 3개월분(12개)까지라는 점도 함께 확인해 주세요' 확인. 한국 측 공식 규정은 미확인 → pending.",
-   "checkedAt": "2026-12-27T20:55:46+09:00",
+   "sourceType": "customs",
+   "evidenceNote": "2026-12-27(KST) 관세청 공지 본문 직접 취득(curl): '11월 12일부터는 해당 국가의 정상 의료체계에 따라 의약품 규제기관으로부터 정식 허가받은 의약품을 처방·구매한 경우에는 「총 6병(6병을 초과하는 경우 의약품 용법상 3개월 복용량)」까지 개인 휴대 반입이 가능'·예시 '1주에 1회, 1개를 자가주사하는 GLP-1 계열 비만치료제의 경우, 3개월 복용량은 12개'(게시 2026.11.11); 인천공항본부세관 공지(2026.11.16 게시, web_fetch) '마운자로프리필드펜주의 경우, 3개월 복용량 기준 12개' 확인; 슬림클리닉 한국어 FAQ '한국 반입은 3개월분(12개)까지' 확인. v1.1 pending에서 verified_official로 승격.",
+   "checkedAt": "2026-12-27T21:30:07+09:00",
    "sourceAgent": "pickle"
   },
   {
@@ -2719,22 +2747,23 @@
   {
    "phraseId": "PKL-INT-122",
    "category": "travel_airport",
-   "korean": "수입확인 신청에는 입력확인신청서·상품설명서·처방전 사본 등이 필요합니다.",
-   "japanese": "輸入確認の申請には、輸入確認申請書・商品説明書・処方箋の写しなどが必要です。",
+   "korean": "일본으로 입국할 때 수입확인 신청에는 수입확인신청서·상품설명서·처방전 사본 등이 필요합니다.",
+   "japanese": "日本へ入国する際の輸入確認の申請には、輸入確認申請書・商品説明書・処方箋の写しなどが必要です。",
    "alternativeJapanese": [
-    "輸入確認申請書、商品説明書、処方箋の写しをご提出ください。"
+    "日本へ入国する際の輸入確認申請書、商品説明書、処方箋の写しをご提出ください。",
+    "輸入確認の申請には、輸入確認申請書・商品説明書・処方箋の写しなどが必要です。"
    ],
-   "usageNote": "근기후생국 공식(우송 개인사용 수입): 입력확인신청서 2부, 상품설명서 1부, 처방전(사본) 또는 지시서(사본) 1부, INVOICE 사본, 항공화물운송장 사본 등.",
-   "context": "공항·세관 | 수입확인 신청",
+   "usageNote": "일본 입국 기준(근기후생국 공식, 우송 개인사용 수입): 수입확인신청서 2부, 상품설명서 1부, 처방전(사본) 또는 지시서(사본) 1부, INVOICE 사본, 항공화물운송장 사본 등.",
+   "context": "일본 입국 세관·의약품 반입 (일본 기준) | 수입확인 신청",
    "riskLevel": "high",
    "verificationStatus": "verified_official",
    "sourceUrl": "https://kouseikyoku.mhlw.go.jp/kinki/iji/kojinyunyu_1.html",
    "translationDirection": "bidirectional",
    "formalityLevel": "formal_written",
-   "japaneseReading": "ゆにゅうかくにんのしんせいには、ゆにゅうかくにんしんせいしょ・しょうひんせつめいしょ・しょほうせんのうつしなどがひつようです / 유뉴- 카쿠닌노 신세이니와, 유뉴- 카쿠닌 신세이쇼·쇼-힌 세츠메이쇼·쇼호-센노 우츠시 나도가 히츠요-데스",
+   "japaneseReading": "にほんへにゅうこくするさいのゆにゅうかくにんのしんせいには、ゆにゅうかくにんしんせいしょ・しょうひんせつめいしょ・しょほうせんのうつしなどがひつようです / 니혼에 뉴-코쿠스루 사이노 유뉴- 카쿠닌노 신세이니와, 유뉴- 카쿠닌 신세이쇼·쇼-힌 세츠메이쇼·쇼호-센노 우츠시 나도가 히츠요-데스",
    "sourceType": "mhlw",
-   "evidenceNote": "近畿厚生局 '個人使用のために輸入する場合' — 'ア 輸入確認申請書：2部、イ 商品説明書：1部、ウ 処方箋（写）又は指示書（写）：1部…' 확인.",
-   "checkedAt": "2026-12-27T20:55:46+09:00",
+   "evidenceNote": "일본 입국 기준. 近畿厚生局 '個人使用のために輸入する場合' — 'ア 輸入確認申請書：2部、イ 商品説明書：1部、ウ 処方箋（写）又は指示書（写）：1部…' 확인(검색 결과 발췌). 한국 입국 기준이 아님.",
+   "checkedAt": "2026-12-27T21:30:07+09:00",
    "sourceAgent": "pickle"
   },
   {
@@ -3170,6 +3199,28 @@
    "sourceType": "official_clinic",
    "evidenceNote": "MIL 공식 '在庫状況により後日お渡しとなる場合があります'·ばば 공지 확인. '必ず'는 공식 어디에도 없음 → rejected.",
    "checkedAt": "2026-12-27T20:55:46+09:00",
+   "sourceAgent": "pickle"
+  },
+  {
+   "phraseId": "PKL-INT-143",
+   "category": "travel_airport",
+   "korean": "자가 치료 목적으로 정상적인 의료체계에 따라 처방 또는 구매한 의약품은 정해진 수량 범위에서 한국 입국 시 개인 휴대 반입할 수 있습니다. 6병을 초과하는 경우에는 의약품 용법에 따른 3개월 복용량까지 허용하며, 마운자로 프리필드펜주의 3개월분은 12개로 안내되어 있습니다.",
+   "japanese": "自己治療を目的として、国内外の正規の医療体制に基づいて処方または購入した医薬品は、定められた数量の範囲内で韓国への入国時に携帯して持ち込むことができます。6本を超える場合は、薬の用法・用量に基づく3か月分まで認められており、マンジャロのプレフィルドペン注射剤は3か月分で12本と案内されています。",
+   "alternativeJapanese": [
+    "自己治療の目的で、正規の医療体制に従って処方または購入した医薬品は、定められた数量の範囲内で韓国に入国する際に携帯して持ち込むことができます。",
+    "6本を超える場合は、用法・用量に基づく3か月分まで認められており、マンジャロのプレフィルドペン注射剤は3か月分で12本と案内されています。"
+   ],
+   "usageNote": "한국 입국 기준(관세청·식약처 공동 발표 2026-11-11, 시행 2026-11-12 / 인천공항본부세관 안내 2026-11-16). 적용 조건: ① 자가 치료 목적 ② 국내 또는 해외 정상 의료체계에 따라 처방 또는 구매(관세청: 해당 국가 의약품 규제기관으로부터 정식 허가받은 의약품) ③ 총 6병, 6병 초과 시 의약품 용법상 3개월 복용량(마운자로 프리필드펜주 3개월분 = 12개). 예외: 마약류 관리에 관한 법률상 마약류 성분 함유 의약품, 오·남용우려의약품 등 개별 법령상 별도 통관 요건이 적용되는 의약품은 이 안내의 대상이 아니며 별도 규정 적용. 일본 입국 기준(일본 후생노동성·관세청: 처방약 1개월분 이내, PKL-INT-107~111)과 별도. 일본어 문장은 한국어 공식 자료를 바탕으로 Pickle이 번역한 것이며 공식 일본어 원문이 아님. 실제 반입 전 최신 관세청 안내 확인.",
+   "context": "한국 입국 세관·의약품 휴대 반입 안내 (일본 입국 기준과 별도) | 안내 문장",
+   "riskLevel": "high",
+   "verificationStatus": "verified_official",
+   "sourceUrl": "https://www.customs.go.kr/incheon_airport/na/ntt/selectNttInfo.do?bbsId=2961&mi=12612&nttSn=10183523&nttSnUrl=ab4440206c518a9b2724795ab74c8880",
+   "translationDirection": "ko_to_ja",
+   "formalityLevel": "formal_written",
+   "japaneseReading": "じこちりょうをもくてきとして、こくないがいのせいきのいりょうたいせいにきづいてしょほうまたはこうにゅうしたいやくひんは、さだめられたすうりょうのはんいないでかんこくへのにゅうこくじにもちいたしてもちこむことができます。ろっぽんをこえるばあいは、くすりのようほう・ようりょうにきづくさんかげつぶんまでみとめられており、まんじゃろのぷれふぃるどぺんちゅうしゃざいはさんかげつぶんでじゅうにほんとあんないされています / 지코 치료-오 모쿠테키토 시테, 코쿠나이가이노 세이키노 이료- 타이세이니 키즈이테 쇼호- 마타와 코-뉴- 시타 이야쿠힌와, 사다메라레타 스-료-노 한이나이데 칸코쿠에노 뉴-코쿠지니 모치이타시테 모치코무 코토가 데키마스. 롯폰오 코에루 바아이와, 쿠스리노 요-호-·요-료-니 키즈쿠 산카게츠분마데 미토메라레테 오리, 만쟈로노 푸레휘루도 펜 츄-샤자이와 산카게츠분데 쥬-니혼토 안나이 사레테이마스",
+   "sourceType": "customs",
+   "evidenceNote": "2026-12-27(KST) 직접 확인한 한국 공식 공지 원문 기반. 인천공항본부세관 공지(2026.11.16 게시, web_fetch): '자가 치료 목적으로 국내 또는 해외 의료체계에 따라 처방받거나 약국 등에서 구입한 의약품'에 한하여 '정해진 수량 범위 내에서 개인 휴대 반입을 허용', '총 6병(6병 초과의 경우 의약품 용법상 3개월 복용량)까지 허용 (예시: 당뇨·비만치료제인 마운자로프리필드펜주의 경우, 3개월 복용량 기준 12개)'; 「마약류 관리에 관한 법률」에서 규정한 마약류 성분을 함유한 의약품은 제외; 「오·남용우려의약품 지정에 관한 규정」에 규정된 오·남용우려의약품 등 개별 법령에 따라 별도의 통관 요건이 요구되는 경우는 미해당. 관세청·식약처 공동 발표(2026.11.11 게시, curl 직접 취득): '11월 12일부터는 해당 국가의 정상 의료체계에 따라 의약품 규제기관으로부터 정식 허가받은 의약품을 처방·구매한 경우에는 「총 6병(6병을 초과하는 경우 의약품 용법상 3개월 복용량)」까지 개인 휴대 반입이 가능'; 예시 '1주에 1회, 1개를 자가주사하는 GLP-1 계열 비만치료제의 경우, 3개월 복용량은 12개'. 한국어 문장은 두 공지 내용을 정리한 것이며, 일본어 문장은 공식 일본어 원문이 아니라 한국어 공식 자료를 Pickle이 번역한 것임.",
+   "checkedAt": "2026-12-27T21:30:07+09:00",
    "sourceAgent": "pickle"
   }
  ]
