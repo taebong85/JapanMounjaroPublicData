@@ -1,6 +1,6 @@
-# 미검증 및 출처 충돌 목록 (한↔일 양방향 통역 v1.1 / v1.1.2 보완)
+# 미검증 및 출처 충돌 목록 (한↔일 양방향 통역 v1.1 / v1.1.3 보완)
 
-- 작성: Pickle 독립 조사 / 확인 시각: 2026-12-27 (KST) / 데이터 개정: v1.1.2
+- 작성: Pickle 독립 조사 / 확인 시각: 2026-12-27 (KST) / 데이터 개정: v1.1.3
 - 전체 143건 중: `verified_official` 74, `verified_usage` 62, `pending` 3, `conflicting` 2, `rejected` 2.
 
 ## 0. v1.1.1 재검토 결과 (한·일 입국 규정 분리·검증 수준 보완)
@@ -27,6 +27,10 @@
 
 - **v1.1.2 핵심 구분**: `SRC-005`는 의약품을 일본으로 **우편 발송·우송(国際郵便·航空運送·海上運送)** 방식으로 개인수입하는 경우의 수입확인 신청 서류 안내이며, 항공편으로 직접 휴대해 입국하는 여행자 반입 기준(`japanEntryRule`, `PKL-INT-107`~`111`)과 다릅니다. `PKL-INT-122`는 `ruleScope: japanPostalImportRule`이며 `japanEntryRule`에는 포함되지 않습니다.
 - **v1.1.2 검증 상태 변화**: 없음(pending 3 / conflicting 2 / rejected 2 유지, `verified_official` 74건 유지). `PKL-INT-122`·`PKL-INT-114`·`PKL-INT-143` 모두 `verified_official` 유지.
+
+## 0-2. v1.1.3 표현 개선 결과 (일본어 표현만)
+
+- `PKL-INT-143`·`PKL-BIT-029`의 일본어에서 `一般の医薬品`(일본어에서 일반용 의약품=OTC로 좁게 해석될 위험)→`対象となる医薬品`, `6本（6本相当）`(의미 중복)→`この数量`으로 정리하고 `japaneseReading`을 수정 문장에 맞춰 재검수했습니다. 한국어 원문·의미·공식 출처·검증 상태(`verified_official` 등)는 변경 없습니다.
 
 ## 1. pending (미확인) — 3건
 
@@ -75,4 +79,4 @@
 - 기존 142건(`PKL-INT-001`~`142`) 전부 보존(삭제 0건), 신규는 `PKL-INT-143` 1건(v1.1.1). v1.1.2는 신규 레코드 없이 `PKL-INT-122`·`114`·`143` 및 분류 필드(`ruleScope`: 107~111·122)만 수정.
 - v1.1.2 검증: `japanEntryRule`·`japanPostalImportRule` 분리, `PKL-BIT-031`에서 `PKL-INT-122` 제거(`109`·`110` 유지)·`PKL-BIT-032` 추가(테스트 32건), `PKL-INT-143` `japaneseReading`에서 `きづいて`·`きづく`·`もちいたして` 0건/`もとづいて`·`もとづく`·`けいたいして` 존재.
 - 데이터 내 금지어(타 AI팀명·특정 국가명 등) 0건, 전화번호 패턴 0건.
-- `interpretation-phrases.json` 196437 bytes (1 MiB 미만).
+- `interpretation-phrases.json` 197875 bytes (1 MiB 미만).
