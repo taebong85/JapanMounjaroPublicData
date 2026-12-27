@@ -1,0 +1,12 @@
+# validation v1.1.3
+- JSON 파싱: 성공
+- 전체 건수: 55
+- 중복 ID: 0
+- 필수 필드 누락: 0
+- 기존 54 ID 보존: True
+- alternativeJapanese 중복: 0
+- 017 읽기 차광 포함: True
+- constructed 전체/ja-ko/sourceUrl없음/ko-ja: 20/18/18/2
+- riskLevel 유효: True
+- verificationStatus 유효: True
+- 개인정보: 없음(패턴 검사)
