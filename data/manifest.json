@@ -211,7 +211,7 @@
       "totalParts": 4,
       "recordCount": 110,
       "bytes": 132722,
-      "sha256": "6c886dae655defe031c4960f721fa489d8a04e215688e5099043b31a4af878b7"
+      "sha256": "ba607ccb7007809ebf6f458d6f881c04ff020ff19664f4dc04281a3c00cf845b"
     },
     {
       "path": "data/archive/lodgingLodgingBackfill2026_12_24.json",
@@ -319,7 +319,7 @@
       "totalParts": 3,
       "recordCount": 43,
       "bytes": 1035355,
-      "sha256": "75f51697c8795d96605fd0acddc50fd66e411b121fdfed5c412762fe9099733a"
+      "sha256": "aa4d7ee875fc770d1614235b7612e170b97ae7644b3d1d276ca9b68fe078eb5b"
     },
     {
       "path": "data/clinics/part-02.json",
@@ -331,7 +331,7 @@
       "totalParts": 3,
       "recordCount": 58,
       "bytes": 1042705,
-      "sha256": "a30e29fc2c2b070b74af77cba023746bda71eb9ddcdb3880bb317b1871761e45"
+      "sha256": "4e595cd26ca00faea0b55096b8e36f9e2ac2c8f504b18eb71ea53a8381f523e7"
     },
     {
       "path": "data/clinics/part-03.json",
@@ -343,7 +343,7 @@
       "totalParts": 3,
       "recordCount": 15,
       "bytes": 319455,
-      "sha256": "de6bef115afde3fc0acf288f0b25f18ba2b1bc2549afc700f4a4b7a5a51ee7ca"
+      "sha256": "b93b3d47e09dae5ccf72827b5044bae3b57e0120c80025e7d32e9f5f0256f5a1"
     },
     {
       "path": "data/muse-history/clinics/part-01.json",
