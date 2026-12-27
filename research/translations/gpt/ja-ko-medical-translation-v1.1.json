@@ -481,7 +481,7 @@
       "alternativeJapanese": [
         "個人使用の処方薬について、必要な税関手続きを確認したいです。"
       ],
-      "usageNote": "일본 입국 개인수입과 일본 출국·한국 입국은 별도 규정. 제품별 적용 미확인.",
+      "usageNote": "이 문장은 국가·방향이 특정되지 않은 일반 질문이므로 출입국 규정 답변으로 사용하지 않는다. 반드시 일본 입국(후생노동성/일본 세관), 한국 귀국(관세청·식약처), 항공사 기내 반입을 나눠 확인한다. 한국 귀국 규정은 2026-11-12 시행 기준으로 자가치료용 의약품 총 6병, 초과 시 용법상 3개월분(주 1회 GLP-1 자가주사 예시 12개)이며, 마약류·별도 요건 의약품은 별도 규정. 일본 입국/출국 또는 항공사 규정에 그대로 적용하지 않는다.",
       "context": "세관",
       "riskLevel": "high",
       "verificationStatus": "pending",
@@ -491,8 +491,12 @@
       "formalityLevel": "polite",
       "japaneseReading": null,
       "sourceType": "authored_translation_usage",
-      "evidenceNote": "공식 출처는 의학적 사실·공식 용어 근거이며, 회화문은 GPT 작성 번역 초안이다. 병원별 정책·처방 가능성을 보증하지 않는다.",
-      "sourceUrl": "https://www.mhlw.go.jp/content/001601120.pdf#page=30"
+      "evidenceNote": "현재 연결된 MHLW Q50(https://www.mhlw.go.jp/content/001601120.pdf#page=30)는 자가주사 의약품과 주사기를 일본으로 개인수입하는 절차에 관한 자료이며, 일본에서 처방받은 약의 출국이나 한국 귀국 반입 규정을 확정하지 않는다. 별도 참고: 관세청·식약처 공동 발표(https://www.customs.go.kr/kcs/na/ntt/selectNttInfo.do?bbsId=1362&mi=2891&nttSn=10183043&nttSnUrl=9fb9787afeecb32cf250e3dcd7fc0d8b, 등록 2026-11-11, 시행 2026-11-12)는 한국 입국 시 정상 의료체계에서 처방·구매한 자가치료용 의약품 총 6병(초과 시 용법상 3개월분), 주 1회 자가주사 GLP-1 예시 12개를 안내한다. 인천공항본부세관(https://www.customs.go.kr/incheon_airport/na/ntt/selectNttInfo.do?bbsId=2961&mi=12612&nttSn=10183523&nttSnUrl=ab4440206c518a9b2724795ab74c8880, 등록 2026-11-16)은 마운자로 프리필드펜주 3개월분 12개 예시와 마약류·오남용우려의약품 등 별도 요건을 안내한다. 이 문장은 국가와 방향이 특정되지 않아 verificationStatus=pending 유지; 실제 번역에서는 일본 입국·한국 귀국·항공사 규정을 별개로 질문해야 한다.",
+      "sourceUrl": "https://www.mhlw.go.jp/content/001601120.pdf#page=30",
+      "additionalSourceUrls": [
+        "https://www.customs.go.kr/kcs/na/ntt/selectNttInfo.do?bbsId=1362&mi=2891&nttSn=10183043&nttSnUrl=9fb9787afeecb32cf250e3dcd7fc0d8b",
+        "https://www.customs.go.kr/incheon_airport/na/ntt/selectNttInfo.do?bbsId=2961&mi=12612&nttSn=10183523&nttSnUrl=ab4440206c518a9b2724795ab74c8880"
+      ]
     },
     {
       "phraseId": "GTR-023",
