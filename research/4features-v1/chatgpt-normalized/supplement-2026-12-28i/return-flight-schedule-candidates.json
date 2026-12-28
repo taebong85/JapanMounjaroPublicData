@@ -1,0 +1,180 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceAgent": "chatgpt",
+  "namespace": "chatgpt",
+  "dataset": "chatgpt-return-flight-schedule-candidates",
+  "generatedAt": "2026-12-28T13:18:00+09:00",
+  "baseMainSha": "7219734e21d0f8b7f8ac88c0b70a671d478f5066",
+  "scope": {
+    "targetDate": "2027-03-03",
+    "routes": [
+      "FUK-ICN",
+      "NGO-ICN"
+    ],
+    "purpose": "published return schedule candidates, not bookings"
+  },
+  "summary": {
+    "fukuokaCandidates": 4,
+    "nagoyaCandidates": 1,
+    "exactFareJoinVerified": 0,
+    "seatsVerified": 0,
+    "officialAirlineSearchConfirmed": 0,
+    "actuallyBookable": "unverified",
+    "completeDayTripVerdicts": 0
+  },
+  "records": [
+    {
+      "id": "fuk-7C1402-20270303",
+      "route": "FUK-ICN",
+      "carrier": "Jeju Air",
+      "flightNumber": "7C1402",
+      "date": "2027-03-03",
+      "departure": "08:55",
+      "arrival": "10:30",
+      "durationMinutes": 95,
+      "operatingRule": "Wednesday-specific schedule line effective 2026-10-28 to 2027-03-24",
+      "sourceType": "secondary_OAG_schedule",
+      "source": "https://flyteam.jp/en/flightnumber/7C1402",
+      "also": "https://www.flight.info/7C1402",
+      "scheduleCandidate": true,
+      "airlineBookingConfirmed": false,
+      "seatAvailability": "unverified",
+      "fareJoin": "none",
+      "dayTripNote": "too early to be a practical return after same-day clinic visit when inbound arrival is 07:55",
+      "finalPrice": null,
+      "actuallyBookable": "unverified"
+    },
+    {
+      "id": "fuk-7C1404-20270303",
+      "route": "FUK-ICN",
+      "carrier": "Jeju Air",
+      "flightNumber": "7C1404",
+      "date": "2027-03-03",
+      "departure": "13:00",
+      "arrival": "14:30",
+      "durationMinutes": 90,
+      "operatingRule": "daily schedule effective 2027-01-05 to 2027-03-27",
+      "sourceType": "secondary_schedule",
+      "source": "https://flyteam.jp/en/flightnumber/7C1404",
+      "also": "https://www.flight.info/7C1404",
+      "scheduleCandidate": true,
+      "airlineBookingConfirmed": false,
+      "seatAvailability": "unverified",
+      "fareJoin": "none",
+      "dayTripNote": "early return; clinic slot/pickup compatibility unverified",
+      "finalPrice": null,
+      "actuallyBookable": "unverified"
+    },
+    {
+      "id": "fuk-7C1406-20270303",
+      "route": "FUK-ICN",
+      "carrier": "Jeju Air",
+      "flightNumber": "7C1406",
+      "date": "2027-03-03",
+      "departure": "17:50",
+      "arrival": "19:30",
+      "durationMinutes": 100,
+      "operatingRule": "weekday schedule effective 2027-01-05 to 2027-12-21; Wednesday is included",
+      "sourceType": "secondary_schedule",
+      "source": "https://www.flight.info/7C1406",
+      "also": "https://flyteam.jp/en/flightnumber/7C1406",
+      "scheduleCandidate": true,
+      "airlineBookingConfirmed": false,
+      "seatAvailability": "unverified",
+      "fareJoin": "none",
+      "dayTripNote": "later candidate gives more clinic time; exact-date operation, seats, fare match unverified",
+      "finalPrice": null,
+      "actuallyBookable": "unverified"
+    },
+    {
+      "id": "fuk-7C1408-20270303",
+      "route": "FUK-ICN",
+      "carrier": "Jeju Air",
+      "flightNumber": "7C1408",
+      "date": "2027-03-03",
+      "departure": "18:55",
+      "arrival": "20:30",
+      "durationMinutes": 95,
+      "operatingRule": "FlyTeam lists daily to 2027-03-27; Flight.info lists weekdays; conflicting frequency",
+      "sourceType": "conflicting_secondary_schedule_sources",
+      "sources": [
+        "https://flyteam.jp/en/flightnumber/7C1408",
+        "https://www.flight.info/7C1408"
+      ],
+      "scheduleCandidate": true,
+      "airlineBookingConfirmed": false,
+      "seatAvailability": "unverified",
+      "fareJoin": "none",
+      "dayTripNote": "latest return candidate; operating-day conflict requires airline check",
+      "finalPrice": null,
+      "actuallyBookable": "unverified"
+    },
+    {
+      "id": "ngo-LJ294-20270303",
+      "route": "NGO-ICN",
+      "carrier": "Jin Air",
+      "flightNumber": "LJ294",
+      "date": "2027-03-03",
+      "departure": "18:30",
+      "arrival": "20:55",
+      "durationMinutes": 145,
+      "operatingRule": "TRAICY reports additional daily round-trip service Mar 2-27, 2027; target date lies within period",
+      "sourceType": "secondary_report_of_airline_schedule_announcement",
+      "source": "https://en.traicy.com/posts/2026090639768/",
+      "scheduleCandidate": true,
+      "airlineBookingConfirmed": false,
+      "seatAvailability": "unverified",
+      "fareJoin": "none",
+      "dayTripNote": "plausible return to pair with 07:30-09:30 outbound listing, but ¥249,200 listing is not proven to include LJ294",
+      "finalPrice": null,
+      "actuallyBookable": "unverified"
+    }
+  ],
+  "routePairing": {
+    "fuk": {
+      "observedOutbound": {
+        "sourceAgent": "pickle",
+        "carrier": "Jeju Air",
+        "date": "2027-03-03",
+        "time": "06:30-07:55",
+        "listingKrw": 293500,
+        "checkedAt": "2026-12-27T20:16:31+09:00"
+      },
+      "returnCandidates": [
+        "7C1402 08:55-10:30",
+        "7C1404 13:00-14:30",
+        "7C1406 17:50-19:30",
+        "7C1408 18:55-20:30"
+      ],
+      "exactFareReturnPairVerified": false
+    },
+    "ngo": {
+      "observedOutbound": {
+        "sourceAgent": "pickle",
+        "carrier": "Jin Air",
+        "date": "2027-03-03",
+        "time": "07:30-09:30",
+        "listingKrw": 249200,
+        "checkedAt": "2026-12-27T20:13:30+09:00"
+      },
+      "returnCandidate": "LJ294 18:30-20:55",
+      "exactFareReturnPairVerified": false
+    }
+  },
+  "decision": {
+    "returnTimeCandidateEvidenceImproved": true,
+    "originalTeamRecordReturnTimeConfirmed": false,
+    "actuallyBookable": "unverified",
+    "promoteVerdict": false,
+    "completeTotals": 0,
+    "lowestCostRanking": null,
+    "finalPrice": null,
+    "blockers": [
+      "no airline official date-specific availability result",
+      "no seats verified",
+      "no saved fare-return segment join",
+      "clinic hours/appointment/prescription/stock unresolved",
+      "city transfers and airport check-in buffers not fully verified"
+    ]
+  }
+}
