@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceAgent": "chatgpt",
+  "namespace": "chatgpt",
+  "dataset": "chatgpt-kr-market-flight-clinic-time-window-crosscheck",
+  "generatedAt": "2026-12-28T13:27:00+09:00",
+  "baseMainSha": "7219734e21d0f8b7f8ac88c0b70a671d478f5066",
+  "gptBranch": "chatgpt/four-feature-crossaudit-v1.1-20261228",
+  "fileCount": 2,
+  "totalFileCount": 3,
+  "totalBytes": 24185,
+  "files": [
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-28k/kr-market-flight-clinic-time-window-crosscheck.json",
+      "bytes": 17495,
+      "sha256": "3d9d03a8708f06d1691e164cbf5abe969a1576d4d89df6162208bd32bd42a66b",
+      "recordCount": 6
+    },
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-28k/2026-12-28-kr-flight-clinic-time-window-report.md",
+      "bytes": 6690,
+      "sha256": "48ef6461600715bc3405b477fa4bde9aee94469e4a8f8ba7c7db758b79ad7a68",
+      "recordCount": null
+    }
+  ]
+}
