@@ -29,5 +29,5 @@ Checked at 2026-12-29T00:03:54+09:00. Base PublicData main: efabe063b387450db84e
 - Only GPT namespace supplement on a new branch; no Pickle/Muse originals, canonical data, main, app, loader/UI or APK modified.
 - No booking, payment, prescription or medical advice made.
 - JSON: all four payload JSON files were fetched again from the submitted GitHub branch and parsed successfully. Record counts matched their declared summaries (F1 6, F2 6 scenarios / 54 components, F3 6, F4 5).
-- Payload bytes: 45,813 UTF-8 bytes total; all five payload files below 1 MiB. SHA-256 values were recalculated from GitHub-redownloaded contents using a standard implementation whose `abc` test vector matched `ba7816bf...15ad`; manifest digests are populated accordingly. No invalid or placeholder hashes are presented.
+- Payload bytes: 45,812 UTF-8 bytes total; all five payload files below 1 MiB. SHA-256 values were recalculated from GitHub-redownloaded contents using a standard implementation whose `abc` test vector matched `ba7816bf...15ad`; manifest digests are populated accordingly. No invalid or placeholder hashes are presented.
 - CI: no PublicData workflow run/check was found for this PR; CI is not claimed PASS. No merge or main write performed.
