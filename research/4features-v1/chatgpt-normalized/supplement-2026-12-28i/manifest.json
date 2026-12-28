@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceAgent": "chatgpt",
+  "namespace": "chatgpt",
+  "dataset": "chatgpt-return-flight-schedule-candidates",
+  "generatedAt": "2026-12-28T13:18:00+09:00",
+  "baseMainSha": "7219734e21d0f8b7f8ac88c0b70a671d478f5066",
+  "gptBranch": "chatgpt/four-feature-crossaudit-v1.1-20261228",
+  "fileCount": 2,
+  "totalFileCount": 3,
+  "totalBytes": 9832,
+  "files": [
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-28i/return-flight-schedule-candidates.json",
+      "bytes": 6157,
+      "sha256": "aaa6715791188dee6b4f06c843b0249f16599217cd83ece59212853afc3c46c5",
+      "recordCount": 5
+    },
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-28i/2026-12-28-fuk-ngo-return-schedule-report.md",
+      "bytes": 3675,
+      "sha256": "e6f9cb4b692f8925ae412b9fa86568f57b1435399af3008ab83d2841195b56be",
+      "recordCount": null
+    }
+  ]
+}

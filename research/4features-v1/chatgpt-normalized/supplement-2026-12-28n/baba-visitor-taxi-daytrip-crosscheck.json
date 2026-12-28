@@ -1,0 +1,245 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceAgent": "chatgpt",
+  "namespace": "chatgpt",
+  "dataset": "chatgpt-baba-visitor-availability-taxi-and-lastmile-window",
+  "generatedAt": "2026-12-28T14:03:25+09:00",
+  "baseMainSha": "7219734e21d0f8b8f7ac88c0b70a671d478f5066",
+  "directiveBlobSha": "cf0437b4f6a78f62180db77e7bbe8b2884ecdcaf",
+  "gptBranch": "chatgpt/four-feature-crossaudit-v1.1-20261228",
+  "travelDate": "2027-03-03",
+  "searchScope": {
+    "market": "KR",
+    "locale": "ko-KR",
+    "currency": "KRW",
+    "adults": 1,
+    "cabin": "economy",
+    "tripcomProvider": "Trip.com Korean market inventory",
+    "collectedAt": "2026-12-28T14:03:25+09:00",
+    "flightQuery": "ICN-FUK-ICN same-day round trip, Jeju Air 7C only"
+  },
+  "findings": [
+    {
+      "id": "baba-overseas-visitor-current-policy-and-availability-20261228",
+      "provider": "baba_totalcare",
+      "branch": "Kasuga Hoshimigaoka",
+      "officialVisitorPolicy": {
+        "foreignVisitors": "Korean language overseas-resident Mounjaro guide exists; the current guide says Korean visitors must reserve in advance.",
+        "consultation": "In-person visit; physician decides eligibility, dose and quantity. The clinic's published Wednesday session is 09:00-13:00; reception closes 30 minutes before.",
+        "dailyForeignVisitorLimit": 16,
+        "maxPurchaseDurationMonths": 3,
+        "noticeDate": "2026-11-12",
+        "bookingSystem": "Select-type foreign-resident booking route introduced 2025-12-31; current Korean guide links to that Select-type system.",
+        "bookingUrl": "https://select-type.com/rsv/?id=kMqp7M4u8eM&c_id=423757&w_flg=1",
+        "calendarInspection": "The live calendar page currently displays month labels through January 2027 only. March 3 2027 is not currently visible, so no appointment slot can be confirmed from the public calendar.",
+        "bookingMade": false,
+        "googleFormRequirement": "A 2025-12-01 notice asked overseas visitors to submit a Google Form after booking, but later Select-type booking notices and the current Korean guide provide a new booking pathway. Whether an additional Google Form remains required is not clear from the current page."
+      },
+      "stock": {
+        "latestNoticeDate": "2026-12-04",
+        "affectedDoses": [
+          "5mg",
+          "12.5mg"
+        ],
+        "publishedNotice": "Those two strengths were out of stock on 2026-12-04; the notice anticipated replenishment after the following Monday.",
+        "currentStatusAtCheck": "unknown_unconfirmed",
+        "currentStatusReason": "No subsequent official restock confirmation for the affected strengths was found on the clinic notice list during this review. The old notice cannot establish that either dose is still unavailable or available now.",
+        "sevenPointFiveMg": "unconfirmed",
+        "tenMg": "unconfirmed",
+        "twelvePointFiveMg": "unconfirmed",
+        "scenarioImpact": "Scenario C includes 12.5mg for two months; availability and the physician-approved quantity require direct clinic confirmation."
+      },
+      "sourceUrls": [
+        "https://fukuoka-medicaldiet.jp/ko/",
+        "https://baba-totalcareclinic.com/news/2410/",
+        "https://baba-totalcareclinic.com/news/2419/",
+        "https://baba-totalcareclinic.com/news/2296/",
+        "https://select-type.com/rsv/?id=kMqp7M4u8eM&c_id=423757&w_flg=1"
+      ]
+    },
+    {
+      "id": "baba-yayoi-route-date-window-and-flight-cutoff-matrix",
+      "provider": "baba_totalcare",
+      "branch": "Kasuga Hoshimigaoka",
+      "officialAccess": {
+        "clinicAddress": "2-27 Hoshimigaoka, Kasuga, Fukuoka 816-0849, Japan",
+        "nearestRoute": "Nishitetsu Kasugabaru Station → Kasuga community bus Yayoi → Hoshimigaoka stop; clinic is about a one-minute walk.",
+        "route7ScheduleUpdated": "2025-10-24",
+        "route4ScheduleUpdated": "2025-10-24",
+        "route7Url": "https://www.city.kasuga.fukuoka.jp/kurashi/douro/yayoi/1001364/1005211.html",
+        "route4Url": "https://www.city.kasuga.fukuoka.jp/kurashi/douro/yayoi/1001364/1005208.html",
+        "fareUrl": "https://www.city.kasuga.fukuoka.jp/miryoku/yayoi/1002693.html",
+        "busOperatorPhone": "+81-92-235-2898"
+      },
+      "confirmedCurrentPublishedTimetableExamples": {
+        "morningArrival": {
+          "route7": "Takaramachi loop",
+          "kasugabaruStation": "08:46",
+          "busCenter": "09:18",
+          "route4": "Tsukaharadai loop",
+          "busCenterDeparture": "09:29",
+          "hoshimigaoka2": "09:42"
+        },
+        "shortReturn": {
+          "route4": "Noborimachi loop",
+          "hoshimigaoka2Departure": "10:43",
+          "busCenterArrival": "11:08",
+          "route7": "City Hall loop",
+          "busCenterDeparture": "11:22",
+          "kasugabaruStation": "11:49"
+        },
+        "noonReturn": {
+          "route4": "Noborimachi loop",
+          "hoshimigaoka2Departure": "12:33",
+          "busCenterArrival": "12:58",
+          "route7": "City Hall loop",
+          "busCenterDeparture": "13:12",
+          "kasugabaruStation": "13:39"
+        },
+        "lateReturn17_50": {
+          "route4": "Noborimachi loop",
+          "hoshimigaoka2Departure": "14:23",
+          "busCenterArrival": "14:48",
+          "route7": "City Hall loop",
+          "busCenterDeparture": "15:02",
+          "kasugabaruStation": "15:29"
+        },
+        "lateReturn18_55": {
+          "route4": "Tsukaharadai loop",
+          "hoshimigaoka2Departure": "15:15",
+          "busCenterArrival": "15:47",
+          "route7": "Takaramachi loop",
+          "busCenterDeparture": "15:57",
+          "kasugabaruStation": "16:13"
+        }
+      },
+      "timetableDirectionCheck": {
+        "result": "verified",
+        "note": "The 08:46 entry is explicitly the Nishitetsu Kasugabaru Station stop time in the Route 7 Takaramachi-loop table, not a Bus Center departure. Previous supplement l/m's use of 08:46 as the station boarding time was directionally correct."
+      },
+      "flightCutoff": {
+        "jejuAirInternationalCheckInMinutesBeforeDeparture": 60,
+        "jejuAirRecommendedAirportArrivalMinutesBeforeDeparture": 120,
+        "return13_00": {
+          "flight": "7C1404",
+          "departure": "13:00",
+          "checkinDeadline": "12:00",
+          "busOnlyKasugabaruReturn": "11:49",
+          "assessment": "bus_only_chain_misses_cutoff",
+          "taxiAlternative": "A direct taxi from the clinic to FUK could theoretically avoid the bus detour, but the clinic visit duration, exact journey and arrival cannot be guaranteed. A 13:00 day trip remains very tight and should not be labelled feasible."
+        },
+        "return17_50": {
+          "flight": "7C1406",
+          "departure": "17:50",
+          "checkinDeadline": "16:50",
+          "routeThroughStation": "Hoshimigaoka 2-chome 14:23 → Bus Center 14:48 → Kasugabaru Station 15:29",
+          "kasugabaruToAirportReference": "Uber's generic Kasuga → FUK route page gives an average 26 minutes and about ¥3,902; this is a city-level reference, not a quote from the clinic or station.",
+          "indicativeAirportArrival": "15:55",
+          "indicativeBufferBeforeCheckinDeadlineMinutes": 55,
+          "assessment": "plausible_mixed_bus_taxi_candidate_unverified"
+        },
+        "return18_55": {
+          "flight": "7C1408",
+          "departure": "18:55",
+          "checkinDeadline": "17:55",
+          "routeThroughStation": "Hoshimigaoka 2-chome 15:15 → Bus Center 15:47 → Kasugabaru Station 16:13",
+          "kasugabaruToAirportReference": "Uber's generic Kasuga → FUK route page gives an average 26 minutes and about ¥3,902; this is a city-level reference, not a quote from the clinic or station.",
+          "indicativeAirportArrival": "16:39",
+          "indicativeBufferBeforeCheckinDeadlineMinutes": 76,
+          "assessment": "plausible_mixed_bus_taxi_candidate_unverified"
+        }
+      },
+      "taxiReference": {
+        "airportToKasugaGenericUberAverageMinutes": 27,
+        "airportToKasugaGenericUberAverageFareYen": 3931,
+        "kasugaToAirportGenericUberAverageMinutes": 26,
+        "kasugaToAirportGenericUberAverageFareYen": 3902,
+        "caveat": "Both prices/times are generic Kasuga city references, last updated by Uber in 2025. They are not fixed quotes for Baba Totalcare Clinic at 2-27 Hoshimigaoka and depend on traffic, pickup zone, demand and vehicle availability.",
+        "directAirportToClinicEstimate": null,
+        "directClinicToAirportEstimate": null
+      },
+      "fare": {
+        "yayoiAdultFarePerRideYen": 100,
+        "transferRule": "Bus Center transfer is free only when boarding the immediately departing connecting service and using the transfer card.",
+        "possibleYayoiRoundTripFareYen": [
+          200,
+          400
+        ],
+        "status": "conditional_estimate",
+        "exactCompleteAirportClinicTransferTotal": null
+      },
+      "keyUnknowns": [
+        "March 3 2027 operating timetable has not yet been published/confirmed",
+        "FUK landing, immigration and baggage claim duration",
+        "exact taxi fare/time for airport to clinic address",
+        "exact taxi fare/time for clinic to airport",
+        "clinic booking slot and actual visit/dispensing duration",
+        "doctor approval, prescribed dose and quantity",
+        "live stock for 7.5mg, 10mg and 12.5mg",
+        "whether free transfer card rule applies to each exact future connection"
+      ],
+      "sources": [
+        "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=2400073260&kikanKbn=2&prefCd=40",
+        "https://www.city.kasuga.fukuoka.jp/kurashi/douro/yayoi/1001364/1005211.html",
+        "https://www.city.kasuga.fukuoka.jp/kurashi/douro/yayoi/1001364/1005208.html",
+        "https://www.city.kasuga.fukuoka.jp/miryoku/yayoi/1002693.html",
+        "https://www.uber.com/global/en/r/routes/kasuga-fukuoka-jp-to-fuk/",
+        "https://www.uber.com/global/en/r/routes/fuk-to-kasuga-fukuoka-jp/",
+        "https://www.jejuair.net/en/linkService/fastProcedure/guide.do"
+      ]
+    },
+    {
+      "id": "tripcom-jeju-fuk-fares-rechecked-20270303",
+      "provider": "Trip.com KR market",
+      "searchCheckedAt": "2026-12-28T14:03:25+09:00",
+      "searchScope": "ICN-FUK-ICN round trip, 2027-03-03, 1 adult, economy, same-carrier Jeju Air only",
+      "results": [
+        {
+          "itinerary": "7C1401 ICN 06:30-FUK 07:55 + 7C1404 FUK 13:00-ICN 14:30",
+          "displayedPriceKrw": 292200,
+          "checkedBaggageFlag": true,
+          "checkedBaggageKg": null,
+          "bookingStage": "Trip.com search inventory, not final checkout",
+          "actuallyBookable": "unverified",
+          "finalPrice": null,
+          "deepLink": "https://kr.trip.com/flights/showfarefirst?dcity=SEL&acity=FUK&ddate=2027-03-03&class=Y&triptype=RT&quantity=1&childqty=0&babyqty=0&topflightno=7C1401%2C7C1404&rdate=2027-03-03&sort=price&locale=ko-KR&curr=KRW&from=chatgpt&allianceid=8006699&sid=302809151&ouid=v1%2FpLEeWEwIAjgDgIhtle4pH7s1wxH0LjX9B4Tbro32SKTYYFZwtbEgYz"
+        },
+        {
+          "itinerary": "7C1401 ICN 06:30-FUK 07:55 + 7C1406 FUK 17:50-ICN 19:30",
+          "displayedPriceKrw": 392900,
+          "checkedBaggageFlag": true,
+          "checkedBaggageKg": null,
+          "bookingStage": "Trip.com search inventory, not final checkout",
+          "actuallyBookable": "unverified",
+          "finalPrice": null,
+          "deepLink": "https://kr.trip.com/flights/showfarefirst?dcity=SEL&acity=FUK&ddate=2027-03-03&class=Y&triptype=RT&quantity=1&childqty=0&babyqty=0&topflightno=7C1401%2C7C1406&rdate=2027-03-03&sort=price&locale=ko-KR&curr=KRW&from=chatgpt&allianceid=8006699&sid=302809151&ouid=v1%2FpLEeWEwIAjgDgIhtle4pH7s1wxH0LjX9B4Tbro32SKTYYFZwtbEgYz"
+        },
+        {
+          "itinerary": "7C1401 ICN 06:30-FUK 07:55 + 7C1408 FUK 18:55-ICN 20:30",
+          "displayedPriceKrw": 392900,
+          "checkedBaggageFlag": true,
+          "checkedBaggageKg": null,
+          "bookingStage": "Trip.com search inventory, not final checkout",
+          "actuallyBookable": "unverified",
+          "finalPrice": null,
+          "deepLink": "https://kr.trip.com/flights/showfarefirst?dcity=SEL&acity=FUK&ddate=2027-03-03&class=Y&triptype=RT&quantity=1&childqty=0&babyqty=0&topflightno=7C1401%2C7C1408&rdate=2027-03-03&sort=price&locale=ko-KR&curr=KRW&from=chatgpt&allianceid=8006699&sid=302809151&ouid=v1%2FpLEeWEwIAjgDgIhtle4pH7s1wxH0LjX9B4Tbro32SKTYYFZwtbEgYz"
+        }
+      ],
+      "limitations": {
+        "finalCheckoutVerified": false,
+        "liveSeatHoldVerified": false,
+        "exactCheckedBaggageWeightVerified": false
+      }
+    }
+  ],
+  "globalStatus": {
+    "finalPrice": null,
+    "actuallyBookable": "unverified",
+    "clinicAppointmentConfirmed": false,
+    "medicineStockConfirmed": false,
+    "exact20270303TimetableConfirmed": false,
+    "completeTripTotals": 0,
+    "lowestCostRanking": null,
+    "bookingOrPaymentMade": false
+  }
+}

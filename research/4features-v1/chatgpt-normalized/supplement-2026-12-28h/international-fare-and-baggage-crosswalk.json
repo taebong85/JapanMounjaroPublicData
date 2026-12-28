@@ -1,0 +1,388 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceAgent": "chatgpt",
+  "namespace": "chatgpt",
+  "dataset": "chatgpt-international-fare-and-baggage-policy-crosswalk",
+  "generatedAt": "2026-12-28T13:11:08+09:00",
+  "baseMainSha": "7219734e21d0f8b7f8ac88c0b70a671d478f5066",
+  "sourceInputs": [
+    {
+      "team": "pickle",
+      "path": "research/4features-v1/pickle/price-verification.json",
+      "branch": "pickle/4features-v1-2026-12-28",
+      "blobSha": "4faefdcc63510cc38ca3ae3636f022eaa1d8cb8f"
+    },
+    {
+      "team": "pickle",
+      "path": "research/4features-v1/pickle/trip-feasibility.json",
+      "branch": "pickle/4features-v1-2026-12-28",
+      "blobSha": "0276f188958df5e875f755d89c3acba534d1a72b"
+    },
+    {
+      "team": "muse",
+      "path": "research/4features-v1/muse/trip-feasibility.json",
+      "branch": "muse/4features-v1-followup-20261228",
+      "blobSha": "muse_trip_file_refetched_2026-12-28"
+    },
+    {
+      "team": "muse",
+      "path": "research/4features-v1/muse/price-verification.json",
+      "branch": "muse/4features-v1-followup-20261228",
+      "blobSha": "0ef9cfb4774c63375d5569ccef4781212c5511aa"
+    }
+  ],
+  "summary": {
+    "routeObservations": 7,
+    "airlinesPolicyChecked": 5,
+    "finalCheckoutVerified": 0,
+    "seatAvailabilityVerified": 0,
+    "finalPriceConfirmed": 0,
+    "actuallyBookable": "unverified",
+    "importantFinding": "Fare listings often include tax/fuel surcharges but do not identify checked-baggage fare family; cabin baggage included does not mean checked baggage included."
+  },
+  "routeObservations": [
+    {
+      "id": "pickle-4F4-0038-icn-fuk-jeju-20270303",
+      "sourceAgent": "pickle",
+      "sourceRecordId": "4F4-0038",
+      "route": {
+        "origin": "ICN",
+        "destination": "FUK",
+        "outboundDate": "2027-03-03",
+        "returnDate": "2027-03-03",
+        "tripType": "return"
+      },
+      "carrier": "Jeju Air",
+      "displayedRoundTripPriceKrw": 293500,
+      "displayedPriceTier": "Trip.com search listing",
+      "listingCheckedAt": "2026-12-27T20:16:31+09:00",
+      "observedOutbound": {
+        "departure": "06:30",
+        "arrival": "07:55"
+      },
+      "returnFlightTime": null,
+      "taxAndFuel": "Trip.com listing record states taxes and fuel surcharge included; final checkout not checked",
+      "cabinBaggage": "shown included; selected fare family/weight not recorded in this price observation",
+      "checkedBaggage": "fare-family dependent; BASIC=none, STANDARD=15kg, BIZ LITE=30kg",
+      "bookingPageUrl": "https://www.trip.com/flights/showfarefirst?dcity=sel&acity=fuk&ddate=2027-03-03&rdate=2027-03-03&triptype=rt&class=y&quantity=1&locale=ko-KR&curr=KRW",
+      "sourceUrl": "https://www.jejuair.net/ko/prepare/fare/internationalBenefit.do",
+      "finalPrice": null,
+      "actuallyBookable": "unverified",
+      "verdict": "pending_return_flight_time"
+    },
+    {
+      "id": "pickle-4F4-0001-icn-kix-mixed-peach-airbusan-20270303",
+      "sourceAgent": "pickle",
+      "sourceRecordId": "4F4-0001",
+      "route": {
+        "origin": "ICN",
+        "destination": "KIX",
+        "outboundDate": "2027-03-03",
+        "returnDate": "2027-03-03",
+        "tripType": "return_mixed_carrier"
+      },
+      "outboundCarrier": "Peach",
+      "returnCarrier": "Air Busan",
+      "displayedRoundTripPriceKrw": 271500,
+      "displayedPriceTier": "Trip.com search listing",
+      "listingCheckedAt": "2026-12-27T20:15:01+09:00",
+      "observedOutbound": {
+        "departure": "07:30",
+        "arrival": "09:15"
+      },
+      "observedReturn": {
+        "departure": "18:00",
+        "arrival": "20:15"
+      },
+      "taxAndFuel": "Trip.com listing record states airport taxes/fuel included; final checkout not checked",
+      "cabinBaggage": "shown included; airline fare family/weight not recorded",
+      "checkedBaggage": "Peach Minimum charges / Standard or Standard Plus includes 1 piece; Air Busan Super Special/Promotion has no free checked bag while Special/Regular includes 15kg. Outbound and return must be checked separately.",
+      "bookingPageUrl": "https://www.trip.com/flights/showfarefirst?dcity=sel&acity=osa&ddate=2027-03-03&rdate=2027-03-03&triptype=rt&class=y&quantity=1&locale=ko-KR&curr=KRW",
+      "sourceUrls": [
+        "https://www.flypeach.com/kr/lm/fares/fees_and_charges",
+        "https://cs.flypeach.com/hc/ko/articles/4659210434846-%EC%9C%84%ED%83%81%EC%88%98%ED%95%98%EB%AC%BC-%EC%9A%94%EA%B8%88%EC%97%90-%EB%8C%80%ED%95%B4-%EC%95%8C%EB%A0%A4%EC%A3%BC%EC%84%B8%EC%9A%94",
+        "https://en.airbusan.com/content/common/service/baggage/"
+      ],
+      "finalPrice": null,
+      "actuallyBookable": "unverified",
+      "verdict": "conditional_listing_only"
+    },
+    {
+      "id": "muse-peach-peach-icn-kix-20270303",
+      "sourceAgent": "muse",
+      "scenarioKeys": [
+        "mill_clinic_osaka|A",
+        "mill_clinic_osaka|C",
+        "slim_clinic@slim_osaka|B",
+        "slim_clinic@slim_osaka|C"
+      ],
+      "route": {
+        "origin": "ICN",
+        "destination": "KIX",
+        "outboundDate": "2027-03-03",
+        "returnDate": "2027-03-03",
+        "tripType": "return_same_carrier"
+      },
+      "carrier": "Peach",
+      "flights": {
+        "outbound": "MM712 07:30-09:15",
+        "return": "MM709 18:10-20:15"
+      },
+      "displayedRoundTripPriceKrw": 303200,
+      "displayedPriceTier": "Trip.com booking-selection screen observation incl taxes/fees according to source note; carry-forward and not final payment",
+      "listingCheckedAt": "2026-12-27T21:31-21:35+09:00",
+      "lastRecheckedAt": "2026-12-28T09:30+09:00",
+      "taxAndFuel": "selection-screen total reportedly includes taxes/fees; not final check-out",
+      "cabinBaggage": "Peach carry-on rule: 2 pieces total, 7kg total",
+      "checkedBaggage": "Unknown fare family; Minimum requires paid checked baggage; Standard/Standard Plus include one checked bag up to 20kg",
+      "sourceUrl": "https://www.flypeach.com/kr/lm/fares/fees_and_charges",
+      "finalCheckoutPriceKrw": null,
+      "actuallyBookable": "unverified",
+      "verdict": "conditional_route_candidate"
+    },
+    {
+      "id": "pickle-jinair-icn-ngo-20270303",
+      "sourceAgent": "pickle",
+      "sourceRecordId": "4F4-0009",
+      "scenarioKeys": [
+        "slim_clinic@slim_nagoya|B",
+        "slim_clinic@slim_nagoya|C"
+      ],
+      "route": {
+        "origin": "ICN",
+        "destination": "NGO",
+        "outboundDate": "2027-03-03",
+        "returnDate": "2027-03-03",
+        "tripType": "return"
+      },
+      "carrier": "Jin Air",
+      "displayedRoundTripPriceKrw": 249200,
+      "displayedPriceTier": "Trip.com search listing",
+      "listingCheckedAt": "2026-12-27T20:13:30+09:00",
+      "observedOutbound": {
+        "departure": "07:30",
+        "arrival": "09:30"
+      },
+      "returnFlightTime": null,
+      "taxAndFuel": "Trip.com listing record says taxes/fuel included; final checkout unverified",
+      "cabinBaggage": "Jin Air international conditions show one carry-on up to 10kg; booking-specific allowance to confirm",
+      "checkedBaggage": "Jin Air international contract general allowance says 15kg adult/child for routes outside listed special regions, subject to applied tariff; booking fare and date-specific allowance must be confirmed",
+      "sourceUrl": "https://files.jinair.com/eForm/%EA%B5%AD%EC%A0%9C%EC%97%AC%EA%B0%9D%EC%9A%B4%EC%86%A1%EC%95%BD%EA%B4%80_KOR.pdf",
+      "bookingPageUrl": "https://www.trip.com/flights/showfarefirst?dcity=sel&acity=ngo&ddate=2027-03-03&rdate=2027-03-03&triptype=rt&class=y&quantity=1&locale=ko-KR&curr=KRW",
+      "finalPrice": null,
+      "actuallyBookable": "unverified",
+      "verdict": "pending_return_flight_time"
+    },
+    {
+      "id": "muse-carryforward-icn-fuk-20270303",
+      "sourceAgent": "muse",
+      "scenarioKeys": [
+        "baba_totalcare|A",
+        "lpc_tenjin|A",
+        "lpc_tenjin|B"
+      ],
+      "route": {
+        "origin": "ICN",
+        "destination": "FUK",
+        "outboundDate": "2027-03-03",
+        "returnDate": "2027-03-03",
+        "tripType": "day_trip_candidate"
+      },
+      "carrier": "unspecified/carry-forward from 2026-12-25 observation",
+      "carriedFareKrw": 290388,
+      "fareStatus": "candidate_unverified",
+      "carryForwardDate": "2026-12-25",
+      "recheckedAt": "not rechecked on 2026-12-28",
+      "returnFlightTime": null,
+      "cabinBaggage": "not established",
+      "checkedBaggage": "not established",
+      "sourceAgentRecordIds": [
+        "muse-2026-12-28-0930-baba_totalcare-planA",
+        "muse-2026-12-28-0930-lpc_tenjin-planA"
+      ],
+      "finalPrice": null,
+      "actuallyBookable": "unverified",
+      "verdict": "pending_return_flight_time"
+    },
+    {
+      "id": "muse-carryforward-icn-ngo-20270303",
+      "sourceAgent": "muse",
+      "scenarioKeys": [
+        "slim_clinic@slim_nagoya|B",
+        "slim_clinic@slim_nagoya|C"
+      ],
+      "route": {
+        "origin": "ICN",
+        "destination": "NGO",
+        "outboundDate": "2027-03-03",
+        "returnDate": "2027-03-03",
+        "tripType": "day_trip_candidate"
+      },
+      "carrier": "unspecified/carry-forward from 2026-12-25 observation",
+      "carriedFareKrw": 250300,
+      "fareStatus": "candidate_unverified",
+      "returnFlightTime": null,
+      "cabinBaggage": "not established",
+      "checkedBaggage": "not established",
+      "finalPrice": null,
+      "actuallyBookable": "unverified",
+      "verdict": "pending_return_flight_time"
+    },
+    {
+      "id": "pickle-jinair-kix-one-night-20270302",
+      "sourceAgent": "pickle",
+      "sourceRecordId": "4F4-0003",
+      "route": {
+        "origin": "ICN",
+        "destination": "KIX",
+        "outboundDate": "2027-03-02",
+        "returnDate": "2027-03-03",
+        "tripType": "one_night"
+      },
+      "carrier": "Jin Air",
+      "displayedRoundTripPriceKrw": 267700,
+      "displayedPriceTier": "Trip.com search listing",
+      "listingCheckedAt": "2026-12-27T20:16:50+09:00",
+      "observedOutbound": {
+        "departure": "20:40",
+        "arrival": "22:25"
+      },
+      "returnFlightTime": null,
+      "taxAndFuel": "Trip.com listing indicates included; final checkout not checked",
+      "cabinBaggage": "fare-level detail not captured",
+      "checkedBaggage": "Jin Air international contract's general 15kg should be treated as baseline only; booking-specific ticket allowance to confirm",
+      "finalPrice": null,
+      "actuallyBookable": "unverified",
+      "verdict": "pending_return_flight_time"
+    }
+  ],
+  "airlinePolicies": [
+    {
+      "carrier": "Peach",
+      "routesRelevant": [
+        "ICN-KIX",
+        "GMP-KIX",
+        "ICN-NGO"
+      ],
+      "fareTypes": {
+        "Minimum": {
+          "carryOn": "2 pieces / 7kg total",
+          "checkedBaggage": "paid"
+        },
+        "Standard": {
+          "carryOn": "2 pieces / 7kg total",
+          "checkedBaggage": "one free bag"
+        },
+        "StandardPlus": {
+          "carryOn": "2 pieces / 7kg total",
+          "checkedBaggage": "one free bag"
+        }
+      },
+      "checkedBagLimit": "20kg per piece; three dimensions total 203cm; max 5 pieces/person; total 100kg/person",
+      "checkedFee": "route and sales channel dependent; do not insert a generic fee. Korean official page lists fee by zone/channel, but the dynamic amount values are not extractable in this audit.",
+      "ticketingFee": "Korean-origin international itinerary: online ticketing fee Minimum KRW 7,000 per passenger per segment; Standard/Standard Plus free. New booking service fee online free; call centre KRW 32,000/segment; airport counter KRW 48,000/segment.",
+      "sourceUrls": [
+        "https://www.flypeach.com/kr/lm/fares/fare_type",
+        "https://www.flypeach.com/kr/lm/fare_rules",
+        "https://www.flypeach.com/kr/lm/fares/fees_and_charges",
+        "https://cs.flypeach.com/hc/ko/articles/4659210434846-%EC%9C%84%ED%83%81%EC%88%98%ED%95%98%EB%AC%BC-%EC%9A%94%EA%B8%88%EC%97%90-%EB%8C%80%ED%95%B4-%EC%95%8C%EB%A0%A4%EC%A3%BC%EC%84%B8%EC%9A%94"
+      ],
+      "checkedAt": "2026-12-28T13:11:08+09:00"
+    },
+    {
+      "carrier": "Air Busan",
+      "routesRelevant": [
+        "ICN-KIX"
+      ],
+      "fareTypes": {
+        "SuperSpecial": "no free checked baggage",
+        "Promotion": "no free checked baggage",
+        "Special": "15kg free checked baggage",
+        "Regular": "15kg free checked baggage"
+      },
+      "checkedBagLimit": "maximum three-dimension sum 203cm; individual max weight/extra excess charges require booked fare check",
+      "cabinBaggage": "not captured in this official baggage page excerpt",
+      "sourceUrl": "https://en.airbusan.com/content/common/service/baggage/",
+      "checkedAt": "2026-12-28T13:11:08+09:00",
+      "note": "The mixed-carrier round trip must be costed by segment. The return Air Busan fare family was not captured in Pickle's listing; do not assume free 15kg."
+    },
+    {
+      "carrier": "Jeju Air",
+      "routesRelevant": [
+        "ICN-FUK"
+      ],
+      "fareTypes": {
+        "BASIC": "10kg carry-on; no free checked baggage",
+        "STANDARD": "10kg carry-on; 15kg free checked baggage",
+        "BIZ_LITE": "10kg carry-on; 30kg free checked baggage"
+      },
+      "nameChange": "FLY/FLYBAG renamed BASIC/STANDARD from 2025-05-29",
+      "checkedBagLimit": "international routes excluding Guam/Saipan: checked piece total three dimensions max 158cm; up to 32kg per piece; no free baggage under BASIC",
+      "sourceUrls": [
+        "https://www.jejuair.net/en/prepare/fare/internationalBenefit.do",
+        "https://www.jejuair.net/en/linkService/boardingProcessGuide/cabinBaggage.do",
+        "https://www.jejuair.net/ko/prepare/fare/internationalBenefit.do?index=1"
+      ],
+      "checkedAt": "2026-12-28T13:11:08+09:00"
+    },
+    {
+      "carrier": "Jin Air",
+      "routesRelevant": [
+        "ICN-NGO",
+        "ICN-KIX"
+      ],
+      "fareTypes": "No current fare-family allowance captured in the price record. Older official International Conditions of Carriage states the general allowance for adult/child international passengers outside listed special regions is 15kg, subject to any special tariff, with one 10kg carry-on.",
+      "checkedBagLimit": "verify the ticket/booking confirmation and operating carrier; old contract states general 15kg for routes not specially listed",
+      "sourceUrl": "https://files.jinair.com/eForm/%EA%B5%AD%EC%A0%9C%EC%97%AC%EA%B0%9D%EC%9A%B4%EC%86%A1%EC%95%BD%EA%B4%80_KOR.pdf",
+      "documentDate": "2022-10-30 (rev 8)",
+      "checkedAt": "2026-12-28T13:11:08+09:00",
+      "evidenceCaution": "Official but old; not a substitute for the 2027 booking allowance."
+    },
+    {
+      "carrier": "Trinity Airways",
+      "routesRelevant": [
+        "ICN-FUK"
+      ],
+      "fareTypes": {
+        "Event": "0kg free checked baggage",
+        "Smart": "15kg free checked baggage on general international routes",
+        "Regular": "20kg",
+        "Business": "30kg"
+      },
+      "generalRoute": "International routes not separately listed in the policy table, including routes not specially enumerated; route-specific fare conditions should still be checked.",
+      "carryOn": "Regular/Smart/Event: 1 carry-on bag + 1 personal item, total 10kg; carry-on bag sum three sides max 115cm.",
+      "checkedBagLimit": "Need ticket-specific confirmation; official service page also warns actual check-in/loading can be limited by aircraft load and codeshare uses operating carrier allowance.",
+      "sourceUrls": [
+        "https://www.trinityairways.com/app/serviceInfo/contents/1148?langCode=en-US&regionCode=US",
+        "https://www.trinityairways.com/app/customerCenter/notice/retrieve/12620"
+      ],
+      "checkedAt": "2026-12-28T13:11:08+09:00",
+      "evidenceCaution": "Trip.com listing has a checked-baggage-included filter observation, but exact fare family and weight are not recorded. Do not promote this to a verified kg allowance."
+    }
+  ],
+  "feeAssessment": {
+    "taxesAndFuel": "Selected Trip.com listing records describe airport taxes and fuel surcharge as included in displayed fare. This is listing-level scope, not verified final checkout price.",
+    "checkedBaggage": "May be an extra mandatory cost for chosen low fares; exact amount depends airline, fare family, route and purchase channel.",
+    "seatSelection": "may be optional and fee-bearing; no seat choice recorded; do not add as mandatory",
+    "paymentAndPlatformFee": "not confirmed at final checkout; null",
+    "bookingStage": "search_listing or prior selection-screen only; no login, reservation, or payment carried out",
+    "finalPrice": null
+  },
+  "decision": {
+    "sameRouteJoinBetweenPickleAndMuse": "not established for all rows; separate records preserved",
+    "actualSeatsConfirmed": 0,
+    "finalCheckoutPricesConfirmed": 0,
+    "checkedBaggageFareFamilyConfirmed": 0,
+    "internationalTransportCompleteCostRecords": 0,
+    "noLowestCostRanking": true,
+    "allFinalPricesRemainNull": true,
+    "actuallyBookable": "unverified",
+    "remainingProofRequired": [
+      "The exact selected fare family for each outbound/return leg",
+      "A booking summary showing tax, fuel surcharge, ticketing/service fee, checked baggage kg and any compulsory extras",
+      "Operating carrier and baggage rules for each separately ticketed/mixed-carrier sector",
+      "Date-specific seat and flight operation confirmation",
+      "Any add-on baggage cost for the selected fare if no free allowance"
+    ]
+  }
+}

@@ -1,0 +1,4439 @@
+{
+  "schemaVersion": "1.0.0",
+  "dataset": "chatgpt-normalized-cost-component-crosswalk",
+  "sourceAgent": "chatgpt",
+  "namespace": "chatgpt",
+  "generatedDate": "2026-12-28",
+  "baseMainSha": "7219734e21d0f8b8f7ac88c0b70a671d478f5066",
+  "pickleHead": "22113b6556406688d805c295704dfc508540ec78",
+  "museHead": "f3656eb385a271d53b1548a818df867f79cb70dc",
+  "canonicalCostTypes": [
+    "medicine",
+    "consultation",
+    "clinicMandatoryFee",
+    "certificate",
+    "delivery",
+    "localTransfer",
+    "internationalTransport",
+    "koreaLocalTransport",
+    "japanLocalTransport",
+    "lodging",
+    "taxAndPaymentFee"
+  ],
+  "recordCount": 171,
+  "note": "Eleven canonical cost types per 15 overlapping scenarios (165 rows) plus quarantined unverified legacy allowance records for CKK/Marugoto. Raw source rows are referenced; no total aggregation is performed.",
+  "summary": {
+    "canonicalComponentRows": 165,
+    "quarantinedLegacyRows": 6,
+    "usableForComparableTotal": 0
+  },
+  "records": [
+    {
+      "normalizedScenarioKey": "baba_totalcare|A",
+      "costType": "certificate",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|baba_totalcare__A|certificate",
+        "amount": 4400,
+        "currency": "JPY",
+        "verificationStatus": "official",
+        "mandatory": null,
+        "priceBasis": "처방증명서(영문 등) 1부",
+        "sourceUrl": "https://baba-totalcareclinic.com/private-practice/",
+        "checkedAt": "2026-12-22T15:00:00+09:00",
+        "note": "필수/선택 구분: 미확인"
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "unknown",
+        "sourceField": "certYen/certStatus",
+        "sourceRecordId": "muse-2026-12-28-0930-baba_totalcare-planA",
+        "note": "증명서 금액의 필수/선택 정책은 별도 유지. 기본 최저가에 자동 합산하지 않음."
+      },
+      "comparisonStatus": "not_comparable",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "baba_totalcare|A",
+      "costType": "clinicMandatoryFee",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|baba_totalcare__A|clinicMandatoryFee",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "unverified",
+        "mandatory": true,
+        "priceBasis": null,
+        "sourceUrl": null,
+        "checkedAt": null,
+        "note": "진찰료 외 별도 필수 수수료 공식 항목 미확인"
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "not_supplied_by_muse_in_scenario_summary",
+        "sourceField": null,
+        "sourceRecordId": "muse-2026-12-28-0930-baba_totalcare-planA",
+        "note": "Muse scenario summary에 이 비용유형의 별도 수치가 없음. 0엔으로 간주하지 않음."
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "baba_totalcare|A",
+      "costType": "consultation",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|baba_totalcare__A|consultation",
+        "amount": 2200,
+        "currency": "JPY",
+        "verificationStatus": "official",
+        "mandatory": true,
+        "priceBasis": "초진 진찰료(처방 시)",
+        "sourceUrl": "https://baba-totalcareclinic.com/private-practice/",
+        "checkedAt": "2026-12-27T20:08:40+09:00",
+        "note": "재진 ¥1,100"
+      },
+      "muse": {
+        "amount": 2200,
+        "currency": "JPY",
+        "status": "reported_amount",
+        "sourceField": "consultYen",
+        "sourceRecordId": "muse-2026-12-28-0930-baba_totalcare-planA",
+        "note": "Muse 원본 요약값. 별도 비용 항목인지 패키지 포함인지는 source condition 참조."
+      },
+      "comparisonStatus": "same_numeric_value",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "baba_totalcare|A",
+      "costType": "delivery",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|baba_totalcare__A|delivery",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "not_applicable",
+        "mandatory": false,
+        "priceBasis": "병원 직접 수령(대면)",
+        "sourceUrl": "https://baba-totalcareclinic.com/private-practice/",
+        "checkedAt": "2026-12-22T15:00:00+09:00",
+        "note": "병원에서 직접 수령 — 배송·냉장배송 없음"
+      },
+      "muse": {
+        "amount": 0,
+        "currency": "JPY",
+        "status": "reported_amount",
+        "reportedAmount": 0,
+        "sourceField": "shipYen",
+        "sourceRecordId": "muse-2026-12-28-0930-baba_totalcare-planA",
+        "note": "별도 배송비 필드. 경로/배송지 적용 조건은 별도 검증 필요."
+      },
+      "comparisonStatus": "not_comparable",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "baba_totalcare|A",
+      "costType": "internationalTransport",
+      "currency": "KRW",
+      "pickle": {
+        "gapId": "4F2|baba_totalcare__A|internationalTransport",
+        "amount": 293500,
+        "currency": "KRW",
+        "verificationStatus": "listing_observed",
+        "mandatory": true,
+        "priceBasis": "왕복 검색 목록가 (route_air_sel_fuk_3_3)",
+        "sourceUrl": "https://kr.trip.com/flights/gimpo-to-osaka/tickets-gmp-kix",
+        "checkedAt": "2026-12-25T10:18:00+09:00",
+        "note": "판매처 검색 목록 관측가 — 실제 예약·최종 결제 확인 아님 | 성인 1인 왕복·세금·유류할증료 포함(판매처 표기). 2027-02-15~28 우선. 3/3 Trinity ICN 14:45→FUK 16:20 (그날 최저). 아침 최저 Jin Air 06:55 ₩325,700; 2/17 Trinity 06:55 ₩409,400. 3/3 기준(2월 중순~말 아침편은 32.5만~40.9만)."
+      },
+      "muse": {
+        "amount": 290388,
+        "currency": "KRW",
+        "status": "listing_or_carry_forward_unverified",
+        "sourceField": "fareKrw",
+        "sourceRecordId": "muse-2026-12-28-0930-baba_totalcare-planA",
+        "note": "실제 결제 전 운임 후보/이월 관측값. Pickle route/운임과 같은 예약 건으로 취급하지 않음."
+      },
+      "comparisonStatus": "different_amount_or_scope",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "baba_totalcare|A",
+      "costType": "japanLocalTransport",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|baba_totalcare__A|japanLocalTransport",
+        "amount": 520,
+        "currency": "JPY",
+        "verificationStatus": "official",
+        "mandatory": true,
+        "priceBasis": "공항·항만↔도시 중심 왕복",
+        "sourceUrl": "https://subway.city.fukuoka.lg.jp/fare/ryokin.php?lan=ja",
+        "checkedAt": "2026-12-24T20:05:00+09:00",
+        "note": "후쿠오카공항(국내선 터미널)→하카타역·텐진 지하철 공항선 편도 ¥260(5분/11분)×2=¥520. 국제선 도착 시 무료 연락버스로 국내선 이동 15분."
+      },
+      "muse": {
+        "amount": 520,
+        "currency": "JPY",
+        "status": "reported_airport_to_city_local_leg",
+        "sourceField": "localYen",
+        "sourceRecordId": "muse-2026-12-28-0930-baba_totalcare-planA",
+        "note": "Muse route record의 공항/항만→도시 현지 이동으로 매핑. 병원 정문까지의 추가 이동(별도 localTransfer)과 구분."
+      },
+      "comparisonStatus": "same_numeric_value",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "baba_totalcare|A",
+      "costType": "koreaLocalTransport",
+      "currency": "KRW",
+      "pickle": {
+        "gapId": "4F2|baba_totalcare__A|koreaLocalTransport",
+        "amount": 12600,
+        "currency": "KRW",
+        "verificationStatus": "official",
+        "mandatory": true,
+        "priceBasis": "서울↔출발 공항·항만 왕복 대중교통",
+        "sourceUrl": "https://www.airportrailroad.com/train/normal/fare",
+        "checkedAt": "2026-12-24T20:05:00+09:00",
+        "note": "인천공항1터미널↔서울역 공항철도 일반열차 편도 ₩4,750×2=₩9,500(AREX 공식, 59분) + 서울역 접근 지하철 왕복 ₩1,550×2=₩3,100. 2터미널 이용 시 +₩1,200, 직통열차 왕복 ₩26,000. 자택 위치는 반영하지 않은 서울 도심 기준."
+      },
+      "muse": {
+        "amount": 11700,
+        "currency": "KRW",
+        "status": "reported_route_cost_unverified_scope",
+        "sourceField": "koreaLocalKrw",
+        "sourceRecordId": "muse-2026-12-28-0930-baba_totalcare-planA",
+        "note": "국내 출발지↔공항/항만 등 이동비. 실제 사용자 집 출발지가 아닌 서울 기준 등 산정 범위를 확인해야 함."
+      },
+      "comparisonStatus": "different_amount_or_scope",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "baba_totalcare|A",
+      "costType": "localTransfer",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|baba_totalcare__A|localTransfer",
+        "amount": 420,
+        "currency": "JPY",
+        "verificationStatus": "estimated",
+        "mandatory": true,
+        "priceBasis": "숙소↔클리닉 왕복 이동비(기존 숙박 백필 extraTransferYen 분리·추정)",
+        "sourceUrl": null,
+        "checkedAt": "2026-12-28T10:12:00+09:00",
+        "note": "기존 costBreakdown.lodging.extraTransferYen ¥420을 숙박비에서 분리한 추정값(공식 요금표 근거 아님, estimated) — costBreakdown.clinicLocalTransfer / costTotals.*.clinicLocalTransferYen 제안 필드에 대응. japanLocalTransport(공항↔도시 중심)와 구간이 달라 중복 계산 아님. pickupTransfer=0(대면 수령)와도 별개."
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "not_supplied_by_muse_in_scenario_summary",
+        "sourceField": null,
+        "sourceRecordId": "muse-2026-12-28-0930-baba_totalcare-planA",
+        "note": "Muse scenario summary에 이 비용유형의 별도 수치가 없음. 0엔으로 간주하지 않음."
+      },
+      "comparisonStatus": "not_comparable",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "baba_totalcare|A",
+      "costType": "lodging",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|baba_totalcare__A|lodging",
+        "amount": 14895,
+        "currency": "JPY",
+        "verificationStatus": "listing_observed",
+        "mandatory": null,
+        "priceBasis": "1박 숙소 검색 목록가",
+        "sourceUrl": "https://kr.trip.com/hotels/fukuoka-hotel-detail-1921500/comfort-hotel-hakata/?adult=1&checkin=2027-02-17&checkout=2027-02-18&city=248",
+        "checkedAt": "2026-12-24T20:35:00+09:00",
+        "note": "실제 예약·최종 결제 확인 아님 — 1박 시나리오 대표값 | 1인 1박 실제 예약 가능 숙소: 컴포트 호텔 하카타 — 스탠다드/싱글 등 싱글 점유 가능 객실, 2027-02-17~18 1박 성인 1명 트립닷컴 검색가 ₩123,147(세금·서비스비용 포함)을 환율 100엔=826.79원으로 환산한 ¥14,895. 객실 내 냉장고 확인(객실별 시설), 온도 조절·약품 보관 적합성 미확인. 추가 교통 ¥420(하카타역·텐진 숙소→클리닉 왕복 추정)을 lodging.extraTransferYen으로 합산. 푸쿠오카 등 숙박세·현장 결제분 미포함. | 2026-12-28 보완 A: 이 레코드 amount는 extraTransferYen ¥420을 제외한 순수 숙박비(¥14,895). 기존 총비용의 lodgingYen(¥15,315)에 합산돼 있던 교통비는 clinicLocalTransfer(estimated)로 분리. 분리 제안 필드: costBreakdown.clinicLocalTransfer / costTotals.*.clinicLocalTransferYen."
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "unpriced",
+        "sourceField": "trip-feasibility.segments.lodgingIfNeeded",
+        "sourceRecordId": "muse-2026-12-28-0930-baba_totalcare-planA",
+        "note": "room fridge does not prove medicine-storage suitability"
+      },
+      "comparisonStatus": "not_comparable",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "baba_totalcare|A",
+      "costType": "medicine",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|baba_totalcare__A|medicine",
+        "amount": 72000,
+        "currency": "JPY",
+        "verificationStatus": "derived",
+        "mandatory": true,
+        "priceBasis": "2펜 박스 공식가×6 산술 환산(파생)",
+        "sourceUrl": "https://baba-totalcareclinic.com/private-practice/",
+        "checkedAt": "2026-12-27T20:08:40+09:00",
+        "note": "공식 2펜 박스가 × 6 = 12펜 환산 | basis=derived_2pen_box_x6"
+      },
+      "muse": {
+        "amount": 72000,
+        "currency": "JPY",
+        "status": "reported_medicine_price",
+        "sourceField": "drugYen",
+        "sourceRecordId": "muse-2026-12-28-0930-baba_totalcare-planA",
+        "note": "약값 숫자는 Pickle 가격 자료와 대조. 공식 패키지/산술 환산 여부는 priceEvidence에 별도 보존."
+      },
+      "comparisonStatus": "same_numeric_value",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "baba_totalcare|A",
+      "costType": "taxAndPaymentFee",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|baba_totalcare__A|taxAndPaymentFee",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "included",
+        "mandatory": true,
+        "priceBasis": "표시 약값에 세금 포함",
+        "sourceUrl": "https://baba-totalcareclinic.com/private-practice/",
+        "checkedAt": "2026-12-27T20:08:40+09:00",
+        "note": "세금은 표시 가격에 포함 — 별도 세액 없음. 필수 결제 수수료(카드 수수료 등)는 미확인"
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "not_supplied_by_muse_in_scenario_summary",
+        "sourceField": null,
+        "sourceRecordId": "muse-2026-12-28-0930-baba_totalcare-planA",
+        "note": "Muse scenario summary에 이 비용유형의 별도 수치가 없음. 0엔으로 간주하지 않음."
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "ckk_online|A",
+      "costType": "certificate",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|ckk_online__A|certificate",
+        "amount": 0,
+        "currency": "JPY",
+        "verificationStatus": "pickle_recorded",
+        "mandatory": null,
+        "priceBasis": "처방증명서(영문 등) 1부",
+        "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=26",
+        "checkedAt": "2026-12-24T20:05:00+09:00",
+        "note": "증명서 비용 미확인 | 기존 총비용 백필 otherFees 값 사용(증명서·기타 수수료 포함 가능) | 필수/선택 구분: 미확인"
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "unknown",
+        "sourceField": "certYen/certStatus",
+        "sourceRecordId": "muse-2026-12-28-0930-ckk_online-planA",
+        "note": "증명서 금액의 필수/선택 정책은 별도 유지. 기본 최저가에 자동 합산하지 않음."
+      },
+      "comparisonStatus": "not_comparable",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "ckk_online|A",
+      "costType": "clinicMandatoryFee",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|ckk_online__A|clinicMandatoryFee",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "unverified",
+        "mandatory": true,
+        "priceBasis": null,
+        "sourceUrl": null,
+        "checkedAt": null,
+        "note": "진찰료 외 별도 필수 수수료 공식 항목 미확인"
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "not_supplied_by_muse_in_scenario_summary",
+        "sourceField": null,
+        "sourceRecordId": "muse-2026-12-28-0930-ckk_online-planA",
+        "note": "Muse scenario summary에 이 비용유형의 별도 수치가 없음. 0엔으로 간주하지 않음."
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "ckk_online|A",
+      "costType": "consultation",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|ckk_online__A|consultation",
+        "amount": 0,
+        "currency": "JPY",
+        "verificationStatus": "official",
+        "mandatory": true,
+        "priceBasis": "초진 진찰료(처방 시)",
+        "sourceUrl": "https://ckk-onlineclinic.tokyo/",
+        "checkedAt": "2026-12-27T20:09:20+09:00",
+        "note": null
+      },
+      "muse": {
+        "amount": 0,
+        "currency": "JPY",
+        "status": "reported_zero_scope_requires_source_check",
+        "sourceField": "consultYen",
+        "sourceRecordId": "muse-2026-12-28-0930-ckk_online-planA",
+        "note": "Muse 원본 요약값. 별도 비용 항목인지 패키지 포함인지는 source condition 참조."
+      },
+      "comparisonStatus": "same_numeric_value",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "ckk_online|A",
+      "costType": "delivery",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|ckk_online__A|delivery",
+        "amount": 2000,
+        "currency": "JPY",
+        "verificationStatus": "official",
+        "mandatory": true,
+        "priceBasis": "픽업 이동/배송비",
+        "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=16",
+        "checkedAt": "2026-12-24T20:05:00+09:00",
+        "note": "공식 가격표: 마운자로 냉장(쿨)배송 3개월분까지 ¥2,000, 4~6개월 ¥4,000. 홋카이도·오키나와·섬(대마도 제외) ¥3,500. 수령 희망 7일 전까지 진찰 권장·12시까지 결제 시 당일 발송·발송 다음날~다음다음날 도착. | 낮 12시 전 결제 시 당일 발송(도쿄 분쿄구 혼고 우체국 〒113-8799), 보통 1~2일 뒤 도착(대마도 등 섬 3~4일). 수령 희망일 7일 전 진료 권장. 호텔 사전 동의 후 수령 또는 운송장 번호로 고객이 직접 일본우편(국유치)·야마토 영업소 수령 신청."
+      },
+      "muse": {
+        "amount": 2000,
+        "currency": "JPY",
+        "status": "reported_amount",
+        "reportedAmount": 2000,
+        "sourceField": "shipYen",
+        "sourceRecordId": "muse-2026-12-28-0930-ckk_online-planA",
+        "note": "별도 배송비 필드. 경로/배송지 적용 조건은 별도 검증 필요."
+      },
+      "comparisonStatus": "same_numeric_value",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "ckk_online|A",
+      "costType": "internationalTransport",
+      "currency": "KRW",
+      "pickle": {
+        "gapId": "4F2|ckk_online__A|internationalTransport",
+        "amount": null,
+        "currency": "KRW",
+        "verificationStatus": "unverified",
+        "mandatory": true,
+        "priceBasis": null,
+        "sourceUrl": null,
+        "checkedAt": null,
+        "note": "수령 도시 미지정 → 항공/선박 운임 미확인(임의 도시 가정 금지)."
+      },
+      "muse": {
+        "amount": 83000,
+        "currency": "KRW",
+        "status": "listing_or_carry_forward_unverified",
+        "sourceField": "fareKrw",
+        "sourceRecordId": "muse-2026-12-28-0930-ckk_online-planA",
+        "note": "실제 결제 전 운임 후보/이월 관측값. Pickle route/운임과 같은 예약 건으로 취급하지 않음."
+      },
+      "comparisonStatus": "not_comparable",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "ckk_online|A",
+      "costType": "japanLocalTransport",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|ckk_online__A|japanLocalTransport",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "unverified",
+        "mandatory": true,
+        "priceBasis": null,
+        "sourceUrl": null,
+        "checkedAt": null,
+        "note": "수령 도시·장소 미정 → 공항↔수령지 현지 이동비 미확인."
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "unverified",
+        "sourceField": "localYen quarantined",
+        "reportedLegacyAmount": 3500,
+        "sourceRecordId": "muse-2026-12-28-0930-ckk_online-planA",
+        "note": "Muse localYen ¥3,500은 쓰시마 현지교통으로 검증되지 않았고 실제 local transport는 null/unverified. 역사적 합계 보존용 금액은 별도 legacy 필드로 격리."
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "ckk_online|A",
+      "costType": "koreaLocalTransport",
+      "currency": "KRW",
+      "pickle": {
+        "gapId": "4F2|ckk_online__A|koreaLocalTransport",
+        "amount": null,
+        "currency": "KRW",
+        "verificationStatus": "unverified",
+        "mandatory": true,
+        "priceBasis": null,
+        "sourceUrl": null,
+        "checkedAt": null,
+        "note": "출발 공항·항만 미정 → 국내 이동비 미확인."
+      },
+      "muse": {
+        "amount": 108800,
+        "currency": "KRW",
+        "status": "reported_route_cost_unverified_scope",
+        "sourceField": "koreaLocalKrw",
+        "sourceRecordId": "muse-2026-12-28-0930-ckk_online-planA",
+        "note": "국내 출발지↔공항/항만 등 이동비. 실제 사용자 집 출발지가 아닌 서울 기준 등 산정 범위를 확인해야 함."
+      },
+      "comparisonStatus": "not_comparable",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "ckk_online|A",
+      "costType": "legacy_unverified_included_amount",
+      "currency": "JPY",
+      "pickle": null,
+      "muse": {
+        "amount": 3500,
+        "currency": "JPY",
+        "status": "unverified_legacy_allowance_preserved_in_historical_total",
+        "sourceField": "Muse scenario-summaries.localYen",
+        "actualLocalTransportYen": null,
+        "actualLocalTransportStatus": "unverified"
+      },
+      "comparisonStatus": "quarantined_not_a_current_cost_component",
+      "subtotalRule": "Historical amount retained for audit trace only; excluded from current comparable subtotal."
+    },
+    {
+      "normalizedScenarioKey": "ckk_online|A",
+      "costType": "localTransfer",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|ckk_online__A|localTransfer",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "unverified",
+        "mandatory": true,
+        "priceBasis": null,
+        "sourceUrl": null,
+        "checkedAt": null,
+        "note": "도시 중심·역에서 병원까지 세부 추가 이동비 미확인"
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "not_supplied_by_muse_in_scenario_summary",
+        "sourceField": null,
+        "sourceRecordId": "muse-2026-12-28-0930-ckk_online-planA",
+        "note": "Muse scenario summary에 이 비용유형의 별도 수치가 없음. 0엔으로 간주하지 않음."
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "ckk_online|A",
+      "costType": "lodging",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|ckk_online__A|lodging",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "unverified",
+        "mandatory": null,
+        "priceBasis": null,
+        "sourceUrl": null,
+        "checkedAt": null,
+        "note": "수령 도시·숙소 미정 → 숙박비 미확인(0원 처리 금지)."
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "unpriced",
+        "sourceField": "trip-feasibility.segments.lodgingIfNeeded",
+        "sourceRecordId": "muse-2026-12-28-0930-ckk_online-planA",
+        "note": "room fridge does not prove medicine-storage suitability"
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "ckk_online|A",
+      "costType": "medicine",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|ckk_online__A|medicine",
+        "amount": 64500,
+        "currency": "JPY",
+        "verificationStatus": "official",
+        "mandatory": true,
+        "priceBasis": "12펜 패키지(공식 게시가)",
+        "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=16",
+        "checkedAt": "2026-12-27T20:09:20+09:00",
+        "note": "공식 12펜 패키지 가격 | basis=official_12pen_package"
+      },
+      "muse": {
+        "amount": 64500,
+        "currency": "JPY",
+        "status": "reported_medicine_price",
+        "sourceField": "drugYen",
+        "sourceRecordId": "muse-2026-12-28-0930-ckk_online-planA",
+        "note": "약값 숫자는 Pickle 가격 자료와 대조. 공식 패키지/산술 환산 여부는 priceEvidence에 별도 보존."
+      },
+      "comparisonStatus": "same_numeric_value",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "ckk_online|A",
+      "costType": "taxAndPaymentFee",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|ckk_online__A|taxAndPaymentFee",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "included",
+        "mandatory": true,
+        "priceBasis": "표시 약값에 세금 포함",
+        "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=16",
+        "checkedAt": "2026-12-27T20:09:20+09:00",
+        "note": "세금은 표시 가격에 포함 — 별도 세액 없음. 필수 결제 수수료(카드 수수료 등)는 미확인"
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "not_supplied_by_muse_in_scenario_summary",
+        "sourceField": null,
+        "sourceRecordId": "muse-2026-12-28-0930-ckk_online-planA",
+        "note": "Muse scenario summary에 이 비용유형의 별도 수치가 없음. 0엔으로 간주하지 않음."
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "ckk_online|B",
+      "costType": "certificate",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|ckk_online__B|certificate",
+        "amount": 0,
+        "currency": "JPY",
+        "verificationStatus": "pickle_recorded",
+        "mandatory": null,
+        "priceBasis": "처방증명서(영문 등) 1부",
+        "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=26",
+        "checkedAt": "2026-12-24T20:05:00+09:00",
+        "note": "증명서 비용 미확인 | 기존 총비용 백필 otherFees 값 사용(증명서·기타 수수료 포함 가능) | 필수/선택 구분: 미확인"
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "unknown",
+        "sourceField": "certYen/certStatus",
+        "sourceRecordId": "muse-2026-12-28-0930-ckk_online-planB",
+        "note": "증명서 금액의 필수/선택 정책은 별도 유지. 기본 최저가에 자동 합산하지 않음."
+      },
+      "comparisonStatus": "not_comparable",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "ckk_online|B",
+      "costType": "clinicMandatoryFee",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|ckk_online__B|clinicMandatoryFee",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "unverified",
+        "mandatory": true,
+        "priceBasis": null,
+        "sourceUrl": null,
+        "checkedAt": null,
+        "note": "진찰료 외 별도 필수 수수료 공식 항목 미확인"
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "not_supplied_by_muse_in_scenario_summary",
+        "sourceField": null,
+        "sourceRecordId": "muse-2026-12-28-0930-ckk_online-planB",
+        "note": "Muse scenario summary에 이 비용유형의 별도 수치가 없음. 0엔으로 간주하지 않음."
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "ckk_online|B",
+      "costType": "consultation",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|ckk_online__B|consultation",
+        "amount": 0,
+        "currency": "JPY",
+        "verificationStatus": "official",
+        "mandatory": true,
+        "priceBasis": "초진 진찰료(처방 시)",
+        "sourceUrl": "https://ckk-onlineclinic.tokyo/",
+        "checkedAt": "2026-12-27T20:09:20+09:00",
+        "note": null
+      },
+      "muse": {
+        "amount": 0,
+        "currency": "JPY",
+        "status": "reported_zero_scope_requires_source_check",
+        "sourceField": "consultYen",
+        "sourceRecordId": "muse-2026-12-28-0930-ckk_online-planB",
+        "note": "Muse 원본 요약값. 별도 비용 항목인지 패키지 포함인지는 source condition 참조."
+      },
+      "comparisonStatus": "same_numeric_value",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "ckk_online|B",
+      "costType": "delivery",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|ckk_online__B|delivery",
+        "amount": 2000,
+        "currency": "JPY",
+        "verificationStatus": "official",
+        "mandatory": true,
+        "priceBasis": "픽업 이동/배송비",
+        "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=16",
+        "checkedAt": "2026-12-24T20:05:00+09:00",
+        "note": "공식 가격표: 마운자로 냉장(쿨)배송 3개월분까지 ¥2,000, 4~6개월 ¥4,000. 홋카이도·오키나와·섬(대마도 제외) ¥3,500. 수령 희망 7일 전까지 진찰 권장·12시까지 결제 시 당일 발송·발송 다음날~다음다음날 도착. | 낮 12시 전 결제 시 당일 발송(도쿄 분쿄구 혼고 우체국 〒113-8799), 보통 1~2일 뒤 도착(대마도 등 섬 3~4일). 수령 희망일 7일 전 진료 권장. 호텔 사전 동의 후 수령 또는 운송장 번호로 고객이 직접 일본우편(국유치)·야마토 영업소 수령 신청."
+      },
+      "muse": {
+        "amount": 2000,
+        "currency": "JPY",
+        "status": "reported_amount",
+        "reportedAmount": 2000,
+        "sourceField": "shipYen",
+        "sourceRecordId": "muse-2026-12-28-0930-ckk_online-planB",
+        "note": "별도 배송비 필드. 경로/배송지 적용 조건은 별도 검증 필요."
+      },
+      "comparisonStatus": "same_numeric_value",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "ckk_online|B",
+      "costType": "internationalTransport",
+      "currency": "KRW",
+      "pickle": {
+        "gapId": "4F2|ckk_online__B|internationalTransport",
+        "amount": null,
+        "currency": "KRW",
+        "verificationStatus": "unverified",
+        "mandatory": true,
+        "priceBasis": null,
+        "sourceUrl": null,
+        "checkedAt": null,
+        "note": "수령 도시 미지정 → 항공/선박 운임 미확인(임의 도시 가정 금지)."
+      },
+      "muse": {
+        "amount": 83000,
+        "currency": "KRW",
+        "status": "listing_or_carry_forward_unverified",
+        "sourceField": "fareKrw",
+        "sourceRecordId": "muse-2026-12-28-0930-ckk_online-planB",
+        "note": "실제 결제 전 운임 후보/이월 관측값. Pickle route/운임과 같은 예약 건으로 취급하지 않음."
+      },
+      "comparisonStatus": "not_comparable",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "ckk_online|B",
+      "costType": "japanLocalTransport",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|ckk_online__B|japanLocalTransport",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "unverified",
+        "mandatory": true,
+        "priceBasis": null,
+        "sourceUrl": null,
+        "checkedAt": null,
+        "note": "수령 도시·장소 미정 → 공항↔수령지 현지 이동비 미확인."
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "unverified",
+        "sourceField": "localYen quarantined",
+        "reportedLegacyAmount": 3500,
+        "sourceRecordId": "muse-2026-12-28-0930-ckk_online-planB",
+        "note": "Muse localYen ¥3,500은 쓰시마 현지교통으로 검증되지 않았고 실제 local transport는 null/unverified. 역사적 합계 보존용 금액은 별도 legacy 필드로 격리."
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "ckk_online|B",
+      "costType": "koreaLocalTransport",
+      "currency": "KRW",
+      "pickle": {
+        "gapId": "4F2|ckk_online__B|koreaLocalTransport",
+        "amount": null,
+        "currency": "KRW",
+        "verificationStatus": "unverified",
+        "mandatory": true,
+        "priceBasis": null,
+        "sourceUrl": null,
+        "checkedAt": null,
+        "note": "출발 공항·항만 미정 → 국내 이동비 미확인."
+      },
+      "muse": {
+        "amount": 108800,
+        "currency": "KRW",
+        "status": "reported_route_cost_unverified_scope",
+        "sourceField": "koreaLocalKrw",
+        "sourceRecordId": "muse-2026-12-28-0930-ckk_online-planB",
+        "note": "국내 출발지↔공항/항만 등 이동비. 실제 사용자 집 출발지가 아닌 서울 기준 등 산정 범위를 확인해야 함."
+      },
+      "comparisonStatus": "not_comparable",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "ckk_online|B",
+      "costType": "legacy_unverified_included_amount",
+      "currency": "JPY",
+      "pickle": null,
+      "muse": {
+        "amount": 3500,
+        "currency": "JPY",
+        "status": "unverified_legacy_allowance_preserved_in_historical_total",
+        "sourceField": "Muse scenario-summaries.localYen",
+        "actualLocalTransportYen": null,
+        "actualLocalTransportStatus": "unverified"
+      },
+      "comparisonStatus": "quarantined_not_a_current_cost_component",
+      "subtotalRule": "Historical amount retained for audit trace only; excluded from current comparable subtotal."
+    },
+    {
+      "normalizedScenarioKey": "ckk_online|B",
+      "costType": "localTransfer",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|ckk_online__B|localTransfer",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "unverified",
+        "mandatory": true,
+        "priceBasis": null,
+        "sourceUrl": null,
+        "checkedAt": null,
+        "note": "도시 중심·역에서 병원까지 세부 추가 이동비 미확인"
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "not_supplied_by_muse_in_scenario_summary",
+        "sourceField": null,
+        "sourceRecordId": "muse-2026-12-28-0930-ckk_online-planB",
+        "note": "Muse scenario summary에 이 비용유형의 별도 수치가 없음. 0엔으로 간주하지 않음."
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "ckk_online|B",
+      "costType": "lodging",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|ckk_online__B|lodging",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "unverified",
+        "mandatory": null,
+        "priceBasis": null,
+        "sourceUrl": null,
+        "checkedAt": null,
+        "note": "수령 도시·숙소 미정 → 숙박비 미확인(0원 처리 금지)."
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "unpriced",
+        "sourceField": "trip-feasibility.segments.lodgingIfNeeded",
+        "sourceRecordId": "muse-2026-12-28-0930-ckk_online-planB",
+        "note": "room fridge does not prove medicine-storage suitability"
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "ckk_online|B",
+      "costType": "medicine",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|ckk_online__B|medicine",
+        "amount": 82500,
+        "currency": "JPY",
+        "verificationStatus": "official",
+        "mandatory": true,
+        "priceBasis": "12펜 패키지(공식 게시가)",
+        "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=16",
+        "checkedAt": "2026-12-27T20:09:20+09:00",
+        "note": "공식 12펜 패키지 가격 | basis=official_12pen_package"
+      },
+      "muse": {
+        "amount": 82500,
+        "currency": "JPY",
+        "status": "reported_medicine_price",
+        "sourceField": "drugYen",
+        "sourceRecordId": "muse-2026-12-28-0930-ckk_online-planB",
+        "note": "약값 숫자는 Pickle 가격 자료와 대조. 공식 패키지/산술 환산 여부는 priceEvidence에 별도 보존."
+      },
+      "comparisonStatus": "same_numeric_value",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "ckk_online|B",
+      "costType": "taxAndPaymentFee",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|ckk_online__B|taxAndPaymentFee",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "included",
+        "mandatory": true,
+        "priceBasis": "표시 약값에 세금 포함",
+        "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=16",
+        "checkedAt": "2026-12-27T20:09:20+09:00",
+        "note": "세금은 표시 가격에 포함 — 별도 세액 없음. 필수 결제 수수료(카드 수수료 등)는 미확인"
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "not_supplied_by_muse_in_scenario_summary",
+        "sourceField": null,
+        "sourceRecordId": "muse-2026-12-28-0930-ckk_online-planB",
+        "note": "Muse scenario summary에 이 비용유형의 별도 수치가 없음. 0엔으로 간주하지 않음."
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "ckk_online|C",
+      "costType": "certificate",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|ckk_online__C|certificate",
+        "amount": 0,
+        "currency": "JPY",
+        "verificationStatus": "pickle_recorded",
+        "mandatory": null,
+        "priceBasis": "처방증명서(영문 등) 1부",
+        "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=26",
+        "checkedAt": "2026-12-24T20:05:00+09:00",
+        "note": "증명서 비용 미확인 | 기존 총비용 백필 otherFees 값 사용(증명서·기타 수수료 포함 가능) | 필수/선택 구분: 미확인"
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "unknown",
+        "sourceField": "certYen/certStatus",
+        "sourceRecordId": "muse-2026-12-28-0930-ckk_online-planC",
+        "note": "증명서 금액의 필수/선택 정책은 별도 유지. 기본 최저가에 자동 합산하지 않음."
+      },
+      "comparisonStatus": "not_comparable",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "ckk_online|C",
+      "costType": "clinicMandatoryFee",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|ckk_online__C|clinicMandatoryFee",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "unverified",
+        "mandatory": true,
+        "priceBasis": null,
+        "sourceUrl": null,
+        "checkedAt": null,
+        "note": "진찰료 외 별도 필수 수수료 공식 항목 미확인"
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "not_supplied_by_muse_in_scenario_summary",
+        "sourceField": null,
+        "sourceRecordId": "muse-2026-12-28-0930-ckk_online-planC",
+        "note": "Muse scenario summary에 이 비용유형의 별도 수치가 없음. 0엔으로 간주하지 않음."
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "ckk_online|C",
+      "costType": "consultation",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|ckk_online__C|consultation",
+        "amount": 0,
+        "currency": "JPY",
+        "verificationStatus": "official",
+        "mandatory": true,
+        "priceBasis": "초진 진찰료(처방 시)",
+        "sourceUrl": "https://ckk-onlineclinic.tokyo/",
+        "checkedAt": "2026-12-27T20:09:20+09:00",
+        "note": null
+      },
+      "muse": {
+        "amount": 0,
+        "currency": "JPY",
+        "status": "reported_zero_scope_requires_source_check",
+        "sourceField": "consultYen",
+        "sourceRecordId": "muse-2026-12-28-0930-ckk_online-planC",
+        "note": "Muse 원본 요약값. 별도 비용 항목인지 패키지 포함인지는 source condition 참조."
+      },
+      "comparisonStatus": "same_numeric_value",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "ckk_online|C",
+      "costType": "delivery",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|ckk_online__C|delivery",
+        "amount": 2000,
+        "currency": "JPY",
+        "verificationStatus": "official",
+        "mandatory": true,
+        "priceBasis": "픽업 이동/배송비",
+        "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=16",
+        "checkedAt": "2026-12-24T20:05:00+09:00",
+        "note": "공식 가격표: 마운자로 냉장(쿨)배송 3개월분까지 ¥2,000, 4~6개월 ¥4,000. 홋카이도·오키나와·섬(대마도 제외) ¥3,500. 수령 희망 7일 전까지 진찰 권장·12시까지 결제 시 당일 발송·발송 다음날~다음다음날 도착. | 낮 12시 전 결제 시 당일 발송(도쿄 분쿄구 혼고 우체국 〒113-8799), 보통 1~2일 뒤 도착(대마도 등 섬 3~4일). 수령 희망일 7일 전 진료 권장. 호텔 사전 동의 후 수령 또는 운송장 번호로 고객이 직접 일본우편(국유치)·야마토 영업소 수령 신청."
+      },
+      "muse": {
+        "amount": 2000,
+        "currency": "JPY",
+        "status": "reported_amount",
+        "reportedAmount": 2000,
+        "sourceField": "shipYen",
+        "sourceRecordId": "muse-2026-12-28-0930-ckk_online-planC",
+        "note": "별도 배송비 필드. 경로/배송지 적용 조건은 별도 검증 필요."
+      },
+      "comparisonStatus": "same_numeric_value",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "ckk_online|C",
+      "costType": "internationalTransport",
+      "currency": "KRW",
+      "pickle": {
+        "gapId": "4F2|ckk_online__C|internationalTransport",
+        "amount": null,
+        "currency": "KRW",
+        "verificationStatus": "unverified",
+        "mandatory": true,
+        "priceBasis": null,
+        "sourceUrl": null,
+        "checkedAt": null,
+        "note": "수령 도시 미지정 → 항공/선박 운임 미확인(임의 도시 가정 금지)."
+      },
+      "muse": {
+        "amount": 83000,
+        "currency": "KRW",
+        "status": "listing_or_carry_forward_unverified",
+        "sourceField": "fareKrw",
+        "sourceRecordId": "muse-2026-12-28-0930-ckk_online-planC",
+        "note": "실제 결제 전 운임 후보/이월 관측값. Pickle route/운임과 같은 예약 건으로 취급하지 않음."
+      },
+      "comparisonStatus": "not_comparable",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "ckk_online|C",
+      "costType": "japanLocalTransport",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|ckk_online__C|japanLocalTransport",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "unverified",
+        "mandatory": true,
+        "priceBasis": null,
+        "sourceUrl": null,
+        "checkedAt": null,
+        "note": "수령 도시·장소 미정 → 공항↔수령지 현지 이동비 미확인."
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "unverified",
+        "sourceField": "localYen quarantined",
+        "reportedLegacyAmount": 3500,
+        "sourceRecordId": "muse-2026-12-28-0930-ckk_online-planC",
+        "note": "Muse localYen ¥3,500은 쓰시마 현지교통으로 검증되지 않았고 실제 local transport는 null/unverified. 역사적 합계 보존용 금액은 별도 legacy 필드로 격리."
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "ckk_online|C",
+      "costType": "koreaLocalTransport",
+      "currency": "KRW",
+      "pickle": {
+        "gapId": "4F2|ckk_online__C|koreaLocalTransport",
+        "amount": null,
+        "currency": "KRW",
+        "verificationStatus": "unverified",
+        "mandatory": true,
+        "priceBasis": null,
+        "sourceUrl": null,
+        "checkedAt": null,
+        "note": "출발 공항·항만 미정 → 국내 이동비 미확인."
+      },
+      "muse": {
+        "amount": 108800,
+        "currency": "KRW",
+        "status": "reported_route_cost_unverified_scope",
+        "sourceField": "koreaLocalKrw",
+        "sourceRecordId": "muse-2026-12-28-0930-ckk_online-planC",
+        "note": "국내 출발지↔공항/항만 등 이동비. 실제 사용자 집 출발지가 아닌 서울 기준 등 산정 범위를 확인해야 함."
+      },
+      "comparisonStatus": "not_comparable",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "ckk_online|C",
+      "costType": "legacy_unverified_included_amount",
+      "currency": "JPY",
+      "pickle": null,
+      "muse": {
+        "amount": 3500,
+        "currency": "JPY",
+        "status": "unverified_legacy_allowance_preserved_in_historical_total",
+        "sourceField": "Muse scenario-summaries.localYen",
+        "actualLocalTransportYen": null,
+        "actualLocalTransportStatus": "unverified"
+      },
+      "comparisonStatus": "quarantined_not_a_current_cost_component",
+      "subtotalRule": "Historical amount retained for audit trace only; excluded from current comparable subtotal."
+    },
+    {
+      "normalizedScenarioKey": "ckk_online|C",
+      "costType": "localTransfer",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|ckk_online__C|localTransfer",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "unverified",
+        "mandatory": true,
+        "priceBasis": null,
+        "sourceUrl": null,
+        "checkedAt": null,
+        "note": "도시 중심·역에서 병원까지 세부 추가 이동비 미확인"
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "not_supplied_by_muse_in_scenario_summary",
+        "sourceField": null,
+        "sourceRecordId": "muse-2026-12-28-0930-ckk_online-planC",
+        "note": "Muse scenario summary에 이 비용유형의 별도 수치가 없음. 0엔으로 간주하지 않음."
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "ckk_online|C",
+      "costType": "lodging",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|ckk_online__C|lodging",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "unverified",
+        "mandatory": null,
+        "priceBasis": null,
+        "sourceUrl": null,
+        "checkedAt": null,
+        "note": "수령 도시·숙소 미정 → 숙박비 미확인(0원 처리 금지)."
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "unpriced",
+        "sourceField": "trip-feasibility.segments.lodgingIfNeeded",
+        "sourceRecordId": "muse-2026-12-28-0930-ckk_online-planC",
+        "note": "room fridge does not prove medicine-storage suitability"
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "ckk_online|C",
+      "costType": "medicine",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|ckk_online__C|medicine",
+        "amount": 93500,
+        "currency": "JPY",
+        "verificationStatus": "derived",
+        "mandatory": true,
+        "priceBasis": "10mg 4펜 + 12.5mg 4펜×2 산술 환산(파생)",
+        "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=16",
+        "checkedAt": "2026-12-27T20:09:20+09:00",
+        "note": "C 시나리오(10mg 4펜 + 12.5mg 8펜) = 10mg 4펜가 + 12.5mg 4펜가×2 산술 환산 | basis=derived_mixed_10mg4+12.5mg8"
+      },
+      "muse": {
+        "amount": 93500,
+        "currency": "JPY",
+        "status": "reported_medicine_price",
+        "sourceField": "drugYen",
+        "sourceRecordId": "muse-2026-12-28-0930-ckk_online-planC",
+        "note": "약값 숫자는 Pickle 가격 자료와 대조. 공식 패키지/산술 환산 여부는 priceEvidence에 별도 보존."
+      },
+      "comparisonStatus": "same_numeric_value",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "ckk_online|C",
+      "costType": "taxAndPaymentFee",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|ckk_online__C|taxAndPaymentFee",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "included",
+        "mandatory": true,
+        "priceBasis": "표시 약값에 세금 포함",
+        "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=16",
+        "checkedAt": "2026-12-27T20:09:20+09:00",
+        "note": "세금은 표시 가격에 포함 — 별도 세액 없음. 필수 결제 수수료(카드 수수료 등)는 미확인"
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "not_supplied_by_muse_in_scenario_summary",
+        "sourceField": null,
+        "sourceRecordId": "muse-2026-12-28-0930-ckk_online-planC",
+        "note": "Muse scenario summary에 이 비용유형의 별도 수치가 없음. 0엔으로 간주하지 않음."
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "lpc_tenjin|A",
+      "costType": "certificate",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|lpc_tenjin__A|certificate",
+        "amount": 3000,
+        "currency": "JPY",
+        "verificationStatus": "official",
+        "mandatory": null,
+        "priceBasis": "처방증명서(영문 등) 1부",
+        "sourceUrl": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/",
+        "checkedAt": "2026-12-27T20:09:20+09:00",
+        "note": "필수/선택 구분: 미확인"
+      },
+      "muse": {
+        "amount": 3000,
+        "currency": "JPY",
+        "status": "optional_unconfirmed",
+        "sourceField": "certYen/certStatus",
+        "sourceRecordId": "muse-2026-12-28-0930-lpc_tenjin-planA",
+        "note": "증명서 금액의 필수/선택 정책은 별도 유지. 기본 최저가에 자동 합산하지 않음."
+      },
+      "comparisonStatus": "same_numeric_value",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "lpc_tenjin|A",
+      "costType": "clinicMandatoryFee",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|lpc_tenjin__A|clinicMandatoryFee",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "unverified",
+        "mandatory": true,
+        "priceBasis": null,
+        "sourceUrl": null,
+        "checkedAt": null,
+        "note": "진찰료 외 별도 필수 수수료 공식 항목 미확인"
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "not_supplied_by_muse_in_scenario_summary",
+        "sourceField": null,
+        "sourceRecordId": "muse-2026-12-28-0930-lpc_tenjin-planA",
+        "note": "Muse scenario summary에 이 비용유형의 별도 수치가 없음. 0엔으로 간주하지 않음."
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "lpc_tenjin|A",
+      "costType": "consultation",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|lpc_tenjin__A|consultation",
+        "amount": 4000,
+        "currency": "JPY",
+        "verificationStatus": "official",
+        "mandatory": true,
+        "priceBasis": "초진 진찰료(처방 시)",
+        "sourceUrl": "https://tenjin.lapis-clinic.com/",
+        "checkedAt": "2026-12-27T20:09:20+09:00",
+        "note": "해외거주 초진 ¥4,000 / 국내 ¥2,000"
+      },
+      "muse": {
+        "amount": 4000,
+        "currency": "JPY",
+        "status": "reported_amount",
+        "sourceField": "consultYen",
+        "sourceRecordId": "muse-2026-12-28-0930-lpc_tenjin-planA",
+        "note": "Muse 원본 요약값. 별도 비용 항목인지 패키지 포함인지는 source condition 참조."
+      },
+      "comparisonStatus": "same_numeric_value",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "lpc_tenjin|A",
+      "costType": "delivery",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|lpc_tenjin__A|delivery",
+        "amount": 0,
+        "currency": "JPY",
+        "verificationStatus": "not_applicable",
+        "mandatory": true,
+        "priceBasis": "픽업 이동/배송비",
+        "sourceUrl": null,
+        "checkedAt": "2026-12-22T15:00:00+09:00",
+        "note": "병원에서 직접 수령(대면) — 수령 장소 추가 이동 없음."
+      },
+      "muse": {
+        "amount": 0,
+        "currency": "JPY",
+        "status": "reported_amount",
+        "reportedAmount": 0,
+        "sourceField": "shipYen",
+        "sourceRecordId": "muse-2026-12-28-0930-lpc_tenjin-planA",
+        "note": "별도 배송비 필드. 경로/배송지 적용 조건은 별도 검증 필요."
+      },
+      "comparisonStatus": "same_numeric_value",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "lpc_tenjin|A",
+      "costType": "internationalTransport",
+      "currency": "KRW",
+      "pickle": {
+        "gapId": "4F2|lpc_tenjin__A|internationalTransport",
+        "amount": 293500,
+        "currency": "KRW",
+        "verificationStatus": "listing_observed",
+        "mandatory": true,
+        "priceBasis": "왕복 검색 목록가 (route_air_sel_fuk_3_3)",
+        "sourceUrl": "https://kr.trip.com/flights/gimpo-to-osaka/tickets-gmp-kix",
+        "checkedAt": "2026-12-25T10:18:00+09:00",
+        "note": "판매처 검색 목록 관측가 — 실제 예약·최종 결제 확인 아님 | 성인 1인 왕복·세금·유류할증료 포함(판매처 표기). 2027-02-15~28 우선. 3/3 Trinity ICN 14:45→FUK 16:20 (그날 최저). 아침 최저 Jin Air 06:55 ₩325,700; 2/17 Trinity 06:55 ₩409,400. 3/3 기준(2월 중순~말 아침편은 32.5만~40.9만)."
+      },
+      "muse": {
+        "amount": 290388,
+        "currency": "KRW",
+        "status": "listing_or_carry_forward_unverified",
+        "sourceField": "fareKrw",
+        "sourceRecordId": "muse-2026-12-28-0930-lpc_tenjin-planA",
+        "note": "실제 결제 전 운임 후보/이월 관측값. Pickle route/운임과 같은 예약 건으로 취급하지 않음."
+      },
+      "comparisonStatus": "different_amount_or_scope",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "lpc_tenjin|A",
+      "costType": "japanLocalTransport",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|lpc_tenjin__A|japanLocalTransport",
+        "amount": 520,
+        "currency": "JPY",
+        "verificationStatus": "official",
+        "mandatory": true,
+        "priceBasis": "공항·항만↔도시 중심 왕복",
+        "sourceUrl": "https://subway.city.fukuoka.lg.jp/fare/ryokin.php?lan=ja",
+        "checkedAt": "2026-12-24T20:05:00+09:00",
+        "note": "후쿠오카공항(국내선 터미널)→하카타역·텐진 지하철 공항선 편도 ¥260(5분/11분)×2=¥520. 국제선 도착 시 무료 연락버스로 국내선 이동 15분."
+      },
+      "muse": {
+        "amount": 520,
+        "currency": "JPY",
+        "status": "reported_airport_to_city_local_leg",
+        "sourceField": "localYen",
+        "sourceRecordId": "muse-2026-12-28-0930-lpc_tenjin-planA",
+        "note": "Muse route record의 공항/항만→도시 현지 이동으로 매핑. 병원 정문까지의 추가 이동(별도 localTransfer)과 구분."
+      },
+      "comparisonStatus": "same_numeric_value",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "lpc_tenjin|A",
+      "costType": "koreaLocalTransport",
+      "currency": "KRW",
+      "pickle": {
+        "gapId": "4F2|lpc_tenjin__A|koreaLocalTransport",
+        "amount": 12600,
+        "currency": "KRW",
+        "verificationStatus": "official",
+        "mandatory": true,
+        "priceBasis": "서울↔출발 공항·항만 왕복 대중교통",
+        "sourceUrl": "https://www.airportrailroad.com/train/normal/fare",
+        "checkedAt": "2026-12-24T20:05:00+09:00",
+        "note": "인천공항1터미널↔서울역 공항철도 일반열차 편도 ₩4,750×2=₩9,500(AREX 공식, 59분) + 서울역 접근 지하철 왕복 ₩1,550×2=₩3,100. 2터미널 이용 시 +₩1,200, 직통열차 왕복 ₩26,000. 자택 위치는 반영하지 않은 서울 도심 기준."
+      },
+      "muse": {
+        "amount": 11700,
+        "currency": "KRW",
+        "status": "reported_route_cost_unverified_scope",
+        "sourceField": "koreaLocalKrw",
+        "sourceRecordId": "muse-2026-12-28-0930-lpc_tenjin-planA",
+        "note": "국내 출발지↔공항/항만 등 이동비. 실제 사용자 집 출발지가 아닌 서울 기준 등 산정 범위를 확인해야 함."
+      },
+      "comparisonStatus": "different_amount_or_scope",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "lpc_tenjin|A",
+      "costType": "localTransfer",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|lpc_tenjin__A|localTransfer",
+        "amount": 520,
+        "currency": "JPY",
+        "verificationStatus": "estimated",
+        "mandatory": true,
+        "priceBasis": "숙소↔클리닉 왕복 이동비(기존 숙박 백필 extraTransferYen 분리·추정)",
+        "sourceUrl": null,
+        "checkedAt": "2026-12-28T10:12:00+09:00",
+        "note": "기존 costBreakdown.lodging.extraTransferYen ¥520을 숙박비에서 분리한 추정값(공식 요금표 근거 아님, estimated) — costBreakdown.clinicLocalTransfer / costTotals.*.clinicLocalTransferYen 제안 필드에 대응. japanLocalTransport(공항↔도시 중심)와 구간이 달라 중복 계산 아님. pickupTransfer=0(대면 수령)와도 별개."
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "not_supplied_by_muse_in_scenario_summary",
+        "sourceField": null,
+        "sourceRecordId": "muse-2026-12-28-0930-lpc_tenjin-planA",
+        "note": "Muse scenario summary에 이 비용유형의 별도 수치가 없음. 0엔으로 간주하지 않음."
+      },
+      "comparisonStatus": "not_comparable",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "lpc_tenjin|A",
+      "costType": "lodging",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|lpc_tenjin__A|lodging",
+        "amount": 14895,
+        "currency": "JPY",
+        "verificationStatus": "listing_observed",
+        "mandatory": null,
+        "priceBasis": "1박 숙소 검색 목록가",
+        "sourceUrl": "https://kr.trip.com/hotels/fukuoka-hotel-detail-1921500/comfort-hotel-hakata/?adult=1&checkin=2027-02-17&checkout=2027-02-18&city=248",
+        "checkedAt": "2026-12-24T20:35:00+09:00",
+        "note": "실제 예약·최종 결제 확인 아님 — 1박 시나리오 대표값 | 1인 1박 실제 예약 가능 숙소: 컴포트 호텔 하카타 — 스탠다드/싱글 등 싱글 점유 가능 객실, 2027-02-17~18 1박 성인 1명 트립닷컴 검색가 ₩123,147(세금·서비스비용 포함)을 환율 100엔=826.79원으로 환산한 ¥14,895. 객실 내 냉장고 확인(객실별 시설), 온도 조절·약품 보관 적합성 미확인. 추가 교통 ¥520(하카타역·텐진 숙소→클리닉 왕복 추정)을 lodging.extraTransferYen으로 합산. 푸쿠오카 등 숙박세·현장 결제분 미포함. | 2026-12-28 보완 A: 이 레코드 amount는 extraTransferYen ¥520을 제외한 순수 숙박비(¥14,895). 기존 총비용의 lodgingYen(¥15,415)에 합산돼 있던 교통비는 clinicLocalTransfer(estimated)로 분리. 분리 제안 필드: costBreakdown.clinicLocalTransfer / costTotals.*.clinicLocalTransferYen."
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "unpriced",
+        "sourceField": "trip-feasibility.segments.lodgingIfNeeded",
+        "sourceRecordId": "muse-2026-12-28-0930-lpc_tenjin-planA",
+        "note": "room fridge does not prove medicine-storage suitability"
+      },
+      "comparisonStatus": "not_comparable",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "lpc_tenjin|A",
+      "costType": "medicine",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|lpc_tenjin__A|medicine",
+        "amount": 81000,
+        "currency": "JPY",
+        "verificationStatus": "derived",
+        "mandatory": true,
+        "priceBasis": "4펜 공식가×3 산술 환산(파생, 공식 12펜 게시 아님)",
+        "sourceUrl": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/",
+        "checkedAt": "2026-12-27T20:09:20+09:00",
+        "note": "4펜 공식가 × 3 산술 환산(공식 12펜 패키지 게시 아님) | basis=derived_4pen_x3"
+      },
+      "muse": {
+        "amount": 81000,
+        "currency": "JPY",
+        "status": "reported_medicine_price",
+        "sourceField": "drugYen",
+        "sourceRecordId": "muse-2026-12-28-0930-lpc_tenjin-planA",
+        "note": "약값 숫자는 Pickle 가격 자료와 대조. 공식 패키지/산술 환산 여부는 priceEvidence에 별도 보존."
+      },
+      "comparisonStatus": "same_numeric_value",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "lpc_tenjin|A",
+      "costType": "taxAndPaymentFee",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|lpc_tenjin__A|taxAndPaymentFee",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "included",
+        "mandatory": true,
+        "priceBasis": "표시 약값에 세금 포함",
+        "sourceUrl": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/",
+        "checkedAt": "2026-12-27T20:09:20+09:00",
+        "note": "세금은 표시 가격에 포함 — 별도 세액 없음. 필수 결제 수수료(카드 수수료 등)는 미확인"
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "not_supplied_by_muse_in_scenario_summary",
+        "sourceField": null,
+        "sourceRecordId": "muse-2026-12-28-0930-lpc_tenjin-planA",
+        "note": "Muse scenario summary에 이 비용유형의 별도 수치가 없음. 0엔으로 간주하지 않음."
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "lpc_tenjin|B",
+      "costType": "certificate",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|lpc_tenjin__B|certificate",
+        "amount": 3000,
+        "currency": "JPY",
+        "verificationStatus": "official",
+        "mandatory": null,
+        "priceBasis": "처방증명서(영문 등) 1부",
+        "sourceUrl": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/",
+        "checkedAt": "2026-12-27T20:09:20+09:00",
+        "note": "필수/선택 구분: 미확인"
+      },
+      "muse": {
+        "amount": 3000,
+        "currency": "JPY",
+        "status": "optional_unconfirmed",
+        "sourceField": "certYen/certStatus",
+        "sourceRecordId": "muse-2026-12-28-0930-lpc_tenjin-planB",
+        "note": "증명서 금액의 필수/선택 정책은 별도 유지. 기본 최저가에 자동 합산하지 않음."
+      },
+      "comparisonStatus": "same_numeric_value",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "lpc_tenjin|B",
+      "costType": "clinicMandatoryFee",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|lpc_tenjin__B|clinicMandatoryFee",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "unverified",
+        "mandatory": true,
+        "priceBasis": null,
+        "sourceUrl": null,
+        "checkedAt": null,
+        "note": "진찰료 외 별도 필수 수수료 공식 항목 미확인"
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "not_supplied_by_muse_in_scenario_summary",
+        "sourceField": null,
+        "sourceRecordId": "muse-2026-12-28-0930-lpc_tenjin-planB",
+        "note": "Muse scenario summary에 이 비용유형의 별도 수치가 없음. 0엔으로 간주하지 않음."
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "lpc_tenjin|B",
+      "costType": "consultation",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|lpc_tenjin__B|consultation",
+        "amount": 4000,
+        "currency": "JPY",
+        "verificationStatus": "official",
+        "mandatory": true,
+        "priceBasis": "초진 진찰료(처방 시)",
+        "sourceUrl": "https://tenjin.lapis-clinic.com/",
+        "checkedAt": "2026-12-27T20:09:20+09:00",
+        "note": "해외거주 초진 ¥4,000 / 국내 ¥2,000"
+      },
+      "muse": {
+        "amount": 4000,
+        "currency": "JPY",
+        "status": "reported_amount",
+        "sourceField": "consultYen",
+        "sourceRecordId": "muse-2026-12-28-0930-lpc_tenjin-planB",
+        "note": "Muse 원본 요약값. 별도 비용 항목인지 패키지 포함인지는 source condition 참조."
+      },
+      "comparisonStatus": "same_numeric_value",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "lpc_tenjin|B",
+      "costType": "delivery",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|lpc_tenjin__B|delivery",
+        "amount": 0,
+        "currency": "JPY",
+        "verificationStatus": "not_applicable",
+        "mandatory": true,
+        "priceBasis": "픽업 이동/배송비",
+        "sourceUrl": null,
+        "checkedAt": "2026-12-22T15:00:00+09:00",
+        "note": "병원에서 직접 수령(대면) — 수령 장소 추가 이동 없음."
+      },
+      "muse": {
+        "amount": 0,
+        "currency": "JPY",
+        "status": "reported_amount",
+        "reportedAmount": 0,
+        "sourceField": "shipYen",
+        "sourceRecordId": "muse-2026-12-28-0930-lpc_tenjin-planB",
+        "note": "별도 배송비 필드. 경로/배송지 적용 조건은 별도 검증 필요."
+      },
+      "comparisonStatus": "same_numeric_value",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "lpc_tenjin|B",
+      "costType": "internationalTransport",
+      "currency": "KRW",
+      "pickle": {
+        "gapId": "4F2|lpc_tenjin__B|internationalTransport",
+        "amount": 293500,
+        "currency": "KRW",
+        "verificationStatus": "listing_observed",
+        "mandatory": true,
+        "priceBasis": "왕복 검색 목록가 (route_air_sel_fuk_3_3)",
+        "sourceUrl": "https://kr.trip.com/flights/gimpo-to-osaka/tickets-gmp-kix",
+        "checkedAt": "2026-12-25T10:18:00+09:00",
+        "note": "판매처 검색 목록 관측가 — 실제 예약·최종 결제 확인 아님 | 성인 1인 왕복·세금·유류할증료 포함(판매처 표기). 2027-02-15~28 우선. 3/3 Trinity ICN 14:45→FUK 16:20 (그날 최저). 아침 최저 Jin Air 06:55 ₩325,700; 2/17 Trinity 06:55 ₩409,400. 3/3 기준(2월 중순~말 아침편은 32.5만~40.9만)."
+      },
+      "muse": {
+        "amount": 290388,
+        "currency": "KRW",
+        "status": "listing_or_carry_forward_unverified",
+        "sourceField": "fareKrw",
+        "sourceRecordId": "muse-2026-12-28-0930-lpc_tenjin-planB",
+        "note": "실제 결제 전 운임 후보/이월 관측값. Pickle route/운임과 같은 예약 건으로 취급하지 않음."
+      },
+      "comparisonStatus": "different_amount_or_scope",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "lpc_tenjin|B",
+      "costType": "japanLocalTransport",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|lpc_tenjin__B|japanLocalTransport",
+        "amount": 520,
+        "currency": "JPY",
+        "verificationStatus": "official",
+        "mandatory": true,
+        "priceBasis": "공항·항만↔도시 중심 왕복",
+        "sourceUrl": "https://subway.city.fukuoka.lg.jp/fare/ryokin.php?lan=ja",
+        "checkedAt": "2026-12-24T20:05:00+09:00",
+        "note": "후쿠오카공항(국내선 터미널)→하카타역·텐진 지하철 공항선 편도 ¥260(5분/11분)×2=¥520. 국제선 도착 시 무료 연락버스로 국내선 이동 15분."
+      },
+      "muse": {
+        "amount": 520,
+        "currency": "JPY",
+        "status": "reported_airport_to_city_local_leg",
+        "sourceField": "localYen",
+        "sourceRecordId": "muse-2026-12-28-0930-lpc_tenjin-planB",
+        "note": "Muse route record의 공항/항만→도시 현지 이동으로 매핑. 병원 정문까지의 추가 이동(별도 localTransfer)과 구분."
+      },
+      "comparisonStatus": "same_numeric_value",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "lpc_tenjin|B",
+      "costType": "koreaLocalTransport",
+      "currency": "KRW",
+      "pickle": {
+        "gapId": "4F2|lpc_tenjin__B|koreaLocalTransport",
+        "amount": 12600,
+        "currency": "KRW",
+        "verificationStatus": "official",
+        "mandatory": true,
+        "priceBasis": "서울↔출발 공항·항만 왕복 대중교통",
+        "sourceUrl": "https://www.airportrailroad.com/train/normal/fare",
+        "checkedAt": "2026-12-24T20:05:00+09:00",
+        "note": "인천공항1터미널↔서울역 공항철도 일반열차 편도 ₩4,750×2=₩9,500(AREX 공식, 59분) + 서울역 접근 지하철 왕복 ₩1,550×2=₩3,100. 2터미널 이용 시 +₩1,200, 직통열차 왕복 ₩26,000. 자택 위치는 반영하지 않은 서울 도심 기준."
+      },
+      "muse": {
+        "amount": 11700,
+        "currency": "KRW",
+        "status": "reported_route_cost_unverified_scope",
+        "sourceField": "koreaLocalKrw",
+        "sourceRecordId": "muse-2026-12-28-0930-lpc_tenjin-planB",
+        "note": "국내 출발지↔공항/항만 등 이동비. 실제 사용자 집 출발지가 아닌 서울 기준 등 산정 범위를 확인해야 함."
+      },
+      "comparisonStatus": "different_amount_or_scope",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "lpc_tenjin|B",
+      "costType": "localTransfer",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|lpc_tenjin__B|localTransfer",
+        "amount": 520,
+        "currency": "JPY",
+        "verificationStatus": "estimated",
+        "mandatory": true,
+        "priceBasis": "숙소↔클리닉 왕복 이동비(기존 숙박 백필 extraTransferYen 분리·추정)",
+        "sourceUrl": null,
+        "checkedAt": "2026-12-28T10:12:00+09:00",
+        "note": "기존 costBreakdown.lodging.extraTransferYen ¥520을 숙박비에서 분리한 추정값(공식 요금표 근거 아님, estimated) — costBreakdown.clinicLocalTransfer / costTotals.*.clinicLocalTransferYen 제안 필드에 대응. japanLocalTransport(공항↔도시 중심)와 구간이 달라 중복 계산 아님. pickupTransfer=0(대면 수령)와도 별개."
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "not_supplied_by_muse_in_scenario_summary",
+        "sourceField": null,
+        "sourceRecordId": "muse-2026-12-28-0930-lpc_tenjin-planB",
+        "note": "Muse scenario summary에 이 비용유형의 별도 수치가 없음. 0엔으로 간주하지 않음."
+      },
+      "comparisonStatus": "not_comparable",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "lpc_tenjin|B",
+      "costType": "lodging",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|lpc_tenjin__B|lodging",
+        "amount": 14895,
+        "currency": "JPY",
+        "verificationStatus": "listing_observed",
+        "mandatory": null,
+        "priceBasis": "1박 숙소 검색 목록가",
+        "sourceUrl": "https://kr.trip.com/hotels/fukuoka-hotel-detail-1921500/comfort-hotel-hakata/?adult=1&checkin=2027-02-17&checkout=2027-02-18&city=248",
+        "checkedAt": "2026-12-24T20:35:00+09:00",
+        "note": "실제 예약·최종 결제 확인 아님 — 1박 시나리오 대표값 | 1인 1박 실제 예약 가능 숙소: 컴포트 호텔 하카타 — 스탠다드/싱글 등 싱글 점유 가능 객실, 2027-02-17~18 1박 성인 1명 트립닷컴 검색가 ₩123,147(세금·서비스비용 포함)을 환율 100엔=826.79원으로 환산한 ¥14,895. 객실 내 냉장고 확인(객실별 시설), 온도 조절·약품 보관 적합성 미확인. 추가 교통 ¥520(하카타역·텐진 숙소→클리닉 왕복 추정)을 lodging.extraTransferYen으로 합산. 푸쿠오카 등 숙박세·현장 결제분 미포함. | 2026-12-28 보완 A: 이 레코드 amount는 extraTransferYen ¥520을 제외한 순수 숙박비(¥14,895). 기존 총비용의 lodgingYen(¥15,415)에 합산돼 있던 교통비는 clinicLocalTransfer(estimated)로 분리. 분리 제안 필드: costBreakdown.clinicLocalTransfer / costTotals.*.clinicLocalTransferYen."
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "unpriced",
+        "sourceField": "trip-feasibility.segments.lodgingIfNeeded",
+        "sourceRecordId": "muse-2026-12-28-0930-lpc_tenjin-planB",
+        "note": "room fridge does not prove medicine-storage suitability"
+      },
+      "comparisonStatus": "not_comparable",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "lpc_tenjin|B",
+      "costType": "medicine",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|lpc_tenjin__B|medicine",
+        "amount": 99000,
+        "currency": "JPY",
+        "verificationStatus": "derived",
+        "mandatory": true,
+        "priceBasis": "4펜 공식가×3 산술 환산(파생, 공식 12펜 게시 아님)",
+        "sourceUrl": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/",
+        "checkedAt": "2026-12-27T20:09:20+09:00",
+        "note": "4펜 공식가 × 3 산술 환산(공식 12펜 패키지 게시 아님) | basis=derived_4pen_x3"
+      },
+      "muse": {
+        "amount": 99000,
+        "currency": "JPY",
+        "status": "reported_medicine_price",
+        "sourceField": "drugYen",
+        "sourceRecordId": "muse-2026-12-28-0930-lpc_tenjin-planB",
+        "note": "약값 숫자는 Pickle 가격 자료와 대조. 공식 패키지/산술 환산 여부는 priceEvidence에 별도 보존."
+      },
+      "comparisonStatus": "same_numeric_value",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "lpc_tenjin|B",
+      "costType": "taxAndPaymentFee",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|lpc_tenjin__B|taxAndPaymentFee",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "included",
+        "mandatory": true,
+        "priceBasis": "표시 약값에 세금 포함",
+        "sourceUrl": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/",
+        "checkedAt": "2026-12-27T20:09:20+09:00",
+        "note": "세금은 표시 가격에 포함 — 별도 세액 없음. 필수 결제 수수료(카드 수수료 등)는 미확인"
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "not_supplied_by_muse_in_scenario_summary",
+        "sourceField": null,
+        "sourceRecordId": "muse-2026-12-28-0930-lpc_tenjin-planB",
+        "note": "Muse scenario summary에 이 비용유형의 별도 수치가 없음. 0엔으로 간주하지 않음."
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "marugoto_beauty|A",
+      "costType": "certificate",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|marugoto_beauty__A|certificate",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "unverified",
+        "mandatory": null,
+        "priceBasis": null,
+        "sourceUrl": null,
+        "checkedAt": null,
+        "note": "증명서 비용 미확인 | 증명서 비용·필수/선택 구분 미확인"
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "unknown",
+        "sourceField": "certYen/certStatus",
+        "sourceRecordId": "muse-2026-12-28-0930-marugoto_beauty-planA",
+        "note": "증명서 금액의 필수/선택 정책은 별도 유지. 기본 최저가에 자동 합산하지 않음."
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "marugoto_beauty|A",
+      "costType": "clinicMandatoryFee",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|marugoto_beauty__A|clinicMandatoryFee",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "unverified",
+        "mandatory": true,
+        "priceBasis": null,
+        "sourceUrl": null,
+        "checkedAt": null,
+        "note": "진찰료 외 별도 필수 수수료 공식 항목 미확인"
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "not_supplied_by_muse_in_scenario_summary",
+        "sourceField": null,
+        "sourceRecordId": "muse-2026-12-28-0930-marugoto_beauty-planA",
+        "note": "Muse scenario summary에 이 비용유형의 별도 수치가 없음. 0엔으로 간주하지 않음."
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "marugoto_beauty|A",
+      "costType": "consultation",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|marugoto_beauty__A|consultation",
+        "amount": 0,
+        "currency": "JPY",
+        "verificationStatus": "pickle_recorded",
+        "mandatory": true,
+        "priceBasis": "초진 진찰료(처방 시)",
+        "sourceUrl": "https://marugotoclinic.jp/beauty.html",
+        "checkedAt": "2026-12-24T10:30:00+09:00",
+        "note": null
+      },
+      "muse": {
+        "amount": 0,
+        "currency": "JPY",
+        "status": "reported_zero_scope_requires_source_check",
+        "sourceField": "consultYen",
+        "sourceRecordId": "muse-2026-12-28-0930-marugoto_beauty-planA",
+        "note": "Muse 원본 요약값. 별도 비용 항목인지 패키지 포함인지는 source condition 참조."
+      },
+      "comparisonStatus": "same_numeric_value",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "marugoto_beauty|A",
+      "costType": "delivery",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|marugoto_beauty__A|delivery",
+        "amount": 0,
+        "currency": "JPY",
+        "verificationStatus": "official",
+        "mandatory": true,
+        "priceBasis": "픽업 이동/배송비",
+        "sourceUrl": "https://marugotoclinic.jp/beauty.html",
+        "checkedAt": "2026-12-24T10:30:00+09:00",
+        "note": "마루고토 공식(2026-12-22 확인): 진찰료·송료 포함 표기 — 12본 7.5mg ¥70,500(진찰·배송·세금 포함). 별도 배송비 없음. | 진찰료·배송비·세금 포함. 결제 후 3영업일 이내 발송(토·일·공휴일 제외). 호텔 수령(사전 상의) 또는 야마토 영업소 수령. 호텔별 의약품 대리수령 가능 여부는 사전 확인 필요."
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "included_in_published_price_scope",
+        "reportedAmount": 0,
+        "sourceField": "shipYen",
+        "sourceRecordId": "muse-2026-12-28-0930-marugoto_beauty-planA",
+        "note": "마루고토 가격표는 진찰료·배송비·세금 포함으로 기술되어 별도 배송 0엔으로 중복 산입하지 않음. 쓰시마 수령 가능 여부는 미확인."
+      },
+      "comparisonStatus": "not_comparable",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "marugoto_beauty|A",
+      "costType": "internationalTransport",
+      "currency": "KRW",
+      "pickle": {
+        "gapId": "4F2|marugoto_beauty__A|internationalTransport",
+        "amount": null,
+        "currency": "KRW",
+        "verificationStatus": "unverified",
+        "mandatory": true,
+        "priceBasis": null,
+        "sourceUrl": null,
+        "checkedAt": null,
+        "note": "수령 도시 미지정 → 항공/선박 운임 미확인(임의 도시 가정 금지)."
+      },
+      "muse": {
+        "amount": 83000,
+        "currency": "KRW",
+        "status": "listing_or_carry_forward_unverified",
+        "sourceField": "fareKrw",
+        "sourceRecordId": "muse-2026-12-28-0930-marugoto_beauty-planA",
+        "note": "실제 결제 전 운임 후보/이월 관측값. Pickle route/운임과 같은 예약 건으로 취급하지 않음."
+      },
+      "comparisonStatus": "not_comparable",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "marugoto_beauty|A",
+      "costType": "japanLocalTransport",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|marugoto_beauty__A|japanLocalTransport",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "unverified",
+        "mandatory": true,
+        "priceBasis": null,
+        "sourceUrl": null,
+        "checkedAt": null,
+        "note": "수령 도시·장소 미정 → 공항↔수령지 현지 이동비 미확인."
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "unverified",
+        "sourceField": "localYen quarantined",
+        "reportedLegacyAmount": 3500,
+        "sourceRecordId": "muse-2026-12-28-0930-marugoto_beauty-planA",
+        "note": "Muse localYen ¥3,500은 쓰시마 현지교통으로 검증되지 않았고 실제 local transport는 null/unverified. 역사적 합계 보존용 금액은 별도 legacy 필드로 격리."
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "marugoto_beauty|A",
+      "costType": "koreaLocalTransport",
+      "currency": "KRW",
+      "pickle": {
+        "gapId": "4F2|marugoto_beauty__A|koreaLocalTransport",
+        "amount": null,
+        "currency": "KRW",
+        "verificationStatus": "unverified",
+        "mandatory": true,
+        "priceBasis": null,
+        "sourceUrl": null,
+        "checkedAt": null,
+        "note": "출발 공항·항만 미정 → 국내 이동비 미확인."
+      },
+      "muse": {
+        "amount": 108800,
+        "currency": "KRW",
+        "status": "reported_route_cost_unverified_scope",
+        "sourceField": "koreaLocalKrw",
+        "sourceRecordId": "muse-2026-12-28-0930-marugoto_beauty-planA",
+        "note": "국내 출발지↔공항/항만 등 이동비. 실제 사용자 집 출발지가 아닌 서울 기준 등 산정 범위를 확인해야 함."
+      },
+      "comparisonStatus": "not_comparable",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "marugoto_beauty|A",
+      "costType": "legacy_unverified_included_amount",
+      "currency": "JPY",
+      "pickle": null,
+      "muse": {
+        "amount": 3500,
+        "currency": "JPY",
+        "status": "unverified_legacy_allowance_preserved_in_historical_total",
+        "sourceField": "Muse scenario-summaries.localYen",
+        "actualLocalTransportYen": null,
+        "actualLocalTransportStatus": "unverified"
+      },
+      "comparisonStatus": "quarantined_not_a_current_cost_component",
+      "subtotalRule": "Historical amount retained for audit trace only; excluded from current comparable subtotal."
+    },
+    {
+      "normalizedScenarioKey": "marugoto_beauty|A",
+      "costType": "localTransfer",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|marugoto_beauty__A|localTransfer",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "unverified",
+        "mandatory": null,
+        "priceBasis": null,
+        "sourceUrl": null,
+        "checkedAt": null,
+        "note": "도시 중심·역에서 병원까지 세부 추가 이동비 미확인"
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "not_supplied_by_muse_in_scenario_summary",
+        "sourceField": null,
+        "sourceRecordId": "muse-2026-12-28-0930-marugoto_beauty-planA",
+        "note": "Muse scenario summary에 이 비용유형의 별도 수치가 없음. 0엔으로 간주하지 않음."
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "marugoto_beauty|A",
+      "costType": "lodging",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|marugoto_beauty__A|lodging",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "unverified",
+        "mandatory": null,
+        "priceBasis": null,
+        "sourceUrl": null,
+        "checkedAt": null,
+        "note": "수령 도시·숙소 미정 → 숙박비 미확인(0원 처리 금지)."
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "unpriced",
+        "sourceField": "trip-feasibility.segments.lodgingIfNeeded",
+        "sourceRecordId": "muse-2026-12-28-0930-marugoto_beauty-planA",
+        "note": "room fridge does not prove medicine-storage suitability"
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "marugoto_beauty|A",
+      "costType": "medicine",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|marugoto_beauty__A|medicine",
+        "amount": 70500,
+        "currency": "JPY",
+        "verificationStatus": "pickle_cost_backfill",
+        "mandatory": true,
+        "priceBasis": "Pickle 총비용 백필 시나리오 약값 기록",
+        "sourceUrl": "https://marugotoclinic.jp/beauty.html",
+        "checkedAt": "2026-12-26T11:40:50+09:00",
+        "note": "Pickle 총비용 백필 A 시나리오 약값 기록(개별 12펜 게시가 확인 아님) | basis=pickle_cost_backfill"
+      },
+      "muse": {
+        "amount": 70500,
+        "currency": "JPY",
+        "status": "reported_medicine_price",
+        "sourceField": "drugYen",
+        "sourceRecordId": "muse-2026-12-28-0930-marugoto_beauty-planA",
+        "note": "약값 숫자는 Pickle 가격 자료와 대조. 공식 패키지/산술 환산 여부는 priceEvidence에 별도 보존."
+      },
+      "comparisonStatus": "same_numeric_value",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "marugoto_beauty|A",
+      "costType": "taxAndPaymentFee",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|marugoto_beauty__A|taxAndPaymentFee",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "included",
+        "mandatory": true,
+        "priceBasis": "표시 약값에 세금 포함",
+        "sourceUrl": "https://marugotoclinic.jp/beauty.html",
+        "checkedAt": "2026-12-26T11:40:50+09:00",
+        "note": "세금은 표시 가격에 포함 — 별도 세액 없음. 필수 결제 수수료(카드 수수료 등)는 미확인"
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "not_supplied_by_muse_in_scenario_summary",
+        "sourceField": null,
+        "sourceRecordId": "muse-2026-12-28-0930-marugoto_beauty-planA",
+        "note": "Muse scenario summary에 이 비용유형의 별도 수치가 없음. 0엔으로 간주하지 않음."
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "marugoto_beauty|B",
+      "costType": "certificate",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|marugoto_beauty__B|certificate",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "unverified",
+        "mandatory": null,
+        "priceBasis": null,
+        "sourceUrl": null,
+        "checkedAt": null,
+        "note": "증명서 비용 미확인 | 증명서 비용·필수/선택 구분 미확인"
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "unknown",
+        "sourceField": "certYen/certStatus",
+        "sourceRecordId": "muse-2026-12-28-0930-marugoto_beauty-planB",
+        "note": "증명서 금액의 필수/선택 정책은 별도 유지. 기본 최저가에 자동 합산하지 않음."
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "marugoto_beauty|B",
+      "costType": "clinicMandatoryFee",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|marugoto_beauty__B|clinicMandatoryFee",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "unverified",
+        "mandatory": true,
+        "priceBasis": null,
+        "sourceUrl": null,
+        "checkedAt": null,
+        "note": "진찰료 외 별도 필수 수수료 공식 항목 미확인"
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "not_supplied_by_muse_in_scenario_summary",
+        "sourceField": null,
+        "sourceRecordId": "muse-2026-12-28-0930-marugoto_beauty-planB",
+        "note": "Muse scenario summary에 이 비용유형의 별도 수치가 없음. 0엔으로 간주하지 않음."
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "marugoto_beauty|B",
+      "costType": "consultation",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|marugoto_beauty__B|consultation",
+        "amount": 0,
+        "currency": "JPY",
+        "verificationStatus": "pickle_recorded",
+        "mandatory": true,
+        "priceBasis": "초진 진찰료(처방 시)",
+        "sourceUrl": "https://marugotoclinic.jp/beauty.html",
+        "checkedAt": "2026-12-24T10:30:00+09:00",
+        "note": null
+      },
+      "muse": {
+        "amount": 0,
+        "currency": "JPY",
+        "status": "reported_zero_scope_requires_source_check",
+        "sourceField": "consultYen",
+        "sourceRecordId": "muse-2026-12-28-0930-marugoto_beauty-planB",
+        "note": "Muse 원본 요약값. 별도 비용 항목인지 패키지 포함인지는 source condition 참조."
+      },
+      "comparisonStatus": "same_numeric_value",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "marugoto_beauty|B",
+      "costType": "delivery",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|marugoto_beauty__B|delivery",
+        "amount": 0,
+        "currency": "JPY",
+        "verificationStatus": "official",
+        "mandatory": true,
+        "priceBasis": "픽업 이동/배송비",
+        "sourceUrl": "https://marugotoclinic.jp/beauty.html",
+        "checkedAt": "2026-12-24T10:30:00+09:00",
+        "note": "마루고토 공식(2026-12-22 확인): 진찰료·송료 포함 표기 — 12본 7.5mg ¥70,500(진찰·배송·세금 포함). 별도 배송비 없음. | 진찰료·배송비·세금 포함. 결제 후 3영업일 이내 발송(토·일·공휴일 제외). 호텔 수령(사전 상의) 또는 야마토 영업소 수령. 호텔별 의약품 대리수령 가능 여부는 사전 확인 필요."
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "included_in_published_price_scope",
+        "reportedAmount": 0,
+        "sourceField": "shipYen",
+        "sourceRecordId": "muse-2026-12-28-0930-marugoto_beauty-planB",
+        "note": "마루고토 가격표는 진찰료·배송비·세금 포함으로 기술되어 별도 배송 0엔으로 중복 산입하지 않음. 쓰시마 수령 가능 여부는 미확인."
+      },
+      "comparisonStatus": "not_comparable",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "marugoto_beauty|B",
+      "costType": "internationalTransport",
+      "currency": "KRW",
+      "pickle": {
+        "gapId": "4F2|marugoto_beauty__B|internationalTransport",
+        "amount": null,
+        "currency": "KRW",
+        "verificationStatus": "unverified",
+        "mandatory": true,
+        "priceBasis": null,
+        "sourceUrl": null,
+        "checkedAt": null,
+        "note": "수령 도시 미지정 → 항공/선박 운임 미확인(임의 도시 가정 금지)."
+      },
+      "muse": {
+        "amount": 83000,
+        "currency": "KRW",
+        "status": "listing_or_carry_forward_unverified",
+        "sourceField": "fareKrw",
+        "sourceRecordId": "muse-2026-12-28-0930-marugoto_beauty-planB",
+        "note": "실제 결제 전 운임 후보/이월 관측값. Pickle route/운임과 같은 예약 건으로 취급하지 않음."
+      },
+      "comparisonStatus": "not_comparable",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "marugoto_beauty|B",
+      "costType": "japanLocalTransport",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|marugoto_beauty__B|japanLocalTransport",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "unverified",
+        "mandatory": true,
+        "priceBasis": null,
+        "sourceUrl": null,
+        "checkedAt": null,
+        "note": "수령 도시·장소 미정 → 공항↔수령지 현지 이동비 미확인."
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "unverified",
+        "sourceField": "localYen quarantined",
+        "reportedLegacyAmount": 3500,
+        "sourceRecordId": "muse-2026-12-28-0930-marugoto_beauty-planB",
+        "note": "Muse localYen ¥3,500은 쓰시마 현지교통으로 검증되지 않았고 실제 local transport는 null/unverified. 역사적 합계 보존용 금액은 별도 legacy 필드로 격리."
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "marugoto_beauty|B",
+      "costType": "koreaLocalTransport",
+      "currency": "KRW",
+      "pickle": {
+        "gapId": "4F2|marugoto_beauty__B|koreaLocalTransport",
+        "amount": null,
+        "currency": "KRW",
+        "verificationStatus": "unverified",
+        "mandatory": true,
+        "priceBasis": null,
+        "sourceUrl": null,
+        "checkedAt": null,
+        "note": "출발 공항·항만 미정 → 국내 이동비 미확인."
+      },
+      "muse": {
+        "amount": 108800,
+        "currency": "KRW",
+        "status": "reported_route_cost_unverified_scope",
+        "sourceField": "koreaLocalKrw",
+        "sourceRecordId": "muse-2026-12-28-0930-marugoto_beauty-planB",
+        "note": "국내 출발지↔공항/항만 등 이동비. 실제 사용자 집 출발지가 아닌 서울 기준 등 산정 범위를 확인해야 함."
+      },
+      "comparisonStatus": "not_comparable",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "marugoto_beauty|B",
+      "costType": "legacy_unverified_included_amount",
+      "currency": "JPY",
+      "pickle": null,
+      "muse": {
+        "amount": 3500,
+        "currency": "JPY",
+        "status": "unverified_legacy_allowance_preserved_in_historical_total",
+        "sourceField": "Muse scenario-summaries.localYen",
+        "actualLocalTransportYen": null,
+        "actualLocalTransportStatus": "unverified"
+      },
+      "comparisonStatus": "quarantined_not_a_current_cost_component",
+      "subtotalRule": "Historical amount retained for audit trace only; excluded from current comparable subtotal."
+    },
+    {
+      "normalizedScenarioKey": "marugoto_beauty|B",
+      "costType": "localTransfer",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|marugoto_beauty__B|localTransfer",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "unverified",
+        "mandatory": null,
+        "priceBasis": null,
+        "sourceUrl": null,
+        "checkedAt": null,
+        "note": "도시 중심·역에서 병원까지 세부 추가 이동비 미확인"
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "not_supplied_by_muse_in_scenario_summary",
+        "sourceField": null,
+        "sourceRecordId": "muse-2026-12-28-0930-marugoto_beauty-planB",
+        "note": "Muse scenario summary에 이 비용유형의 별도 수치가 없음. 0엔으로 간주하지 않음."
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "marugoto_beauty|B",
+      "costType": "lodging",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|marugoto_beauty__B|lodging",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "unverified",
+        "mandatory": null,
+        "priceBasis": null,
+        "sourceUrl": null,
+        "checkedAt": null,
+        "note": "수령 도시·숙소 미정 → 숙박비 미확인(0원 처리 금지)."
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "unpriced",
+        "sourceField": "trip-feasibility.segments.lodgingIfNeeded",
+        "sourceRecordId": "muse-2026-12-28-0930-marugoto_beauty-planB",
+        "note": "room fridge does not prove medicine-storage suitability"
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "marugoto_beauty|B",
+      "costType": "medicine",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|marugoto_beauty__B|medicine",
+        "amount": 92500,
+        "currency": "JPY",
+        "verificationStatus": "pickle_cost_backfill",
+        "mandatory": true,
+        "priceBasis": "Pickle 총비용 백필 시나리오 약값 기록",
+        "sourceUrl": "https://marugotoclinic.jp/beauty.html",
+        "checkedAt": "2026-12-26T11:40:50+09:00",
+        "note": "Pickle 총비용 백필 B 시나리오 약값 기록 | basis=pickle_cost_backfill"
+      },
+      "muse": {
+        "amount": 92500,
+        "currency": "JPY",
+        "status": "reported_medicine_price",
+        "sourceField": "drugYen",
+        "sourceRecordId": "muse-2026-12-28-0930-marugoto_beauty-planB",
+        "note": "약값 숫자는 Pickle 가격 자료와 대조. 공식 패키지/산술 환산 여부는 priceEvidence에 별도 보존."
+      },
+      "comparisonStatus": "same_numeric_value",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "marugoto_beauty|B",
+      "costType": "taxAndPaymentFee",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|marugoto_beauty__B|taxAndPaymentFee",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "included",
+        "mandatory": true,
+        "priceBasis": "표시 약값에 세금 포함",
+        "sourceUrl": "https://marugotoclinic.jp/beauty.html",
+        "checkedAt": "2026-12-26T11:40:50+09:00",
+        "note": "세금은 표시 가격에 포함 — 별도 세액 없음. 필수 결제 수수료(카드 수수료 등)는 미확인"
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "not_supplied_by_muse_in_scenario_summary",
+        "sourceField": null,
+        "sourceRecordId": "muse-2026-12-28-0930-marugoto_beauty-planB",
+        "note": "Muse scenario summary에 이 비용유형의 별도 수치가 없음. 0엔으로 간주하지 않음."
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "marugoto_beauty|C",
+      "costType": "certificate",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|marugoto_beauty__C|certificate",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "unverified",
+        "mandatory": null,
+        "priceBasis": null,
+        "sourceUrl": null,
+        "checkedAt": null,
+        "note": "증명서 비용 미확인 | 증명서 비용·필수/선택 구분 미확인"
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "unknown",
+        "sourceField": "certYen/certStatus",
+        "sourceRecordId": "muse-2026-12-28-0930-marugoto_beauty-planC",
+        "note": "증명서 금액의 필수/선택 정책은 별도 유지. 기본 최저가에 자동 합산하지 않음."
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "marugoto_beauty|C",
+      "costType": "clinicMandatoryFee",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|marugoto_beauty__C|clinicMandatoryFee",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "unverified",
+        "mandatory": true,
+        "priceBasis": null,
+        "sourceUrl": null,
+        "checkedAt": null,
+        "note": "진찰료 외 별도 필수 수수료 공식 항목 미확인"
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "not_supplied_by_muse_in_scenario_summary",
+        "sourceField": null,
+        "sourceRecordId": "muse-2026-12-28-0930-marugoto_beauty-planC",
+        "note": "Muse scenario summary에 이 비용유형의 별도 수치가 없음. 0엔으로 간주하지 않음."
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "marugoto_beauty|C",
+      "costType": "consultation",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|marugoto_beauty__C|consultation",
+        "amount": 0,
+        "currency": "JPY",
+        "verificationStatus": "pickle_recorded",
+        "mandatory": true,
+        "priceBasis": "초진 진찰료(처방 시)",
+        "sourceUrl": "https://marugotoclinic.jp/beauty.html",
+        "checkedAt": "2026-12-24T10:30:00+09:00",
+        "note": null
+      },
+      "muse": {
+        "amount": 0,
+        "currency": "JPY",
+        "status": "reported_zero_scope_requires_source_check",
+        "sourceField": "consultYen",
+        "sourceRecordId": "muse-2026-12-28-0930-marugoto_beauty-planC",
+        "note": "Muse 원본 요약값. 별도 비용 항목인지 패키지 포함인지는 source condition 참조."
+      },
+      "comparisonStatus": "same_numeric_value",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "marugoto_beauty|C",
+      "costType": "delivery",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|marugoto_beauty__C|delivery",
+        "amount": 0,
+        "currency": "JPY",
+        "verificationStatus": "official",
+        "mandatory": true,
+        "priceBasis": "픽업 이동/배송비",
+        "sourceUrl": "https://marugotoclinic.jp/beauty.html",
+        "checkedAt": "2026-12-24T10:30:00+09:00",
+        "note": "마루고토 공식(2026-12-22 확인): 진찰료·송료 포함 표기 — 12본 7.5mg ¥70,500(진찰·배송·세금 포함). 별도 배송비 없음. | 진찰료·배송비·세금 포함. 결제 후 3영업일 이내 발송(토·일·공휴일 제외). 호텔 수령(사전 상의) 또는 야마토 영업소 수령. 호텔별 의약품 대리수령 가능 여부는 사전 확인 필요."
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "included_in_published_price_scope",
+        "reportedAmount": 0,
+        "sourceField": "shipYen",
+        "sourceRecordId": "muse-2026-12-28-0930-marugoto_beauty-planC",
+        "note": "마루고토 가격표는 진찰료·배송비·세금 포함으로 기술되어 별도 배송 0엔으로 중복 산입하지 않음. 쓰시마 수령 가능 여부는 미확인."
+      },
+      "comparisonStatus": "not_comparable",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "marugoto_beauty|C",
+      "costType": "internationalTransport",
+      "currency": "KRW",
+      "pickle": {
+        "gapId": "4F2|marugoto_beauty__C|internationalTransport",
+        "amount": null,
+        "currency": "KRW",
+        "verificationStatus": "unverified",
+        "mandatory": true,
+        "priceBasis": null,
+        "sourceUrl": null,
+        "checkedAt": null,
+        "note": "수령 도시 미지정 → 항공/선박 운임 미확인(임의 도시 가정 금지)."
+      },
+      "muse": {
+        "amount": 83000,
+        "currency": "KRW",
+        "status": "listing_or_carry_forward_unverified",
+        "sourceField": "fareKrw",
+        "sourceRecordId": "muse-2026-12-28-0930-marugoto_beauty-planC",
+        "note": "실제 결제 전 운임 후보/이월 관측값. Pickle route/운임과 같은 예약 건으로 취급하지 않음."
+      },
+      "comparisonStatus": "not_comparable",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "marugoto_beauty|C",
+      "costType": "japanLocalTransport",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|marugoto_beauty__C|japanLocalTransport",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "unverified",
+        "mandatory": true,
+        "priceBasis": null,
+        "sourceUrl": null,
+        "checkedAt": null,
+        "note": "수령 도시·장소 미정 → 공항↔수령지 현지 이동비 미확인."
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "unverified",
+        "sourceField": "localYen quarantined",
+        "reportedLegacyAmount": 3500,
+        "sourceRecordId": "muse-2026-12-28-0930-marugoto_beauty-planC",
+        "note": "Muse localYen ¥3,500은 쓰시마 현지교통으로 검증되지 않았고 실제 local transport는 null/unverified. 역사적 합계 보존용 금액은 별도 legacy 필드로 격리."
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "marugoto_beauty|C",
+      "costType": "koreaLocalTransport",
+      "currency": "KRW",
+      "pickle": {
+        "gapId": "4F2|marugoto_beauty__C|koreaLocalTransport",
+        "amount": null,
+        "currency": "KRW",
+        "verificationStatus": "unverified",
+        "mandatory": true,
+        "priceBasis": null,
+        "sourceUrl": null,
+        "checkedAt": null,
+        "note": "출발 공항·항만 미정 → 국내 이동비 미확인."
+      },
+      "muse": {
+        "amount": 108800,
+        "currency": "KRW",
+        "status": "reported_route_cost_unverified_scope",
+        "sourceField": "koreaLocalKrw",
+        "sourceRecordId": "muse-2026-12-28-0930-marugoto_beauty-planC",
+        "note": "국내 출발지↔공항/항만 등 이동비. 실제 사용자 집 출발지가 아닌 서울 기준 등 산정 범위를 확인해야 함."
+      },
+      "comparisonStatus": "not_comparable",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "marugoto_beauty|C",
+      "costType": "legacy_unverified_included_amount",
+      "currency": "JPY",
+      "pickle": null,
+      "muse": {
+        "amount": 3500,
+        "currency": "JPY",
+        "status": "unverified_legacy_allowance_preserved_in_historical_total",
+        "sourceField": "Muse scenario-summaries.localYen",
+        "actualLocalTransportYen": null,
+        "actualLocalTransportStatus": "unverified"
+      },
+      "comparisonStatus": "quarantined_not_a_current_cost_component",
+      "subtotalRule": "Historical amount retained for audit trace only; excluded from current comparable subtotal."
+    },
+    {
+      "normalizedScenarioKey": "marugoto_beauty|C",
+      "costType": "localTransfer",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|marugoto_beauty__C|localTransfer",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "unverified",
+        "mandatory": null,
+        "priceBasis": null,
+        "sourceUrl": null,
+        "checkedAt": null,
+        "note": "도시 중심·역에서 병원까지 세부 추가 이동비 미확인"
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "not_supplied_by_muse_in_scenario_summary",
+        "sourceField": null,
+        "sourceRecordId": "muse-2026-12-28-0930-marugoto_beauty-planC",
+        "note": "Muse scenario summary에 이 비용유형의 별도 수치가 없음. 0엔으로 간주하지 않음."
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "marugoto_beauty|C",
+      "costType": "lodging",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|marugoto_beauty__C|lodging",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "unverified",
+        "mandatory": null,
+        "priceBasis": null,
+        "sourceUrl": null,
+        "checkedAt": null,
+        "note": "수령 도시·숙소 미정 → 숙박비 미확인(0원 처리 금지)."
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "unpriced",
+        "sourceField": "trip-feasibility.segments.lodgingIfNeeded",
+        "sourceRecordId": "muse-2026-12-28-0930-marugoto_beauty-planC",
+        "note": "room fridge does not prove medicine-storage suitability"
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "marugoto_beauty|C",
+      "costType": "medicine",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|marugoto_beauty__C|medicine",
+        "amount": 114500,
+        "currency": "JPY",
+        "verificationStatus": "pickle_cost_backfill",
+        "mandatory": true,
+        "priceBasis": "Pickle 총비용 백필 시나리오 약값 기록",
+        "sourceUrl": "https://marugotoclinic.jp/beauty.html",
+        "checkedAt": "2026-12-26T11:40:50+09:00",
+        "note": "Pickle 총비용 백필 C 시나리오 약값 기록 | basis=pickle_cost_backfill"
+      },
+      "muse": {
+        "amount": 114500,
+        "currency": "JPY",
+        "status": "reported_medicine_price",
+        "sourceField": "drugYen",
+        "sourceRecordId": "muse-2026-12-28-0930-marugoto_beauty-planC",
+        "note": "약값 숫자는 Pickle 가격 자료와 대조. 공식 패키지/산술 환산 여부는 priceEvidence에 별도 보존."
+      },
+      "comparisonStatus": "same_numeric_value",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "marugoto_beauty|C",
+      "costType": "taxAndPaymentFee",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|marugoto_beauty__C|taxAndPaymentFee",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "included",
+        "mandatory": true,
+        "priceBasis": "표시 약값에 세금 포함",
+        "sourceUrl": "https://marugotoclinic.jp/beauty.html",
+        "checkedAt": "2026-12-26T11:40:50+09:00",
+        "note": "세금은 표시 가격에 포함 — 별도 세액 없음. 필수 결제 수수료(카드 수수료 등)는 미확인"
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "not_supplied_by_muse_in_scenario_summary",
+        "sourceField": null,
+        "sourceRecordId": "muse-2026-12-28-0930-marugoto_beauty-planC",
+        "note": "Muse scenario summary에 이 비용유형의 별도 수치가 없음. 0엔으로 간주하지 않음."
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "mill_clinic_osaka|A",
+      "costType": "certificate",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|mill_clinic_osaka__A|certificate",
+        "amount": 0,
+        "currency": "JPY",
+        "verificationStatus": "official",
+        "mandatory": null,
+        "priceBasis": "처방증명서(영문 등) 1부",
+        "sourceUrl": "https://milc.info/mnj/inbmnj/inbmnj-ko.html",
+        "checkedAt": "2026-12-28T10:12:00+09:00",
+        "note": "공식 한국어 방문객 페이지: 총 4박스 이상 처방 시 처방증명서 무료(이메일 발급) — 12펜(6박스) 시나리오 해당. 4박스 미만 비용 미확인. 요청 시 발급(선택) — 필수 아님, 기본 최저가 제외 유지."
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "optional_fee_unknown",
+        "sourceField": "certYen/certStatus",
+        "sourceRecordId": "muse-2026-12-28-0930-mill_clinic_osaka-planA",
+        "note": "증명서 금액의 필수/선택 정책은 별도 유지. 기본 최저가에 자동 합산하지 않음."
+      },
+      "comparisonStatus": "not_comparable",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "mill_clinic_osaka|A",
+      "costType": "clinicMandatoryFee",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|mill_clinic_osaka__A|clinicMandatoryFee",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "unverified",
+        "mandatory": true,
+        "priceBasis": null,
+        "sourceUrl": null,
+        "checkedAt": null,
+        "note": "진찰료 외 별도 필수 수수료 공식 항목 미확인"
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "not_supplied_by_muse_in_scenario_summary",
+        "sourceField": null,
+        "sourceRecordId": "muse-2026-12-28-0930-mill_clinic_osaka-planA",
+        "note": "Muse scenario summary에 이 비용유형의 별도 수치가 없음. 0엔으로 간주하지 않음."
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "mill_clinic_osaka|A",
+      "costType": "consultation",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|mill_clinic_osaka__A|consultation",
+        "amount": 0,
+        "currency": "JPY",
+        "verificationStatus": "official",
+        "mandatory": true,
+        "priceBasis": "초진 진찰료(처방 시)",
+        "sourceUrl": "https://milc.info/mnj/inbmnj/inbmnj-ko.html",
+        "checkedAt": "2026-12-28T10:12:00+09:00",
+        "note": "공식 방문객 페이지: 진찰료 원칙 무료"
+      },
+      "muse": {
+        "amount": 0,
+        "currency": "JPY",
+        "status": "reported_zero_scope_requires_source_check",
+        "sourceField": "consultYen",
+        "sourceRecordId": "muse-2026-12-28-0930-mill_clinic_osaka-planA",
+        "note": "Muse 원본 요약값. 별도 비용 항목인지 패키지 포함인지는 source condition 참조."
+      },
+      "comparisonStatus": "same_numeric_value",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "mill_clinic_osaka|A",
+      "costType": "delivery",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|mill_clinic_osaka__A|delivery",
+        "amount": 0,
+        "currency": "JPY",
+        "verificationStatus": "not_applicable",
+        "mandatory": true,
+        "priceBasis": "경로 1(clinic_pickup) 클리닉 직접 수령 배송비",
+        "sourceUrl": "https://milc.info/mnj/inbmnj/inbmnj-ko.html",
+        "checkedAt": "2026-12-28T11:02:00+09:00",
+        "note": "경로 1(clinic_pickup) 전용: 방문 진료·클리닉 직접 수령 시 배송비 ¥0(공식 FAQ '클리닉에서 수령 시 배송비 무료'). 현지 추가 이동비(localTransfer)는 별도 항목·미확인. 경로 2(hotel_delivery) 호텔 배송비(6박스 이하 ¥2,200·7박스 이상 ¥3,300, 홋카이도·오키나와 +¥1,500 conflicting)는 이 레코드에 미포함 — 두 경로 합산 금지. | 2026-12-28 v1.1 보완: pickupPathId=clinic_pickup 명시."
+      },
+      "muse": {
+        "amount": 0,
+        "currency": "JPY",
+        "status": "reported_amount",
+        "reportedAmount": 0,
+        "sourceField": "shipYen",
+        "sourceRecordId": "muse-2026-12-28-0930-mill_clinic_osaka-planA",
+        "note": "별도 배송비 필드. 경로/배송지 적용 조건은 별도 검증 필요."
+      },
+      "comparisonStatus": "same_numeric_value",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "mill_clinic_osaka|A",
+      "costType": "internationalTransport",
+      "currency": "KRW",
+      "pickle": {
+        "gapId": "4F2|mill_clinic_osaka__A|internationalTransport",
+        "amount": 268200,
+        "currency": "KRW",
+        "verificationStatus": "listing_observed",
+        "mandatory": true,
+        "priceBasis": "왕복 검색 목록가 (route_air_sel_osa_daytrip_3_3)",
+        "sourceUrl": "https://kr.trip.com/flights/gimpo-to-osaka/tickets-gmp-kix",
+        "checkedAt": "2026-12-25T10:18:00+09:00",
+        "note": "판매처 검색 목록 관측가 — 실제 예약·최종 결제 확인 아님 | 2027-03-03(수) Peach ICN 07:30→KIX 09:15 / Air Busan KIX 18:00→ICN 20:15, 왕복 ₩268,200(기내 수하물 포함·위탁 별도, 트립닷컴 2026-12-24 10:17 목록 표시). 07:30 출발·09:15 KIX 도착→라피트·지하철로 10:50~11:10 신사이바시 도착→진료·수령→18:00 귀국편. 2/15~28보다 3/3이 저렴(12/24 10:00 기준)."
+      },
+      "muse": {
+        "amount": 303200,
+        "currency": "KRW",
+        "status": "listing_or_carry_forward_unverified",
+        "sourceField": "fareKrw",
+        "sourceRecordId": "muse-2026-12-28-0930-mill_clinic_osaka-planA",
+        "note": "실제 결제 전 운임 후보/이월 관측값. Pickle route/운임과 같은 예약 건으로 취급하지 않음."
+      },
+      "comparisonStatus": "different_amount_or_scope",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "mill_clinic_osaka|A",
+      "costType": "japanLocalTransport",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|mill_clinic_osaka__A|japanLocalTransport",
+        "amount": 1940,
+        "currency": "JPY",
+        "verificationStatus": "official",
+        "mandatory": true,
+        "priceBasis": "공항·항만↔도시 중심 왕복",
+        "sourceUrl": "https://japan-japan.com/ja/airport-transfers-ja/nankai-rapit-ja/",
+        "checkedAt": "2026-12-24T20:05:00+09:00",
+        "note": "KIX→난바 난카이 공항급행 편도 ¥970(약 45분, 라피트는 ¥1,670/디지털 1,410)×2=¥1,940. 난바·신사이바시·우메다·덴노지까지 도보 또는 지하철(별도 소액)."
+      },
+      "muse": {
+        "amount": 1940,
+        "currency": "JPY",
+        "status": "reported_airport_to_city_local_leg",
+        "sourceField": "localYen",
+        "sourceRecordId": "muse-2026-12-28-0930-mill_clinic_osaka-planA",
+        "note": "Muse route record의 공항/항만→도시 현지 이동으로 매핑. 병원 정문까지의 추가 이동(별도 localTransfer)과 구분."
+      },
+      "comparisonStatus": "same_numeric_value",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "mill_clinic_osaka|A",
+      "costType": "koreaLocalTransport",
+      "currency": "KRW",
+      "pickle": {
+        "gapId": "4F2|mill_clinic_osaka__A|koreaLocalTransport",
+        "amount": 12600,
+        "currency": "KRW",
+        "verificationStatus": "official",
+        "mandatory": true,
+        "priceBasis": "서울↔출발 공항·항만 왕복 대중교통",
+        "sourceUrl": "https://www.airportrailroad.com/train/normal/fare",
+        "checkedAt": "2026-12-24T20:05:00+09:00",
+        "note": "인천공항1터미널↔서울역 공항철도 일반열차 편도 ₩4,750×2=₩9,500(AREX 공식, 59분) + 서울역 접근 지하철 왕복 ₩1,550×2=₩3,100. 2터미널 이용 시 +₩1,200, 직통열차 왕복 ₩26,000. 자택 위치는 반영하지 않은 서울 도심 기준."
+      },
+      "muse": {
+        "amount": 11700,
+        "currency": "KRW",
+        "status": "reported_route_cost_unverified_scope",
+        "sourceField": "koreaLocalKrw",
+        "sourceRecordId": "muse-2026-12-28-0930-mill_clinic_osaka-planA",
+        "note": "국내 출발지↔공항/항만 등 이동비. 실제 사용자 집 출발지가 아닌 서울 기준 등 산정 범위를 확인해야 함."
+      },
+      "comparisonStatus": "different_amount_or_scope",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "mill_clinic_osaka|A",
+      "costType": "localTransfer",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|mill_clinic_osaka__A|localTransfer",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "unverified",
+        "mandatory": true,
+        "priceBasis": null,
+        "sourceUrl": null,
+        "checkedAt": null,
+        "note": "경로 1(clinic_pickup) 방문 시에만 적용 — 도시 중심·역에서 병원까지 세부 추가 이동비 미확인. 경로 2(hotel_delivery)는 병원 방문이 없으므로 병원 왕복 이동비 미적용·합산 금지. | 2026-12-28 v1.1 보완: pickupPathId=clinic_pickup 명시."
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "not_supplied_by_muse_in_scenario_summary",
+        "sourceField": null,
+        "sourceRecordId": "muse-2026-12-28-0930-mill_clinic_osaka-planA",
+        "note": "Muse scenario summary에 이 비용유형의 별도 수치가 없음. 0엔으로 간주하지 않음."
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "mill_clinic_osaka|A",
+      "costType": "lodging",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|mill_clinic_osaka__A|lodging",
+        "amount": 0,
+        "currency": "JPY",
+        "verificationStatus": "not_applicable",
+        "mandatory": false,
+        "priceBasis": "0박 당일치기",
+        "sourceUrl": "https://kr.trip.com/flights/gimpo-to-osaka/tickets-gmp-kix",
+        "checkedAt": "2026-12-24T10:21:00+09:00",
+        "note": "당일치기(0박) 숙박비 0원 확정 | 0박 당일치기 — 숙박 없음(0원 확정)."
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "unpriced",
+        "sourceField": "trip-feasibility.segments.lodgingIfNeeded",
+        "sourceRecordId": "muse-2026-12-28-0930-mill_clinic_osaka-planA",
+        "note": "room fridge does not prove medicine-storage suitability"
+      },
+      "comparisonStatus": "not_comparable",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "mill_clinic_osaka|A",
+      "costType": "medicine",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|mill_clinic_osaka__A|medicine",
+        "amount": 88000,
+        "currency": "JPY",
+        "verificationStatus": "official",
+        "mandatory": true,
+        "priceBasis": "공식 인바운드 방문객 6박스 세트(12펜) 공식가",
+        "sourceUrl": "https://milc.info/mnj/inbmnj/inbmnj-ko.html",
+        "checkedAt": "2026-12-28T10:12:00+09:00",
+        "note": "공식 방문객 가격표 7.5mg 6박스(12본) ¥88,000(세금 포함). 정기구독은 일본 거주자 전용 | 2026-12-28 보완 B: 공식 가격표 기준 재확인"
+      },
+      "muse": {
+        "amount": 88000,
+        "currency": "JPY",
+        "status": "reported_medicine_price",
+        "sourceField": "drugYen",
+        "sourceRecordId": "muse-2026-12-28-0930-mill_clinic_osaka-planA",
+        "note": "약값 숫자는 Pickle 가격 자료와 대조. 공식 패키지/산술 환산 여부는 priceEvidence에 별도 보존."
+      },
+      "comparisonStatus": "same_numeric_value",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "mill_clinic_osaka|A",
+      "costType": "taxAndPaymentFee",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|mill_clinic_osaka__A|taxAndPaymentFee",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "included",
+        "mandatory": true,
+        "priceBasis": "표시 약값에 세금 포함",
+        "sourceUrl": "https://milc.info/mnj/inbmnj/inbmnj-ja.html",
+        "checkedAt": "2026-12-23T22:00:00+09:00",
+        "note": "세금은 표시 가격에 포함 — 별도 세액 없음. 필수 결제 수수료(카드 수수료 등)는 미확인"
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "not_supplied_by_muse_in_scenario_summary",
+        "sourceField": null,
+        "sourceRecordId": "muse-2026-12-28-0930-mill_clinic_osaka-planA",
+        "note": "Muse scenario summary에 이 비용유형의 별도 수치가 없음. 0엔으로 간주하지 않음."
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "mill_clinic_osaka|C",
+      "costType": "certificate",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|mill_clinic_osaka__C|certificate",
+        "amount": 0,
+        "currency": "JPY",
+        "verificationStatus": "official",
+        "mandatory": null,
+        "priceBasis": "처방증명서(영문 등) 1부",
+        "sourceUrl": "https://milc.info/mnj/inbmnj/inbmnj-ko.html",
+        "checkedAt": "2026-12-28T10:12:00+09:00",
+        "note": "공식 한국어 방문객 페이지: 총 4박스 이상 처방 시 처방증명서 무료(이메일 발급) — 12펜(6박스) 시나리오 해당. 4박스 미만 비용 미확인. 요청 시 발급(선택) — 필수 아님, 기본 최저가 제외 유지."
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "optional_fee_unknown",
+        "sourceField": "certYen/certStatus",
+        "sourceRecordId": "muse-2026-12-28-0930-mill_clinic_osaka-planC",
+        "note": "증명서 금액의 필수/선택 정책은 별도 유지. 기본 최저가에 자동 합산하지 않음."
+      },
+      "comparisonStatus": "not_comparable",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "mill_clinic_osaka|C",
+      "costType": "clinicMandatoryFee",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|mill_clinic_osaka__C|clinicMandatoryFee",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "unverified",
+        "mandatory": true,
+        "priceBasis": null,
+        "sourceUrl": null,
+        "checkedAt": null,
+        "note": "진찰료 외 별도 필수 수수료 공식 항목 미확인"
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "not_supplied_by_muse_in_scenario_summary",
+        "sourceField": null,
+        "sourceRecordId": "muse-2026-12-28-0930-mill_clinic_osaka-planC",
+        "note": "Muse scenario summary에 이 비용유형의 별도 수치가 없음. 0엔으로 간주하지 않음."
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "mill_clinic_osaka|C",
+      "costType": "consultation",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|mill_clinic_osaka__C|consultation",
+        "amount": 0,
+        "currency": "JPY",
+        "verificationStatus": "official",
+        "mandatory": true,
+        "priceBasis": "초진 진찰료(처방 시)",
+        "sourceUrl": "https://milc.info/mnj/inbmnj/inbmnj-ko.html",
+        "checkedAt": "2026-12-28T10:12:00+09:00",
+        "note": "공식 방문객 페이지: 진찰료 원칙 무료"
+      },
+      "muse": {
+        "amount": 0,
+        "currency": "JPY",
+        "status": "reported_zero_scope_requires_source_check",
+        "sourceField": "consultYen",
+        "sourceRecordId": "muse-2026-12-28-0930-mill_clinic_osaka-planC",
+        "note": "Muse 원본 요약값. 별도 비용 항목인지 패키지 포함인지는 source condition 참조."
+      },
+      "comparisonStatus": "same_numeric_value",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "mill_clinic_osaka|C",
+      "costType": "delivery",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|mill_clinic_osaka__C|delivery",
+        "amount": 0,
+        "currency": "JPY",
+        "verificationStatus": "not_applicable",
+        "mandatory": true,
+        "priceBasis": "경로 1(clinic_pickup) 클리닉 직접 수령 배송비",
+        "sourceUrl": "https://milc.info/mnj/inbmnj/inbmnj-ko.html",
+        "checkedAt": "2026-12-28T11:02:00+09:00",
+        "note": "경로 1(clinic_pickup) 전용: 방문 진료·클리닉 직접 수령 시 배송비 ¥0(공식 FAQ '클리닉에서 수령 시 배송비 무료'). 현지 추가 이동비(localTransfer)는 별도 항목·미확인. 경로 2(hotel_delivery) 호텔 배송비(6박스 이하 ¥2,200·7박스 이상 ¥3,300, 홋카이도·오키나와 +¥1,500 conflicting)는 이 레코드에 미포함 — 두 경로 합산 금지. | 2026-12-28 v1.1 보완: pickupPathId=clinic_pickup 명시."
+      },
+      "muse": {
+        "amount": 0,
+        "currency": "JPY",
+        "status": "reported_amount",
+        "reportedAmount": 0,
+        "sourceField": "shipYen",
+        "sourceRecordId": "muse-2026-12-28-0930-mill_clinic_osaka-planC",
+        "note": "별도 배송비 필드. 경로/배송지 적용 조건은 별도 검증 필요."
+      },
+      "comparisonStatus": "same_numeric_value",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "mill_clinic_osaka|C",
+      "costType": "internationalTransport",
+      "currency": "KRW",
+      "pickle": {
+        "gapId": "4F2|mill_clinic_osaka__C|internationalTransport",
+        "amount": 268200,
+        "currency": "KRW",
+        "verificationStatus": "listing_observed",
+        "mandatory": true,
+        "priceBasis": "왕복 검색 목록가 (route_air_sel_osa_daytrip_3_3)",
+        "sourceUrl": "https://kr.trip.com/flights/gimpo-to-osaka/tickets-gmp-kix",
+        "checkedAt": "2026-12-25T10:18:00+09:00",
+        "note": "판매처 검색 목록 관측가 — 실제 예약·최종 결제 확인 아님 | 2027-03-03(수) Peach ICN 07:30→KIX 09:15 / Air Busan KIX 18:00→ICN 20:15, 왕복 ₩268,200(기내 수하물 포함·위탁 별도, 트립닷컴 2026-12-24 10:17 목록 표시). 07:30 출발·09:15 KIX 도착→라피트·지하철로 10:50~11:10 신사이바시 도착→진료·수령→18:00 귀국편. 2/15~28보다 3/3이 저렴(12/24 10:00 기준)."
+      },
+      "muse": {
+        "amount": 303200,
+        "currency": "KRW",
+        "status": "listing_or_carry_forward_unverified",
+        "sourceField": "fareKrw",
+        "sourceRecordId": "muse-2026-12-28-0930-mill_clinic_osaka-planC",
+        "note": "실제 결제 전 운임 후보/이월 관측값. Pickle route/운임과 같은 예약 건으로 취급하지 않음."
+      },
+      "comparisonStatus": "different_amount_or_scope",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "mill_clinic_osaka|C",
+      "costType": "japanLocalTransport",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|mill_clinic_osaka__C|japanLocalTransport",
+        "amount": 1940,
+        "currency": "JPY",
+        "verificationStatus": "official",
+        "mandatory": true,
+        "priceBasis": "공항·항만↔도시 중심 왕복",
+        "sourceUrl": "https://japan-japan.com/ja/airport-transfers-ja/nankai-rapit-ja/",
+        "checkedAt": "2026-12-24T20:05:00+09:00",
+        "note": "KIX→난바 난카이 공항급행 편도 ¥970(약 45분, 라피트는 ¥1,670/디지털 1,410)×2=¥1,940. 난바·신사이바시·우메다·덴노지까지 도보 또는 지하철(별도 소액)."
+      },
+      "muse": {
+        "amount": 1940,
+        "currency": "JPY",
+        "status": "reported_airport_to_city_local_leg",
+        "sourceField": "localYen",
+        "sourceRecordId": "muse-2026-12-28-0930-mill_clinic_osaka-planC",
+        "note": "Muse route record의 공항/항만→도시 현지 이동으로 매핑. 병원 정문까지의 추가 이동(별도 localTransfer)과 구분."
+      },
+      "comparisonStatus": "same_numeric_value",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "mill_clinic_osaka|C",
+      "costType": "koreaLocalTransport",
+      "currency": "KRW",
+      "pickle": {
+        "gapId": "4F2|mill_clinic_osaka__C|koreaLocalTransport",
+        "amount": 12600,
+        "currency": "KRW",
+        "verificationStatus": "official",
+        "mandatory": true,
+        "priceBasis": "서울↔출발 공항·항만 왕복 대중교통",
+        "sourceUrl": "https://www.airportrailroad.com/train/normal/fare",
+        "checkedAt": "2026-12-24T20:05:00+09:00",
+        "note": "인천공항1터미널↔서울역 공항철도 일반열차 편도 ₩4,750×2=₩9,500(AREX 공식, 59분) + 서울역 접근 지하철 왕복 ₩1,550×2=₩3,100. 2터미널 이용 시 +₩1,200, 직통열차 왕복 ₩26,000. 자택 위치는 반영하지 않은 서울 도심 기준."
+      },
+      "muse": {
+        "amount": 11700,
+        "currency": "KRW",
+        "status": "reported_route_cost_unverified_scope",
+        "sourceField": "koreaLocalKrw",
+        "sourceRecordId": "muse-2026-12-28-0930-mill_clinic_osaka-planC",
+        "note": "국내 출발지↔공항/항만 등 이동비. 실제 사용자 집 출발지가 아닌 서울 기준 등 산정 범위를 확인해야 함."
+      },
+      "comparisonStatus": "different_amount_or_scope",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "mill_clinic_osaka|C",
+      "costType": "localTransfer",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|mill_clinic_osaka__C|localTransfer",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "unverified",
+        "mandatory": true,
+        "priceBasis": null,
+        "sourceUrl": null,
+        "checkedAt": null,
+        "note": "경로 1(clinic_pickup) 방문 시에만 적용 — 도시 중심·역에서 병원까지 세부 추가 이동비 미확인. 경로 2(hotel_delivery)는 병원 방문이 없으므로 병원 왕복 이동비 미적용·합산 금지. | 2026-12-28 v1.1 보완: pickupPathId=clinic_pickup 명시."
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "not_supplied_by_muse_in_scenario_summary",
+        "sourceField": null,
+        "sourceRecordId": "muse-2026-12-28-0930-mill_clinic_osaka-planC",
+        "note": "Muse scenario summary에 이 비용유형의 별도 수치가 없음. 0엔으로 간주하지 않음."
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "mill_clinic_osaka|C",
+      "costType": "lodging",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|mill_clinic_osaka__C|lodging",
+        "amount": 0,
+        "currency": "JPY",
+        "verificationStatus": "not_applicable",
+        "mandatory": false,
+        "priceBasis": "0박 당일치기",
+        "sourceUrl": "https://kr.trip.com/flights/gimpo-to-osaka/tickets-gmp-kix",
+        "checkedAt": "2026-12-24T10:21:00+09:00",
+        "note": "당일치기(0박) 숙박비 0원 확정 | 0박 당일치기 — 숙박 없음(0원 확정)."
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "unpriced",
+        "sourceField": "trip-feasibility.segments.lodgingIfNeeded",
+        "sourceRecordId": "muse-2026-12-28-0930-mill_clinic_osaka-planC",
+        "note": "room fridge does not prove medicine-storage suitability"
+      },
+      "comparisonStatus": "not_comparable",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "mill_clinic_osaka|C",
+      "costType": "medicine",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|mill_clinic_osaka__C|medicine",
+        "amount": 146000,
+        "currency": "JPY",
+        "verificationStatus": "derived",
+        "mandatory": true,
+        "priceBasis": "공식 단품 박스가 조합 산술(파생, 공식 혼합 패키지 아님)",
+        "sourceUrl": "https://milc.info/mnj/inbmnj/inbmnj-ko.html",
+        "checkedAt": "2026-12-28T10:12:00+09:00",
+        "note": "10mg 1박스 ¥20,000×2 + 12.5mg 1박스 ¥26,500×4 = ¥146,000 조합 산술 | 2026-12-28 보완 B: 공식 가격표 기준 재확인"
+      },
+      "muse": {
+        "amount": 146000,
+        "currency": "JPY",
+        "status": "reported_medicine_price",
+        "sourceField": "drugYen",
+        "sourceRecordId": "muse-2026-12-28-0930-mill_clinic_osaka-planC",
+        "note": "약값 숫자는 Pickle 가격 자료와 대조. 공식 패키지/산술 환산 여부는 priceEvidence에 별도 보존."
+      },
+      "comparisonStatus": "same_numeric_value",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "mill_clinic_osaka|C",
+      "costType": "taxAndPaymentFee",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|mill_clinic_osaka__C|taxAndPaymentFee",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "included",
+        "mandatory": true,
+        "priceBasis": "표시 약값에 세금 포함",
+        "sourceUrl": "https://milc.info/mnj/inbmnj/inbmnj-ja.html",
+        "checkedAt": "2026-12-23T22:00:00+09:00",
+        "note": "세금은 표시 가격에 포함 — 별도 세액 없음. 필수 결제 수수료(카드 수수료 등)는 미확인"
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "not_supplied_by_muse_in_scenario_summary",
+        "sourceField": null,
+        "sourceRecordId": "muse-2026-12-28-0930-mill_clinic_osaka-planC",
+        "note": "Muse scenario summary에 이 비용유형의 별도 수치가 없음. 0엔으로 간주하지 않음."
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "slim_clinic@slim_nagoya|B",
+      "costType": "certificate",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|slim_clinic__B|certificate",
+        "amount": 3300,
+        "currency": "JPY",
+        "verificationStatus": "official",
+        "mandatory": null,
+        "priceBasis": "처방증명서(영문 등) 1부",
+        "sourceUrl": "https://kr.slim-clinic.beauty/",
+        "checkedAt": "2026-12-28T10:12:00+09:00",
+        "note": "2026-12-28 보완 D: 공식 FAQ(guide, 업데이트 2026-12-20) \"처방을 받으시는 모든 분께 필수\" · \"예약할 때 고른 처방 증명서를 빼고 싶어요 — 빼실 수 없어요\" → 예약 시 제외 불가. 공식 웹에는 현장 선택 근거 없음. 2026-12-16 현장 문진표 7번 문구(\"원칙적으로 모든 분께 발행. ※필요하지 않으신 경우에는 스태프에게 말씀해 주세요\")·약값과 별도 ¥3,300 결제 경험(직접 이용 경험 기록)과 충돌 → conflicting 유지. 증명서 포함 시나리오(+¥3,300: 100,500/114,900/143,900)와 제외 가능 시나리오(97,200/111,600/140,600)를 구분 기록. 기본 최저가 자동 포함 안 함."
+      },
+      "muse": {
+        "amount": 3300,
+        "currency": "JPY",
+        "status": "conflicting",
+        "sourceField": "certYen/certStatus",
+        "sourceRecordId": "muse-2026-12-28-0930-slim_nagoya-planB",
+        "note": "증명서 금액의 필수/선택 정책은 별도 유지. 기본 최저가에 자동 합산하지 않음."
+      },
+      "comparisonStatus": "same_numeric_value",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "slim_clinic@slim_nagoya|B",
+      "costType": "clinicMandatoryFee",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|slim_clinic__B|clinicMandatoryFee",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "unverified",
+        "mandatory": true,
+        "priceBasis": null,
+        "sourceUrl": null,
+        "checkedAt": null,
+        "note": "진찰료 외 별도 필수 수수료 공식 항목 미확인"
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "not_supplied_by_muse_in_scenario_summary",
+        "sourceField": null,
+        "sourceRecordId": "muse-2026-12-28-0930-slim_nagoya-planB",
+        "note": "Muse scenario summary에 이 비용유형의 별도 수치가 없음. 0엔으로 간주하지 않음."
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "slim_clinic@slim_nagoya|B",
+      "costType": "consultation",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|slim_clinic__B|consultation",
+        "amount": 0,
+        "currency": "JPY",
+        "verificationStatus": "official",
+        "mandatory": true,
+        "priceBasis": "초진 진찰료(처방 시)",
+        "sourceUrl": "https://kr.slim-clinic.beauty/",
+        "checkedAt": "2026-12-27T20:08:40+09:00",
+        "note": "처방 없을 시 ¥5,500"
+      },
+      "muse": {
+        "amount": 0,
+        "currency": "JPY",
+        "status": "reported_zero_scope_requires_source_check",
+        "sourceField": "consultYen",
+        "sourceRecordId": "muse-2026-12-28-0930-slim_nagoya-planB",
+        "note": "Muse 원본 요약값. 별도 비용 항목인지 패키지 포함인지는 source condition 참조."
+      },
+      "comparisonStatus": "same_numeric_value",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "slim_clinic@slim_nagoya|B",
+      "costType": "delivery",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|slim_clinic__B|delivery",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "not_applicable",
+        "mandatory": false,
+        "priceBasis": "병원 직접 수령(대면)",
+        "sourceUrl": "https://kr.slim-clinic.beauty/",
+        "checkedAt": "2026-12-24T10:30:00+09:00",
+        "note": "병원에서 직접 수령 — 배송·냉장배송 없음"
+      },
+      "muse": {
+        "amount": 0,
+        "currency": "JPY",
+        "status": "reported_amount",
+        "reportedAmount": 0,
+        "sourceField": "shipYen",
+        "sourceRecordId": "muse-2026-12-28-0930-slim_nagoya-planB",
+        "note": "별도 배송비 필드. 경로/배송지 적용 조건은 별도 검증 필요."
+      },
+      "comparisonStatus": "not_comparable",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "slim_clinic@slim_nagoya|B",
+      "costType": "internationalTransport",
+      "currency": "KRW",
+      "pickle": {
+        "gapId": "4F2|slim_clinic__B|internationalTransport",
+        "amount": 268200,
+        "currency": "KRW",
+        "verificationStatus": "listing_observed",
+        "mandatory": true,
+        "priceBasis": "왕복 검색 목록가 (route_air_sel_osa_daytrip_3_3)",
+        "sourceUrl": "https://kr.trip.com/flights/gimpo-to-osaka/tickets-gmp-kix",
+        "checkedAt": "2026-12-25T10:18:00+09:00",
+        "note": "판매처 검색 목록 관측가 — 실제 예약·최종 결제 확인 아님 | 2027-03-03(수) Peach ICN 07:30→KIX 09:15 / Air Busan KIX 18:00→ICN 20:15, 왕복 ₩268,200(기내 수하물 포함·위탁 별도, 트립닷컴 2026-12-24 10:17 목록 표시). 07:30 출발·09:15 KIX 도착→라피트·지하철로 10:50~11:10 신사이바시 도착→진료·수령→18:00 귀국편. 2/15~28보다 3/3이 저렴(12/24 10:00 기준)."
+      },
+      "muse": {
+        "amount": 250300,
+        "currency": "KRW",
+        "status": "listing_or_carry_forward_unverified",
+        "sourceField": "fareKrw",
+        "sourceRecordId": "muse-2026-12-28-0930-slim_nagoya-planB",
+        "note": "실제 결제 전 운임 후보/이월 관측값. Pickle route/운임과 같은 예약 건으로 취급하지 않음."
+      },
+      "comparisonStatus": "different_amount_or_scope",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "slim_clinic@slim_nagoya|B",
+      "costType": "japanLocalTransport",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|slim_clinic__B|japanLocalTransport",
+        "amount": 1940,
+        "currency": "JPY",
+        "verificationStatus": "official",
+        "mandatory": true,
+        "priceBasis": "공항·항만↔도시 중심 왕복",
+        "sourceUrl": "https://japan-japan.com/ja/airport-transfers-ja/nankai-rapit-ja/",
+        "checkedAt": "2026-12-24T20:05:00+09:00",
+        "note": "KIX→난바 난카이 공항급행 편도 ¥970(약 45분, 라피트는 ¥1,670/디지털 1,410)×2=¥1,940. 난바·신사이바시·우메다·덴노지까지 도보 또는 지하철(별도 소액)."
+      },
+      "muse": {
+        "amount": 1960,
+        "currency": "JPY",
+        "status": "reported_airport_to_city_local_leg",
+        "sourceField": "localYen",
+        "sourceRecordId": "muse-2026-12-28-0930-slim_nagoya-planB",
+        "note": "Muse route record의 공항/항만→도시 현지 이동으로 매핑. 병원 정문까지의 추가 이동(별도 localTransfer)과 구분."
+      },
+      "comparisonStatus": "different_amount_or_scope",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "slim_clinic@slim_nagoya|B",
+      "costType": "koreaLocalTransport",
+      "currency": "KRW",
+      "pickle": {
+        "gapId": "4F2|slim_clinic__B|koreaLocalTransport",
+        "amount": 12600,
+        "currency": "KRW",
+        "verificationStatus": "official",
+        "mandatory": true,
+        "priceBasis": "서울↔출발 공항·항만 왕복 대중교통",
+        "sourceUrl": "https://www.airportrailroad.com/train/normal/fare",
+        "checkedAt": "2026-12-24T20:05:00+09:00",
+        "note": "인천공항1터미널↔서울역 공항철도 일반열차 편도 ₩4,750×2=₩9,500(AREX 공식, 59분) + 서울역 접근 지하철 왕복 ₩1,550×2=₩3,100. 2터미널 이용 시 +₩1,200, 직통열차 왕복 ₩26,000. 자택 위치는 반영하지 않은 서울 도심 기준."
+      },
+      "muse": {
+        "amount": 11700,
+        "currency": "KRW",
+        "status": "reported_route_cost_unverified_scope",
+        "sourceField": "koreaLocalKrw",
+        "sourceRecordId": "muse-2026-12-28-0930-slim_nagoya-planB",
+        "note": "국내 출발지↔공항/항만 등 이동비. 실제 사용자 집 출발지가 아닌 서울 기준 등 산정 범위를 확인해야 함."
+      },
+      "comparisonStatus": "different_amount_or_scope",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "slim_clinic@slim_nagoya|B",
+      "costType": "localTransfer",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|slim_clinic__B|localTransfer",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "unverified",
+        "mandatory": true,
+        "priceBasis": null,
+        "sourceUrl": null,
+        "checkedAt": null,
+        "note": "도시 중심·역에서 병원까지 세부 추가 이동비 미확인"
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "not_supplied_by_muse_in_scenario_summary",
+        "sourceField": null,
+        "sourceRecordId": "muse-2026-12-28-0930-slim_nagoya-planB",
+        "note": "Muse scenario summary에 이 비용유형의 별도 수치가 없음. 0엔으로 간주하지 않음."
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "slim_clinic@slim_nagoya|B",
+      "costType": "lodging",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|slim_clinic__B|lodging",
+        "amount": 0,
+        "currency": "JPY",
+        "verificationStatus": "not_applicable",
+        "mandatory": false,
+        "priceBasis": "0박 당일치기",
+        "sourceUrl": "https://kr.trip.com/flights/gimpo-to-osaka/tickets-gmp-kix",
+        "checkedAt": "2026-12-24T10:21:00+09:00",
+        "note": "당일치기(0박) 숙박비 0원 확정 | 0박 당일치기 — 숙박 없음(0원 확정)."
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "unpriced",
+        "sourceField": "trip-feasibility.segments.lodgingIfNeeded",
+        "sourceRecordId": "muse-2026-12-28-0930-slim_nagoya-planB",
+        "note": "room fridge does not prove medicine-storage suitability"
+      },
+      "comparisonStatus": "not_comparable",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "slim_clinic@slim_nagoya|B",
+      "costType": "medicine",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|slim_clinic__B|medicine",
+        "amount": 111600,
+        "currency": "JPY",
+        "verificationStatus": "derived",
+        "mandatory": true,
+        "priceBasis": "4펜 공식가×3 산술 환산(파생, 공식 12펜 게시 아님)",
+        "sourceUrl": "https://kr.slim-clinic.beauty/",
+        "checkedAt": "2026-12-27T20:08:40+09:00",
+        "note": "공식 월가 × 3 산술 환산 | basis=derived_4pen_x3"
+      },
+      "muse": {
+        "amount": 111600,
+        "currency": "JPY",
+        "status": "reported_medicine_price",
+        "sourceField": "drugYen",
+        "sourceRecordId": "muse-2026-12-28-0930-slim_nagoya-planB",
+        "note": "약값 숫자는 Pickle 가격 자료와 대조. 공식 패키지/산술 환산 여부는 priceEvidence에 별도 보존."
+      },
+      "comparisonStatus": "same_numeric_value",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "slim_clinic@slim_nagoya|B",
+      "costType": "taxAndPaymentFee",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|slim_clinic__B|taxAndPaymentFee",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "included",
+        "mandatory": true,
+        "priceBasis": "표시 약값에 세금 포함",
+        "sourceUrl": "https://kr.slim-clinic.beauty/",
+        "checkedAt": "2026-12-27T20:08:40+09:00",
+        "note": "세금은 표시 가격에 포함 — 별도 세액 없음. 필수 결제 수수료(카드 수수료 등)는 미확인"
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "not_supplied_by_muse_in_scenario_summary",
+        "sourceField": null,
+        "sourceRecordId": "muse-2026-12-28-0930-slim_nagoya-planB",
+        "note": "Muse scenario summary에 이 비용유형의 별도 수치가 없음. 0엔으로 간주하지 않음."
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "slim_clinic@slim_nagoya|C",
+      "costType": "certificate",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|slim_clinic__C|certificate",
+        "amount": 3300,
+        "currency": "JPY",
+        "verificationStatus": "official",
+        "mandatory": null,
+        "priceBasis": "처방증명서(영문 등) 1부",
+        "sourceUrl": "https://kr.slim-clinic.beauty/",
+        "checkedAt": "2026-12-28T10:12:00+09:00",
+        "note": "2026-12-28 보완 D: 공식 FAQ(guide, 업데이트 2026-12-20) \"처방을 받으시는 모든 분께 필수\" · \"예약할 때 고른 처방 증명서를 빼고 싶어요 — 빼실 수 없어요\" → 예약 시 제외 불가. 공식 웹에는 현장 선택 근거 없음. 2026-12-16 현장 문진표 7번 문구(\"원칙적으로 모든 분께 발행. ※필요하지 않으신 경우에는 스태프에게 말씀해 주세요\")·약값과 별도 ¥3,300 결제 경험(직접 이용 경험 기록)과 충돌 → conflicting 유지. 증명서 포함 시나리오(+¥3,300: 100,500/114,900/143,900)와 제외 가능 시나리오(97,200/111,600/140,600)를 구분 기록. 기본 최저가 자동 포함 안 함."
+      },
+      "muse": {
+        "amount": 3300,
+        "currency": "JPY",
+        "status": "conflicting",
+        "sourceField": "certYen/certStatus",
+        "sourceRecordId": "muse-2026-12-28-0930-slim_nagoya-planC",
+        "note": "증명서 금액의 필수/선택 정책은 별도 유지. 기본 최저가에 자동 합산하지 않음."
+      },
+      "comparisonStatus": "same_numeric_value",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "slim_clinic@slim_nagoya|C",
+      "costType": "clinicMandatoryFee",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|slim_clinic__C|clinicMandatoryFee",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "unverified",
+        "mandatory": true,
+        "priceBasis": null,
+        "sourceUrl": null,
+        "checkedAt": null,
+        "note": "진찰료 외 별도 필수 수수료 공식 항목 미확인"
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "not_supplied_by_muse_in_scenario_summary",
+        "sourceField": null,
+        "sourceRecordId": "muse-2026-12-28-0930-slim_nagoya-planC",
+        "note": "Muse scenario summary에 이 비용유형의 별도 수치가 없음. 0엔으로 간주하지 않음."
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "slim_clinic@slim_nagoya|C",
+      "costType": "consultation",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|slim_clinic__C|consultation",
+        "amount": 0,
+        "currency": "JPY",
+        "verificationStatus": "official",
+        "mandatory": true,
+        "priceBasis": "초진 진찰료(처방 시)",
+        "sourceUrl": "https://kr.slim-clinic.beauty/",
+        "checkedAt": "2026-12-27T20:08:40+09:00",
+        "note": "처방 없을 시 ¥5,500"
+      },
+      "muse": {
+        "amount": 0,
+        "currency": "JPY",
+        "status": "reported_zero_scope_requires_source_check",
+        "sourceField": "consultYen",
+        "sourceRecordId": "muse-2026-12-28-0930-slim_nagoya-planC",
+        "note": "Muse 원본 요약값. 별도 비용 항목인지 패키지 포함인지는 source condition 참조."
+      },
+      "comparisonStatus": "same_numeric_value",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "slim_clinic@slim_nagoya|C",
+      "costType": "delivery",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|slim_clinic__C|delivery",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "not_applicable",
+        "mandatory": false,
+        "priceBasis": "병원 직접 수령(대면)",
+        "sourceUrl": "https://kr.slim-clinic.beauty/",
+        "checkedAt": "2026-12-24T10:30:00+09:00",
+        "note": "병원에서 직접 수령 — 배송·냉장배송 없음"
+      },
+      "muse": {
+        "amount": 0,
+        "currency": "JPY",
+        "status": "reported_amount",
+        "reportedAmount": 0,
+        "sourceField": "shipYen",
+        "sourceRecordId": "muse-2026-12-28-0930-slim_nagoya-planC",
+        "note": "별도 배송비 필드. 경로/배송지 적용 조건은 별도 검증 필요."
+      },
+      "comparisonStatus": "not_comparable",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "slim_clinic@slim_nagoya|C",
+      "costType": "internationalTransport",
+      "currency": "KRW",
+      "pickle": {
+        "gapId": "4F2|slim_clinic__C|internationalTransport",
+        "amount": 268200,
+        "currency": "KRW",
+        "verificationStatus": "listing_observed",
+        "mandatory": true,
+        "priceBasis": "왕복 검색 목록가 (route_air_sel_osa_daytrip_3_3)",
+        "sourceUrl": "https://kr.trip.com/flights/gimpo-to-osaka/tickets-gmp-kix",
+        "checkedAt": "2026-12-25T10:18:00+09:00",
+        "note": "판매처 검색 목록 관측가 — 실제 예약·최종 결제 확인 아님 | 2027-03-03(수) Peach ICN 07:30→KIX 09:15 / Air Busan KIX 18:00→ICN 20:15, 왕복 ₩268,200(기내 수하물 포함·위탁 별도, 트립닷컴 2026-12-24 10:17 목록 표시). 07:30 출발·09:15 KIX 도착→라피트·지하철로 10:50~11:10 신사이바시 도착→진료·수령→18:00 귀국편. 2/15~28보다 3/3이 저렴(12/24 10:00 기준)."
+      },
+      "muse": {
+        "amount": 250300,
+        "currency": "KRW",
+        "status": "listing_or_carry_forward_unverified",
+        "sourceField": "fareKrw",
+        "sourceRecordId": "muse-2026-12-28-0930-slim_nagoya-planC",
+        "note": "실제 결제 전 운임 후보/이월 관측값. Pickle route/운임과 같은 예약 건으로 취급하지 않음."
+      },
+      "comparisonStatus": "different_amount_or_scope",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "slim_clinic@slim_nagoya|C",
+      "costType": "japanLocalTransport",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|slim_clinic__C|japanLocalTransport",
+        "amount": 1940,
+        "currency": "JPY",
+        "verificationStatus": "official",
+        "mandatory": true,
+        "priceBasis": "공항·항만↔도시 중심 왕복",
+        "sourceUrl": "https://japan-japan.com/ja/airport-transfers-ja/nankai-rapit-ja/",
+        "checkedAt": "2026-12-24T20:05:00+09:00",
+        "note": "KIX→난바 난카이 공항급행 편도 ¥970(약 45분, 라피트는 ¥1,670/디지털 1,410)×2=¥1,940. 난바·신사이바시·우메다·덴노지까지 도보 또는 지하철(별도 소액)."
+      },
+      "muse": {
+        "amount": 1960,
+        "currency": "JPY",
+        "status": "reported_airport_to_city_local_leg",
+        "sourceField": "localYen",
+        "sourceRecordId": "muse-2026-12-28-0930-slim_nagoya-planC",
+        "note": "Muse route record의 공항/항만→도시 현지 이동으로 매핑. 병원 정문까지의 추가 이동(별도 localTransfer)과 구분."
+      },
+      "comparisonStatus": "different_amount_or_scope",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "slim_clinic@slim_nagoya|C",
+      "costType": "koreaLocalTransport",
+      "currency": "KRW",
+      "pickle": {
+        "gapId": "4F2|slim_clinic__C|koreaLocalTransport",
+        "amount": 12600,
+        "currency": "KRW",
+        "verificationStatus": "official",
+        "mandatory": true,
+        "priceBasis": "서울↔출발 공항·항만 왕복 대중교통",
+        "sourceUrl": "https://www.airportrailroad.com/train/normal/fare",
+        "checkedAt": "2026-12-24T20:05:00+09:00",
+        "note": "인천공항1터미널↔서울역 공항철도 일반열차 편도 ₩4,750×2=₩9,500(AREX 공식, 59분) + 서울역 접근 지하철 왕복 ₩1,550×2=₩3,100. 2터미널 이용 시 +₩1,200, 직통열차 왕복 ₩26,000. 자택 위치는 반영하지 않은 서울 도심 기준."
+      },
+      "muse": {
+        "amount": 11700,
+        "currency": "KRW",
+        "status": "reported_route_cost_unverified_scope",
+        "sourceField": "koreaLocalKrw",
+        "sourceRecordId": "muse-2026-12-28-0930-slim_nagoya-planC",
+        "note": "국내 출발지↔공항/항만 등 이동비. 실제 사용자 집 출발지가 아닌 서울 기준 등 산정 범위를 확인해야 함."
+      },
+      "comparisonStatus": "different_amount_or_scope",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "slim_clinic@slim_nagoya|C",
+      "costType": "localTransfer",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|slim_clinic__C|localTransfer",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "unverified",
+        "mandatory": true,
+        "priceBasis": null,
+        "sourceUrl": null,
+        "checkedAt": null,
+        "note": "도시 중심·역에서 병원까지 세부 추가 이동비 미확인"
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "not_supplied_by_muse_in_scenario_summary",
+        "sourceField": null,
+        "sourceRecordId": "muse-2026-12-28-0930-slim_nagoya-planC",
+        "note": "Muse scenario summary에 이 비용유형의 별도 수치가 없음. 0엔으로 간주하지 않음."
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "slim_clinic@slim_nagoya|C",
+      "costType": "lodging",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|slim_clinic__C|lodging",
+        "amount": 0,
+        "currency": "JPY",
+        "verificationStatus": "not_applicable",
+        "mandatory": false,
+        "priceBasis": "0박 당일치기",
+        "sourceUrl": "https://kr.trip.com/flights/gimpo-to-osaka/tickets-gmp-kix",
+        "checkedAt": "2026-12-24T10:21:00+09:00",
+        "note": "당일치기(0박) 숙박비 0원 확정 | 0박 당일치기 — 숙박 없음(0원 확정)."
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "unpriced",
+        "sourceField": "trip-feasibility.segments.lodgingIfNeeded",
+        "sourceRecordId": "muse-2026-12-28-0930-slim_nagoya-planC",
+        "note": "room fridge does not prove medicine-storage suitability"
+      },
+      "comparisonStatus": "not_comparable",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "slim_clinic@slim_nagoya|C",
+      "costType": "medicine",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|slim_clinic__C|medicine",
+        "amount": 140600,
+        "currency": "JPY",
+        "verificationStatus": "derived",
+        "mandatory": true,
+        "priceBasis": "10mg 4펜 + 12.5mg 4펜×2 산술 환산(파생)",
+        "sourceUrl": "https://kr.slim-clinic.beauty/",
+        "checkedAt": "2026-12-27T20:08:40+09:00",
+        "note": "C 시나리오(10mg 4펜 + 12.5mg 8펜) = 10mg 4펜가 + 12.5mg 4펜가×2 산술 환산 | basis=derived_mixed_10mg4+12.5mg8"
+      },
+      "muse": {
+        "amount": 140600,
+        "currency": "JPY",
+        "status": "reported_medicine_price",
+        "sourceField": "drugYen",
+        "sourceRecordId": "muse-2026-12-28-0930-slim_nagoya-planC",
+        "note": "약값 숫자는 Pickle 가격 자료와 대조. 공식 패키지/산술 환산 여부는 priceEvidence에 별도 보존."
+      },
+      "comparisonStatus": "same_numeric_value",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "slim_clinic@slim_nagoya|C",
+      "costType": "taxAndPaymentFee",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|slim_clinic__C|taxAndPaymentFee",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "included",
+        "mandatory": true,
+        "priceBasis": "표시 약값에 세금 포함",
+        "sourceUrl": "https://kr.slim-clinic.beauty/",
+        "checkedAt": "2026-12-27T20:08:40+09:00",
+        "note": "세금은 표시 가격에 포함 — 별도 세액 없음. 필수 결제 수수료(카드 수수료 등)는 미확인"
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "not_supplied_by_muse_in_scenario_summary",
+        "sourceField": null,
+        "sourceRecordId": "muse-2026-12-28-0930-slim_nagoya-planC",
+        "note": "Muse scenario summary에 이 비용유형의 별도 수치가 없음. 0엔으로 간주하지 않음."
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "slim_clinic@slim_osaka|B",
+      "costType": "certificate",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|slim_clinic__B|certificate",
+        "amount": 3300,
+        "currency": "JPY",
+        "verificationStatus": "official",
+        "mandatory": null,
+        "priceBasis": "처방증명서(영문 등) 1부",
+        "sourceUrl": "https://kr.slim-clinic.beauty/",
+        "checkedAt": "2026-12-28T10:12:00+09:00",
+        "note": "2026-12-28 보완 D: 공식 FAQ(guide, 업데이트 2026-12-20) \"처방을 받으시는 모든 분께 필수\" · \"예약할 때 고른 처방 증명서를 빼고 싶어요 — 빼실 수 없어요\" → 예약 시 제외 불가. 공식 웹에는 현장 선택 근거 없음. 2026-12-16 현장 문진표 7번 문구(\"원칙적으로 모든 분께 발행. ※필요하지 않으신 경우에는 스태프에게 말씀해 주세요\")·약값과 별도 ¥3,300 결제 경험(직접 이용 경험 기록)과 충돌 → conflicting 유지. 증명서 포함 시나리오(+¥3,300: 100,500/114,900/143,900)와 제외 가능 시나리오(97,200/111,600/140,600)를 구분 기록. 기본 최저가 자동 포함 안 함."
+      },
+      "muse": {
+        "amount": 3300,
+        "currency": "JPY",
+        "status": "conflicting",
+        "sourceField": "certYen/certStatus",
+        "sourceRecordId": "muse-2026-12-28-0930-slim_osaka-planB",
+        "note": "증명서 금액의 필수/선택 정책은 별도 유지. 기본 최저가에 자동 합산하지 않음."
+      },
+      "comparisonStatus": "same_numeric_value",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "slim_clinic@slim_osaka|B",
+      "costType": "clinicMandatoryFee",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|slim_clinic__B|clinicMandatoryFee",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "unverified",
+        "mandatory": true,
+        "priceBasis": null,
+        "sourceUrl": null,
+        "checkedAt": null,
+        "note": "진찰료 외 별도 필수 수수료 공식 항목 미확인"
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "not_supplied_by_muse_in_scenario_summary",
+        "sourceField": null,
+        "sourceRecordId": "muse-2026-12-28-0930-slim_osaka-planB",
+        "note": "Muse scenario summary에 이 비용유형의 별도 수치가 없음. 0엔으로 간주하지 않음."
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "slim_clinic@slim_osaka|B",
+      "costType": "consultation",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|slim_clinic__B|consultation",
+        "amount": 0,
+        "currency": "JPY",
+        "verificationStatus": "official",
+        "mandatory": true,
+        "priceBasis": "초진 진찰료(처방 시)",
+        "sourceUrl": "https://kr.slim-clinic.beauty/",
+        "checkedAt": "2026-12-27T20:08:40+09:00",
+        "note": "처방 없을 시 ¥5,500"
+      },
+      "muse": {
+        "amount": 0,
+        "currency": "JPY",
+        "status": "reported_zero_scope_requires_source_check",
+        "sourceField": "consultYen",
+        "sourceRecordId": "muse-2026-12-28-0930-slim_osaka-planB",
+        "note": "Muse 원본 요약값. 별도 비용 항목인지 패키지 포함인지는 source condition 참조."
+      },
+      "comparisonStatus": "same_numeric_value",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "slim_clinic@slim_osaka|B",
+      "costType": "delivery",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|slim_clinic__B|delivery",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "not_applicable",
+        "mandatory": false,
+        "priceBasis": "병원 직접 수령(대면)",
+        "sourceUrl": "https://kr.slim-clinic.beauty/",
+        "checkedAt": "2026-12-24T10:30:00+09:00",
+        "note": "병원에서 직접 수령 — 배송·냉장배송 없음"
+      },
+      "muse": {
+        "amount": 0,
+        "currency": "JPY",
+        "status": "reported_amount",
+        "reportedAmount": 0,
+        "sourceField": "shipYen",
+        "sourceRecordId": "muse-2026-12-28-0930-slim_osaka-planB",
+        "note": "별도 배송비 필드. 경로/배송지 적용 조건은 별도 검증 필요."
+      },
+      "comparisonStatus": "not_comparable",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "slim_clinic@slim_osaka|B",
+      "costType": "internationalTransport",
+      "currency": "KRW",
+      "pickle": {
+        "gapId": "4F2|slim_clinic__B|internationalTransport",
+        "amount": 268200,
+        "currency": "KRW",
+        "verificationStatus": "listing_observed",
+        "mandatory": true,
+        "priceBasis": "왕복 검색 목록가 (route_air_sel_osa_daytrip_3_3)",
+        "sourceUrl": "https://kr.trip.com/flights/gimpo-to-osaka/tickets-gmp-kix",
+        "checkedAt": "2026-12-25T10:18:00+09:00",
+        "note": "판매처 검색 목록 관측가 — 실제 예약·최종 결제 확인 아님 | 2027-03-03(수) Peach ICN 07:30→KIX 09:15 / Air Busan KIX 18:00→ICN 20:15, 왕복 ₩268,200(기내 수하물 포함·위탁 별도, 트립닷컴 2026-12-24 10:17 목록 표시). 07:30 출발·09:15 KIX 도착→라피트·지하철로 10:50~11:10 신사이바시 도착→진료·수령→18:00 귀국편. 2/15~28보다 3/3이 저렴(12/24 10:00 기준)."
+      },
+      "muse": {
+        "amount": 303200,
+        "currency": "KRW",
+        "status": "listing_or_carry_forward_unverified",
+        "sourceField": "fareKrw",
+        "sourceRecordId": "muse-2026-12-28-0930-slim_osaka-planB",
+        "note": "실제 결제 전 운임 후보/이월 관측값. Pickle route/운임과 같은 예약 건으로 취급하지 않음."
+      },
+      "comparisonStatus": "different_amount_or_scope",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "slim_clinic@slim_osaka|B",
+      "costType": "japanLocalTransport",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|slim_clinic__B|japanLocalTransport",
+        "amount": 1940,
+        "currency": "JPY",
+        "verificationStatus": "official",
+        "mandatory": true,
+        "priceBasis": "공항·항만↔도시 중심 왕복",
+        "sourceUrl": "https://japan-japan.com/ja/airport-transfers-ja/nankai-rapit-ja/",
+        "checkedAt": "2026-12-24T20:05:00+09:00",
+        "note": "KIX→난바 난카이 공항급행 편도 ¥970(약 45분, 라피트는 ¥1,670/디지털 1,410)×2=¥1,940. 난바·신사이바시·우메다·덴노지까지 도보 또는 지하철(별도 소액)."
+      },
+      "muse": {
+        "amount": 1940,
+        "currency": "JPY",
+        "status": "reported_airport_to_city_local_leg",
+        "sourceField": "localYen",
+        "sourceRecordId": "muse-2026-12-28-0930-slim_osaka-planB",
+        "note": "Muse route record의 공항/항만→도시 현지 이동으로 매핑. 병원 정문까지의 추가 이동(별도 localTransfer)과 구분."
+      },
+      "comparisonStatus": "same_numeric_value",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "slim_clinic@slim_osaka|B",
+      "costType": "koreaLocalTransport",
+      "currency": "KRW",
+      "pickle": {
+        "gapId": "4F2|slim_clinic__B|koreaLocalTransport",
+        "amount": 12600,
+        "currency": "KRW",
+        "verificationStatus": "official",
+        "mandatory": true,
+        "priceBasis": "서울↔출발 공항·항만 왕복 대중교통",
+        "sourceUrl": "https://www.airportrailroad.com/train/normal/fare",
+        "checkedAt": "2026-12-24T20:05:00+09:00",
+        "note": "인천공항1터미널↔서울역 공항철도 일반열차 편도 ₩4,750×2=₩9,500(AREX 공식, 59분) + 서울역 접근 지하철 왕복 ₩1,550×2=₩3,100. 2터미널 이용 시 +₩1,200, 직통열차 왕복 ₩26,000. 자택 위치는 반영하지 않은 서울 도심 기준."
+      },
+      "muse": {
+        "amount": 11700,
+        "currency": "KRW",
+        "status": "reported_route_cost_unverified_scope",
+        "sourceField": "koreaLocalKrw",
+        "sourceRecordId": "muse-2026-12-28-0930-slim_osaka-planB",
+        "note": "국내 출발지↔공항/항만 등 이동비. 실제 사용자 집 출발지가 아닌 서울 기준 등 산정 범위를 확인해야 함."
+      },
+      "comparisonStatus": "different_amount_or_scope",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "slim_clinic@slim_osaka|B",
+      "costType": "localTransfer",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|slim_clinic__B|localTransfer",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "unverified",
+        "mandatory": true,
+        "priceBasis": null,
+        "sourceUrl": null,
+        "checkedAt": null,
+        "note": "도시 중심·역에서 병원까지 세부 추가 이동비 미확인"
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "not_supplied_by_muse_in_scenario_summary",
+        "sourceField": null,
+        "sourceRecordId": "muse-2026-12-28-0930-slim_osaka-planB",
+        "note": "Muse scenario summary에 이 비용유형의 별도 수치가 없음. 0엔으로 간주하지 않음."
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "slim_clinic@slim_osaka|B",
+      "costType": "lodging",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|slim_clinic__B|lodging",
+        "amount": 0,
+        "currency": "JPY",
+        "verificationStatus": "not_applicable",
+        "mandatory": false,
+        "priceBasis": "0박 당일치기",
+        "sourceUrl": "https://kr.trip.com/flights/gimpo-to-osaka/tickets-gmp-kix",
+        "checkedAt": "2026-12-24T10:21:00+09:00",
+        "note": "당일치기(0박) 숙박비 0원 확정 | 0박 당일치기 — 숙박 없음(0원 확정)."
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "unpriced",
+        "sourceField": "trip-feasibility.segments.lodgingIfNeeded",
+        "sourceRecordId": "muse-2026-12-28-0930-slim_osaka-planB",
+        "note": "room fridge does not prove medicine-storage suitability"
+      },
+      "comparisonStatus": "not_comparable",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "slim_clinic@slim_osaka|B",
+      "costType": "medicine",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|slim_clinic__B|medicine",
+        "amount": 111600,
+        "currency": "JPY",
+        "verificationStatus": "derived",
+        "mandatory": true,
+        "priceBasis": "4펜 공식가×3 산술 환산(파생, 공식 12펜 게시 아님)",
+        "sourceUrl": "https://kr.slim-clinic.beauty/",
+        "checkedAt": "2026-12-27T20:08:40+09:00",
+        "note": "공식 월가 × 3 산술 환산 | basis=derived_4pen_x3"
+      },
+      "muse": {
+        "amount": 111600,
+        "currency": "JPY",
+        "status": "reported_medicine_price",
+        "sourceField": "drugYen",
+        "sourceRecordId": "muse-2026-12-28-0930-slim_osaka-planB",
+        "note": "약값 숫자는 Pickle 가격 자료와 대조. 공식 패키지/산술 환산 여부는 priceEvidence에 별도 보존."
+      },
+      "comparisonStatus": "same_numeric_value",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "slim_clinic@slim_osaka|B",
+      "costType": "taxAndPaymentFee",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|slim_clinic__B|taxAndPaymentFee",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "included",
+        "mandatory": true,
+        "priceBasis": "표시 약값에 세금 포함",
+        "sourceUrl": "https://kr.slim-clinic.beauty/",
+        "checkedAt": "2026-12-27T20:08:40+09:00",
+        "note": "세금은 표시 가격에 포함 — 별도 세액 없음. 필수 결제 수수료(카드 수수료 등)는 미확인"
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "not_supplied_by_muse_in_scenario_summary",
+        "sourceField": null,
+        "sourceRecordId": "muse-2026-12-28-0930-slim_osaka-planB",
+        "note": "Muse scenario summary에 이 비용유형의 별도 수치가 없음. 0엔으로 간주하지 않음."
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "slim_clinic@slim_osaka|C",
+      "costType": "certificate",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|slim_clinic__C|certificate",
+        "amount": 3300,
+        "currency": "JPY",
+        "verificationStatus": "official",
+        "mandatory": null,
+        "priceBasis": "처방증명서(영문 등) 1부",
+        "sourceUrl": "https://kr.slim-clinic.beauty/",
+        "checkedAt": "2026-12-28T10:12:00+09:00",
+        "note": "2026-12-28 보완 D: 공식 FAQ(guide, 업데이트 2026-12-20) \"처방을 받으시는 모든 분께 필수\" · \"예약할 때 고른 처방 증명서를 빼고 싶어요 — 빼실 수 없어요\" → 예약 시 제외 불가. 공식 웹에는 현장 선택 근거 없음. 2026-12-16 현장 문진표 7번 문구(\"원칙적으로 모든 분께 발행. ※필요하지 않으신 경우에는 스태프에게 말씀해 주세요\")·약값과 별도 ¥3,300 결제 경험(직접 이용 경험 기록)과 충돌 → conflicting 유지. 증명서 포함 시나리오(+¥3,300: 100,500/114,900/143,900)와 제외 가능 시나리오(97,200/111,600/140,600)를 구분 기록. 기본 최저가 자동 포함 안 함."
+      },
+      "muse": {
+        "amount": 3300,
+        "currency": "JPY",
+        "status": "conflicting",
+        "sourceField": "certYen/certStatus",
+        "sourceRecordId": "muse-2026-12-28-0930-slim_osaka-planC",
+        "note": "증명서 금액의 필수/선택 정책은 별도 유지. 기본 최저가에 자동 합산하지 않음."
+      },
+      "comparisonStatus": "same_numeric_value",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "slim_clinic@slim_osaka|C",
+      "costType": "clinicMandatoryFee",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|slim_clinic__C|clinicMandatoryFee",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "unverified",
+        "mandatory": true,
+        "priceBasis": null,
+        "sourceUrl": null,
+        "checkedAt": null,
+        "note": "진찰료 외 별도 필수 수수료 공식 항목 미확인"
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "not_supplied_by_muse_in_scenario_summary",
+        "sourceField": null,
+        "sourceRecordId": "muse-2026-12-28-0930-slim_osaka-planC",
+        "note": "Muse scenario summary에 이 비용유형의 별도 수치가 없음. 0엔으로 간주하지 않음."
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "slim_clinic@slim_osaka|C",
+      "costType": "consultation",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|slim_clinic__C|consultation",
+        "amount": 0,
+        "currency": "JPY",
+        "verificationStatus": "official",
+        "mandatory": true,
+        "priceBasis": "초진 진찰료(처방 시)",
+        "sourceUrl": "https://kr.slim-clinic.beauty/",
+        "checkedAt": "2026-12-27T20:08:40+09:00",
+        "note": "처방 없을 시 ¥5,500"
+      },
+      "muse": {
+        "amount": 0,
+        "currency": "JPY",
+        "status": "reported_zero_scope_requires_source_check",
+        "sourceField": "consultYen",
+        "sourceRecordId": "muse-2026-12-28-0930-slim_osaka-planC",
+        "note": "Muse 원본 요약값. 별도 비용 항목인지 패키지 포함인지는 source condition 참조."
+      },
+      "comparisonStatus": "same_numeric_value",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "slim_clinic@slim_osaka|C",
+      "costType": "delivery",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|slim_clinic__C|delivery",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "not_applicable",
+        "mandatory": false,
+        "priceBasis": "병원 직접 수령(대면)",
+        "sourceUrl": "https://kr.slim-clinic.beauty/",
+        "checkedAt": "2026-12-24T10:30:00+09:00",
+        "note": "병원에서 직접 수령 — 배송·냉장배송 없음"
+      },
+      "muse": {
+        "amount": 0,
+        "currency": "JPY",
+        "status": "reported_amount",
+        "reportedAmount": 0,
+        "sourceField": "shipYen",
+        "sourceRecordId": "muse-2026-12-28-0930-slim_osaka-planC",
+        "note": "별도 배송비 필드. 경로/배송지 적용 조건은 별도 검증 필요."
+      },
+      "comparisonStatus": "not_comparable",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "slim_clinic@slim_osaka|C",
+      "costType": "internationalTransport",
+      "currency": "KRW",
+      "pickle": {
+        "gapId": "4F2|slim_clinic__C|internationalTransport",
+        "amount": 268200,
+        "currency": "KRW",
+        "verificationStatus": "listing_observed",
+        "mandatory": true,
+        "priceBasis": "왕복 검색 목록가 (route_air_sel_osa_daytrip_3_3)",
+        "sourceUrl": "https://kr.trip.com/flights/gimpo-to-osaka/tickets-gmp-kix",
+        "checkedAt": "2026-12-25T10:18:00+09:00",
+        "note": "판매처 검색 목록 관측가 — 실제 예약·최종 결제 확인 아님 | 2027-03-03(수) Peach ICN 07:30→KIX 09:15 / Air Busan KIX 18:00→ICN 20:15, 왕복 ₩268,200(기내 수하물 포함·위탁 별도, 트립닷컴 2026-12-24 10:17 목록 표시). 07:30 출발·09:15 KIX 도착→라피트·지하철로 10:50~11:10 신사이바시 도착→진료·수령→18:00 귀국편. 2/15~28보다 3/3이 저렴(12/24 10:00 기준)."
+      },
+      "muse": {
+        "amount": 303200,
+        "currency": "KRW",
+        "status": "listing_or_carry_forward_unverified",
+        "sourceField": "fareKrw",
+        "sourceRecordId": "muse-2026-12-28-0930-slim_osaka-planC",
+        "note": "실제 결제 전 운임 후보/이월 관측값. Pickle route/운임과 같은 예약 건으로 취급하지 않음."
+      },
+      "comparisonStatus": "different_amount_or_scope",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "slim_clinic@slim_osaka|C",
+      "costType": "japanLocalTransport",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|slim_clinic__C|japanLocalTransport",
+        "amount": 1940,
+        "currency": "JPY",
+        "verificationStatus": "official",
+        "mandatory": true,
+        "priceBasis": "공항·항만↔도시 중심 왕복",
+        "sourceUrl": "https://japan-japan.com/ja/airport-transfers-ja/nankai-rapit-ja/",
+        "checkedAt": "2026-12-24T20:05:00+09:00",
+        "note": "KIX→난바 난카이 공항급행 편도 ¥970(약 45분, 라피트는 ¥1,670/디지털 1,410)×2=¥1,940. 난바·신사이바시·우메다·덴노지까지 도보 또는 지하철(별도 소액)."
+      },
+      "muse": {
+        "amount": 1940,
+        "currency": "JPY",
+        "status": "reported_airport_to_city_local_leg",
+        "sourceField": "localYen",
+        "sourceRecordId": "muse-2026-12-28-0930-slim_osaka-planC",
+        "note": "Muse route record의 공항/항만→도시 현지 이동으로 매핑. 병원 정문까지의 추가 이동(별도 localTransfer)과 구분."
+      },
+      "comparisonStatus": "same_numeric_value",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "slim_clinic@slim_osaka|C",
+      "costType": "koreaLocalTransport",
+      "currency": "KRW",
+      "pickle": {
+        "gapId": "4F2|slim_clinic__C|koreaLocalTransport",
+        "amount": 12600,
+        "currency": "KRW",
+        "verificationStatus": "official",
+        "mandatory": true,
+        "priceBasis": "서울↔출발 공항·항만 왕복 대중교통",
+        "sourceUrl": "https://www.airportrailroad.com/train/normal/fare",
+        "checkedAt": "2026-12-24T20:05:00+09:00",
+        "note": "인천공항1터미널↔서울역 공항철도 일반열차 편도 ₩4,750×2=₩9,500(AREX 공식, 59분) + 서울역 접근 지하철 왕복 ₩1,550×2=₩3,100. 2터미널 이용 시 +₩1,200, 직통열차 왕복 ₩26,000. 자택 위치는 반영하지 않은 서울 도심 기준."
+      },
+      "muse": {
+        "amount": 11700,
+        "currency": "KRW",
+        "status": "reported_route_cost_unverified_scope",
+        "sourceField": "koreaLocalKrw",
+        "sourceRecordId": "muse-2026-12-28-0930-slim_osaka-planC",
+        "note": "국내 출발지↔공항/항만 등 이동비. 실제 사용자 집 출발지가 아닌 서울 기준 등 산정 범위를 확인해야 함."
+      },
+      "comparisonStatus": "different_amount_or_scope",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "slim_clinic@slim_osaka|C",
+      "costType": "localTransfer",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|slim_clinic__C|localTransfer",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "unverified",
+        "mandatory": true,
+        "priceBasis": null,
+        "sourceUrl": null,
+        "checkedAt": null,
+        "note": "도시 중심·역에서 병원까지 세부 추가 이동비 미확인"
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "not_supplied_by_muse_in_scenario_summary",
+        "sourceField": null,
+        "sourceRecordId": "muse-2026-12-28-0930-slim_osaka-planC",
+        "note": "Muse scenario summary에 이 비용유형의 별도 수치가 없음. 0엔으로 간주하지 않음."
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "slim_clinic@slim_osaka|C",
+      "costType": "lodging",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|slim_clinic__C|lodging",
+        "amount": 0,
+        "currency": "JPY",
+        "verificationStatus": "not_applicable",
+        "mandatory": false,
+        "priceBasis": "0박 당일치기",
+        "sourceUrl": "https://kr.trip.com/flights/gimpo-to-osaka/tickets-gmp-kix",
+        "checkedAt": "2026-12-24T10:21:00+09:00",
+        "note": "당일치기(0박) 숙박비 0원 확정 | 0박 당일치기 — 숙박 없음(0원 확정)."
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "unpriced",
+        "sourceField": "trip-feasibility.segments.lodgingIfNeeded",
+        "sourceRecordId": "muse-2026-12-28-0930-slim_osaka-planC",
+        "note": "room fridge does not prove medicine-storage suitability"
+      },
+      "comparisonStatus": "not_comparable",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "slim_clinic@slim_osaka|C",
+      "costType": "medicine",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|slim_clinic__C|medicine",
+        "amount": 140600,
+        "currency": "JPY",
+        "verificationStatus": "derived",
+        "mandatory": true,
+        "priceBasis": "10mg 4펜 + 12.5mg 4펜×2 산술 환산(파생)",
+        "sourceUrl": "https://kr.slim-clinic.beauty/",
+        "checkedAt": "2026-12-27T20:08:40+09:00",
+        "note": "C 시나리오(10mg 4펜 + 12.5mg 8펜) = 10mg 4펜가 + 12.5mg 4펜가×2 산술 환산 | basis=derived_mixed_10mg4+12.5mg8"
+      },
+      "muse": {
+        "amount": 140600,
+        "currency": "JPY",
+        "status": "reported_medicine_price",
+        "sourceField": "drugYen",
+        "sourceRecordId": "muse-2026-12-28-0930-slim_osaka-planC",
+        "note": "약값 숫자는 Pickle 가격 자료와 대조. 공식 패키지/산술 환산 여부는 priceEvidence에 별도 보존."
+      },
+      "comparisonStatus": "same_numeric_value",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    },
+    {
+      "normalizedScenarioKey": "slim_clinic@slim_osaka|C",
+      "costType": "taxAndPaymentFee",
+      "currency": "JPY",
+      "pickle": {
+        "gapId": "4F2|slim_clinic__C|taxAndPaymentFee",
+        "amount": null,
+        "currency": "JPY",
+        "verificationStatus": "included",
+        "mandatory": true,
+        "priceBasis": "표시 약값에 세금 포함",
+        "sourceUrl": "https://kr.slim-clinic.beauty/",
+        "checkedAt": "2026-12-27T20:08:40+09:00",
+        "note": "세금은 표시 가격에 포함 — 별도 세액 없음. 필수 결제 수수료(카드 수수료 등)는 미확인"
+      },
+      "muse": {
+        "amount": null,
+        "currency": "JPY",
+        "status": "not_supplied_by_muse_in_scenario_summary",
+        "sourceField": null,
+        "sourceRecordId": "muse-2026-12-28-0930-slim_osaka-planC",
+        "note": "Muse scenario summary에 이 비용유형의 별도 수치가 없음. 0엔으로 간주하지 않음."
+      },
+      "comparisonStatus": "both_unpriced_or_not_separately_supplied",
+      "subtotalRule": "Never sum team-level values together. Preserve each team's route, date, currency, and scope."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceAgent": "chatgpt",
+  "namespace": "chatgpt",
+  "dataset": "chatgpt-baba-visitor-availability-taxi-and-lastmile-window",
+  "generatedAt": "2026-12-28T14:03:25+09:00",
+  "baseMainSha": "7219734e21d0f8b8f7ac88c0b70a671d478f5066",
+  "gptBranch": "chatgpt/four-feature-crossaudit-v1.1-20261228",
+  "fileCount": 2,
+  "totalFileCount": 3,
+  "totalBytes": 20555,
+  "files": [
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-28n/baba-visitor-taxi-daytrip-crosscheck.json",
+      "bytes": 13015,
+      "sha256": "58c40865f3beab1474cd10c50658030362a1c5cb8db7f0688b370f8c7b6bdd88",
+      "recordCount": 3
+    },
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-28n/2026-12-28-baba-visitor-taxi-daytrip-report.md",
+      "bytes": 7540,
+      "sha256": "8bdc12f7cf8e58c7f66862c09ddae38938d4d51f9c425fa4190850e1c28543e9",
+      "recordCount": null
+    }
+  ]
+}

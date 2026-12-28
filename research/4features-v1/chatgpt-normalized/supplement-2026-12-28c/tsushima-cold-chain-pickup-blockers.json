@@ -1,0 +1,126 @@
+{
+  "schemaVersion": "1.0.0",
+  "dataset": "chatgpt-tsushima-cold-chain-pickup-blockers",
+  "sourceAgent": "chatgpt",
+  "namespace": "chatgpt",
+  "generatedAt": "2026-12-28T12:53:08+09:00",
+  "baseMainSha": "7219734e21d0f8b7f8ac88c0b70a671d478f5066",
+  "previousSupplement": "research/4features-v1/chatgpt-normalized/supplement-2026-12-28b/",
+  "summary": {
+    "carrierOfficeHoldSuspensions": 2,
+    "hotelCandidateColdChainConfirmed": 0,
+    "verifiedColdChainPickupPoints": 0,
+    "tsushimaDeliveryRouteOperationallyConfirmed": false
+  },
+  "findings": [
+    {
+      "recordId": "yamato-tsushima-hitakatsu-office-hold-20261228",
+      "provider": "Yamato Transport",
+      "site": "対馬比田勝営業所",
+      "address": "〒817-1701 長崎県対馬市上対馬町比田勝488",
+      "currentStatus": "office_hold_service_temporarily_suspended",
+      "siteOpen": true,
+      "service": "営業所止置きサービス",
+      "reason": "保管スペース確保と品質維持が困難。特にクール宅急便が集中している。",
+      "effectiveFrom": "2026-11-25",
+      "noticeSince": "2026-12-02",
+      "statusPageCheckedAt": "2026-12-28T12:00:00+09:00",
+      "appliesTo": "Yamato Hitakatsu office hold destination",
+      "doesNotMean": "Yamato home/hotel delivery throughout Tsushima is suspended",
+      "sourceUrl": "https://www.kuronekoyamato.co.jp/ytc/chien/chien_hp.html",
+      "sourceType": "official_current_service_status",
+      "verification": "verified"
+    },
+    {
+      "recordId": "japanpost-tsushima-chilled-yupack-office-hold-20261228",
+      "provider": "Japan Post",
+      "area": "Nagasaki Prefecture, Tsushima City (postal code 817-XX)",
+      "service": "Chilled Yu-Pack postal-counter hold",
+      "currentStatus": "acceptance_suspended_until_further_notice",
+      "effectiveFrom": "2026-12-01",
+      "reason": "Large short-term increase in chilled Yu-Pack arrivals and insufficient refrigerated storage space",
+      "appliesTo": "Parcels addressed for collection at a post office within Tsushima City",
+      "doesNotMean": "Direct delivery to a private home or hotel is not automatically suspended by this notice",
+      "sourceUrl": "https://www.post.japanpost.jp/newsrelease/pressrelease/9674830481.html",
+      "sourceType": "official_current_service_notice",
+      "checkedAt": "2026-12-28T12:53:08+09:00",
+      "verification": "verified"
+    },
+    {
+      "recordId": "toyoko-inn-tsushima-hitakatsu-cold-parcel-restriction-20261228",
+      "provider": "Toyoko Inn Tsushima Hitakatsu",
+      "address": "〒817-1703 長崎県対馬市上対馬町西泊1217-5",
+      "portDistance": "Hitakatsu International Terminal about 5 minutes by car",
+      "normalParcelPreArrivalAcceptance": "possible subject to quantity and named booking details",
+      "refrigeratedOrTemperatureSensitiveParcelAcceptance": "not accepted per property Q&A wording: items that cannot be stored at room temperature are not accepted",
+      "acceptanceRule": "write reservation number, check-in date and guest name on label; pre-arrival receiving may be unavailable depending on parcel volume",
+      "coldChainConfirmed": false,
+      "sourceUrl": "https://travel.rakuten.co.jp/HOTEL/176680/176680.html",
+      "sourceType": "property-answer-hosted-by-Rakuten_secondary",
+      "pageAnswerLastUpdated": "2025-04-23",
+      "checkedAt": "2026-12-28T12:53:08+09:00",
+      "interpretation": "The posted exclusion covers items that cannot be kept at room temperature; treat chilled medicine as not accepted unless the hotel provides a new written exception. In-room refrigerator does not establish medical cold-chain storage or front-desk custody.",
+      "verification": "posted_property_answer"
+    },
+    {
+      "recordId": "umeya-hotel-hitakatsu-luggage-only-candidate-20261228",
+      "provider": "Umeya Hotel",
+      "address": "上対馬・比田勝港周辺",
+      "portDistance": "Hitakatsu domestic terminal about 10 minutes on foot / 2 minutes by car",
+      "leftLuggage": "hotel website says early-arrival luggage storage is available",
+      "refrigeratedParcelAcceptance": "unconfirmed",
+      "coldChainConfirmed": false,
+      "frontDeskColdStorage": "unconfirmed",
+      "sourceUrl": "https://umeya-hotel.com/",
+      "sourceType": "official_hotel_site",
+      "checkedAt": "2026-12-28T12:53:08+09:00",
+      "verification": "location_and_general_luggage_only"
+    }
+  ],
+  "decision": {
+    "status": "no_verified_cold_chain_receiver_in_current_evidence",
+    "yamatoOfficeHold": "blocked",
+    "japanPostChilledPostOfficeHold": "blocked",
+    "toyokoInnColdParcel": "excluded_by_posted_property_condition",
+    "umeyaHotelColdParcel": "unconfirmed_not_approved",
+    "directDeliveryToOtherPrivateAddress": "not_assessed",
+    "actualDeliveryToHotelOrPrivateAddress": "unconfirmed",
+    "routeCandidateStatus": "ferry_schedules_remain_candidates_only_and_do_not_establish_a_complete_medication_receipt_chain",
+    "nextProofRequired": "written acceptance for refrigerated medication delivery, named receiving party, refrigerated storage temperature/handling, delivery date window and refusal contingency",
+    "finalPrice": null,
+    "actuallyBookable": "unverified"
+  },
+  "costImpact": {
+    "actualLocalTransferKrw": null,
+    "coldChainReceiverFee": null,
+    "storageFee": null,
+    "taxiFare": null,
+    "status": "unverified_not_zero"
+  },
+  "sourceRegister": [
+    {
+      "id": "yamato-tsushima-status",
+      "url": "https://www.kuronekoyamato.co.jp/ytc/chien/chien_hp.html",
+      "sourceType": "official",
+      "checkedAt": "2026-12-28T12:00:00+09:00"
+    },
+    {
+      "id": "japanpost-tsushima-chilled-hold-suspension",
+      "url": "https://www.post.japanpost.jp/newsrelease/pressrelease/9674830481.html",
+      "sourceType": "official",
+      "checkedAt": "2026-12-28T12:53:08+09:00"
+    },
+    {
+      "id": "toyoko-inn-hitakatsu-parcel-faq",
+      "url": "https://travel.rakuten.co.jp/HOTEL/176680/176680.html",
+      "sourceType": "property-answer-on-booking-platform",
+      "checkedAt": "2026-12-28T12:53:08+09:00"
+    },
+    {
+      "id": "umeya-hotel-port-access",
+      "url": "https://umeya-hotel.com/",
+      "sourceType": "official",
+      "checkedAt": "2026-12-28T12:53:08+09:00"
+    }
+  ]
+}

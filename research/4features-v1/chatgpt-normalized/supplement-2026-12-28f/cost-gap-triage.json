@@ -1,0 +1,222 @@
+{
+  "schemaVersion": "1.0.0",
+  "dataset": "chatgpt-cross-team-cost-gap-triage",
+  "sourceAgent": "chatgpt",
+  "namespace": "chatgpt",
+  "generatedAt": "2026-12-28T12:59:15+09:00",
+  "baseMainSha": "7219734e21d0f8b7f8ac88c0b70a671d478f5066",
+  "input": {
+    "path": "research/4features-v1/chatgpt-normalized/normalized-cost-component-crosswalk.json",
+    "branch": "chatgpt/four-feature-crossaudit-v1.1-20261228",
+    "blobSha": "9767cedd8973b982f9b6de727020f7955f68b4de",
+    "rowCount": 171,
+    "overlapScenarioCount": 15
+  },
+  "summary": {
+    "scenarios": 15,
+    "componentRecords": 171,
+    "unpricedCountsByType": {
+      "clinicMandatoryFee": 15,
+      "japanLocalTransport": 6,
+      "localTransfer": 12,
+      "lodging": 6,
+      "certificate": 3
+    },
+    "additionalClinicMandatoryFeeEvidence": "not_disclosed_in_reviewed_official_sources_for_15_of_15_scenarios; this is an evidence gap, not evidence that an extra fee exists",
+    "confirmedCompleteTotals": 0,
+    "confirmedLowestCostRankings": 0,
+    "estimatedOnlyCounts": {
+      "localTransfer": 3
+    },
+    "estimatedOnlyExamples": [
+      {
+        "scenarioKey": "baba_totalcare|A",
+        "amountYen": 420,
+        "evidence": "Pickle estimated value moved from lodging extraTransfer; not an official fare"
+      },
+      {
+        "scenarioKey": "lpc_tenjin|A",
+        "amountYen": 520,
+        "evidence": "Pickle estimated value moved from lodging extraTransfer; not an official fare"
+      },
+      {
+        "scenarioKey": "lpc_tenjin|B",
+        "amountYen": 520,
+        "evidence": "Pickle estimated value moved from lodging extraTransfer; not an official fare"
+      }
+    ],
+    "currentCertificatePolicyUnknownScenarios": 4,
+    "currentCertificatePolicyUnknownExamples": [
+      "marugoto_beauty|A",
+      "marugoto_beauty|B",
+      "marugoto_beauty|C",
+      "baba_totalcare|A"
+    ]
+  },
+  "semantics": {
+    "clinicMandatoryFee": {
+      "amount": null,
+      "status": "unconfirmed_not_published_in_reviewed_sources",
+      "meaning": "The cost category is a verification checklist item. No separate extra fee was positively identified in the reviewed official sources. Do not treat it as an actual charge, and do not convert it to zero without a provider statement."
+    },
+    "certificate": {
+      "optionalExcludedFromBaseMinimum": true,
+      "unavailableIsNotFree": true,
+      "unknownIsNotFree": true,
+      "additionalNote": "The crosswalk's three null certificate amounts are Marugoto A/B/C; after current-page recheck Baba A is also unknown for current certificate policy/amount despite a historical ¥4,400 observation."
+    },
+    "localTransfer": {
+      "meaning": "For in-person branches this is station/city-to-clinic last-mile fare and is separate from airport-to-city fare.",
+      "additionalNote": "Crosswalk has 12 null/unverified localTransfer records and 3 estimated amounts (Baba A ¥420; Lapis A/B ¥520). These three are not official fares and do not qualify as confirmed costs."
+    },
+    "japanLocalTransport": {
+      "meaning": "For online clinics this means transport from actual receiving point, not travel to Tokyo provider address."
+    },
+    "lodging": {
+      "meaning": "Only charge a hotel if the chosen route requires an overnight stay; do not infer free/no lodging while the receipt destination or itinerary is unsettled."
+    },
+    "historical3500": {
+      "meaning": "CKK/Marugoto legacy Muse 3500 yen remains quarantined; not verified local travel, shipping or current surcharge."
+    },
+    "travelListings": {
+      "meaning": "Observed or carried-forward listings are not checkout-confirmed bookings. No transport price may be promoted to paid final price."
+    }
+  },
+  "perScenario": [
+    {
+      "scenarioKey": "baba_totalcare|A",
+      "recordCount": 11,
+      "unpricedTypes": [
+        "clinicMandatoryFee"
+      ]
+    },
+    {
+      "scenarioKey": "ckk_online|A",
+      "recordCount": 12,
+      "unpricedTypes": [
+        "clinicMandatoryFee",
+        "japanLocalTransport",
+        "localTransfer",
+        "lodging"
+      ]
+    },
+    {
+      "scenarioKey": "ckk_online|B",
+      "recordCount": 12,
+      "unpricedTypes": [
+        "clinicMandatoryFee",
+        "japanLocalTransport",
+        "localTransfer",
+        "lodging"
+      ]
+    },
+    {
+      "scenarioKey": "ckk_online|C",
+      "recordCount": 12,
+      "unpricedTypes": [
+        "clinicMandatoryFee",
+        "japanLocalTransport",
+        "localTransfer",
+        "lodging"
+      ]
+    },
+    {
+      "scenarioKey": "lpc_tenjin|A",
+      "recordCount": 11,
+      "unpricedTypes": [
+        "clinicMandatoryFee"
+      ]
+    },
+    {
+      "scenarioKey": "lpc_tenjin|B",
+      "recordCount": 11,
+      "unpricedTypes": [
+        "clinicMandatoryFee"
+      ]
+    },
+    {
+      "scenarioKey": "marugoto_beauty|A",
+      "recordCount": 12,
+      "unpricedTypes": [
+        "certificate",
+        "clinicMandatoryFee",
+        "japanLocalTransport",
+        "localTransfer",
+        "lodging"
+      ]
+    },
+    {
+      "scenarioKey": "marugoto_beauty|B",
+      "recordCount": 12,
+      "unpricedTypes": [
+        "certificate",
+        "clinicMandatoryFee",
+        "japanLocalTransport",
+        "localTransfer",
+        "lodging"
+      ]
+    },
+    {
+      "scenarioKey": "marugoto_beauty|C",
+      "recordCount": 12,
+      "unpricedTypes": [
+        "certificate",
+        "clinicMandatoryFee",
+        "japanLocalTransport",
+        "localTransfer",
+        "lodging"
+      ]
+    },
+    {
+      "scenarioKey": "mill_clinic_osaka|A",
+      "recordCount": 11,
+      "unpricedTypes": [
+        "clinicMandatoryFee",
+        "localTransfer"
+      ]
+    },
+    {
+      "scenarioKey": "mill_clinic_osaka|C",
+      "recordCount": 11,
+      "unpricedTypes": [
+        "clinicMandatoryFee",
+        "localTransfer"
+      ]
+    },
+    {
+      "scenarioKey": "slim_clinic@slim_nagoya|B",
+      "recordCount": 11,
+      "unpricedTypes": [
+        "clinicMandatoryFee",
+        "localTransfer"
+      ]
+    },
+    {
+      "scenarioKey": "slim_clinic@slim_nagoya|C",
+      "recordCount": 11,
+      "unpricedTypes": [
+        "clinicMandatoryFee",
+        "localTransfer"
+      ]
+    },
+    {
+      "scenarioKey": "slim_clinic@slim_osaka|B",
+      "recordCount": 11,
+      "unpricedTypes": [
+        "clinicMandatoryFee",
+        "localTransfer"
+      ]
+    },
+    {
+      "scenarioKey": "slim_clinic@slim_osaka|C",
+      "recordCount": 11,
+      "unpricedTypes": [
+        "clinicMandatoryFee",
+        "localTransfer"
+      ]
+    }
+  ],
+  "noOverwrite": true,
+  "finalPrice": null,
+  "actuallyBookable": "unverified"
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceAgent": "chatgpt",
+  "namespace": "chatgpt",
+  "dataset": "chatgpt-sagawa-tsushima-receipt-compatibility",
+  "generatedAt": "2026-12-28T13:02:00+09:00",
+  "baseMainSha": "7219734e21d0f8b7f8ac88c0b70a671d478f5066",
+  "gptBranch": "chatgpt/four-feature-crossaudit-v1.1-20261228",
+  "fileCount": 2,
+  "totalFileCount": 3,
+  "totalBytes": 12493,
+  "files": [
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-28d/sagawa-tsushima-cold-chain-candidate.json",
+      "bytes": 6944,
+      "sha256": "156b9bf19de5f2355a5a109432a3e0a3dad3d2d6d41e6f5227fe0875b0eed69b",
+      "recordCount": 5
+    },
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-28d/2026-12-28-sagawa-candidate-verification.md",
+      "bytes": 5549,
+      "sha256": "4ff3f0724fa34f9f5b49c9ac4944baf94ccdee864a140b7e1418c3ff3551914c",
+      "recordCount": null
+    }
+  ]
+}

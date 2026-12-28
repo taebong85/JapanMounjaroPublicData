@@ -1,0 +1,219 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceAgent": "chatgpt",
+  "namespace": "chatgpt",
+  "generatedAt": "2026-12-28T12:59:15+09:00",
+  "baseMainSha": "7219734e21d0f8b7f8ac88c0b70a671d478f5066",
+  "dataset": "clinic-policy-refresh",
+  "summary": {
+    "providers": 3,
+    "scenarioRecords": 5,
+    "completeTotals": 0,
+    "finalPriceConfirmed": 0
+  },
+  "records": [
+    {
+      "provider": "lpc_tenjin",
+      "branch": "Tenjin Fukuoka",
+      "scenario": "A",
+      "dose": "7.5mg",
+      "pens": 12,
+      "months": 3,
+      "medicineYen": 81000,
+      "medicineType": "derived 4-pen unit price x3",
+      "consultationYen": 4000,
+      "certificatePolicy": "optional",
+      "certificateYen": 3000,
+      "certificateBaseMinimum": false,
+      "visitorPolicy": "overseas resident initial fee explicit; 4-week repeat visit not uniformly required; doctor decides dose and quantity; stock may prevent requested amount",
+      "sourceUrls": [
+        "https://tenjin.lapis-clinic.com/ko/news/medical-diet-price-revision-2026-09/",
+        "https://tenjin.lapis-clinic.com/aesthetic/medical-weight-loss/"
+      ],
+      "totalStatus": "partial",
+      "finalPrice": null,
+      "actuallyBookable": "unverified"
+    },
+    {
+      "provider": "lpc_tenjin",
+      "branch": "Tenjin Fukuoka",
+      "scenario": "B",
+      "dose": "10mg",
+      "pens": 12,
+      "months": 3,
+      "medicineYen": 99000,
+      "medicineType": "derived 4-pen unit price x3",
+      "consultationYen": 4000,
+      "certificatePolicy": "optional",
+      "certificateYen": 3000,
+      "certificateBaseMinimum": false,
+      "visitorPolicy": "overseas resident initial fee explicit; 4-week repeat visit not uniformly required; doctor decides dose and quantity; stock may prevent requested amount",
+      "sourceUrls": [
+        "https://tenjin.lapis-clinic.com/ko/news/medical-diet-price-revision-2026-09/",
+        "https://tenjin.lapis-clinic.com/aesthetic/medical-weight-loss/"
+      ],
+      "totalStatus": "partial",
+      "finalPrice": null,
+      "actuallyBookable": "unverified"
+    },
+    {
+      "provider": "mill_clinic_osaka",
+      "branch": "Shinsaibashi Osaka",
+      "scenario": "A",
+      "dose": "7.5mg",
+      "pens": 12,
+      "boxes": 6,
+      "months": 3,
+      "medicineYen": 88000,
+      "medicineType": "official 6-box 12-pen bundle",
+      "consultationYen": 0,
+      "certificatePolicy": "optional",
+      "certificateStandardYen": 5500,
+      "certificateKoreanCampaignYen": 0,
+      "certificateCampaignConditions": [
+        "Korean national",
+        "4+ boxes",
+        "cash/Visa/Mastercard"
+      ],
+      "certificateBaseMinimum": false,
+      "clinicPickup": "available after in-person consultation if prescribed and in stock",
+      "tsushimaShipment": "refused from 2026-12-10; this does not block Osaka in-clinic pickup",
+      "deliveryYenAppliesTo": "1-6 boxes for non-Tsushima destinations only",
+      "depositStatus": "normally not required: under 10 boxes and all doses below 12.5mg",
+      "sourceUrls": [
+        "https://milc.info/mnj/inbmnj/inbmnj-ja.html",
+        "https://milc.info/mnj/teikeibun/"
+      ],
+      "totalStatus": "partial",
+      "finalPrice": null,
+      "actuallyBookable": "unverified",
+      "standardHotelDeliveryYen": 2200
+    },
+    {
+      "provider": "mill_clinic_osaka",
+      "branch": "Shinsaibashi Osaka",
+      "scenario": "C",
+      "dose": "10mg 4 pens + 12.5mg 8 pens",
+      "pens": 12,
+      "boxes": 6,
+      "months": 3,
+      "medicineYen": 146000,
+      "medicineType": "derived from 2 x 10mg box at ¥20,000 and 4 x 12.5mg box at ¥26,500",
+      "medicineComponents": [
+        {
+          "dose": "10mg",
+          "boxes": 2,
+          "amountYen": 40000
+        },
+        {
+          "dose": "12.5mg",
+          "boxes": 4,
+          "amountYen": 106000
+        }
+      ],
+      "consultationYen": 0,
+      "certificatePolicy": "optional",
+      "certificateStandardYen": 5500,
+      "certificateKoreanCampaignYen": 0,
+      "certificateCampaignConditions": [
+        "Korean national",
+        "4+ boxes",
+        "cash/Visa/Mastercard"
+      ],
+      "certificateBaseMinimum": false,
+      "clinicPickup": "available after in-person consultation if prescribed and in stock",
+      "tsushimaShipment": "refused from 2026-12-10",
+      "depositStatus": "contact required; may be requested because includes 12.5mg",
+      "depositRangeYen": {
+        "min": 10000,
+        "max": 40000
+      },
+      "depositCreditedAgainstBalance": true,
+      "depositIsAdditionalCost": false,
+      "cancelOrQuantityReduction": "deposit normally applied in full as cancellation fee",
+      "sourceUrls": [
+        "https://milc.info/mnj/inbmnj/inbmnj-ja.html",
+        "https://milc.info/mnj/teikeibun/"
+      ],
+      "totalStatus": "partial",
+      "finalPrice": null,
+      "actuallyBookable": "unverified"
+    },
+    {
+      "provider": "baba_totalcare",
+      "branch": "Kasuga Fukuoka",
+      "scenario": "A",
+      "dose": "7.5mg",
+      "pens": 12,
+      "boxes": 6,
+      "months": 3,
+      "medicineYen": 72000,
+      "medicineType": "derived official 2-pen price ¥12,000 x6",
+      "consultationYen": 2200,
+      "certificatePolicy": "unknown",
+      "certificateCurrentYen": null,
+      "certificateHistoricalYen": 4400,
+      "clinicPickup": "in-person consultation required; online and phone consultation unavailable",
+      "sameDayPickup": "possible up to 7.5mg when stock available",
+      "visitorMaxMonths": 3,
+      "visitorMaxPerDay": 16,
+      "shippingFallback": "chilled COD if stock depleted; price unknown",
+      "sourceUrls": [
+        "https://baba-totalcareclinic.com/jiyu/",
+        "https://baba-totalcareclinic.com/news/2410/",
+        "https://baba-totalcareclinic.com/news/2419/"
+      ],
+      "totalStatus": "partial",
+      "finalPrice": null,
+      "actuallyBookable": "unverified"
+    }
+  ],
+  "sourceRegister": [
+    {
+      "id": "lapis-price-revision",
+      "url": "https://tenjin.lapis-clinic.com/ko/news/medical-diet-price-revision-2026-09/",
+      "updated": "2026-10-27 / page date 2026-11-02",
+      "checkedAt": "2026-12-28T12:59:15+09:00"
+    },
+    {
+      "id": "lapis-treatment",
+      "url": "https://tenjin.lapis-clinic.com/aesthetic/medical-weight-loss/",
+      "checkedAt": "2026-12-28T12:59:15+09:00"
+    },
+    {
+      "id": "mil-visitor",
+      "url": "https://milc.info/mnj/inbmnj/inbmnj-ja.html",
+      "checkedAt": "2026-12-28T12:59:15+09:00"
+    },
+    {
+      "id": "mil-shipping-certificate",
+      "url": "https://milc.info/mnj/teikeibun/",
+      "checkedAt": "2026-12-28T12:59:15+09:00"
+    },
+    {
+      "id": "baba-price",
+      "url": "https://baba-totalcareclinic.com/jiyu/",
+      "checkedAt": "2026-12-28T12:59:15+09:00"
+    },
+    {
+      "id": "baba-visitor-limit",
+      "url": "https://baba-totalcareclinic.com/news/2410/",
+      "publishedAt": "2026-11-12",
+      "checkedAt": "2026-12-28T12:59:15+09:00"
+    },
+    {
+      "id": "baba-stock",
+      "url": "https://baba-totalcareclinic.com/news/2419/",
+      "publishedAt": "2026-12-04",
+      "checkedAt": "2026-12-28T12:59:15+09:00"
+    }
+  ],
+  "rules": {
+    "optionalCertificatesExcludedFromBaseMinimum": true,
+    "unknownNeverZero": true,
+    "depositsNotAdditionalMedicineCost": true,
+    "deliveryAndClinicPickupSeparate": true,
+    "MilTsushimaRestrictionDoesNotBlockOsakaClinicPickup": true,
+    "finalPriceNullUntilActualPayment": true
+  }
+}

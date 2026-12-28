@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceAgent": "chatgpt",
+  "namespace": "chatgpt",
+  "dataset": "chatgpt-flightnetwork-fuk-route-live-search-observation",
+  "generatedAt": "2026-12-28T13:18:00+09:00",
+  "baseMainSha": "7219734e21d0f8b7f8ac88c0b70a671d478f5066",
+  "gptBranch": "chatgpt/four-feature-crossaudit-v1.1-20261228",
+  "fileCount": 2,
+  "totalFileCount": 3,
+  "totalBytes": 7811,
+  "files": [
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-28j/flightnetwork-fuk-live-search-observation.json",
+      "bytes": 5379,
+      "sha256": "b6c88efccd5fb07adcf41e24674066a5f01113abdac8442250fe94201cb5d69c",
+      "recordCount": 2
+    },
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-28j/2026-12-28-flightnetwork-fuk-live-search-report.md",
+      "bytes": 2432,
+      "sha256": "1623818c99d10948e819455b62b1bf98910b3a60abf280a51531dbe0272470d9",
+      "recordCount": null
+    }
+  ]
+}

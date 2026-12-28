@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceAgent": "chatgpt",
+  "namespace": "chatgpt",
+  "dataset": "chatgpt-baba-early-route-and-extended-return-flight-crosscheck",
+  "generatedAt": "2026-12-28T13:40:51+09:00",
+  "baseMainSha": "7219734e21d0f8b8f7ac88c0b70a671d478f5066",
+  "gptBranch": "chatgpt/four-feature-crossaudit-v1.1-20261228",
+  "fileCount": 2,
+  "totalFileCount": 3,
+  "totalBytes": 12686,
+  "files": [
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-28m/baba-early-route-late-return-crosscheck.json",
+      "bytes": 7776,
+      "sha256": "69a11bd99b636ba2511ded6c087b3f32518da77ecfa2782a41f83568e55db54c",
+      "recordCount": 2
+    },
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-28m/2026-12-28-baba-early-route-late-return-report.md",
+      "bytes": 4910,
+      "sha256": "caeefadbc6dc0646fff5050c40d4c5d5dfbfc415182611541884b8e49a6c04df",
+      "recordCount": null
+    }
+  ]
+}
