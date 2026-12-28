@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "1.2.0",
+  "dataset": "gpt-4features-v1.2-refresh-2026-12-29",
+  "sourceAgent": "chatgpt",
+  "baseMainSha": "efabe063b387450db84eb86bc8620aef868983d5",
+  "checkedAt": "2026-12-29T00:03:54+09:00",
+  "folder": "research/4features-v1/chatgpt-normalized/supplement-2026-12-29a/",
+  "fileCount": 6,
+  "payloadFileCount": 5,
+  "totalBytes": 43863,
+  "payloadTotalBytes": 43863,
+  "maxFileBytesExclusive": 1048576,
+  "manifestSelfHashExcluded": true,
+  "recordCounts": {
+    "aiObservations": 5,
+    "costScenarioRows": 6,
+    "costComponents": 60,
+    "feasibilityRows": 6,
+    "priceStageRows": 5
+  },
+  "files": [
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-29a/ai-crosscheck.json",
+      "bytes": 6649,
+      "sha256": "dd0a8abc693a286df28f73111525f465414fe977b60dcbb8c381fff85eacc8ca",
+      "recordCount": 5
+    },
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-29a/cost-completeness.json",
+      "bytes": 21288,
+      "sha256": "779ef67cd30aa243d69b91ff1da602504d0a4ebd8318085c4d7dd430d4a1d207",
+      "recordCount": 54
+    },
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-29a/feasibility-matrix.json",
+      "bytes": 8749,
+      "sha256": "45145799b868cf6a72765227d783c70b1cbd1a18143d584a6531098478f72aae",
+      "recordCount": 6
+    },
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-29a/price-stage-verification.json",
+      "bytes": 3240,
+      "sha256": "8d8d7aa7e83c77e5f12a25d59bc8036b18ac7309ce68b2b776d7d1e6a2db6536",
+      "recordCount": 5
+    },
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-29a/report.md",
+      "bytes": 3937,
+      "sha256": "1faae106ee0d2603b1fcd3248b34e508b5a4fd8a27462adf120d94d78d7ce55c",
+      "recordCount": null
+    }
+  ],
+  "validation": {
+    "jsonParse": "to_be_verified_after_upload",
+    "sha256": "computed_before_upload",
+    "ci": "not_checked",
+    "privateData": "none_intentionally_included"
+  }
+}
