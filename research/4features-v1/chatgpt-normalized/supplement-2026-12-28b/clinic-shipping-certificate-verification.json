@@ -627,7 +627,8 @@
         "currentPolicyStatus": "mandatory"
       },
       "baseMinimumTreatment": "include ¥3,300 as mandatory current official fee; keep optional certificate exclusion rule for other clinics where policy is optional or conflicting",
-      "actuallyBookable": "unverified"
+      "actuallyBookable": "unverified",
+      "finalPrice": null
     }
   ],
   "sourceRegister": [
