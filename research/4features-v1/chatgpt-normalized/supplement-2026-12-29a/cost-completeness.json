@@ -1,0 +1,706 @@
+{
+  "schemaVersion": "1.2.0",
+  "sourceAgent": "chatgpt",
+  "checkedAt": "2026-12-29T00:03:54+09:00",
+  "baseMainSha": "efabe063b387450db84eb86bc8620aef868983d5",
+  "feature": "F2_cost_completeness",
+  "recordCount": 54,
+  "scenarioCount": 6,
+  "summary": {
+    "complete": 0,
+    "partial": 4,
+    "unpriced": 2
+  },
+  "records": [
+    {
+      "clinicId": "lpc_tenjin",
+      "scenarioId": "A",
+      "totalStatus": "partial",
+      "components": [
+        {
+          "costType": "medicine",
+          "required": true,
+          "amount": 81000,
+          "currency": "JPY",
+          "status": "verified_or_derived",
+          "sourceUrl": "https://tenjin.lapis-clinic.com/en/aesthetic/medical-weight-loss/",
+          "checkedAt": "2026-12-29T00:03:54+09:00",
+          "notes": [
+            "4-pen price x3 arithmetic only; not an official 12-pen pack."
+          ]
+        },
+        {
+          "costType": "consultation",
+          "required": true,
+          "amount": 4000,
+          "currency": "JPY",
+          "status": "verified",
+          "sourceUrl": "https://tenjin.lapis-clinic.com/en/aesthetic/medical-weight-loss/",
+          "checkedAt": "2026-12-29T00:03:54+09:00",
+          "notes": [
+            "Overseas-resident initial consultation."
+          ]
+        },
+        {
+          "costType": "internationalTransport",
+          "required": true,
+          "amount": null,
+          "currency": "KRW",
+          "status": "unverified",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T00:03:54+09:00",
+          "notes": [
+            "Same-date complete cost not verified; do not use zero."
+          ]
+        },
+        {
+          "costType": "koreaLocalTransport",
+          "required": true,
+          "amount": null,
+          "currency": "KRW",
+          "status": "unverified",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T00:03:54+09:00",
+          "notes": [
+            "Same-date complete cost not verified; do not use zero."
+          ]
+        },
+        {
+          "costType": "japanLocalTransport",
+          "required": true,
+          "amount": null,
+          "currency": "KRW",
+          "status": "unverified",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T00:03:54+09:00",
+          "notes": [
+            "Same-date complete cost not verified; do not use zero."
+          ]
+        },
+        {
+          "costType": "clinicMandatoryFee",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "unverified",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T00:03:54+09:00",
+          "notes": [
+            "Same-date complete cost not verified; do not use zero."
+          ]
+        },
+        {
+          "costType": "delivery",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "unverified",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T00:03:54+09:00",
+          "notes": [
+            "Same-date complete cost not verified; do not use zero."
+          ]
+        },
+        {
+          "costType": "lodging",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "unverified",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T00:03:54+09:00",
+          "notes": [
+            "Same-date complete cost not verified; do not use zero."
+          ]
+        },
+        {
+          "costType": "taxAndPaymentFee",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "unverified",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T00:03:54+09:00",
+          "notes": [
+            "Same-date complete cost not verified; do not use zero."
+          ]
+        }
+      ]
+    },
+    {
+      "clinicId": "lpc_tenjin",
+      "scenarioId": "B",
+      "totalStatus": "partial",
+      "components": [
+        {
+          "costType": "medicine",
+          "required": true,
+          "amount": 99000,
+          "currency": "JPY",
+          "status": "verified_or_derived",
+          "sourceUrl": "https://tenjin.lapis-clinic.com/en/aesthetic/medical-weight-loss/",
+          "checkedAt": "2026-12-29T00:03:54+09:00",
+          "notes": [
+            "4-pen price x3 arithmetic only; not an official 12-pen pack."
+          ]
+        },
+        {
+          "costType": "consultation",
+          "required": true,
+          "amount": 4000,
+          "currency": "JPY",
+          "status": "verified",
+          "sourceUrl": "https://tenjin.lapis-clinic.com/en/aesthetic/medical-weight-loss/",
+          "checkedAt": "2026-12-29T00:03:54+09:00",
+          "notes": [
+            "Overseas-resident initial consultation."
+          ]
+        },
+        {
+          "costType": "internationalTransport",
+          "required": true,
+          "amount": null,
+          "currency": "KRW",
+          "status": "unverified",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T00:03:54+09:00",
+          "notes": [
+            "Same-date complete cost not verified; do not use zero."
+          ]
+        },
+        {
+          "costType": "koreaLocalTransport",
+          "required": true,
+          "amount": null,
+          "currency": "KRW",
+          "status": "unverified",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T00:03:54+09:00",
+          "notes": [
+            "Same-date complete cost not verified; do not use zero."
+          ]
+        },
+        {
+          "costType": "japanLocalTransport",
+          "required": true,
+          "amount": null,
+          "currency": "KRW",
+          "status": "unverified",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T00:03:54+09:00",
+          "notes": [
+            "Same-date complete cost not verified; do not use zero."
+          ]
+        },
+        {
+          "costType": "clinicMandatoryFee",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "unverified",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T00:03:54+09:00",
+          "notes": [
+            "Same-date complete cost not verified; do not use zero."
+          ]
+        },
+        {
+          "costType": "delivery",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "unverified",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T00:03:54+09:00",
+          "notes": [
+            "Same-date complete cost not verified; do not use zero."
+          ]
+        },
+        {
+          "costType": "lodging",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "unverified",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T00:03:54+09:00",
+          "notes": [
+            "Same-date complete cost not verified; do not use zero."
+          ]
+        },
+        {
+          "costType": "taxAndPaymentFee",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "unverified",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T00:03:54+09:00",
+          "notes": [
+            "Same-date complete cost not verified; do not use zero."
+          ]
+        }
+      ]
+    },
+    {
+      "clinicId": "lpc_tenjin",
+      "scenarioId": "C",
+      "totalStatus": "unpriced",
+      "components": [
+        {
+          "costType": "medicine",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "unpriced",
+          "sourceUrl": "https://tenjin.lapis-clinic.com/en/aesthetic/medical-weight-loss/",
+          "checkedAt": "2026-12-29T00:03:54+09:00",
+          "notes": [
+            "4-pen price x3 arithmetic only; not an official 12-pen pack."
+          ]
+        },
+        {
+          "costType": "consultation",
+          "required": true,
+          "amount": 4000,
+          "currency": "JPY",
+          "status": "verified",
+          "sourceUrl": "https://tenjin.lapis-clinic.com/en/aesthetic/medical-weight-loss/",
+          "checkedAt": "2026-12-29T00:03:54+09:00",
+          "notes": [
+            "Overseas-resident initial consultation."
+          ]
+        },
+        {
+          "costType": "internationalTransport",
+          "required": true,
+          "amount": null,
+          "currency": "KRW",
+          "status": "unverified",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T00:03:54+09:00",
+          "notes": [
+            "Same-date complete cost not verified; do not use zero."
+          ]
+        },
+        {
+          "costType": "koreaLocalTransport",
+          "required": true,
+          "amount": null,
+          "currency": "KRW",
+          "status": "unverified",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T00:03:54+09:00",
+          "notes": [
+            "Same-date complete cost not verified; do not use zero."
+          ]
+        },
+        {
+          "costType": "japanLocalTransport",
+          "required": true,
+          "amount": null,
+          "currency": "KRW",
+          "status": "unverified",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T00:03:54+09:00",
+          "notes": [
+            "Same-date complete cost not verified; do not use zero."
+          ]
+        },
+        {
+          "costType": "clinicMandatoryFee",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "unverified",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T00:03:54+09:00",
+          "notes": [
+            "Same-date complete cost not verified; do not use zero."
+          ]
+        },
+        {
+          "costType": "delivery",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "unverified",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T00:03:54+09:00",
+          "notes": [
+            "Same-date complete cost not verified; do not use zero."
+          ]
+        },
+        {
+          "costType": "lodging",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "unverified",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T00:03:54+09:00",
+          "notes": [
+            "Same-date complete cost not verified; do not use zero."
+          ]
+        },
+        {
+          "costType": "taxAndPaymentFee",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "unverified",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T00:03:54+09:00",
+          "notes": [
+            "Same-date complete cost not verified; do not use zero."
+          ]
+        }
+      ]
+    },
+    {
+      "clinicId": "landg_shinjuku",
+      "scenarioId": "A",
+      "totalStatus": "partial",
+      "components": [
+        {
+          "costType": "medicine",
+          "required": true,
+          "amount": 114000,
+          "currency": "JPY",
+          "status": "verified_or_derived",
+          "sourceUrl": "https://landg.or.jp/price/",
+          "checkedAt": "2026-12-29T00:03:54+09:00",
+          "notes": [
+            "Official 12-pen table price for single-dose plan; does not establish tourist prescription approval."
+          ]
+        },
+        {
+          "costType": "consultation",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "unverified",
+          "sourceUrl": "https://landg.or.jp/price/",
+          "checkedAt": "2026-12-29T00:03:54+09:00",
+          "notes": [
+            "L&G consultation fee not shown in price table."
+          ]
+        },
+        {
+          "costType": "internationalTransport",
+          "required": true,
+          "amount": null,
+          "currency": "KRW",
+          "status": "unverified",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T00:03:54+09:00",
+          "notes": [
+            "Same-date complete cost not verified; do not use zero."
+          ]
+        },
+        {
+          "costType": "koreaLocalTransport",
+          "required": true,
+          "amount": null,
+          "currency": "KRW",
+          "status": "unverified",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T00:03:54+09:00",
+          "notes": [
+            "Same-date complete cost not verified; do not use zero."
+          ]
+        },
+        {
+          "costType": "japanLocalTransport",
+          "required": true,
+          "amount": null,
+          "currency": "KRW",
+          "status": "unverified",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T00:03:54+09:00",
+          "notes": [
+            "Same-date complete cost not verified; do not use zero."
+          ]
+        },
+        {
+          "costType": "clinicMandatoryFee",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "unverified",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T00:03:54+09:00",
+          "notes": [
+            "Same-date complete cost not verified; do not use zero."
+          ]
+        },
+        {
+          "costType": "delivery",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "unverified",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T00:03:54+09:00",
+          "notes": [
+            "Same-date complete cost not verified; do not use zero."
+          ]
+        },
+        {
+          "costType": "lodging",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "unverified",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T00:03:54+09:00",
+          "notes": [
+            "Same-date complete cost not verified; do not use zero."
+          ]
+        },
+        {
+          "costType": "taxAndPaymentFee",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "unverified",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T00:03:54+09:00",
+          "notes": [
+            "Same-date complete cost not verified; do not use zero."
+          ]
+        }
+      ]
+    },
+    {
+      "clinicId": "landg_shinjuku",
+      "scenarioId": "B",
+      "totalStatus": "partial",
+      "components": [
+        {
+          "costType": "medicine",
+          "required": true,
+          "amount": 138000,
+          "currency": "JPY",
+          "status": "verified_or_derived",
+          "sourceUrl": "https://landg.or.jp/price/",
+          "checkedAt": "2026-12-29T00:03:54+09:00",
+          "notes": [
+            "Official 12-pen table price for single-dose plan; does not establish tourist prescription approval."
+          ]
+        },
+        {
+          "costType": "consultation",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "unverified",
+          "sourceUrl": "https://landg.or.jp/price/",
+          "checkedAt": "2026-12-29T00:03:54+09:00",
+          "notes": [
+            "L&G consultation fee not shown in price table."
+          ]
+        },
+        {
+          "costType": "internationalTransport",
+          "required": true,
+          "amount": null,
+          "currency": "KRW",
+          "status": "unverified",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T00:03:54+09:00",
+          "notes": [
+            "Same-date complete cost not verified; do not use zero."
+          ]
+        },
+        {
+          "costType": "koreaLocalTransport",
+          "required": true,
+          "amount": null,
+          "currency": "KRW",
+          "status": "unverified",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T00:03:54+09:00",
+          "notes": [
+            "Same-date complete cost not verified; do not use zero."
+          ]
+        },
+        {
+          "costType": "japanLocalTransport",
+          "required": true,
+          "amount": null,
+          "currency": "KRW",
+          "status": "unverified",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T00:03:54+09:00",
+          "notes": [
+            "Same-date complete cost not verified; do not use zero."
+          ]
+        },
+        {
+          "costType": "clinicMandatoryFee",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "unverified",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T00:03:54+09:00",
+          "notes": [
+            "Same-date complete cost not verified; do not use zero."
+          ]
+        },
+        {
+          "costType": "delivery",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "unverified",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T00:03:54+09:00",
+          "notes": [
+            "Same-date complete cost not verified; do not use zero."
+          ]
+        },
+        {
+          "costType": "lodging",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "unverified",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T00:03:54+09:00",
+          "notes": [
+            "Same-date complete cost not verified; do not use zero."
+          ]
+        },
+        {
+          "costType": "taxAndPaymentFee",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "unverified",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T00:03:54+09:00",
+          "notes": [
+            "Same-date complete cost not verified; do not use zero."
+          ]
+        }
+      ]
+    },
+    {
+      "clinicId": "landg_shinjuku",
+      "scenarioId": "C",
+      "totalStatus": "unpriced",
+      "components": [
+        {
+          "costType": "medicine",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "unpriced",
+          "sourceUrl": "https://landg.or.jp/price/",
+          "checkedAt": "2026-12-29T00:03:54+09:00",
+          "notes": [
+            "Official 12-pen table price for single-dose plan; does not establish tourist prescription approval."
+          ]
+        },
+        {
+          "costType": "consultation",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "unverified",
+          "sourceUrl": "https://landg.or.jp/price/",
+          "checkedAt": "2026-12-29T00:03:54+09:00",
+          "notes": [
+            "L&G consultation fee not shown in price table."
+          ]
+        },
+        {
+          "costType": "internationalTransport",
+          "required": true,
+          "amount": null,
+          "currency": "KRW",
+          "status": "unverified",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T00:03:54+09:00",
+          "notes": [
+            "Same-date complete cost not verified; do not use zero."
+          ]
+        },
+        {
+          "costType": "koreaLocalTransport",
+          "required": true,
+          "amount": null,
+          "currency": "KRW",
+          "status": "unverified",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T00:03:54+09:00",
+          "notes": [
+            "Same-date complete cost not verified; do not use zero."
+          ]
+        },
+        {
+          "costType": "japanLocalTransport",
+          "required": true,
+          "amount": null,
+          "currency": "KRW",
+          "status": "unverified",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T00:03:54+09:00",
+          "notes": [
+            "Same-date complete cost not verified; do not use zero."
+          ]
+        },
+        {
+          "costType": "clinicMandatoryFee",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "unverified",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T00:03:54+09:00",
+          "notes": [
+            "Same-date complete cost not verified; do not use zero."
+          ]
+        },
+        {
+          "costType": "delivery",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "unverified",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T00:03:54+09:00",
+          "notes": [
+            "Same-date complete cost not verified; do not use zero."
+          ]
+        },
+        {
+          "costType": "lodging",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "unverified",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T00:03:54+09:00",
+          "notes": [
+            "Same-date complete cost not verified; do not use zero."
+          ]
+        },
+        {
+          "costType": "taxAndPaymentFee",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "unverified",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T00:03:54+09:00",
+          "notes": [
+            "Same-date complete cost not verified; do not use zero."
+          ]
+        }
+      ]
+    }
+  ]
+}

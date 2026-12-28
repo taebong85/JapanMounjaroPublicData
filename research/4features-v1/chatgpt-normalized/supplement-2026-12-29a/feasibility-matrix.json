@@ -1,0 +1,268 @@
+{
+  "schemaVersion": "1.2.0",
+  "sourceAgent": "chatgpt",
+  "checkedAt": "2026-12-29T00:03:54+09:00",
+  "baseMainSha": "efabe063b387450db84eb86bc8620aef868983d5",
+  "feature": "F3_feasibility_matrix",
+  "recordCount": 6,
+  "summary": {
+    "feasible": 0,
+    "conditional": 0,
+    "pending": 6,
+    "infeasible": 0
+  },
+  "records": [
+    {
+      "clinicId": "lpc_tenjin",
+      "scenarioId": "A",
+      "travelWindow": [
+        "2027-02-15",
+        "2027-03-03"
+      ],
+      "outbound": {
+        "status": "pending"
+      },
+      "return": {
+        "status": "pending"
+      },
+      "clinicHours": {
+        "status": "published_hours_only_or_pending"
+      },
+      "appointment": {
+        "status": "pending"
+      },
+      "visitorPolicy": {
+        "status": "overseas_resident_policy_published_tourist_specificity_pending"
+      },
+      "prescription": {
+        "status": "pending_mhlw_guidance_requires_stay_quantity"
+      },
+      "stock": {
+        "status": "unknown"
+      },
+      "pickup": {
+        "status": "clinic_handover_not_confirmed_for_date"
+      },
+      "coldChain": {
+        "status": "cooler_bag_ice_pack_offered_storage_conditions_published"
+      },
+      "verdict": "pending",
+      "actuallyBookable": "unverified",
+      "notes": [
+        "No exact date-specific flight/ferry booking, clinic slot, stock, doctor approval and pickup schedule verified as a single itinerary.",
+        "MHLW ministerial position: visitor supply should be limited to amount needed during stay; not a statutory universal cap but materially conflicts with the project's 3-month post-return supply assumption.",
+        "L&G foreign-tourist acceptance appears only in secondary Korean guide, not confirmed on official page reviewed."
+      ]
+    },
+    {
+      "clinicId": "lpc_tenjin",
+      "scenarioId": "B",
+      "travelWindow": [
+        "2027-02-15",
+        "2027-03-03"
+      ],
+      "outbound": {
+        "status": "pending"
+      },
+      "return": {
+        "status": "pending"
+      },
+      "clinicHours": {
+        "status": "published_hours_only_or_pending"
+      },
+      "appointment": {
+        "status": "pending"
+      },
+      "visitorPolicy": {
+        "status": "overseas_resident_policy_published_tourist_specificity_pending"
+      },
+      "prescription": {
+        "status": "pending_mhlw_guidance_requires_stay_quantity"
+      },
+      "stock": {
+        "status": "unknown"
+      },
+      "pickup": {
+        "status": "clinic_handover_not_confirmed_for_date"
+      },
+      "coldChain": {
+        "status": "cooler_bag_ice_pack_offered_storage_conditions_published"
+      },
+      "verdict": "pending",
+      "actuallyBookable": "unverified",
+      "notes": [
+        "No exact date-specific flight/ferry booking, clinic slot, stock, doctor approval and pickup schedule verified as a single itinerary.",
+        "MHLW ministerial position: visitor supply should be limited to amount needed during stay; not a statutory universal cap but materially conflicts with the project's 3-month post-return supply assumption.",
+        "L&G foreign-tourist acceptance appears only in secondary Korean guide, not confirmed on official page reviewed."
+      ]
+    },
+    {
+      "clinicId": "lpc_tenjin",
+      "scenarioId": "C",
+      "travelWindow": [
+        "2027-02-15",
+        "2027-03-03"
+      ],
+      "outbound": {
+        "status": "pending"
+      },
+      "return": {
+        "status": "pending"
+      },
+      "clinicHours": {
+        "status": "published_hours_only_or_pending"
+      },
+      "appointment": {
+        "status": "pending"
+      },
+      "visitorPolicy": {
+        "status": "overseas_resident_policy_published_tourist_specificity_pending"
+      },
+      "prescription": {
+        "status": "pending_mhlw_guidance_requires_stay_quantity"
+      },
+      "stock": {
+        "status": "unknown"
+      },
+      "pickup": {
+        "status": "clinic_handover_not_confirmed_for_date"
+      },
+      "coldChain": {
+        "status": "cooler_bag_ice_pack_offered_storage_conditions_published"
+      },
+      "verdict": "pending",
+      "actuallyBookable": "unverified",
+      "notes": [
+        "No exact date-specific flight/ferry booking, clinic slot, stock, doctor approval and pickup schedule verified as a single itinerary.",
+        "MHLW ministerial position: visitor supply should be limited to amount needed during stay; not a statutory universal cap but materially conflicts with the project's 3-month post-return supply assumption.",
+        "L&G foreign-tourist acceptance appears only in secondary Korean guide, not confirmed on official page reviewed."
+      ]
+    },
+    {
+      "clinicId": "landg_shinjuku",
+      "scenarioId": "A",
+      "travelWindow": [
+        "2027-02-15",
+        "2027-03-03"
+      ],
+      "outbound": {
+        "status": "pending"
+      },
+      "return": {
+        "status": "pending"
+      },
+      "clinicHours": {
+        "status": "published_hours_only_or_pending"
+      },
+      "appointment": {
+        "status": "pending"
+      },
+      "visitorPolicy": {
+        "status": "pending_official_tourist_eligibility"
+      },
+      "prescription": {
+        "status": "pending_mhlw_guidance_requires_stay_quantity"
+      },
+      "stock": {
+        "status": "unknown"
+      },
+      "pickup": {
+        "status": "clinic_handover_not_confirmed_for_date"
+      },
+      "coldChain": {
+        "status": "unknown"
+      },
+      "verdict": "pending",
+      "actuallyBookable": "unverified",
+      "notes": [
+        "No exact date-specific flight/ferry booking, clinic slot, stock, doctor approval and pickup schedule verified as a single itinerary.",
+        "MHLW ministerial position: visitor supply should be limited to amount needed during stay; not a statutory universal cap but materially conflicts with the project's 3-month post-return supply assumption.",
+        "L&G foreign-tourist acceptance appears only in secondary Korean guide, not confirmed on official page reviewed."
+      ]
+    },
+    {
+      "clinicId": "landg_shinjuku",
+      "scenarioId": "B",
+      "travelWindow": [
+        "2027-02-15",
+        "2027-03-03"
+      ],
+      "outbound": {
+        "status": "pending"
+      },
+      "return": {
+        "status": "pending"
+      },
+      "clinicHours": {
+        "status": "published_hours_only_or_pending"
+      },
+      "appointment": {
+        "status": "pending"
+      },
+      "visitorPolicy": {
+        "status": "pending_official_tourist_eligibility"
+      },
+      "prescription": {
+        "status": "pending_mhlw_guidance_requires_stay_quantity"
+      },
+      "stock": {
+        "status": "unknown"
+      },
+      "pickup": {
+        "status": "clinic_handover_not_confirmed_for_date"
+      },
+      "coldChain": {
+        "status": "unknown"
+      },
+      "verdict": "pending",
+      "actuallyBookable": "unverified",
+      "notes": [
+        "No exact date-specific flight/ferry booking, clinic slot, stock, doctor approval and pickup schedule verified as a single itinerary.",
+        "MHLW ministerial position: visitor supply should be limited to amount needed during stay; not a statutory universal cap but materially conflicts with the project's 3-month post-return supply assumption.",
+        "L&G foreign-tourist acceptance appears only in secondary Korean guide, not confirmed on official page reviewed."
+      ]
+    },
+    {
+      "clinicId": "landg_shinjuku",
+      "scenarioId": "C",
+      "travelWindow": [
+        "2027-02-15",
+        "2027-03-03"
+      ],
+      "outbound": {
+        "status": "pending"
+      },
+      "return": {
+        "status": "pending"
+      },
+      "clinicHours": {
+        "status": "published_hours_only_or_pending"
+      },
+      "appointment": {
+        "status": "pending"
+      },
+      "visitorPolicy": {
+        "status": "pending_official_tourist_eligibility"
+      },
+      "prescription": {
+        "status": "pending_mhlw_guidance_requires_stay_quantity"
+      },
+      "stock": {
+        "status": "unknown"
+      },
+      "pickup": {
+        "status": "clinic_handover_not_confirmed_for_date"
+      },
+      "coldChain": {
+        "status": "unknown"
+      },
+      "verdict": "pending",
+      "actuallyBookable": "unverified",
+      "notes": [
+        "No exact date-specific flight/ferry booking, clinic slot, stock, doctor approval and pickup schedule verified as a single itinerary.",
+        "MHLW ministerial position: visitor supply should be limited to amount needed during stay; not a statutory universal cap but materially conflicts with the project's 3-month post-return supply assumption.",
+        "L&G foreign-tourist acceptance appears only in secondary Korean guide, not confirmed on official page reviewed."
+      ]
+    }
+  ]
+}

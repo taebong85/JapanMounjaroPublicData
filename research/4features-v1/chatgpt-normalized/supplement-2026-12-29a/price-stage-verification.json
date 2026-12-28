@@ -1,0 +1,101 @@
+{
+  "schemaVersion": "1.2.0",
+  "sourceAgent": "chatgpt",
+  "checkedAt": "2026-12-29T00:03:54+09:00",
+  "baseMainSha": "efabe063b387450db84eb86bc8620aef868983d5",
+  "feature": "F4_price_stage_verification",
+  "recordCount": 5,
+  "summary": {
+    "advertisedPrice": 4,
+    "checkoutPrice": 0,
+    "finalPrice": 0,
+    "actualExpense": 0
+  },
+  "records": [
+    {
+      "entityId": "landg_shinjuku",
+      "scenarioId": "A",
+      "currency": "JPY",
+      "advertisedPrice": 114000,
+      "checkoutPrice": null,
+      "finalPrice": null,
+      "actualExpense": null,
+      "priceBasis": "official_12week_12pen_table",
+      "sourceUrl": "https://landg.or.jp/price/",
+      "status": "advertised_only",
+      "taxIncluded": true,
+      "checkedAt": "2026-12-29T00:03:54+09:00",
+      "notes": [
+        "Official price table; consultation fee not stated; stock/eligibility unconfirmed."
+      ]
+    },
+    {
+      "entityId": "landg_shinjuku",
+      "scenarioId": "B",
+      "currency": "JPY",
+      "advertisedPrice": 138000,
+      "checkoutPrice": null,
+      "finalPrice": null,
+      "actualExpense": null,
+      "priceBasis": "official_12week_12pen_table",
+      "sourceUrl": "https://landg.or.jp/price/",
+      "status": "advertised_only",
+      "taxIncluded": true,
+      "checkedAt": "2026-12-29T00:03:54+09:00",
+      "notes": [
+        "Official price table; consultation fee not stated; stock/eligibility unconfirmed."
+      ]
+    },
+    {
+      "entityId": "lpc_tenjin",
+      "scenarioId": "A",
+      "currency": "JPY",
+      "advertisedPrice": 81000,
+      "checkoutPrice": null,
+      "finalPrice": null,
+      "actualExpense": null,
+      "priceBasis": "derived_4pen_x3",
+      "sourceUrl": "https://tenjin.lapis-clinic.com/en/aesthetic/medical-weight-loss/",
+      "status": "derived_not_official_12pen_package",
+      "taxIncluded": true,
+      "checkedAt": "2026-12-29T00:03:54+09:00",
+      "notes": [
+        "Arithmetic from official 4-pen price. Not an official 12-pen package and not proof of prescription approval."
+      ]
+    },
+    {
+      "entityId": "lpc_tenjin",
+      "scenarioId": "B",
+      "currency": "JPY",
+      "advertisedPrice": 99000,
+      "checkoutPrice": null,
+      "finalPrice": null,
+      "actualExpense": null,
+      "priceBasis": "derived_4pen_x3",
+      "sourceUrl": "https://tenjin.lapis-clinic.com/en/aesthetic/medical-weight-loss/",
+      "status": "derived_not_official_12pen_package",
+      "taxIncluded": true,
+      "checkedAt": "2026-12-29T00:03:54+09:00",
+      "notes": [
+        "Arithmetic from official 4-pen price. Not an official 12-pen package and not proof of prescription approval."
+      ]
+    },
+    {
+      "entityId": "lpc_tenjin",
+      "scenarioId": "A/B/C",
+      "currency": "JPY",
+      "advertisedPrice": null,
+      "checkoutPrice": null,
+      "finalPrice": null,
+      "actualExpense": null,
+      "priceBasis": "actual_prescription",
+      "sourceUrl": "https://tenjin.lapis-clinic.com/en/aesthetic/medical-weight-loss/",
+      "status": "unverified",
+      "taxIncluded": null,
+      "checkedAt": "2026-12-29T00:03:54+09:00",
+      "notes": [
+        "Doctor decides suitability, dose and quantity; requested quantity may be unavailable."
+      ]
+    }
+  ]
+}

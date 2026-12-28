@@ -1,0 +1,180 @@
+{
+  "schemaVersion": "1.2.0",
+  "sourceAgent": "chatgpt",
+  "checkedAt": "2026-12-29T00:03:54+09:00",
+  "baseMainSha": "efabe063b387450db84eb86bc8620aef868983d5",
+  "feature": "F1_ai_crosscheck",
+  "recordCount": 6,
+  "summary": {
+    "consistent": 0,
+    "conflicting": 0,
+    "single_source": 5,
+    "unverified": 1,
+    "not_checked": 0
+  },
+  "records": [
+    {
+      "recordId": "gpt1229-001",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T00:03:54+09:00",
+      "domain": "visitor-prescription-policy",
+      "comparisonKey": {
+        "jurisdiction": "Japan",
+        "visitorType": "foreign_tourist",
+        "medicine": "Mounjaro",
+        "purpose": "weight_management",
+        "date": "2026-12-08"
+      },
+      "fieldName": "mhlw.visitorPrescriptionPosition",
+      "value": {
+        "recommendation": "prescribe_only_amount_needed_during_stay_in_japan",
+        "postReturnLongTermSupply": "inappropriate_from_patient_safety_perspective",
+        "nationwideProviderPresence": true,
+        "emergencyCasesMentioned": true,
+        "domesticDiabetesSupplyImpact": "none_reported_as_of_2026-12-08"
+      },
+      "currency": null,
+      "status": "official_position_reconfirmed",
+      "sourceUrl": "https://www.mhlw.go.jp/stf/kaiken/daijin/0000194708_01002.html",
+      "evidenceTier": "official_primary_source",
+      "notes": [
+        "2026-12-08 minister press briefing. Minister says foreign visitor prescriptions should cover amount needed while in Japan; further treatment after return should be with home-country physician.",
+        "Not a statute, universal ban or fixed pen cap. Distinguish from clinic-specific policies.",
+        "Minister says foreign visitor prescribing institutions exist nationwide and emergency transport cases related to unsupervised weight-loss use have occurred."
+      ]
+    },
+    {
+      "recordId": "gpt1229-002",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T00:03:54+09:00",
+      "domain": "clinic-price-and-cold-chain",
+      "comparisonKey": {
+        "clinicId": "lpc_tenjin",
+        "canonicalProviderId": "lpc_tenjin",
+        "branch": "Tenjin",
+        "city": "Fukuoka",
+        "dose": "7.5mg",
+        "pens": 4,
+        "periodMonths": 1,
+        "consultationMode": "in_person",
+        "pickup": "clinic_handover"
+      },
+      "fieldName": "price.7.5mg.4pens",
+      "value": 27000,
+      "currency": "JPY",
+      "status": "official_advertised_price_reconfirmed",
+      "sourceUrl": "https://tenjin.lapis-clinic.com/en/aesthetic/medical-weight-loss/",
+      "evidenceTier": "official_primary_source",
+      "notes": [
+        "Official page checked 2026-12-29: ¥27,000 tax-included per 4 pens. Overseas-resident initial consultation ¥4,000; repeat consultation free.",
+        "Overseas residents are not uniformly required to attend every 4 weeks; clinic discusses visit timing based on prescription interval. Doctor determines dose and quantity; desired quantity may be unavailable due to stock.",
+        "Clinic supplies cooler bag and ice packs free for journey home. Product storage: 2–8°C refrigerated; if unrefrigerated, carton protected, <=30°C and use within 21 days. This does not validate a 12-pen tourist prescription."
+      ]
+    },
+    {
+      "recordId": "gpt1229-003",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T00:03:54+09:00",
+      "domain": "clinic-price",
+      "comparisonKey": {
+        "clinicId": "lpc_tenjin",
+        "canonicalProviderId": "lpc_tenjin",
+        "branch": "Tenjin",
+        "city": "Fukuoka",
+        "dose": "10mg",
+        "pens": 4,
+        "periodMonths": 1,
+        "consultationMode": "in_person",
+        "pickup": "clinic_handover"
+      },
+      "fieldName": "price.10mg.4pens",
+      "value": 33000,
+      "currency": "JPY",
+      "status": "official_advertised_price_reconfirmed",
+      "sourceUrl": "https://tenjin.lapis-clinic.com/en/aesthetic/medical-weight-loss/",
+      "evidenceTier": "official_primary_source",
+      "notes": [
+        "Official page checked 2026-12-29: ¥33,000 tax-included per 4 pens. Overseas-resident initial consultation ¥4,000; repeat consultation free.",
+        "Doctor decides dose and quantity; stock may prevent requested quantity."
+      ]
+    },
+    {
+      "recordId": "gpt1229-004",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T00:03:54+09:00",
+      "domain": "clinic-price",
+      "comparisonKey": {
+        "clinicId": "landg_shinjuku",
+        "canonicalProviderId": "landg_shinjuku",
+        "branch": "Shinjuku",
+        "city": "Tokyo",
+        "dose": "7.5mg",
+        "pens": 12,
+        "periodMonths": 3,
+        "consultationMode": "in_person",
+        "pickup": "clinic_handover",
+        "priceBasis": "official_12week_table"
+      },
+      "fieldName": "price.7.5mg.12pens",
+      "value": 114000,
+      "currency": "JPY",
+      "status": "official_advertised_price",
+      "sourceUrl": "https://landg.or.jp/price/",
+      "evidenceTier": "official_primary_source",
+      "notes": [
+        "Official price table effective 2026-12-04: 7.5mg 12 weeks/12 pens ¥114,000 tax-included. Arithmetic not used; table explicitly lists 12 pens.",
+        "Official site warns unstable supply and that consultation/stock may prevent requested dose or quantity. Consultation fee is not stated in the price table; verify separately.",
+        "Secondary Korean travel guide reports foreign tourists may consult in person with passport, but official page checked here does not independently establish tourist eligibility; retain as unverified/secondary only."
+      ]
+    },
+    {
+      "recordId": "gpt1229-005",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T00:03:54+09:00",
+      "domain": "clinic-price",
+      "comparisonKey": {
+        "clinicId": "landg_shinjuku",
+        "canonicalProviderId": "landg_shinjuku",
+        "branch": "Shinjuku",
+        "city": "Tokyo",
+        "dose": "10mg",
+        "pens": 12,
+        "periodMonths": 3,
+        "consultationMode": "in_person",
+        "pickup": "clinic_handover",
+        "priceBasis": "official_12week_table"
+      },
+      "fieldName": "price.10mg.12pens",
+      "value": 138000,
+      "currency": "JPY",
+      "status": "official_advertised_price",
+      "sourceUrl": "https://landg.or.jp/price/",
+      "evidenceTier": "official_primary_source",
+      "notes": [
+        "Official price table effective 2026-12-04: 10mg 12 weeks/12 pens ¥138,000 tax-included.",
+        "Official site warns unstable supply; consultation fee and tourist eligibility not confirmed on the official price page."
+      ]
+    },
+    {
+      "recordId": "gpt1229-006",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T00:03:54+09:00",
+      "comparisonKey": {
+        "clinicId": "landg_shinjuku",
+        "branch": "Shinjuku",
+        "city": "Tokyo",
+        "visitorType": "foreign_tourist",
+        "consultationMode": "in_person"
+      },
+      "fieldName": "visitor.officialTouristEligibility",
+      "value": "not_confirmed_on_official_page_reviewed",
+      "currency": null,
+      "status": "unverified",
+      "sourceUrl": "https://landg.or.jp/price/",
+      "evidenceTier": "unknown",
+      "notes": [
+        "Secondary Korean-language guide reports tourist consultation with passport, but official clinic page reviewed confirms price/supply warning only; direct clinic confirmation required."
+      ]
+    }
+  ]
+}
