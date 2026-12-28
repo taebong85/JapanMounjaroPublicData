@@ -7,8 +7,8 @@
   "folder": "research/4features-v1/chatgpt-normalized/supplement-2026-12-29a/",
   "fileCount": 6,
   "payloadFileCount": 5,
-  "totalBytes": 44646,
-  "payloadTotalBytes": 44646,
+  "totalBytes": 45812,
+  "payloadTotalBytes": 45812,
   "maxFileBytesExclusive": 1048576,
   "manifestSelfHashExcluded": true,
   "recordCounts": {
@@ -21,39 +21,39 @@
   "files": [
     {
       "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-29a/ai-crosscheck.json",
-      "bytes": 7443,
-      "sha256": null,
+      "bytes": 7453,
+      "sha256": "8b3e091f41cfca7234ddea9e3a9fa443f390f6ab6713b86d30ccdc3b1f4a695b",
       "recordCount": 6
     },
     {
       "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-29a/cost-completeness.json",
       "bytes": 21288,
-      "sha256": null,
+      "sha256": "9730ca475014d83b5d9436cefe74f2ef822ec3329d2da38c6fb6b42018c04d96",
       "recordCount": 54
     },
     {
       "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-29a/feasibility-matrix.json",
       "bytes": 8749,
-      "sha256": null,
+      "sha256": "c7837e66342380bbe4bc540657a559eae04579b555932c7370a2b179023d3593",
       "recordCount": 6
     },
     {
       "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-29a/price-stage-verification.json",
       "bytes": 3240,
-      "sha256": null,
+      "sha256": "664f908c2e0aecb34c8cded9c02dfd08f3173a1983341aec3d49dad78b25226d",
       "recordCount": 5
     },
     {
       "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-29a/report.md",
-      "bytes": 3926,
-      "sha256": null,
+      "bytes": 5082,
+      "sha256": "f457b8e81834490f8f5966b2439847c422dad859d7ed8c643f403331ee39ec73",
       "recordCount": null
     }
   ],
   "validation": {
-    "jsonParse": "PASS_after_GitHub_redownload",
-    "sha256": "NOT_VERIFIED: SHA-256 implementation failed standard test vector; all SHA fields null",
-    "fileSize": "all_payloads_below_1MiB",
+    "jsonParse": "PASS_after_GitHub_redownload_all_four_JSON_payloads",
+    "sha256": "PASS_after_GitHub_redownload; standard SHA-256 abc test vector passed; raw UTF-8 payload digests recalculated",
+    "fileSize": "PASS_all_payloads_below_1MiB; actual_UTF8_total=45812",
     "ci": "not_checked",
     "privateData": "no personal/payment identifiers intentionally included"
   }
