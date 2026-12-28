@@ -1,0 +1,192 @@
+{
+  "schemaVersion": "1.2.0",
+  "sourceAgent": "chatgpt",
+  "checkedAt": "2026-12-28T14:50:00+09:00",
+  "baseMainSha": "7219734e21d0f8b8f7ac88c0b70a671d478f5066",
+  "feature": "F4_price_stage_verification",
+  "recordCount": 8,
+  "summary": {
+    "advertisedPrice": 6,
+    "checkoutPrice": 0,
+    "finalPrice": 0,
+    "actualExpense": 0
+  },
+  "records": [
+    {
+      "recordId": "gpt12x-price-1",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "entityId": "ckk_online",
+      "scenarioId": "A",
+      "priceBasis": "official_12pen_3month",
+      "currency": "JPY",
+      "advertisedPrice": 64500,
+      "checkoutPrice": null,
+      "finalPrice": null,
+      "actualExpense": null,
+      "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=16",
+      "taxIncluded": true,
+      "mandatoryFees": {
+        "shipping": 2000,
+        "consultation": 0
+      },
+      "status": "advertised_only",
+      "notes": [
+        "결제 직전 화면 및 실제 결제 증거 없음."
+      ]
+    },
+    {
+      "recordId": "gpt12x-price-2",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "entityId": "ckk_online",
+      "scenarioId": "B",
+      "priceBasis": "official_12pen_3month",
+      "currency": "JPY",
+      "advertisedPrice": 82500,
+      "checkoutPrice": null,
+      "finalPrice": null,
+      "actualExpense": null,
+      "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=16",
+      "taxIncluded": true,
+      "mandatoryFees": {
+        "shipping": 2000,
+        "consultation": 0
+      },
+      "status": "advertised_only",
+      "notes": [
+        "결제 직전 화면 및 실제 결제 증거 없음."
+      ]
+    },
+    {
+      "recordId": "gpt12x-price-3",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "entityId": "lpc_tenjin",
+      "scenarioId": "A",
+      "priceBasis": "derived_4pen_x3",
+      "currency": "JPY",
+      "advertisedPrice": 81000,
+      "checkoutPrice": null,
+      "finalPrice": null,
+      "actualExpense": null,
+      "sourceUrl": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/",
+      "taxIncluded": true,
+      "mandatoryFees": {
+        "overseasInitialConsultation": 4000
+      },
+      "status": "derived_not_official_package",
+      "notes": [
+        "4펜 단가×3 산술환산, 공식 12펜 패키지 아님."
+      ]
+    },
+    {
+      "recordId": "gpt12x-price-4",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "entityId": "lpc_tenjin",
+      "scenarioId": "B",
+      "priceBasis": "derived_4pen_x3",
+      "currency": "JPY",
+      "advertisedPrice": 99000,
+      "checkoutPrice": null,
+      "finalPrice": null,
+      "actualExpense": null,
+      "sourceUrl": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/",
+      "taxIncluded": true,
+      "mandatoryFees": {
+        "overseasInitialConsultation": 4000
+      },
+      "status": "derived_not_official_package",
+      "notes": [
+        "4펜 단가×3 산술환산, 공식 12펜 패키지 아님."
+      ]
+    },
+    {
+      "recordId": "gpt12x-price-5",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "entityId": "marugoto_beauty",
+      "scenarioId": "A",
+      "priceBasis": "official_12pen_3month",
+      "currency": "JPY",
+      "advertisedPrice": 70500,
+      "checkoutPrice": null,
+      "finalPrice": null,
+      "actualExpense": null,
+      "sourceUrl": "https://www.marugotoclinic.jp/beauty.html",
+      "taxIncluded": true,
+      "mandatoryFees": {
+        "consultation": 0,
+        "shipping": 0
+      },
+      "status": "advertised_only",
+      "notes": [
+        "결제 직전 화면 및 실제 결제 증거 없음."
+      ]
+    },
+    {
+      "recordId": "gpt12x-price-6",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "entityId": "marugoto_beauty",
+      "scenarioId": "B",
+      "priceBasis": "official_12pen_3month",
+      "currency": "JPY",
+      "advertisedPrice": 92500,
+      "checkoutPrice": null,
+      "finalPrice": null,
+      "actualExpense": null,
+      "sourceUrl": "https://www.marugotoclinic.jp/beauty.html",
+      "taxIncluded": true,
+      "mandatoryFees": {
+        "consultation": 0,
+        "shipping": 0
+      },
+      "status": "advertised_only",
+      "notes": [
+        "결제 직전 화면 및 실제 결제 증거 없음."
+      ]
+    },
+    {
+      "recordId": "gpt12x-price-7",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "entityId": "marugoto_beauty",
+      "scenarioId": "C",
+      "priceBasis": "mixed_plan_unpublished",
+      "currency": "JPY",
+      "advertisedPrice": null,
+      "checkoutPrice": null,
+      "finalPrice": null,
+      "actualExpense": null,
+      "sourceUrl": "https://www.marugotoclinic.jp/beauty.html",
+      "taxIncluded": true,
+      "mandatoryFees": null,
+      "status": "unpriced",
+      "notes": [
+        "결제 직전 화면 및 실제 결제 증거 없음."
+      ]
+    },
+    {
+      "recordId": "gpt12x-price-8",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "entityId": "koyomi_clinic",
+      "scenarioId": "A/B/C",
+      "priceBasis": "not_eligible_3month_visitor_plan",
+      "currency": "JPY",
+      "advertisedPrice": null,
+      "checkoutPrice": null,
+      "finalPrice": null,
+      "actualExpense": null,
+      "sourceUrl": "https://koyomi-clinic.com/blogs/news/overseas-patients-prescription-period-202612",
+      "taxIncluded": null,
+      "mandatoryFees": null,
+      "status": "unpriced",
+      "notes": [
+        "결제 직전 화면 및 실제 결제 증거 없음."
+      ]
+    }
+  ]
+}
