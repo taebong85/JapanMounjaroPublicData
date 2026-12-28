@@ -59,7 +59,7 @@ Trip.com shows checked baggage as included for these listings, but exact weight 
 - No booking or payment made.
 
 ## Official / reference sources
-- Official Baba Korean Mounjaro visitor guide: https://baba-totalcareclinic.com/ko/mounjaro/
+- Official Baba Korean Mounjaro visitor guide: https://fukuoka-medicaldiet.jp/ko/
 - Official overseas patient cap (2026-11-12): https://baba-totalcareclinic.com/news/2410/
 - Official stock notice (2026-12-04): https://baba-totalcareclinic.com/news/2419/
 - Current Select-type booking page: https://select-type.com/rsv/?id=kMqp7M4u8eM&c_id=423757&w_flg=1
