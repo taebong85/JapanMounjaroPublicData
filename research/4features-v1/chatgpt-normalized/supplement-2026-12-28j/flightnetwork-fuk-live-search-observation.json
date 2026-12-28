@@ -1,0 +1,139 @@
+{
+  "schemaVersion": "1.0.0",
+  "dataset": "chatgpt-flightnetwork-fuk-route-live-search-observation",
+  "sourceAgent": "chatgpt",
+  "namespace": "chatgpt",
+  "generatedAt": "2026-12-28T13:18:00+09:00",
+  "baseMainSha": "7219734e21d0f8b7f8ac88c0b70a671d478f5066",
+  "provider": "Flight Network",
+  "route": {
+    "origin": "ICN",
+    "destination": "FUK",
+    "outboundDate": "2027-03-03",
+    "returnDate": "2027-03-03",
+    "passengers": 1,
+    "cabin": "economy",
+    "directOnly": true
+  },
+  "searchMarketReturned": "US",
+  "searchCountryMessage": "KR market did not return results; results shown in US market",
+  "observations": [
+    {
+      "id": "flightnetwork-icn-fuk-7c1401-7c1404-20270303",
+      "outbound": {
+        "carrier": "Jeju Air",
+        "flightNumber": "7C1401",
+        "departure": "06:30",
+        "arrival": "07:55"
+      },
+      "inbound": {
+        "carrier": "Jeju Air",
+        "flightNumber": "7C1404",
+        "departure": "13:00",
+        "arrival": "14:30"
+      },
+      "total": {
+        "amount": 214.03,
+        "currency": "USD",
+        "market": "US"
+      },
+      "selfTransfer": false,
+      "stops": 0,
+      "baggage": {
+        "checked": {
+          "amount": 15,
+          "unit": "kg",
+          "type": "W"
+        },
+        "cabin": {
+          "pieces": 1,
+          "maxWeightKg": 8,
+          "maxLengthCm": 55,
+          "maxWidthCm": 40,
+          "maxHeightCm": 20
+        },
+        "personalItem": true
+      },
+      "offerUrl": "https://us-en.flightnetwork.com/from/mcp-chatgpt/air/ICNFUK03MAR03MAR/1/-/d/c:Y?customerCurrency=USD&ibe.asc=1&ibe.asr=6.8DWDLBUN&ibe.cot=4.AFML8RO10K&ibe.cr=GQEAN7_4&ibe.d=MCwxOzAsMDswOzU7Mzc7QUZNTDhSTk9KMDstUlIsMTlOTyxXTU47MCwtQkIsMA%3D%3D&ibe.e=Zr93ya57zdE3rQVNWrzfIIFx9dQxUO0_u9Oe3tRsVnLtZZlwIhMjpau3gKXHM9Yp1vl8lmS1kvM-&ibe.e.h=jg0g&ibe.ecc=1..&ibe.oas=1&ibe.oct=20&ibe.odt=TQQMPF&ibe.ot=21403&ibe.s=2-DNR_FTH-FTH_DNR-TU3620_TU3O40-TU39ZO_TU3SA0-0_0-12X_130-H2TJ_H2TJ-H2TJ_H2TJ-Y_Y-H_L-5_5-1_1&ibe.si=1800568896770&ibe.x=14944.14974&selectionKey=7C1401-03Mar27-H_7C1404-03Mar27-L%2C15fzl2h%2C%3A%3Ag_0.0%3Ah_0.1%3Aa_AU.LO%3Ab_1Q%3Ac_1Q%3Ad_353f4%3Ae_-fe6%3Af_4%3Ai_1.0.0%3Aj_PO%3Az_9upvcn",
+      "resultStatus": "live_search_offer_us_market_not_korean_market",
+      "paymentPriceConfirmed": false,
+      "seatInventoryConfirmed": false,
+      "routeScheduleMatchesSecondaryPublishedTimes": true,
+      "matchesPickle293500Listing": false,
+      "useInKoreanBaseMinimum": false,
+      "finalPrice": null,
+      "actuallyBookable": "unverified",
+      "note": "A direct same-carrier itinerary is surfaced by Flight Network, but the returned shopping market is US because KR returned no results. Do not convert USD to KRW or substitute this offer into Pickle's KRW listing. The checked-bag value is from this offer result only and is not proof of a Korean-market fare allowance."
+    },
+    {
+      "id": "flightnetwork-icn-fuk-other-carrier-combinations-20270303",
+      "routes": [
+        {
+          "outbound": "Jin Air LJ421 06:55-08:15",
+          "inbound": "Jeju Air 7C1404 13:00-14:30",
+          "priceUsd": 239.12,
+          "selfTransfer": true
+        },
+        {
+          "outbound": "Jin Air LJ421 06:55-08:15",
+          "inbound": "Eastar Jet ZE648 15:20-16:30",
+          "priceUsd": 257.91,
+          "selfTransfer": true
+        },
+        {
+          "outbound": "Jeju Air 7C1401 06:30-07:55",
+          "inbound": "Eastar Jet ZE646 11:30-12:50",
+          "priceUsd": 236.01,
+          "selfTransfer": true
+        }
+      ],
+      "resultStatus": "separate_or_self_transfer_combinations",
+      "useInBaseMinimum": false,
+      "note": "These results are shown as selfTransfer=true; preserve only as alternative search observations, not protected single-ticket itineraries."
+    }
+  ],
+  "comparison": {
+    "pickleObservation": {
+      "fareKrw": 293500,
+      "outbound": "Jeju Air 7C1401 06:30-07:55",
+      "inboundTime": null,
+      "market": "Korea/Trip.com listing",
+      "checkedAt": "2026-12-27T20:16:31+09:00"
+    },
+    "flightNetworkObservation": {
+      "fareUsd": 214.03,
+      "outbound": "Jeju Air 7C1401 06:30-07:55",
+      "inbound": "Jeju Air 7C1404 13:00-14:30",
+      "market": "US",
+      "checkedAt": "2026-12-28T13:18:00+09:00"
+    },
+    "sameBookingProven": false,
+    "currencyConversionProhibitedForMinimum": true,
+    "rationale": "The same flight times do not prove the same fare product, market, ticketing conditions or baggage add-ons."
+  },
+  "decision": {
+    "exactReturnTimeCandidateFound": true,
+    "KoreaMarketReturnFareConfirmed": false,
+    "actualSeatAvailabilityConfirmed": false,
+    "protectedTicketAndFinalPaymentConfirmed": false,
+    "baggage15kgObservedOnlyForThisUsMarketOffer": true,
+    "actuallyBookable": "unverified",
+    "feasiblePromotion": false,
+    "completeTotalPromotion": false,
+    "lowestCostRanking": null,
+    "finalPrice": null
+  },
+  "sourceRegister": [
+    {
+      "id": "flightnetwork-live-search-fuk-20270303",
+      "sourceType": "live_search_offer_returned_for_US_market",
+      "checkedAt": "2026-12-28T13:18:00+09:00",
+      "market": "US"
+    },
+    {
+      "id": "pickle-fuk-price-observation",
+      "sourceType": "Pickle Trip.com search listing",
+      "checkedAt": "2026-12-27T20:16:31+09:00"
+    }
+  ]
+}
