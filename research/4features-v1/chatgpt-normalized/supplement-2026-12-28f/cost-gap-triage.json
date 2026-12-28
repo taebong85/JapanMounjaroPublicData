@@ -24,7 +24,34 @@
     },
     "additionalClinicMandatoryFeeEvidence": "not_disclosed_in_reviewed_official_sources_for_15_of_15_scenarios; this is an evidence gap, not evidence that an extra fee exists",
     "confirmedCompleteTotals": 0,
-    "confirmedLowestCostRankings": 0
+    "confirmedLowestCostRankings": 0,
+    "estimatedOnlyCounts": {
+      "localTransfer": 3
+    },
+    "estimatedOnlyExamples": [
+      {
+        "scenarioKey": "baba_totalcare|A",
+        "amountYen": 420,
+        "evidence": "Pickle estimated value moved from lodging extraTransfer; not an official fare"
+      },
+      {
+        "scenarioKey": "lpc_tenjin|A",
+        "amountYen": 520,
+        "evidence": "Pickle estimated value moved from lodging extraTransfer; not an official fare"
+      },
+      {
+        "scenarioKey": "lpc_tenjin|B",
+        "amountYen": 520,
+        "evidence": "Pickle estimated value moved from lodging extraTransfer; not an official fare"
+      }
+    ],
+    "currentCertificatePolicyUnknownScenarios": 4,
+    "currentCertificatePolicyUnknownExamples": [
+      "marugoto_beauty|A",
+      "marugoto_beauty|B",
+      "marugoto_beauty|C",
+      "baba_totalcare|A"
+    ]
   },
   "semantics": {
     "clinicMandatoryFee": {
@@ -35,10 +62,12 @@
     "certificate": {
       "optionalExcludedFromBaseMinimum": true,
       "unavailableIsNotFree": true,
-      "unknownIsNotFree": true
+      "unknownIsNotFree": true,
+      "additionalNote": "The crosswalk's three null certificate amounts are Marugoto A/B/C; after current-page recheck Baba A is also unknown for current certificate policy/amount despite a historical ¥4,400 observation."
     },
     "localTransfer": {
-      "meaning": "For in-person branches this is station/city-to-clinic last-mile fare and is separate from airport-to-city fare."
+      "meaning": "For in-person branches this is station/city-to-clinic last-mile fare and is separate from airport-to-city fare.",
+      "additionalNote": "Crosswalk has 12 null/unverified localTransfer records and 3 estimated amounts (Baba A ¥420; Lapis A/B ¥520). These three are not official fares and do not qualify as confirmed costs."
     },
     "japanLocalTransport": {
       "meaning": "For online clinics this means transport from actual receiving point, not travel to Tokyo provider address."
