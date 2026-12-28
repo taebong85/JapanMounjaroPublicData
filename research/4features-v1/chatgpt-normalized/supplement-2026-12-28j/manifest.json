@@ -8,12 +8,12 @@
   "gptBranch": "chatgpt/four-feature-crossaudit-v1.1-20261228",
   "fileCount": 2,
   "totalFileCount": 3,
-  "totalBytes": 7745,
+  "totalBytes": 7811,
   "files": [
     {
       "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-28j/flightnetwork-fuk-live-search-observation.json",
-      "bytes": 5313,
-      "sha256": "61d8eab7e1a4317b8389454f257bb7c3efe659af9156d9453a8a647de22852a6",
+      "bytes": 5379,
+      "sha256": "b6c88efccd5fb07adcf41e24674066a5f01113abdac8442250fe94201cb5d69c",
       "recordCount": 2
     },
     {
