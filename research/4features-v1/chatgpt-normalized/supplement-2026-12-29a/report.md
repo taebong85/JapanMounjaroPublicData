@@ -4,8 +4,8 @@ Checked at 2026-12-29T00:03:54+09:00. Base PublicData main: efabe063b387450db84e
 
 ## Repository and team status
 - Read latest common directive from main.
-- Pickle PR #34: CLOSED, not merged.
-- Muse PR #38: CLOSED, not merged.
+- Latest Pickle scheduled 20:00 KST submission: PR #46 OPEN, head `12776df711aa469cc4c6f8566d1c9c8d27c80d56`. Its base is older than current main and compare is diverged (ahead 1 / behind 1); it requires rebase and coordinator review before integration. Earlier Pickle PR #34 is CLOSED, not merged.
+- Latest Muse four-feature submission found: PR #38 CLOSED, not merged. Repository branch/PR scan found no later Muse four-feature submission as of this check; current main's Muse history summary is present, but the latest dedicated Muse recheck snapshot is dated 2026-12-24. Do not mark the 12/28 afternoon Muse submission as received until its source artifact/branch is located.
 - GPT PR #37: OPEN, not mergeable at check; head 6e9f5d7c362d8ac2c72a112258563fad19756037.
 - GPT PR #39: CLOSED, not merged; head bfed39b1cd866f414d4ce7423625c1f662b58623. Its six supplement-x files are present in current main tree, but PR compare is diverged (main has independent later commits; 24 main commits after the old base). Treat main as authoritative; do not reopen/merge old PR.
 - PublicData main head: efabe063b387450db84eb86bc8620aef868983d5.
@@ -19,7 +19,7 @@ Checked at 2026-12-29T00:03:54+09:00. Base PublicData main: efabe063b387450db84e
 3. L&G Shinjuku official price table effective 2026-12-04: 7.5mg 12 weeks/12 pens ¥114,000; 10mg 12 weeks/12 pens ¥138,000, tax included. Official page warns supply instability and inability to guarantee requested dose/quantity. Consultation fee is not shown in the price table. Secondary Korean guides report tourist consultations, but official page reviewed does not confirm visitor eligibility; do not upgrade that to official evidence.
 
 ## F1-F4 summary
-- F1: 5 new observations. 0 consistent cross-team matches newly established in this pass; 4 single-source official observations; 1 visitor-policy eligibility item unverified.
+- F1: 6 records. 0 consistent cross-team matches newly established in this pass; 5 single-source observations (official primary-source records); 1 visitor-policy eligibility item unverified.
 - F2: 6 clinic-scenario rows (2 clinics x A/B/C): complete 0, partial 4, unpriced 2. Missing mandatory transport/last-mile/fees remain null.
 - F3: 6 rows: feasible 0, conditional 0, pending 6, infeasible 0. No date-specific complete itinerary/slot/stock/doctor/pickup chain.
 - F4: advertised 4, checkout 0, final 0, actualExpense 0. finalPrice and actualExpense remain null.
@@ -28,4 +28,6 @@ Checked at 2026-12-29T00:03:54+09:00. Base PublicData main: efabe063b387450db84e
 ## Role and validation
 - Only GPT namespace supplement on a new branch; no Pickle/Muse originals, canonical data, main, app, loader/UI or APK modified.
 - No booking, payment, prescription or medical advice made.
-- Payload JSON parsing, file sizes and SHA-256 re-download verification are pending until upload completes. CI is not claimed PASS.
+- JSON: all four payload JSON files were fetched again from the submitted GitHub branch and parsed successfully. Record counts matched their declared summaries (F1 6, F2 6 scenarios / 54 components, F3 6, F4 5).
+- Payload bytes: 44,667 UTF-8 bytes total; all five payload files below 1 MiB. SHA-256 values were recalculated from GitHub-redownloaded contents using a standard implementation whose `abc` test vector matched `ba7816bf...15ad`; manifest digests are populated accordingly. No invalid or placeholder hashes are presented.
+- CI: no PublicData workflow run/check was found for this PR; CI is not claimed PASS. No merge or main write performed.
