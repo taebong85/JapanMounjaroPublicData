@@ -22,37 +22,37 @@
     {
       "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-29a/ai-crosscheck.json",
       "bytes": 6649,
-      "sha256": "dd0a8abc693a286df28f73111525f465414fe977b60dcbb8c381fff85eacc8ca",
+      "sha256": "a76465aab3c2d86719e73f0db7edc9059f985b7e18655ea4349b172452d9ffe5",
       "recordCount": 5
     },
     {
       "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-29a/cost-completeness.json",
       "bytes": 21288,
-      "sha256": "779ef67cd30aa243d69b91ff1da602504d0a4ebd8318085c4d7dd430d4a1d207",
+      "sha256": "b768eb71eab76a2587e8792984b1c8b7f59da24e50e4dc87942b8a3c03cb1609",
       "recordCount": 54
     },
     {
       "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-29a/feasibility-matrix.json",
       "bytes": 8749,
-      "sha256": "45145799b868cf6a72765227d783c70b1cbd1a18143d584a6531098478f72aae",
+      "sha256": "b1caa4dcb28dcc3f72fcc5bb8ab2438b637d213e21b6db03d9ddd7a1914a84ae",
       "recordCount": 6
     },
     {
       "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-29a/price-stage-verification.json",
       "bytes": 3240,
-      "sha256": "8d8d7aa7e83c77e5f12a25d59bc8036b18ac7309ce68b2b776d7d1e6a2db6536",
+      "sha256": "606fac62c5098b4e583294e5e12823ff6500142b9671ac1e70900365d6103212",
       "recordCount": 5
     },
     {
       "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-29a/report.md",
       "bytes": 3937,
-      "sha256": "1faae106ee0d2603b1fcd3248b34e508b5a4fd8a27462adf120d94d78d7ce55c",
+      "sha256": "2d17daf5d43facd72e07d25c3c199527c733656f870e9afbb2cb82745c0108be",
       "recordCount": null
     }
   ],
   "validation": {
     "jsonParse": "PASS_after_GitHub_redownload",
-    "sha256": "computed_from_redownloaded_UTF8_payloads",
+    "sha256": "standard_SHA256_recomputed_from_redownloaded_UTF8_payloads; abc_test_vector_PASS",
     "fileSize": "all_payloads_below_1MiB",
     "ci": "not_checked",
     "privateData": "no personal/payment identifiers intentionally included"
