@@ -16,18 +16,16 @@
       "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-28b/clinic-shipping-certificate-verification.json",
       "bytes": 27928,
       "sha256": "0f4479bd3cc940c36156b17d1df3837b3b6e4883af2f669fc2d62a4c4d5bc047",
-      "recordCount": 8
+      "recordCount": 7
     },
     {
       "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-28b/tsushima-ferry-route-crosswalk.json",
-      "commitSha": "4710a78a264868eb7892acc2ae814666b47a8f07",
       "bytes": 19199,
       "sha256": "32e9c718e9b638f75e1fecf72010787a9a33108d4e86329cbdef864d3f4eba8b",
       "recordCount": 9
     },
     {
       "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-28b/2026-12-28-supplement-report.md",
-      "commitSha": "f4fca15c73578e4246f17ce8872ef33af78377a9",
       "bytes": 7389,
       "sha256": "6c0dff44656700fb940a0d9969723db3eef0e6929715cd28570e12fc810aa655",
       "recordCount": null
