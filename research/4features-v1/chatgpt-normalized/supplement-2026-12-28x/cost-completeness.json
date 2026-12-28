@@ -549,11 +549,11 @@
       "required": true,
       "amount": 81000,
       "currency": "JPY",
-      "status": "verified",
+      "status": "derived",
       "sourceUrl": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/",
-      "priceBasis": "official_published",
+      "priceBasis": "derived_arithmetic",
       "notes": [
-        "공식 12펜 게시가"
+        "공식 4펜 가격×3 산술환산. 12펜 공식 패키지 게시가 아님."
       ]
     },
     {
@@ -719,11 +719,11 @@
       "required": true,
       "amount": 99000,
       "currency": "JPY",
-      "status": "verified",
+      "status": "derived",
       "sourceUrl": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/",
-      "priceBasis": "official_published",
+      "priceBasis": "derived_arithmetic",
       "notes": [
-        "공식 12펜 게시가"
+        "공식 4펜 가격×3 산술환산. 12펜 공식 패키지 게시가 아님."
       ]
     },
     {
@@ -889,11 +889,11 @@
       "required": true,
       "amount": null,
       "currency": "JPY",
-      "status": "unpriced",
+      "status": "derived",
       "sourceUrl": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/",
-      "priceBasis": "not_confirmed",
+      "priceBasis": "derived_arithmetic",
       "notes": [
-        "혼합 C 공식가 미게시"
+        "공식 4펜 가격×3 산술환산. 12펜 공식 패키지 게시가 아님."
       ]
     },
     {
