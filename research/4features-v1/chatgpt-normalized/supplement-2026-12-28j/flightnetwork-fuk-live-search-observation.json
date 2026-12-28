@@ -89,7 +89,9 @@
       ],
       "resultStatus": "separate_or_self_transfer_combinations",
       "useInBaseMinimum": false,
-      "note": "These results are shown as selfTransfer=true; preserve only as alternative search observations, not protected single-ticket itineraries."
+      "note": "These results are shown as selfTransfer=true; preserve only as alternative search observations, not protected single-ticket itineraries.",
+      "finalPrice": null,
+      "actuallyBookable": "unverified"
     }
   ],
   "comparison": {
