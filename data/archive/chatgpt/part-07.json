@@ -292,18 +292,19 @@
           "effectiveDate": "2026-12-28",
           "currencyPair": "JPY/KRW",
           "baseAmount": 100,
-          "quoteAmountKrw": 824.85,
-          "rateType": "KB국민은행 매매기준율 55회차",
-          "displayedChangeKrwPer100Jpy": -1.94,
+          "quoteAmountKrw": 825.4,
+          "rateType": "KB국민은행 매매기준율 13회차",
+          "displayedChangeKrwPer100Jpy": -1.39,
           "sourceQuoteTime": "not displayed",
           "validUntil": null,
           "priorMainBaseline": {
             "ratePer100Jpy": 826.79,
-            "source": "1KOOK 2026-12-27 20:07:32+09:00"
+            "source": "1KOOK 2026-12-27 20:07:32+09:00",
+            "comparison": "KITA 13회차 825.40 vs previous 1KOOK baseline 826.79; source/round basis differs, retain separate observation and do not overwrite baseline"
           },
           "comparison": "different source/round basis; retain as separate observation and do not overwrite prior baseline"
         },
-        "notes": "KITA live page shows 2026-12-28 KB 55th round at 100 JPY=KRW 824.85. Exact quote time is not shown; checkedAt and quote time are not conflated."
+        "notes": "KITA live page current 2026-12-28 view shows KB 국민은행 13회차, JPY 100=KRW 825.40, 전일대비 -1.39. Exact quote time is not shown; checkedAt and quote time are not conflated."
       },
       {
         "recordId": "CHATGPT-RH-0040",
@@ -495,16 +496,16 @@
       {
         "sourceRecordId": "CHATGPT-SRC-0052",
         "entityId": "fx_jpy_krw_kita_20261228",
-        "entityName": "KITA — 2026-12-28 live JPY/KRW rate, KB 55th round",
+        "entityName": "KITA — 2026-12-28 live JPY/KRW rate, KB 13th round",
         "sourceType": "kita_live_exchange_aggregate",
         "sourceAgent": "chatgpt",
         "checkedAt": "2026-12-28T10:56:02+09:00",
         "sourceUrl": "https://www.kita.net/cmmrcInfo/ehgtGnrlzInfo/rltmEhgt.do?logGb=A9400_20260427",
         "verificationLevel": "direct_public_rate_page",
         "factsVerified": [
-          "2026-12-28 page shows JPY 100 = KRW 824.85",
-          "KB Kookmin Bank 55th round",
-          "displayed day-over-day change -KRW 1.94 per JPY 100"
+          "2026-12-28 page shows JPY 100 = KRW 825.40",
+          "KB Kookmin Bank 13th round",
+          "displayed day-over-day change -KRW 1.39 per JPY 100"
         ],
         "limitations": [
           "exact quote timestamp not displayed",

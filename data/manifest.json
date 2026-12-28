@@ -737,12 +737,12 @@
       "part": 7,
       "totalParts": 7,
       "recordCount": 14,
-      "bytes": 30119,
-      "sha256": "93bf3f76377ea2fc103ec99e0c854116dc420f345e8d26c2c3067b5e65c4e11f"
+      "bytes": 30331,
+      "sha256": "344317962b49fa1eafae15b15cf5319fd8a4e551a8c4f843eee87215dde0898f"
     }
   ],
   "fileCount": 44,
-  "totalBytes": 8742461,
+  "totalBytes": 8742673,
   "maxFileBytes": 1040641,
   "maxFilePath": "data/muse-history/researchHistory/part-01.json",
   "museRecheck": {
@@ -1516,7 +1516,7 @@
       "Hiro group price values and 12-pen arithmetic are unchanged; visitor consultation fee conflict retained; certificate classified optional ¥11,000.",
       "PMDA 2026-12-23 package insert and MHLW 2026-12-01/15 statements verified.",
       "Tsushima Link third-party listing observed at ¥24,900 before taxes; not added to rankable transportDeals because final checkout, fare direction and seats remain unverified.",
-      "KITA 2026-12-28 JPY/KRW 824.85/100JPY recorded as a separate-source observation; not substituted for prior 1KOOK baseline.",
+      "KITA 2026-12-28 KB 13th round JPY/KRW 825.40/100JPY, displayed day-over-day -1.39; separate source observation, not substituted for prior 1KOOK baseline.",
       "Skyscanner February monthly cheapest-date indicators found, but outbound dates were before 2027-02-15; not eligible for target-window ranking.",
       "Added one date-specific third-party Tsushima Link round-trip base-fare listing to transportDeals as unverified/listing_observed; TAX and final checkout remain unknown.",
       "Corrected PMDA revision date precision to 2026-12 (12th edition; PDF does not state an exact day) and recorded MHLW's 2026-12-01 manufacturer supply-review statement."
