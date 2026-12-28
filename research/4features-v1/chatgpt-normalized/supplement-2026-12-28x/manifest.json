@@ -9,8 +9,8 @@
   "folder": "research/4features-v1/chatgpt-normalized/supplement-2026-12-28x/",
   "fileCount": 6,
   "payloadFileCount": 5,
-  "totalBytes": 83692,
-  "payloadTotalBytes": 83692,
+  "totalBytes": 83850,
+  "payloadTotalBytes": 83850,
   "maxFileBytesExclusive": 1048576,
   "manifestSelfHashExcluded": true,
   "recordCounts": {
@@ -28,8 +28,8 @@
     },
     {
       "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-28x/cost-completeness.json",
-      "bytes": 43636,
-      "sha256": "fc870e0e6e416e3fbeec21774931493473c22d31c66761caa0513ea90a6b8c70",
+      "bytes": 43794,
+      "sha256": "5c75bedd7099168cb1ec6b4f85e9b005df067858d966571ecb6c26187b0a11dd",
       "recordCount": 90
     },
     {
