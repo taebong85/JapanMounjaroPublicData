@@ -7,12 +7,12 @@
   "folder": "research/4features-v1/chatgpt-normalized/supplement-2026-12-29a/",
   "fileCount": 6,
   "payloadFileCount": 5,
-  "totalBytes": 43863,
-  "payloadTotalBytes": 43863,
+  "totalBytes": 44646,
+  "payloadTotalBytes": 44646,
   "maxFileBytesExclusive": 1048576,
   "manifestSelfHashExcluded": true,
   "recordCounts": {
-    "aiObservations": 5,
+    "aiObservations": 6,
     "costScenarioRows": 6,
     "costComponents": 54,
     "feasibilityRows": 6,
@@ -21,9 +21,9 @@
   "files": [
     {
       "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-29a/ai-crosscheck.json",
-      "bytes": 6649,
+      "bytes": 7443,
       "sha256": null,
-      "recordCount": 5
+      "recordCount": 6
     },
     {
       "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-29a/cost-completeness.json",
@@ -45,14 +45,14 @@
     },
     {
       "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-29a/report.md",
-      "bytes": 3937,
+      "bytes": 3926,
       "sha256": null,
       "recordCount": null
     }
   ],
   "validation": {
     "jsonParse": "PASS_after_GitHub_redownload",
-    "sha256": "NOT_VERIFIED: available execution-side SHA256 implementation failed the standard abc test vector; hashes intentionally null rather than fabricated",
+    "sha256": "NOT_VERIFIED: SHA-256 implementation failed standard test vector; all SHA fields null",
     "fileSize": "all_payloads_below_1MiB",
     "ci": "not_checked",
     "privateData": "no personal/payment identifiers intentionally included"
