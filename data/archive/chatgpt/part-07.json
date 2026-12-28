@@ -27,7 +27,8 @@
         "provider": {
           "canonicalProviderId": "hiro_clinic_nationwide",
           "aliasOf": null,
-          "relationshipToExistingRecord": "same Hiro Clinic group as existing muse_hiro_hakata record; no clinic-index merge or duplicate ranking until canonical mapping is reconciled"
+          "relationshipToExistingRecord": "same Hiro Clinic group as existing muse_hiro_hakata record; no clinic-index merge or duplicate ranking until canonical mapping is reconciled",
+          "languagePageDiscrepancy": "Japanese original and Japanese access page list 11 clinics including Namba; English translation still lists 10 and omits Namba. Use Japanese original as authoritative; translation appears stale."
         },
         "branch": {
           "branchNameJa": "ヒロクリニック なんば心斎橋院",
@@ -72,10 +73,12 @@
           "sourceDate": "Japanese price page says per-pen and 4-pen prices; English page says prices as of Dec 2026 and states 12-pen amounts are per-pen price ×12."
         },
         "consultationFee": {
-          "standardFirstAndFollowupYen": 0,
-          "visitorServicePageYen": 3300,
-          "status": "conflicting",
-          "conflict": "Japanese Mounjaro/price pages say first and follow-up consultation fee 0 yen; visitor hotel service page separately lists ¥3,300 for overseas residents/visitors. Do not silently choose one."
+          "generalStandardYen": 0,
+          "visitorSpecificYen": 3300,
+          "visitorApplicability": "explicitly listed for overseas residents and visitors",
+          "inclusionInMedicinePrice": "unknown",
+          "status": "visitor_fee_amount_confirmed_inclusion_ambiguous",
+          "note": "The standard Japanese price page says first/revisit consultation ¥0, while the visitor-specific hotel page lists ¥3,300. The English price page says consultation is included in medicine price; it is not clear whether the visitor-specific ¥3,300 is additional or included. Do not assume either in a complete total."
         },
         "visitorPolicy": {
           "status": "eligible_conditional_on_doctor",
@@ -118,7 +121,7 @@
           "bookingUrl": "https://mypage-online-reservation.hiro-clinic.or.jp/",
           "bookingStatus": "booking_entry_available_date_specific_slots_unconfirmed"
         },
-        "notes": "신규로 확인한 물리 지점 1곳. 그룹 Mounjaro 진료 대상 11개 지점 목록에 포함되어 지점의 서비스 취급은 확인했지만 지점별 재고·예약 슬롯·지점별 가격은 확인하지 않았다. 기존 Muse의 muse_hiro_hakata는 같은 Hiro Clinic 그룹으로 보이나 해당 행에 canonicalProviderId가 없어 clinics[]에 새 지점을 바로 추가하지 않고 GPT archive에서 별도 보존한다. 12펜 금액은 번들 할인/별도 패키지가 아니라 단가×12. 증명서 문구는 '필요하면 발급'으로 선택 발급으로 분류한다."
+        "notes": "신규로 확인한 물리 지점 1곳. 그룹 Mounjaro 진료 대상 11개 지점 목록에 포함되어 지점의 서비스 취급은 확인했지만 지점별 재고·예약 슬롯·지점별 가격은 확인하지 않았다. 기존 Muse의 muse_hiro_hakata는 같은 Hiro Clinic 그룹으로 보이나 해당 행에 canonicalProviderId가 없어 clinics[]에 새 지점을 바로 추가하지 않고 GPT archive에서 별도 보존한다. 12펜 금액은 번들 할인/별도 패키지가 아니라 단가×12. 증명서 문구는 '필요하면 발급'으로 선택 발급으로 분류한다. 일본어 공식 Mounjaro/접근 페이지는 11개 지점과 난바를 포함하지만 영어 번역 페이지는 10개 지점만 표시해 번역본이 뒤처진 것으로 보인다. 방문객 진찰료 3,300엔은 방문객 전용 페이지에 명시되어 금액은 확인되지만, 영문 가격표의 '진찰료 포함'과의 관계상 약값에 추가인지 포함인지 미확인으로 둔다."
       }
     ],
     "researchHistory": [
@@ -164,9 +167,9 @@
             "12.5mg": "unpriced"
           },
           "visitorConsultationFee": {
-            "standardPricePageYen": 0,
-            "visitorHotelServicePageYen": 3300,
-            "status": "conflicting"
+            "standardPageYen": 0,
+            "visitorSpecificPageYen": 3300,
+            "status": "visitor_fee_amount_confirmed_inclusion_ambiguous"
           },
           "certificate": {
             "policy": "optional",
@@ -179,9 +182,11 @@
           "visitorConsultation": "pre-arrival free counseling only; patient consultation after entry into Japan",
           "pickup": "clinic pickup free; hotel refrigerated delivery ¥1,650 (Hokkaido/Okinawa ¥2,200); hotel acceptance and passport-matching guest name; no courier-office hold",
           "stock": "daily fluctuating; branch-specific live quantity unconfirmed",
-          "canonicalResolution": "same brand group as muse_hiro_hakata; do not add a separate price-ranking provider until canonical mapping is reconciled"
+          "canonicalResolution": "same brand group as muse_hiro_hakata; do not add a separate price-ranking provider until canonical mapping is reconciled",
+          "englishTranslationClinicCount": 10,
+          "languageDiscrepancy": "Japanese original Mounjaro/access pages list 11 clinics including Namba; English translation lists 10 and omits Namba. Japanese original is authoritative."
         },
-        "notes": "기존 가격·정책과 일치하는 항목은 새 가격 이력으로 중복 append하지 않았다. 이번에 새로 확인한 핵심은 11번째 난바 신사이바시 지점, 증명서 '필요 시' 발급이라는 선택성, 현재 일본어 공식 Mounjaro 페이지의 11개 지점 표기다. 방문객 진찰료 0엔 vs 3,300엔은 기존 충돌을 유지한다."
+        "notes": "기존 가격·정책과 일치하는 항목은 새 가격 이력으로 중복 append하지 않았다. 이번에 새로 확인한 핵심은 11번째 난바 신사이바시 지점, 증명서 '필요 시' 발급이라는 선택성, 현재 일본어 공식 Mounjaro 페이지의 11개 지점 표기다. 방문객 진찰료 0엔 vs 3,300엔은 기존 충돌을 유지한다. 일본어 원문은 11개 지점, 영어 번역본은 10개 지점으로 난바를 누락한다. 일본어 원문을 우선하되 번역본 갱신 지연을 출처 충돌로 보존한다. 방문객 진찰료 3,300엔은 방문객 페이지에 명시되어 있으나 약값 포함 여부는 미확인이다."
       },
       {
         "recordId": "CHATGPT-RH-0037",
@@ -373,9 +378,13 @@
           "Mounjaro in-person consultations listed at 11 clinics",
           "Namba Shinsaibashi branch included in the 11-clinic list",
           "Namba address and weekly opening hours listed",
-          "Branch-level live stock and date-specific appointment slots not displayed"
+          "Branch-level live stock and date-specific appointment slots not displayed",
+          "Japanese original Mounjaro/access pages list 11 clinics including Namba; English translation still lists 10 and omits Namba"
         ],
-        "status": "accessible_reconfirmed"
+        "status": "accessible_reconfirmed",
+        "limitations": [
+          "English translation clinic list appears stale; Japanese original is authoritative"
+        ]
       },
       {
         "sourceRecordId": "CHATGPT-SRC-0047",
@@ -394,18 +403,20 @@
         ],
         "verificationLevel": "official_primary_source",
         "factsVerified": [
-          "Japanese price page lists ¥8,800 per 7.5mg pen and ¥10,900 per 10mg pen; 4-pen totals ¥35,200 and ¥43,600",
-          "English page displays 12-pen totals ¥105,600 and ¥130,800 and states they are per-pen price multiplied by 12, not bundle discounts",
-          "Visitor hotel service page lists ¥3,300 consultation fee while standard Japanese Mounjaro/price pages say first and follow-up consultation ¥0; conflicting status retained",
-          "English visitor page says English travel medical certificate is available if needed for ¥11,000; classified optional",
-          "Hotel refrigerated delivery ¥1,650 (Hokkaido/Okinawa ¥2,200); clinic pickup free"
+          "Visitor-specific page lists ¥3,300 for overseas residents/visitors; general standard price page lists ¥0 for first/revisit consultation",
+          "Visitor-specific page lists ¥3,300 for overseas residents/visitors; general standard price page lists ¥0 for first/revisit consultation",
+          "Visitor-specific page lists ¥3,300 for overseas residents/visitors; general standard price page lists ¥0 for first/revisit consultation",
+          "Visitor-specific page lists ¥3,300 for overseas residents/visitors; general standard price page lists ¥0 for first/revisit consultation",
+          "Visitor-specific page lists ¥3,300 for overseas residents/visitors; general standard price page lists ¥0 for first/revisit consultation",
+          "English price page says consultation fee is included in medicine price; inclusion of the visitor-specific ¥3,300 fee is not clear"
         ],
         "limitations": [
           "Prices are group-level and not separately posted for Namba branch",
           "12-pen figures are arithmetic unit-price multiples, not special package prices",
           "Actual visitor prescription and quantity depend on physician",
           "Visitor consultation fee conflict unresolved",
-          "Branch-specific stock and actual reservation slots unconfirmed"
+          "Branch-specific stock and actual reservation slots unconfirmed",
+          "Whether the visitor-specific ¥3,300 is additional to or included in the medicine price is unresolved"
         ],
         "status": "accessible_reconfirmed"
       },

@@ -737,12 +737,12 @@
       "part": 7,
       "totalParts": 7,
       "recordCount": 14,
-      "bytes": 30832,
-      "sha256": "e8012a7c8bbbb4f90707470a7f2fdae52a5f90dacd860aebc1b04a9810aa0b70"
+      "bytes": 32928,
+      "sha256": "4fa8db3124ae2685810f3f466693bbf63af4588bc27f90f4b3722ae1b7f7fbae"
     }
   ],
   "fileCount": 44,
-  "totalBytes": 8743652,
+  "totalBytes": 8745748,
   "maxFileBytes": 1040641,
   "maxFilePath": "data/muse-history/researchHistory/part-01.json",
   "museRecheck": {
@@ -1513,7 +1513,7 @@
     "transportDealsAppended": 1,
     "notes": [
       "Hiro Clinic Namba Shinsaibashi is newly verified in GPT archive only; clinic index/ranking not altered pending canonical-provider reconciliation with muse_hiro_hakata.",
-      "Hiro group price values and 12-pen arithmetic are unchanged; visitor consultation fee conflict retained; certificate classified optional ¥11,000.",
+      "Hiro group A/B prices unchanged; 12-pen figures are per-pen×12 arithmetic. Japanese original lists 11 clinics including Namba while English translation lists 10; use Japanese original. Visitor fee ¥3,300 is explicitly listed, but whether it is added to or included in medicine price remains unknown; certificate optional ¥11,000.",
       "PMDA 2026-12-23 package insert and MHLW 2026-12-01/15 statements verified.",
       "Tsushima Link third-party listing observed at ¥24,900 before taxes; not added to rankable transportDeals because final checkout, fare direction and seats remain unverified.",
       "KITA 2026-12-28 KB 13th round JPY/KRW 825.40/100JPY, displayed day-over-day -1.39; separate source observation, not substituted for prior 1KOOK baseline.",
