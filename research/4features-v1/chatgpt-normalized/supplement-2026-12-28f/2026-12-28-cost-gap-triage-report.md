@@ -28,6 +28,13 @@
 - MIL A/C: 쓰시마 배송은 중단됐지만 오사카 병원 직접 수령은 별도 경로로 존재한다. 따라서 병원까지의 역/도시 구간은 필요하나, 호텔 배송료를 대면 수령 시나리오에 동시에 더하면 안 된다. C의 예치금은 잔금 차감 선결제이며 추가 약값이 아니다.
 - Slim Nagoya/Osaka B/C: 증명서 ¥3,300은 현행 공식 가이드 기준 mandatory. 공항-도시 구간 요금과 병원 정문까지의 추가 구간은 별도 비용이므로 서로 대체할 수 없다.
 
+
+### Last-mile transfer nuance
+
+The crosswalk has 12 localTransfer entries with null/unverified amounts and 3 estimated-only observations: Baba A ¥420 and Lapis A/B ¥520. These three amounts were carried out of historic lodging extraTransfer fields as estimates, not official fares. The 9 in-person scenarios (Baba, Lapis, MIL and Slim) therefore contain six null/unverified values and three estimates, while CKK/Marugoto delivery scenarios have six unresolved actual receiver/local-transfer situations.
+
+Current certificate-policy unknowns after the latest official-page refresh: Marugoto A/B/C and Baba A (four scenarios). The crosswalk's null certificate amount count remains three because Baba's older ¥4,400 historical value is retained; it must not be mistaken for a verified current fee or mandatory policy.
+
 ## 4. 운임 및 현지 이동의 비교 조건
 
 국제 운임은 각 팀의 서로 다른 관찰시점·출발공항·날짜·귀국편·수하물 조건을 가진 listing observation 또는 carry-forward 값이다. 출국과 귀국의 동일한 날짜·구간·운항편·필수수수료·수하물·실제 결제 화면이 확인되기 전에는 Pickle와 Muse의 금액을 합치거나 더 싼 금액을 대표값으로 선정하지 않는다.
