@@ -9,7 +9,7 @@
   "museHead": "f3656eb385a271d53b1548a818df867f79cb70dc",
   "fileCount": 4,
   "totalFileCount": 5,
-  "totalBytes": 344495,
+  "totalBytes": 351917,
   "files": [
     {
       "path": "research/4features-v1/chatgpt-normalized/normalized-overlap-scenarios.json",
@@ -28,6 +28,12 @@
       "bytes": 47971,
       "sha256": "ee12203d3c20dff2bd180f9f9275fd8d2edcc77a12b0838696360f90b8366ba3",
       "recordCount": 15
+    },
+    {
+      "path": "research/team-reports/chatgpt/2026-12-28-normalized-cross-team-common-schema-v1.md",
+      "bytes": 7422,
+      "sha256": "1a1692ef26d4667d5286495f22077995577ff63a7808f2e7064072c7bfc57349",
+      "recordCount": null
     }
   ]
 }
