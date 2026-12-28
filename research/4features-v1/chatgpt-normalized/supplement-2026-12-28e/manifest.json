@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceAgent": "chatgpt",
+  "namespace": "chatgpt",
+  "dataset": "chatgpt-clinic-fee-and-visitor-policy-refresh",
+  "generatedAt": "2026-12-28T12:59:15+09:00",
+  "baseMainSha": "7219734e21d0f8b7f8ac88c0b70a671d478f5066",
+  "gptBranch": "chatgpt/four-feature-crossaudit-v1.1-20261228",
+  "fileCount": 2,
+  "totalFileCount": 3,
+  "totalBytes": 14284,
+  "files": [
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-28e/clinic-fee-and-visitor-policy-refresh.json",
+      "bytes": 7425,
+      "sha256": "ea7d0133ba5b1d2681f6c9e1b7c36169c39a353bcc8ad4844858f5dea383ec44",
+      "recordCount": 5
+    },
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-28e/2026-12-28-clinic-policy-refresh-report.md",
+      "bytes": 6859,
+      "sha256": "97b60abb4172b570d7828d790ce22d37c9fde5ed484f3c4bb4812390ae5af14e",
+      "recordCount": null
+    }
+  ]
+}
