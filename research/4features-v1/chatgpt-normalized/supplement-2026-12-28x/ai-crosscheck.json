@@ -6,11 +6,11 @@
   "feature": "F1_ai_crosscheck",
   "recordCount": 14,
   "summary": {
-    "consistent": 4,
+    "consistent": 5,
     "conflicting": 0,
-    "single_source": 6,
+    "single_source": 7,
     "unverified": 2,
-    "not_checked": 2
+    "not_checked": 0
   },
   "records": [
     {
