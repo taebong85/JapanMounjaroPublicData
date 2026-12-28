@@ -737,12 +737,12 @@
       "part": 7,
       "totalParts": 7,
       "recordCount": 14,
-      "bytes": 32928,
-      "sha256": "4fa8db3124ae2685810f3f466693bbf63af4588bc27f90f4b3722ae1b7f7fbae"
+      "bytes": 32943,
+      "sha256": "50efff9ea1799d9c27d02897bd37c75ff69631eeb181953d8abbc3f0121d9421"
     }
   ],
   "fileCount": 44,
-  "totalBytes": 8745748,
+  "totalBytes": 8745763,
   "maxFileBytes": 1040641,
   "maxFilePath": "data/muse-history/researchHistory/part-01.json",
   "museRecheck": {
@@ -1519,7 +1519,7 @@
       "KITA 2026-12-28 KB 13th round JPY/KRW 825.40/100JPY, displayed day-over-day -1.39; separate source observation, not substituted for prior 1KOOK baseline.",
       "Skyscanner February monthly cheapest-date indicators found, but outbound dates were before 2027-02-15; not eligible for target-window ranking.",
       "Added one date-specific third-party Tsushima Link round-trip base-fare listing to transportDeals as unverified/listing_observed; TAX and final checkout remain unknown.",
-      "Corrected PMDA revision date precision to 2026-12 (12th edition; PDF does not state an exact day) and recorded MHLW's 2026-12-01 manufacturer supply-review statement.",
+      "Corrected PMDA revision precision: 2026-12, 12th edition; exact day not stated in PDF.",
       "Tsushima Link booking page additionally shows optional round-trip premium-seat upgrade ₩10,000/person; recorded as optional, not mandatory and not in base fare."
     ],
     "newArchiveFilePrivacyCheck": "pass_no_personal_contacts_private_notes_tokens_or_internal_paths",
