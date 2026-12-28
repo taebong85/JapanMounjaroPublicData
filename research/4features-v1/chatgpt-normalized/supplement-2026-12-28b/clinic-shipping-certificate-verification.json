@@ -1,0 +1,687 @@
+{
+  "schemaVersion": "1.0.0",
+  "dataset": "chatgpt-clinic-shipping-certificate-verification",
+  "sourceAgent": "chatgpt",
+  "namespace": "chatgpt",
+  "generatedAt": "2026-12-28T12:49:59+09:00",
+  "baseMainSha": "7219734e21d0f8b7f8ac88c0b70a671d478f5066",
+  "pickleHead": "22113b6556406688d805c295704dfc508540ec78",
+  "museHead": "f3656eb385a271d53b1548a818df867f79cb70dc",
+  "scope": [
+    "ckk_online A/B/C",
+    "marugoto_beauty A/B/C",
+    "slim_clinic certificate policy"
+  ],
+  "rules": {
+    "sourceNamespacesImmutable": true,
+    "sourceHistoryAppendOnly": true,
+    "noActualPaymentClaim": true,
+    "finalPriceRemainsNull": true,
+    "unknownNotZero": true,
+    "optionalOrConflictingCertificateExcludedFromBaseMinimum": true,
+    "exactTsushimaDeliveryAcceptanceRequired": true
+  },
+  "summary": {
+    "ckkPriceScenarios": 3,
+    "marugotoPriceScenarios": 3,
+    "slimCertificatePolicy": "mandatory",
+    "visitorEligibilityConfirmed": false,
+    "tsushimaDeliveryAcceptanceConfirmed": false,
+    "completeComparableTotals": 0
+  },
+  "records": [
+    {
+      "recordId": "ckk_online-A-official-price-shipping-20261228",
+      "canonicalProviderId": "ckk_online",
+      "clinicId": "ckk_online",
+      "scenarioCode": "A",
+      "treatmentPlan": {
+        "dosePlan": "7.5mg",
+        "pens": 12,
+        "medicineYen": 64500,
+        "medicinePriceType": "official_12_pen_package",
+        "durationMonths": 3,
+        "currency": "JPY"
+      },
+      "providerLocation": {
+        "city": "Tokyo",
+        "addressJa": "〒113-0023 東京都文京区向丘2-2-6 エスト本郷1F",
+        "operator": "医療法人社団同済会 / えみクリニック東大前",
+        "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=13"
+      },
+      "medicine": {
+        "amountYen": 64500,
+        "currency": "JPY",
+        "evidenceTier": "official",
+        "packageType": "official_12_pen_package",
+        "taxIncluded": true,
+        "componentCalculation": null,
+        "totalIsOfficialMixedPackage": true,
+        "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=16",
+        "checkedAt": "2026-12-28T12:49:59+09:00"
+      },
+      "consultation": {
+        "amountYen": 0,
+        "currency": "JPY",
+        "status": "officially_free",
+        "mandatory": true,
+        "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=16",
+        "checkedAt": "2026-12-28T12:49:59+09:00"
+      },
+      "delivery": {
+        "method": "refrigerated_cold_chain",
+        "coldShippingYen": 2000,
+        "currency": "JPY",
+        "appliesForUpTo3Months": true,
+        "tsushimaDeliveryStatus": "officially_supported_with_sea_mail_delay",
+        "tsushimaEstimatedTransit": "approximately 3-4 days",
+        "remoteAreaSurchargeYen": 3500,
+        "remoteAreaSurchargeAppliesToTsushima": false,
+        "reDeliveryFee": "may be charged if initial delivery cannot be received",
+        "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=26",
+        "priceSourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=16",
+        "checkedAt": "2026-12-28T12:49:59+09:00"
+      },
+      "certificate": {
+        "policy": "unavailable",
+        "prescriptionCertificateAvailable": false,
+        "medicalStatementAvailable": false,
+        "receiptPdfAvailable": true,
+        "amountYen": null,
+        "reason": "Clinic FAQ states only receipt PDF can be issued; prescription certificate and medical statement cannot be issued. Unavailable is not equivalent to free.",
+        "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=26",
+        "checkedAt": "2026-12-28T12:49:59+09:00"
+      },
+      "visitorPolicy": {
+        "foreignNationalConsultation": "eligible_in_general",
+        "foreignPassportAccepted": true,
+        "nonResidentShortStayTouristMounjaroPrescription": "unconfirmed",
+        "visitorMaxPens": null,
+        "doctorDeterminesQuantity": true,
+        "onlineVideoConsultationRequired": true,
+        "actualPrescriptionApproval": "doctor_decides",
+        "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=26",
+        "checkedAt": "2026-12-28T12:49:59+09:00"
+      },
+      "pickupAndDelivery": {
+        "clinicPickup": "not_applicable_to_online_only_service",
+        "hotelDelivery": "allowed_with_prior_hotel_contact_and_consent",
+        "specificHotelAcceptance": "unconfirmed",
+        "carrierOfficePickup": "possible_only_after_customer_confirms_cold_storage_and_acceptance_with_specific_office",
+        "specificOfficeAcceptance": "unconfirmed",
+        "coldChainConfirmed": true,
+        "recommendedLeadTime": "clinic FAQ recommends booking/consultation about 7 days before desired receipt; Tsushima sea-mail passage approximately 3-4 days",
+        "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=26",
+        "checkedAt": "2026-12-28T12:49:59+09:00"
+      },
+      "currentKnownClinicSubtotalYen": 66500,
+      "subtotalEvidence": "medicine + one cold-shipping charge; consultation officially free; does not include unknown card/FX fees or travel costs",
+      "totalStatus": "partial",
+      "finalPrice": null,
+      "actuallyBookable": "unverified",
+      "blockers": [
+        "Korean-resident short-stay visitor prescription eligibility remains unconfirmed",
+        "doctor's approval and quantity not guaranteed",
+        "specific hotel or cold-chain counter acceptance unconfirmed",
+        "exact travel legs and all travel costs not verified",
+        "actual payment not made"
+      ]
+    },
+    {
+      "recordId": "ckk_online-B-official-price-shipping-20261228",
+      "canonicalProviderId": "ckk_online",
+      "clinicId": "ckk_online",
+      "scenarioCode": "B",
+      "treatmentPlan": {
+        "dosePlan": "10mg",
+        "pens": 12,
+        "medicineYen": 82500,
+        "medicinePriceType": "official_12_pen_package",
+        "durationMonths": 3,
+        "currency": "JPY"
+      },
+      "providerLocation": {
+        "city": "Tokyo",
+        "addressJa": "〒113-0023 東京都文京区向丘2-2-6 エスト本郷1F",
+        "operator": "医療法人社団同済会 / えみクリニック東大前",
+        "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=13"
+      },
+      "medicine": {
+        "amountYen": 82500,
+        "currency": "JPY",
+        "evidenceTier": "official",
+        "packageType": "official_12_pen_package",
+        "taxIncluded": true,
+        "componentCalculation": null,
+        "totalIsOfficialMixedPackage": true,
+        "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=16",
+        "checkedAt": "2026-12-28T12:49:59+09:00"
+      },
+      "consultation": {
+        "amountYen": 0,
+        "currency": "JPY",
+        "status": "officially_free",
+        "mandatory": true,
+        "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=16",
+        "checkedAt": "2026-12-28T12:49:59+09:00"
+      },
+      "delivery": {
+        "method": "refrigerated_cold_chain",
+        "coldShippingYen": 2000,
+        "currency": "JPY",
+        "appliesForUpTo3Months": true,
+        "tsushimaDeliveryStatus": "officially_supported_with_sea_mail_delay",
+        "tsushimaEstimatedTransit": "approximately 3-4 days",
+        "remoteAreaSurchargeYen": 3500,
+        "remoteAreaSurchargeAppliesToTsushima": false,
+        "reDeliveryFee": "may be charged if initial delivery cannot be received",
+        "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=26",
+        "priceSourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=16",
+        "checkedAt": "2026-12-28T12:49:59+09:00"
+      },
+      "certificate": {
+        "policy": "unavailable",
+        "prescriptionCertificateAvailable": false,
+        "medicalStatementAvailable": false,
+        "receiptPdfAvailable": true,
+        "amountYen": null,
+        "reason": "Clinic FAQ states only receipt PDF can be issued; prescription certificate and medical statement cannot be issued. Unavailable is not equivalent to free.",
+        "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=26",
+        "checkedAt": "2026-12-28T12:49:59+09:00"
+      },
+      "visitorPolicy": {
+        "foreignNationalConsultation": "eligible_in_general",
+        "foreignPassportAccepted": true,
+        "nonResidentShortStayTouristMounjaroPrescription": "unconfirmed",
+        "visitorMaxPens": null,
+        "doctorDeterminesQuantity": true,
+        "onlineVideoConsultationRequired": true,
+        "actualPrescriptionApproval": "doctor_decides",
+        "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=26",
+        "checkedAt": "2026-12-28T12:49:59+09:00"
+      },
+      "pickupAndDelivery": {
+        "clinicPickup": "not_applicable_to_online_only_service",
+        "hotelDelivery": "allowed_with_prior_hotel_contact_and_consent",
+        "specificHotelAcceptance": "unconfirmed",
+        "carrierOfficePickup": "possible_only_after_customer_confirms_cold_storage_and_acceptance_with_specific_office",
+        "specificOfficeAcceptance": "unconfirmed",
+        "coldChainConfirmed": true,
+        "recommendedLeadTime": "clinic FAQ recommends booking/consultation about 7 days before desired receipt; Tsushima sea-mail passage approximately 3-4 days",
+        "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=26",
+        "checkedAt": "2026-12-28T12:49:59+09:00"
+      },
+      "currentKnownClinicSubtotalYen": 84500,
+      "subtotalEvidence": "medicine + one cold-shipping charge; consultation officially free; does not include unknown card/FX fees or travel costs",
+      "totalStatus": "partial",
+      "finalPrice": null,
+      "actuallyBookable": "unverified",
+      "blockers": [
+        "Korean-resident short-stay visitor prescription eligibility remains unconfirmed",
+        "doctor's approval and quantity not guaranteed",
+        "specific hotel or cold-chain counter acceptance unconfirmed",
+        "exact travel legs and all travel costs not verified",
+        "actual payment not made"
+      ]
+    },
+    {
+      "recordId": "ckk_online-C-official-price-shipping-20261228",
+      "canonicalProviderId": "ckk_online",
+      "clinicId": "ckk_online",
+      "scenarioCode": "C",
+      "treatmentPlan": {
+        "dosePlan": "10mg 4 pens + 12.5mg 8 pens",
+        "pens": 12,
+        "medicineYen": 93500,
+        "medicinePriceType": "derived_component_sum",
+        "durationMonths": 3,
+        "currency": "JPY"
+      },
+      "providerLocation": {
+        "city": "Tokyo",
+        "addressJa": "〒113-0023 東京都文京区向丘2-2-6 エスト本郷1F",
+        "operator": "医療法人社団同済会 / えみクリニック東大前",
+        "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=13"
+      },
+      "medicine": {
+        "amountYen": 93500,
+        "currency": "JPY",
+        "evidenceTier": "derived",
+        "packageType": "derived_component_sum",
+        "taxIncluded": true,
+        "componentCalculation": [
+          {
+            "dose": "10mg",
+            "pens": 4,
+            "amountYen": 27500
+          },
+          {
+            "dose": "12.5mg",
+            "pens": 8,
+            "amountYen": 66000
+          }
+        ],
+        "totalIsOfficialMixedPackage": false,
+        "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=16",
+        "checkedAt": "2026-12-28T12:49:59+09:00"
+      },
+      "consultation": {
+        "amountYen": 0,
+        "currency": "JPY",
+        "status": "officially_free",
+        "mandatory": true,
+        "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=16",
+        "checkedAt": "2026-12-28T12:49:59+09:00"
+      },
+      "delivery": {
+        "method": "refrigerated_cold_chain",
+        "coldShippingYen": 2000,
+        "currency": "JPY",
+        "appliesForUpTo3Months": true,
+        "tsushimaDeliveryStatus": "officially_supported_with_sea_mail_delay",
+        "tsushimaEstimatedTransit": "approximately 3-4 days",
+        "remoteAreaSurchargeYen": 3500,
+        "remoteAreaSurchargeAppliesToTsushima": false,
+        "reDeliveryFee": "may be charged if initial delivery cannot be received",
+        "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=26",
+        "priceSourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=16",
+        "checkedAt": "2026-12-28T12:49:59+09:00"
+      },
+      "certificate": {
+        "policy": "unavailable",
+        "prescriptionCertificateAvailable": false,
+        "medicalStatementAvailable": false,
+        "receiptPdfAvailable": true,
+        "amountYen": null,
+        "reason": "Clinic FAQ states only receipt PDF can be issued; prescription certificate and medical statement cannot be issued. Unavailable is not equivalent to free.",
+        "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=26",
+        "checkedAt": "2026-12-28T12:49:59+09:00"
+      },
+      "visitorPolicy": {
+        "foreignNationalConsultation": "eligible_in_general",
+        "foreignPassportAccepted": true,
+        "nonResidentShortStayTouristMounjaroPrescription": "unconfirmed",
+        "visitorMaxPens": null,
+        "doctorDeterminesQuantity": true,
+        "onlineVideoConsultationRequired": true,
+        "actualPrescriptionApproval": "doctor_decides",
+        "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=26",
+        "checkedAt": "2026-12-28T12:49:59+09:00"
+      },
+      "pickupAndDelivery": {
+        "clinicPickup": "not_applicable_to_online_only_service",
+        "hotelDelivery": "allowed_with_prior_hotel_contact_and_consent",
+        "specificHotelAcceptance": "unconfirmed",
+        "carrierOfficePickup": "possible_only_after_customer_confirms_cold_storage_and_acceptance_with_specific_office",
+        "specificOfficeAcceptance": "unconfirmed",
+        "coldChainConfirmed": true,
+        "recommendedLeadTime": "clinic FAQ recommends booking/consultation about 7 days before desired receipt; Tsushima sea-mail passage approximately 3-4 days",
+        "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=26",
+        "checkedAt": "2026-12-28T12:49:59+09:00"
+      },
+      "currentKnownClinicSubtotalYen": 95500,
+      "subtotalEvidence": "medicine + one cold-shipping charge; consultation officially free; does not include unknown card/FX fees or travel costs",
+      "totalStatus": "partial",
+      "finalPrice": null,
+      "actuallyBookable": "unverified",
+      "blockers": [
+        "Korean-resident short-stay visitor prescription eligibility remains unconfirmed",
+        "doctor's approval and quantity not guaranteed",
+        "specific hotel or cold-chain counter acceptance unconfirmed",
+        "exact travel legs and all travel costs not verified",
+        "actual payment not made"
+      ]
+    },
+    {
+      "recordId": "marugoto_beauty-A-official-price-delivery-recheck-20261228",
+      "canonicalProviderId": "marugoto_beauty",
+      "clinicId": "marugoto_beauty",
+      "scenarioCode": "A",
+      "treatmentPlan": {
+        "dosePlan": "7.5mg",
+        "durationMonths": 3,
+        "pens": 12,
+        "currency": "JPY"
+      },
+      "providerLocation": {
+        "city": "Tokyo (Shinagawa)",
+        "addressJa": "〒142-0041 東京都品川区戸越5丁目4-3 502号室",
+        "operator": "医療法人社団かなた",
+        "sourceUrl": "https://marugotoclinic.jp/beauty.html"
+      },
+      "medicine": {
+        "amountYen": 70500,
+        "currency": "JPY",
+        "evidenceTier": "official",
+        "packageType": "published_bundle",
+        "taxIncluded": true,
+        "includedComponents": [
+          "consultation",
+          "shipping",
+          "tax"
+        ],
+        "referenceComponents": null,
+        "arithmeticSumNotUsableAsMixedTotal": false,
+        "historicalDerivedCAmountYen": null,
+        "reason": null,
+        "sourceUrl": "https://marugotoclinic.jp/beauty.html",
+        "checkedAt": "2026-12-28T12:49:59+09:00"
+      },
+      "consultation": {
+        "amountYen": null,
+        "currency": "JPY",
+        "status": "included_in_published_package",
+        "mandatory": true,
+        "sourceUrl": "https://marugotoclinic.jp/beauty.html",
+        "checkedAt": "2026-12-28T12:49:59+09:00"
+      },
+      "delivery": {
+        "method": "refrigerated_shipping_year_round",
+        "amountYen": null,
+        "currency": "JPY",
+        "feeStatus": "included_in_published_package",
+        "shipmentDispatch": "within 3 business days after credit-card payment",
+        "tsushimaDeliveryStatus": "unconfirmed",
+        "hotelDeliveryAcceptance": "unconfirmed",
+        "coldChainConfirmed": true,
+        "sourceUrl": "https://marugotoclinic.jp/beauty.html",
+        "checkedAt": "2026-12-28T12:49:59+09:00"
+      },
+      "certificate": {
+        "policy": "unknown",
+        "amountYen": null,
+        "availability": "unknown",
+        "sourceUrl": "https://marugotoclinic.jp/beauty.html",
+        "checkedAt": "2026-12-28T12:49:59+09:00"
+      },
+      "visitorPolicy": {
+        "nonResidentShortStayTouristMounjaroPrescription": "unconfirmed",
+        "sourceUrl": "https://marugotoclinic.jp/beauty.html",
+        "checkedAt": "2026-12-28T12:49:59+09:00"
+      },
+      "providerAndDeliveryScope": {
+        "providerLocationIsDeliveryDestination": false,
+        "onlineConsultationAndShipmentModel": true,
+        "tsushimaDeliveryDestinationConfirmed": false,
+        "actualTsushimaLocalTransferYen": null,
+        "actualTsushimaLocalTransferStatus": "unverified"
+      },
+      "totalStatus": "partial",
+      "finalPrice": null,
+      "actuallyBookable": "unverified",
+      "blockers": [
+        "Published bundle package price includes consultation, shipping and tax",
+        "Tsushima delivery/address eligibility unconfirmed",
+        "Non-resident short-stay prescription eligibility unconfirmed",
+        "Certificate availability unknown",
+        "actual payment and appointment not confirmed"
+      ]
+    },
+    {
+      "recordId": "marugoto_beauty-B-official-price-delivery-recheck-20261228",
+      "canonicalProviderId": "marugoto_beauty",
+      "clinicId": "marugoto_beauty",
+      "scenarioCode": "B",
+      "treatmentPlan": {
+        "dosePlan": "10mg",
+        "durationMonths": 3,
+        "pens": 12,
+        "currency": "JPY"
+      },
+      "providerLocation": {
+        "city": "Tokyo (Shinagawa)",
+        "addressJa": "〒142-0041 東京都品川区戸越5丁目4-3 502号室",
+        "operator": "医療法人社団かなた",
+        "sourceUrl": "https://marugotoclinic.jp/beauty.html"
+      },
+      "medicine": {
+        "amountYen": 92500,
+        "currency": "JPY",
+        "evidenceTier": "official",
+        "packageType": "published_bundle",
+        "taxIncluded": true,
+        "includedComponents": [
+          "consultation",
+          "shipping",
+          "tax"
+        ],
+        "referenceComponents": null,
+        "arithmeticSumNotUsableAsMixedTotal": false,
+        "historicalDerivedCAmountYen": null,
+        "reason": null,
+        "sourceUrl": "https://marugotoclinic.jp/beauty.html",
+        "checkedAt": "2026-12-28T12:49:59+09:00"
+      },
+      "consultation": {
+        "amountYen": null,
+        "currency": "JPY",
+        "status": "included_in_published_package",
+        "mandatory": true,
+        "sourceUrl": "https://marugotoclinic.jp/beauty.html",
+        "checkedAt": "2026-12-28T12:49:59+09:00"
+      },
+      "delivery": {
+        "method": "refrigerated_shipping_year_round",
+        "amountYen": null,
+        "currency": "JPY",
+        "feeStatus": "included_in_published_package",
+        "shipmentDispatch": "within 3 business days after credit-card payment",
+        "tsushimaDeliveryStatus": "unconfirmed",
+        "hotelDeliveryAcceptance": "unconfirmed",
+        "coldChainConfirmed": true,
+        "sourceUrl": "https://marugotoclinic.jp/beauty.html",
+        "checkedAt": "2026-12-28T12:49:59+09:00"
+      },
+      "certificate": {
+        "policy": "unknown",
+        "amountYen": null,
+        "availability": "unknown",
+        "sourceUrl": "https://marugotoclinic.jp/beauty.html",
+        "checkedAt": "2026-12-28T12:49:59+09:00"
+      },
+      "visitorPolicy": {
+        "nonResidentShortStayTouristMounjaroPrescription": "unconfirmed",
+        "sourceUrl": "https://marugotoclinic.jp/beauty.html",
+        "checkedAt": "2026-12-28T12:49:59+09:00"
+      },
+      "providerAndDeliveryScope": {
+        "providerLocationIsDeliveryDestination": false,
+        "onlineConsultationAndShipmentModel": true,
+        "tsushimaDeliveryDestinationConfirmed": false,
+        "actualTsushimaLocalTransferYen": null,
+        "actualTsushimaLocalTransferStatus": "unverified"
+      },
+      "totalStatus": "partial",
+      "finalPrice": null,
+      "actuallyBookable": "unverified",
+      "blockers": [
+        "Published bundle package price includes consultation, shipping and tax",
+        "Tsushima delivery/address eligibility unconfirmed",
+        "Non-resident short-stay prescription eligibility unconfirmed",
+        "Certificate availability unknown",
+        "actual payment and appointment not confirmed"
+      ]
+    },
+    {
+      "recordId": "marugoto_beauty-C-official-price-delivery-recheck-20261228",
+      "canonicalProviderId": "marugoto_beauty",
+      "clinicId": "marugoto_beauty",
+      "scenarioCode": "C",
+      "treatmentPlan": {
+        "dosePlan": "10mg 4 pens + 12.5mg 8 pens",
+        "durationMonths": 3,
+        "pens": 12,
+        "currency": "JPY"
+      },
+      "providerLocation": {
+        "city": "Tokyo (Shinagawa)",
+        "addressJa": "〒142-0041 東京都品川区戸越5丁目4-3 502号室",
+        "operator": "医療法人社団かなた",
+        "sourceUrl": "https://marugotoclinic.jp/beauty.html"
+      },
+      "medicine": {
+        "amountYen": null,
+        "currency": "JPY",
+        "evidenceTier": "unconfirmed",
+        "packageType": "mixed_plan_quote_required",
+        "taxIncluded": false,
+        "includedComponents": [],
+        "referenceComponents": [
+          {
+            "dose": "10mg",
+            "pens": 4,
+            "displayedPackageYen": 36000,
+            "packagePriceIncludes": [
+              "consultation",
+              "shipping",
+              "tax"
+            ]
+          },
+          {
+            "dose": "12.5mg",
+            "pens": 8,
+            "displayedPackageYen": 78500,
+            "packagePriceIncludes": [
+              "consultation",
+              "shipping",
+              "tax"
+            ]
+          }
+        ],
+        "arithmeticSumNotUsableAsMixedTotal": true,
+        "historicalDerivedCAmountYen": 114500,
+        "reason": "Each component listing is a bundle price including consultation/shipping/tax; adding two bundle prices may double-count bundled costs. The combined 4+8 plan total needs a clinic quote. Historical ¥114,500 is preserved only as an earlier derived sum.",
+        "sourceUrl": "https://marugotoclinic.jp/beauty.html",
+        "checkedAt": "2026-12-28T12:49:59+09:00"
+      },
+      "consultation": {
+        "amountYen": null,
+        "currency": "JPY",
+        "status": "unpriced_combined_plan",
+        "mandatory": true,
+        "sourceUrl": "https://marugotoclinic.jp/beauty.html",
+        "checkedAt": "2026-12-28T12:49:59+09:00"
+      },
+      "delivery": {
+        "method": "refrigerated_shipping_year_round",
+        "amountYen": null,
+        "currency": "JPY",
+        "feeStatus": "unknown_for_combined_plan",
+        "shipmentDispatch": "within 3 business days after credit-card payment",
+        "tsushimaDeliveryStatus": "unconfirmed",
+        "hotelDeliveryAcceptance": "unconfirmed",
+        "coldChainConfirmed": true,
+        "sourceUrl": "https://marugotoclinic.jp/beauty.html",
+        "checkedAt": "2026-12-28T12:49:59+09:00"
+      },
+      "certificate": {
+        "policy": "unknown",
+        "amountYen": null,
+        "availability": "unknown",
+        "sourceUrl": "https://marugotoclinic.jp/beauty.html",
+        "checkedAt": "2026-12-28T12:49:59+09:00"
+      },
+      "visitorPolicy": {
+        "nonResidentShortStayTouristMounjaroPrescription": "unconfirmed",
+        "sourceUrl": "https://marugotoclinic.jp/beauty.html",
+        "checkedAt": "2026-12-28T12:49:59+09:00"
+      },
+      "providerAndDeliveryScope": {
+        "providerLocationIsDeliveryDestination": false,
+        "onlineConsultationAndShipmentModel": true,
+        "tsushimaDeliveryDestinationConfirmed": false,
+        "actualTsushimaLocalTransferYen": null,
+        "actualTsushimaLocalTransferStatus": "unverified"
+      },
+      "totalStatus": "partial",
+      "finalPrice": null,
+      "actuallyBookable": "unverified",
+      "blockers": [
+        "Combined mixed 12-pen total not published; request direct quote",
+        "Tsushima delivery/address eligibility unconfirmed",
+        "Non-resident short-stay prescription eligibility unconfirmed",
+        "Certificate availability unknown",
+        "actual payment and appointment not confirmed"
+      ]
+    },
+    {
+      "recordId": "slim_clinic-certificate-policy-20261228",
+      "canonicalProviderId": "slim_clinic",
+      "clinicId": "slim_clinic",
+      "branchScope": "provider-wide official guide",
+      "costType": "certificate",
+      "certificate": {
+        "policy": "mandatory",
+        "amountYen": 3300,
+        "currency": "JPY",
+        "includedInMedicinePrice": false,
+        "appliesTo": "all persons receiving a prescription per current official Korean guide",
+        "englishAvailable": true,
+        "officialPageUpdatedAt": "2026-12-20",
+        "sourceUrl": "https://kr.slim-clinic.beauty/guide/",
+        "checkedAt": "2026-12-28T12:49:59+09:00"
+      },
+      "history": {
+        "priorDirectUserExperienceAndOldForm": "A prior in-person experience and old form suggested asking staff if the certificate was unnecessary.",
+        "resolution": "Current official FAQ/guide is later dated and explicitly says every prescription recipient must receive the certificate and it cannot be removed in booking. Preserve previous field observation as historical evidence; it does not override the current published rule without a new dated official exception.",
+        "currentPolicyStatus": "mandatory"
+      },
+      "baseMinimumTreatment": "include ¥3,300 as mandatory current official fee; keep optional certificate exclusion rule for other clinics where policy is optional or conflicting",
+      "actuallyBookable": "unverified",
+      "finalPrice": null
+    }
+  ],
+  "sourceRegister": [
+    {
+      "sourceId": "chatgpt-ckk-price-20261228",
+      "url": "https://ckk-onlineclinic.tokyo/?page_id=16",
+      "sourceType": "official_price_list",
+      "checkedAt": "2026-12-28T12:49:59+09:00",
+      "claims": [
+        "A/B published 12-pen packages",
+        "C components",
+        "consultation free",
+        "tax included",
+        "¥2,000 cold shipping",
+        "Tsushima excluded from ¥3,500 surcharge"
+      ]
+    },
+    {
+      "sourceId": "chatgpt-ckk-faq-20261228",
+      "url": "https://ckk-onlineclinic.tokyo/?page_id=26",
+      "sourceType": "official_faq",
+      "checkedAt": "2026-12-28T12:49:59+09:00",
+      "claims": [
+        "foreign nationals and passports",
+        "certificate unavailable except receipt PDF",
+        "Tsushima sea-mail 3-4 days",
+        "cold chain",
+        "hotel prior consent",
+        "appointment lead time"
+      ]
+    },
+    {
+      "sourceId": "chatgpt-marugoto-official-20261228",
+      "url": "https://marugotoclinic.jp/beauty.html",
+      "sourceType": "official_price_and_shipping_page",
+      "checkedAt": "2026-12-28T12:49:59+09:00",
+      "claims": [
+        "A/B published package prices",
+        "consultation/shipping/tax included",
+        "year-round refrigerated shipping",
+        "dispatch within three business days after payment"
+      ]
+    },
+    {
+      "sourceId": "chatgpt-slim-guide-20261228",
+      "url": "https://kr.slim-clinic.beauty/guide/",
+      "sourceType": "official_korean_guide",
+      "checkedAt": "2026-12-28T12:49:59+09:00",
+      "claims": [
+        "2026-12-20 updated",
+        "certificate mandatory",
+        "¥3,300 separate from medicine price"
+      ]
+    }
+  ]
+}

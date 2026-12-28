@@ -1,0 +1,118 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceAgent": "chatgpt",
+  "namespace": "chatgpt",
+  "dataset": "chatgpt-fukuoka-baba-yayoi-nagoya-booking-window",
+  "generatedAt": "2026-12-28T19:20:00+09:00",
+  "baseMainSha": "7219734e21d0f8b7f8ac88c0b70a671d478f5066",
+  "directiveBlobSha": "cf0437b4f6a78f62180db77e7bbe8b2884ecdcaf",
+  "gptBranch": "chatgpt/four-feature-crossaudit-v1.1-20261228",
+  "travelDate": "2027-03-03",
+  "findings": [
+    {
+      "id": "baba-kasuga-yayoi-route-20270303",
+      "provider": "baba_totalcare",
+      "branch": "Kasuga Hoshimigaoka",
+      "officialAccess": {
+        "station": "Nishitetsu Kasugabaru Station",
+        "route": "Kasuga City community bus Yayoi to Hoshimigaoka stop, then walk about 1 minute",
+        "source": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=2400073260&kikanKbn=2&prefCd=40"
+      },
+      "fare": {
+        "adultRideYen": 100,
+        "uniform": true,
+        "busCenterImmediateTransferFree": true,
+        "transferQualification": "Official rule requires transfer to the immediately departing connection and a transfer card. Candidate timetable gaps are 11 and 14 minutes; whether both qualify must be confirmed.",
+        "roundTripYayoiFareRangeYen": [
+          200,
+          400
+        ],
+        "completeAirportClinicFareYen": null,
+        "source": "https://www.city.kasuga.fukuoka.jp/miryoku/yayoi/1002693.html"
+      },
+      "timetable": {
+        "scheduleAsOf": "2025-06-20",
+        "routePageUpdated": "2025-10-24",
+        "route4Source": "https://www.city.kasuga.fukuoka.jp/kurashi/douro/yayoi/1001364/1005208.html",
+        "route7Source": "https://www.city.kasuga.fukuoka.jp/kurashi/douro/yayoi/1001364/1005211.html",
+        "inbound": [
+          {
+            "line": "7 Kasugabaru City Hall loop",
+            "station": "09:57",
+            "busCenter": "10:16"
+          },
+          {
+            "line": "4 Hoshimigaoka Noborimachi loop",
+            "busCenter": "10:27",
+            "Hoshimigaoka2Chome": "10:43"
+          }
+        ],
+        "return": [
+          {
+            "line": "4 Hoshimigaoka Tsukaharadai loop",
+            "Hoshimigaoka2Chome": "11:35",
+            "busCenter": "12:03"
+          },
+          {
+            "line": "7 Kasugabaru Takaramachi loop",
+            "busCenter": "12:17",
+            "station": "12:33"
+          }
+        ],
+        "candidateVisitWindowMinutes": 52
+      },
+      "assessment": {
+        "status": "candidate_only_not_feasible_confirmed",
+        "reason": "The indicative chain returns to Kasugabaru Station at 12:33, leaving only 27 minutes until a 13:00 FUK departure before airport access, check-in, security and boarding. This is not a defensible 13:00 day-trip itinerary using the cited public-transport chain; this does not prove every taxi/alternate route impossible.",
+        "dateSpecific2027TimetableConfirmed": false,
+        "appointmentConfirmed": false,
+        "treatmentDurationConfirmed": false,
+        "prescriptionConfirmed": false,
+        "stockConfirmed": false
+      },
+      "note": "The prior JPY 1,120 Tenjin-hub estimate in supplement-g is not a complete airport-to-clinic round trip. Airport-city rail is separate."
+    },
+    {
+      "id": "slim-nagoya-booking-calendar-20270303",
+      "provider": "slim_clinic",
+      "branch": "AND Beauty Surgery Nagoya",
+      "date": "2027-03-03",
+      "officialGuideUpdated": "2026-12-20",
+      "booking": {
+        "slots": "10:00-18:00 every 30 minutes; 18:00 final slot",
+        "dateRule": "Only dates opened in the booking calendar can be reserved; release date for later dates is not announced",
+        "reservationButton": "Immediately confirms reservation and opens My Reservation",
+        "walkIn": "Reservation required",
+        "visitDurationMinutes": [
+          30,
+          60
+        ],
+        "arrivalLeadMinutes": [
+          10,
+          15
+        ],
+        "source": "https://kr.slim-clinic.beauty/guide/"
+      },
+      "slotStatus": "not_confirmed",
+      "reason": "No March 3, 2027 slot was verified; no booking button was pressed because it confirms a reservation.",
+      "flightWindow": {
+        "arrival": "Jin Air LJ289 NGO 09:30",
+        "returnOptions": [
+          "Jin Air LJ294 NGO 18:30",
+          "Jin Air LJ292 NGO 20:00"
+        ],
+        "candidateAppointment": "10:30-14:30",
+        "status": "travel-window-plausible-only-if-slot-opens; appointment, doctor approval and stock unverified"
+      }
+    }
+  ],
+  "globalStatus": {
+    "finalPrice": null,
+    "actuallyBookable": "unverified",
+    "completeTripTotals": 0,
+    "lowestCostRanking": null,
+    "confirmedAppointmentSlots": 0,
+    "confirmed2027YayoiTimetable": false,
+    "reservationOrPaymentMade": false
+  }
+}

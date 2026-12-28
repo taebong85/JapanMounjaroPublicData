@@ -1,0 +1,310 @@
+{
+  "schemaVersion": "1.2.0",
+  "sourceAgent": "chatgpt",
+  "checkedAt": "2026-12-28T14:50:00+09:00",
+  "baseMainSha": "7219734e21d0f8b8f7ac88c0b70a671d478f5066",
+  "feature": "F1_ai_crosscheck",
+  "recordCount": 14,
+  "summary": {
+    "consistent": 5,
+    "conflicting": 0,
+    "single_source": 7,
+    "unverified": 2,
+    "not_checked": 0
+  },
+  "records": [
+    {
+      "recordId": "gpt12x-001",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "comparisonKey": {
+        "clinicId": "ckk_online",
+        "city": "Tokyo",
+        "dose": "7.5mg",
+        "pens": 12,
+        "periodMonths": 3,
+        "consultationMode": "online",
+        "pickup": "cold_delivery"
+      },
+      "fieldName": "price.7.5mg.12pens",
+      "value": 64500,
+      "currency": "JPY",
+      "status": "consistent",
+      "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=16",
+      "evidenceTier": "official",
+      "notes": [
+        "공식 3개월 12펜. Pickle·Muse 동일 조건 관측과 일치."
+      ]
+    },
+    {
+      "recordId": "gpt12x-002",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "comparisonKey": {
+        "clinicId": "ckk_online",
+        "city": "Tokyo",
+        "dose": "10mg",
+        "pens": 12,
+        "periodMonths": 3,
+        "consultationMode": "online",
+        "pickup": "cold_delivery"
+      },
+      "fieldName": "price.10mg.12pens",
+      "value": 82500,
+      "currency": "JPY",
+      "status": "consistent",
+      "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=16",
+      "evidenceTier": "official",
+      "notes": [
+        "공식 3개월 12펜. Pickle·Muse 동일 조건 관측과 일치."
+      ]
+    },
+    {
+      "recordId": "gpt12x-003",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "comparisonKey": {
+        "clinicId": "koyomi_clinic",
+        "visitorType": "overseas_short_term",
+        "consultationMode": "online"
+      },
+      "fieldName": "visitor.maxPrescriptionMonths",
+      "value": 1,
+      "currency": "JPY",
+      "status": "consistent",
+      "sourceUrl": "https://koyomi-clinic.com/blogs/news/overseas-patients-prescription-period-202612",
+      "evidenceTier": "official",
+      "notes": [
+        "2026-12-25 공지: 해외 방문객 최대 1개월. 장기체류·일본거주·정기통원 예외는 의사 판단."
+      ]
+    },
+    {
+      "recordId": "gpt12x-004",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "comparisonKey": {
+        "clinicId": "koyomi_clinic",
+        "dose": "all"
+      },
+      "fieldName": "orders.newOrders",
+      "value": "resumed_2026-12-14",
+      "currency": null,
+      "status": "single_source",
+      "sourceUrl": "https://koyomi-clinic.com/blogs/news/mounjaro-order-resume-202612",
+      "evidenceTier": "official",
+      "notes": [
+        "12-21 게시 공지상 신규 주문 재개. 실제 재고/주문/결제 미확인."
+      ]
+    },
+    {
+      "recordId": "gpt12x-005",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "comparisonKey": {
+        "clinicId": "koyomi_clinic",
+        "destination": "Tsushima",
+        "pickup": "delivery"
+      },
+      "fieldName": "pickup.tsushimaDelivery",
+      "value": "suspended",
+      "currency": null,
+      "status": "single_source",
+      "sourceUrl": "https://koyomi-clinic.com/blogs/news/mounjaro-order-resume-202612",
+      "evidenceTier": "official",
+      "notes": [
+        "쓰시마 배송 중단. 신규 주문 재개와 구분."
+      ]
+    },
+    {
+      "recordId": "gpt12x-006",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "comparisonKey": {
+        "clinicId": "lpc_tenjin",
+        "city": "Fukuoka",
+        "dose": "7.5mg",
+        "pens": 4,
+        "periodMonths": 1,
+        "consultationMode": "clinic",
+        "pickup": "unknown"
+      },
+      "fieldName": "price.7.5mg.4pens",
+      "value": 27000,
+      "currency": "JPY",
+      "status": "consistent",
+      "sourceUrl": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/",
+      "evidenceTier": "official",
+      "notes": [
+        "공식 세금 포함 4펜. 해외거주자 초진료 ¥4,000."
+      ]
+    },
+    {
+      "recordId": "gpt12x-007",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "comparisonKey": {
+        "clinicId": "lpc_tenjin",
+        "city": "Fukuoka",
+        "dose": "10mg",
+        "pens": 4,
+        "periodMonths": 1,
+        "consultationMode": "clinic",
+        "pickup": "unknown"
+      },
+      "fieldName": "price.10mg.4pens",
+      "value": 33000,
+      "currency": "JPY",
+      "status": "consistent",
+      "sourceUrl": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/",
+      "evidenceTier": "official",
+      "notes": [
+        "공식 세금 포함 4펜. 처방량은 의사 판단."
+      ]
+    },
+    {
+      "recordId": "gpt12x-008",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "comparisonKey": {
+        "clinicId": "lpc_tenjin",
+        "visitorType": "short_term_nonresident"
+      },
+      "fieldName": "visitor.nonResidentPrescription",
+      "value": "unconfirmed",
+      "currency": null,
+      "status": "unverified",
+      "sourceUrl": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/",
+      "evidenceTier": "official",
+      "notes": [
+        "해외거주자 초진료가 있다고 해서 단기 방문객 처방 자격까지 확인된 것은 아님."
+      ]
+    },
+    {
+      "recordId": "gpt12x-009",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "comparisonKey": {
+        "clinicId": "baba_totalcare",
+        "city": "Kasuga Fukuoka",
+        "dose": "7.5mg",
+        "pens": 2,
+        "periodMonths": 0,
+        "consultationMode": "in_person",
+        "pickup": "clinic_pickup"
+      },
+      "fieldName": "price.7.5mg.2pens",
+      "value": 12000,
+      "currency": "JPY",
+      "status": "single_source",
+      "sourceUrl": "https://baba-totalcareclinic.com/jiyu/",
+      "evidenceTier": "official",
+      "notes": [
+        "공식 2펜 단위 가격. 12펜 패키지 가격 아님."
+      ]
+    },
+    {
+      "recordId": "gpt12x-010",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "comparisonKey": {
+        "clinicId": "baba_totalcare",
+        "city": "Kasuga Fukuoka",
+        "dose": "10mg+"
+      },
+      "fieldName": "stock.10mg_plus",
+      "value": "preconsultation_required_no_stock_displayed",
+      "currency": null,
+      "status": "single_source",
+      "sourceUrl": "https://baba-totalcareclinic.com/jiyu/",
+      "evidenceTier": "official",
+      "notes": [
+        "공식 안내: 10mg 이상은 재고가 없어 LINE 사전 상담. 실시간 재고는 미확인."
+      ]
+    },
+    {
+      "recordId": "gpt12x-011",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "comparisonKey": {
+        "clinicId": "marugoto_beauty",
+        "city": "Shinagawa Tokyo",
+        "dose": "7.5mg",
+        "pens": 12,
+        "periodMonths": 3,
+        "consultationMode": "online_or_clinic",
+        "pickup": "delivery"
+      },
+      "fieldName": "price.7.5mg.12pens",
+      "value": 70500,
+      "currency": "JPY",
+      "status": "single_source",
+      "sourceUrl": "https://www.marugotoclinic.jp/beauty.html",
+      "evidenceTier": "official",
+      "notes": [
+        "공식 12펜. 진찰료·배송료·세금 포함."
+      ]
+    },
+    {
+      "recordId": "gpt12x-012",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "comparisonKey": {
+        "clinicId": "marugoto_beauty",
+        "city": "Shinagawa Tokyo",
+        "dose": "10mg",
+        "pens": 12,
+        "periodMonths": 3,
+        "consultationMode": "online_or_clinic",
+        "pickup": "delivery"
+      },
+      "fieldName": "price.10mg.12pens",
+      "value": 92500,
+      "currency": "JPY",
+      "status": "single_source",
+      "sourceUrl": "https://www.marugotoclinic.jp/beauty.html",
+      "evidenceTier": "official",
+      "notes": [
+        "공식 12펜. 진찰료·배송료·세금 포함."
+      ]
+    },
+    {
+      "recordId": "gpt12x-013",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "comparisonKey": {
+        "clinicId": "marugoto_beauty",
+        "dosePlan": "10mg_4pens_plus_12.5mg_8pens",
+        "pens": 12,
+        "periodMonths": 3
+      },
+      "fieldName": "price.C.mixed12pens",
+      "value": null,
+      "currency": null,
+      "status": "unverified",
+      "sourceUrl": "https://www.marugotoclinic.jp/beauty.html",
+      "evidenceTier": "official",
+      "notes": [
+        "혼합 C 공식 패키지 가격 게시 근거 없음."
+      ]
+    },
+    {
+      "recordId": "gpt12x-014",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "comparisonKey": {
+        "clinicId": "Mounjaro",
+        "product": "Mounjaro",
+        "document": "package_insert"
+      },
+      "fieldName": "packageInsert.latestRevision",
+      "value": "2026-12-23",
+      "currency": null,
+      "status": "single_source",
+      "sourceUrl": "https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/2499422G1024_1",
+      "evidenceTier": "official",
+      "notes": [
+        "PMDA 제품정보 페이지에서 2026-12-23 개정 첨부문서 링크 확인."
+      ]
+    }
+  ]
+}

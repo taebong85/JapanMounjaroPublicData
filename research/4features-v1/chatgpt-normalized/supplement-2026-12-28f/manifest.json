@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceAgent": "chatgpt",
+  "namespace": "chatgpt",
+  "dataset": "chatgpt-cross-team-cost-gap-triage",
+  "generatedAt": "2026-12-28T12:59:15+09:00",
+  "baseMainSha": "7219734e21d0f8b7f8ac88c0b70a671d478f5066",
+  "gptBranch": "chatgpt/four-feature-crossaudit-v1.1-20261228",
+  "fileCount": 2,
+  "totalFileCount": 3,
+  "totalBytes": 12975,
+  "files": [
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-28f/cost-gap-triage.json",
+      "bytes": 6628,
+      "sha256": "5f5b6a732ab154846ff55958e020ddaac3ee15bbcf7f0822e5a45ce662168629",
+      "recordCount": 15
+    },
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-28f/2026-12-28-cost-gap-triage-report.md",
+      "bytes": 6347,
+      "sha256": "2be63a3227358e201188aee157a90af33678eb1480bb4d78b2ccf831502da1b5",
+      "recordCount": null
+    }
+  ]
+}

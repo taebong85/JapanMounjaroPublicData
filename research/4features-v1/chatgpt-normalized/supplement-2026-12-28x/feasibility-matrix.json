@@ -1,0 +1,681 @@
+{
+  "schemaVersion": "1.2.0",
+  "sourceAgent": "chatgpt",
+  "checkedAt": "2026-12-28T14:50:00+09:00",
+  "baseMainSha": "7219734e21d0f8b8f7ac88c0b70a671d478f5066",
+  "feature": "F3_feasibility_matrix",
+  "recordCount": 12,
+  "summary": {
+    "feasible": 0,
+    "conditional": 0,
+    "pending": 9,
+    "infeasible": 3
+  },
+  "clinicConditions": [
+    {
+      "clinicId": "ckk_online",
+      "city": "Tokyo",
+      "visitorPolicy": "foreign_nationality_accepted; nonresident_short_term_prescription_unconfirmed",
+      "consultation": "online_video",
+      "prescription": "doctor_decides",
+      "stock": "unknown",
+      "pickup": "refrigerated_delivery_or_hotel; office_hold_by_tracking",
+      "coldChain": "cold_chain_claimed_by_clinic",
+      "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=26"
+    },
+    {
+      "clinicId": "lpc_tenjin",
+      "city": "Fukuoka",
+      "visitorPolicy": "overseas_resident_fee_published; visitor_eligibility_unconfirmed",
+      "consultation": "doctor_consult",
+      "prescription": "doctor_decides_dose_and_quantity",
+      "stock": "live_stock_unknown",
+      "pickup": "not_verified",
+      "coldChain": "not_verified",
+      "sourceUrl": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/"
+    },
+    {
+      "clinicId": "baba_totalcare",
+      "city": "Fukuoka",
+      "visitorPolicy": "short_term_nonresident_unconfirmed",
+      "consultation": "in_person_mandatory",
+      "prescription": "doctor_decides",
+      "stock": "7.5mg_and_below_takeaway_if_stock; 10mg_plus_preconsultation_no_stock_statement",
+      "pickup": "clinic_pickup_or_cool_delivery",
+      "coldChain": "cool_delivery_if_shipped",
+      "sourceUrl": "https://baba-totalcareclinic.com/jiyu/"
+    },
+    {
+      "clinicId": "koyomi_clinic",
+      "city": "online/Japan",
+      "visitorPolicy": "overseas_visitor_max_1_month_except_resident_longstay_or_regular_followup",
+      "consultation": "online",
+      "prescription": "doctor_decides_with_1_month_visitor_cap",
+      "stock": "live_stock_unknown; orders_resumed",
+      "pickup": "Tsushima_delivery_suspended",
+      "coldChain": "unknown",
+      "sourceUrl": "https://koyomi-clinic.com/blogs/news/overseas-patients-prescription-period-202612"
+    }
+  ],
+  "transportObservations": [
+    {
+      "recordId": "gpt12x-route-01",
+      "routeId": "PUS-KIX-PUS",
+      "transportType": "ferry",
+      "date": "2027-02-15/2027-03-02",
+      "outbound": null,
+      "return": null,
+      "verdict": "infeasible",
+      "sourceUrl": "https://www.panstarcruise.com/support/notice/321",
+      "notes": [
+        "미라클호 도크 2027-02-11~03-02."
+      ]
+    },
+    {
+      "recordId": "gpt12x-route-02",
+      "routeId": "PUS-KIX-PUS",
+      "transportType": "ferry",
+      "date": "2027-03-03",
+      "outbound": "수요일 부산발 항차 표기 없음",
+      "return": "오사카발 월/수/금 17:00 출항",
+      "verdict": "infeasible",
+      "sourceUrl": "https://www.panstarcruise.com/product/osaka/info?lang=ko",
+      "notes": [
+        "도크 종료·재개 예정일만으로 동일일 왕복 불가. 예약 재개/좌석 미확인."
+      ]
+    },
+    {
+      "recordId": "gpt12x-route-03",
+      "routeId": "PUS-HIT-PUS",
+      "transportType": "ferry",
+      "date": "2027-03-03",
+      "outbound": "08:40-09:50 일반 일정표",
+      "return": "2027년 1월 이후 16:40 귀국은 화/목/토만 표기",
+      "verdict": "pending",
+      "sourceUrl": "https://panstarcruise.com/product/daemado/info",
+      "notes": [
+        "수요일 귀국 항차 미확인. 날짜별 실제 예약 가능 여부 미확인."
+      ]
+    },
+    {
+      "recordId": "gpt12x-route-04",
+      "routeId": "ICN-FUK-ICN",
+      "transportType": "flight",
+      "date": "2027-02-15/2027-03-03",
+      "outbound": null,
+      "return": null,
+      "verdict": "pending",
+      "sourceUrl": "https://cargo.jejuair.net/cargo/board/boardRead.do?menuCode=MNUANY_BRD&msgIdx=120841&routeType=I&typeCode=01",
+      "notes": [
+        "제주항공 W26 공식 스케줄 유효기간 2026-10-25~2027-03-27 확인. 날짜별 여객편·귀국편 조합·결제가는 미확인."
+      ]
+    },
+    {
+      "recordId": "gpt12x-route-05",
+      "routeId": "ICN-NGO-ICN",
+      "transportType": "flight",
+      "date": "2027-02-15/2027-03-03",
+      "outbound": null,
+      "return": null,
+      "verdict": "pending",
+      "sourceUrl": "https://cargo.jejuair.net/cargo/board/boardRead.do?menuCode=MNUANY_BRD&msgIdx=120841&routeType=I&typeCode=01",
+      "notes": [
+        "날짜별 왕복 항공권과 결제 직전 가격 미확인."
+      ]
+    }
+  ],
+  "records": [
+    {
+      "recordId": "gpt12x-feas-1",
+      "clinicId": "ckk_online",
+      "scenarioId": "A",
+      "travelWindow": [
+        "2027-02-15",
+        "2027-03-03"
+      ],
+      "outbound": {
+        "status": "pending"
+      },
+      "return": {
+        "status": "pending"
+      },
+      "clinicHours": {
+        "status": "pending"
+      },
+      "appointment": {
+        "status": "pending"
+      },
+      "visitorPolicy": {
+        "status": "pending",
+        "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=26"
+      },
+      "prescription": {
+        "status": "pending",
+        "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=26"
+      },
+      "stock": {
+        "status": "pending",
+        "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=26"
+      },
+      "pickup": {
+        "status": "pending",
+        "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=26"
+      },
+      "coldChain": {
+        "status": "pending",
+        "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=26"
+      },
+      "verdict": "pending",
+      "actuallyBookable": "unverified",
+      "notes": [
+        "왕복·진료 예약·처방·재고·수령까지 동일 일정으로 확인되지 않음."
+      ]
+    },
+    {
+      "recordId": "gpt12x-feas-2",
+      "clinicId": "ckk_online",
+      "scenarioId": "B",
+      "travelWindow": [
+        "2027-02-15",
+        "2027-03-03"
+      ],
+      "outbound": {
+        "status": "pending"
+      },
+      "return": {
+        "status": "pending"
+      },
+      "clinicHours": {
+        "status": "pending"
+      },
+      "appointment": {
+        "status": "pending"
+      },
+      "visitorPolicy": {
+        "status": "pending",
+        "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=26"
+      },
+      "prescription": {
+        "status": "pending",
+        "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=26"
+      },
+      "stock": {
+        "status": "pending",
+        "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=26"
+      },
+      "pickup": {
+        "status": "pending",
+        "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=26"
+      },
+      "coldChain": {
+        "status": "pending",
+        "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=26"
+      },
+      "verdict": "pending",
+      "actuallyBookable": "unverified",
+      "notes": [
+        "왕복·진료 예약·처방·재고·수령까지 동일 일정으로 확인되지 않음."
+      ]
+    },
+    {
+      "recordId": "gpt12x-feas-3",
+      "clinicId": "ckk_online",
+      "scenarioId": "C",
+      "travelWindow": [
+        "2027-02-15",
+        "2027-03-03"
+      ],
+      "outbound": {
+        "status": "pending"
+      },
+      "return": {
+        "status": "pending"
+      },
+      "clinicHours": {
+        "status": "pending"
+      },
+      "appointment": {
+        "status": "pending"
+      },
+      "visitorPolicy": {
+        "status": "pending",
+        "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=26"
+      },
+      "prescription": {
+        "status": "pending",
+        "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=26"
+      },
+      "stock": {
+        "status": "pending",
+        "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=26"
+      },
+      "pickup": {
+        "status": "pending",
+        "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=26"
+      },
+      "coldChain": {
+        "status": "pending",
+        "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=26"
+      },
+      "verdict": "pending",
+      "actuallyBookable": "unverified",
+      "notes": [
+        "왕복·진료 예약·처방·재고·수령까지 동일 일정으로 확인되지 않음."
+      ]
+    },
+    {
+      "recordId": "gpt12x-feas-4",
+      "clinicId": "lpc_tenjin",
+      "scenarioId": "A",
+      "travelWindow": [
+        "2027-02-15",
+        "2027-03-03"
+      ],
+      "outbound": {
+        "status": "pending"
+      },
+      "return": {
+        "status": "pending"
+      },
+      "clinicHours": {
+        "status": "pending"
+      },
+      "appointment": {
+        "status": "pending"
+      },
+      "visitorPolicy": {
+        "status": "pending",
+        "sourceUrl": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/"
+      },
+      "prescription": {
+        "status": "pending",
+        "sourceUrl": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/"
+      },
+      "stock": {
+        "status": "pending",
+        "sourceUrl": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/"
+      },
+      "pickup": {
+        "status": "pending",
+        "sourceUrl": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/"
+      },
+      "coldChain": {
+        "status": "pending",
+        "sourceUrl": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/"
+      },
+      "verdict": "pending",
+      "actuallyBookable": "unverified",
+      "notes": [
+        "왕복·진료 예약·처방·재고·수령까지 동일 일정으로 확인되지 않음."
+      ]
+    },
+    {
+      "recordId": "gpt12x-feas-5",
+      "clinicId": "lpc_tenjin",
+      "scenarioId": "B",
+      "travelWindow": [
+        "2027-02-15",
+        "2027-03-03"
+      ],
+      "outbound": {
+        "status": "pending"
+      },
+      "return": {
+        "status": "pending"
+      },
+      "clinicHours": {
+        "status": "pending"
+      },
+      "appointment": {
+        "status": "pending"
+      },
+      "visitorPolicy": {
+        "status": "pending",
+        "sourceUrl": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/"
+      },
+      "prescription": {
+        "status": "pending",
+        "sourceUrl": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/"
+      },
+      "stock": {
+        "status": "pending",
+        "sourceUrl": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/"
+      },
+      "pickup": {
+        "status": "pending",
+        "sourceUrl": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/"
+      },
+      "coldChain": {
+        "status": "pending",
+        "sourceUrl": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/"
+      },
+      "verdict": "pending",
+      "actuallyBookable": "unverified",
+      "notes": [
+        "왕복·진료 예약·처방·재고·수령까지 동일 일정으로 확인되지 않음."
+      ]
+    },
+    {
+      "recordId": "gpt12x-feas-6",
+      "clinicId": "lpc_tenjin",
+      "scenarioId": "C",
+      "travelWindow": [
+        "2027-02-15",
+        "2027-03-03"
+      ],
+      "outbound": {
+        "status": "pending"
+      },
+      "return": {
+        "status": "pending"
+      },
+      "clinicHours": {
+        "status": "pending"
+      },
+      "appointment": {
+        "status": "pending"
+      },
+      "visitorPolicy": {
+        "status": "pending",
+        "sourceUrl": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/"
+      },
+      "prescription": {
+        "status": "pending",
+        "sourceUrl": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/"
+      },
+      "stock": {
+        "status": "pending",
+        "sourceUrl": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/"
+      },
+      "pickup": {
+        "status": "pending",
+        "sourceUrl": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/"
+      },
+      "coldChain": {
+        "status": "pending",
+        "sourceUrl": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/"
+      },
+      "verdict": "pending",
+      "actuallyBookable": "unverified",
+      "notes": [
+        "왕복·진료 예약·처방·재고·수령까지 동일 일정으로 확인되지 않음."
+      ]
+    },
+    {
+      "recordId": "gpt12x-feas-7",
+      "clinicId": "baba_totalcare",
+      "scenarioId": "A",
+      "travelWindow": [
+        "2027-02-15",
+        "2027-03-03"
+      ],
+      "outbound": {
+        "status": "pending"
+      },
+      "return": {
+        "status": "pending"
+      },
+      "clinicHours": {
+        "status": "pending"
+      },
+      "appointment": {
+        "status": "pending"
+      },
+      "visitorPolicy": {
+        "status": "pending",
+        "sourceUrl": "https://baba-totalcareclinic.com/jiyu/"
+      },
+      "prescription": {
+        "status": "pending",
+        "sourceUrl": "https://baba-totalcareclinic.com/jiyu/"
+      },
+      "stock": {
+        "status": "pending",
+        "sourceUrl": "https://baba-totalcareclinic.com/jiyu/"
+      },
+      "pickup": {
+        "status": "pending",
+        "sourceUrl": "https://baba-totalcareclinic.com/jiyu/"
+      },
+      "coldChain": {
+        "status": "pending",
+        "sourceUrl": "https://baba-totalcareclinic.com/jiyu/"
+      },
+      "verdict": "pending",
+      "actuallyBookable": "unverified",
+      "notes": [
+        "왕복·진료 예약·처방·재고·수령까지 동일 일정으로 확인되지 않음."
+      ]
+    },
+    {
+      "recordId": "gpt12x-feas-8",
+      "clinicId": "baba_totalcare",
+      "scenarioId": "B",
+      "travelWindow": [
+        "2027-02-15",
+        "2027-03-03"
+      ],
+      "outbound": {
+        "status": "pending"
+      },
+      "return": {
+        "status": "pending"
+      },
+      "clinicHours": {
+        "status": "pending"
+      },
+      "appointment": {
+        "status": "pending"
+      },
+      "visitorPolicy": {
+        "status": "pending",
+        "sourceUrl": "https://baba-totalcareclinic.com/jiyu/"
+      },
+      "prescription": {
+        "status": "pending",
+        "sourceUrl": "https://baba-totalcareclinic.com/jiyu/"
+      },
+      "stock": {
+        "status": "pending",
+        "sourceUrl": "https://baba-totalcareclinic.com/jiyu/"
+      },
+      "pickup": {
+        "status": "pending",
+        "sourceUrl": "https://baba-totalcareclinic.com/jiyu/"
+      },
+      "coldChain": {
+        "status": "pending",
+        "sourceUrl": "https://baba-totalcareclinic.com/jiyu/"
+      },
+      "verdict": "pending",
+      "actuallyBookable": "unverified",
+      "notes": [
+        "왕복·진료 예약·처방·재고·수령까지 동일 일정으로 확인되지 않음."
+      ]
+    },
+    {
+      "recordId": "gpt12x-feas-9",
+      "clinicId": "baba_totalcare",
+      "scenarioId": "C",
+      "travelWindow": [
+        "2027-02-15",
+        "2027-03-03"
+      ],
+      "outbound": {
+        "status": "pending"
+      },
+      "return": {
+        "status": "pending"
+      },
+      "clinicHours": {
+        "status": "pending"
+      },
+      "appointment": {
+        "status": "pending"
+      },
+      "visitorPolicy": {
+        "status": "pending",
+        "sourceUrl": "https://baba-totalcareclinic.com/jiyu/"
+      },
+      "prescription": {
+        "status": "pending",
+        "sourceUrl": "https://baba-totalcareclinic.com/jiyu/"
+      },
+      "stock": {
+        "status": "pending",
+        "sourceUrl": "https://baba-totalcareclinic.com/jiyu/"
+      },
+      "pickup": {
+        "status": "pending",
+        "sourceUrl": "https://baba-totalcareclinic.com/jiyu/"
+      },
+      "coldChain": {
+        "status": "pending",
+        "sourceUrl": "https://baba-totalcareclinic.com/jiyu/"
+      },
+      "verdict": "pending",
+      "actuallyBookable": "unverified",
+      "notes": [
+        "왕복·진료 예약·처방·재고·수령까지 동일 일정으로 확인되지 않음."
+      ]
+    },
+    {
+      "recordId": "gpt12x-feas-10",
+      "clinicId": "koyomi_clinic",
+      "scenarioId": "A",
+      "travelWindow": [
+        "2027-02-15",
+        "2027-03-03"
+      ],
+      "outbound": {
+        "status": "pending"
+      },
+      "return": {
+        "status": "pending"
+      },
+      "clinicHours": {
+        "status": "pending"
+      },
+      "appointment": {
+        "status": "pending"
+      },
+      "visitorPolicy": {
+        "status": "verified_restricted",
+        "sourceUrl": "https://koyomi-clinic.com/blogs/news/overseas-patients-prescription-period-202612"
+      },
+      "prescription": {
+        "status": "infeasible_for_3month_12pen",
+        "sourceUrl": "https://koyomi-clinic.com/blogs/news/overseas-patients-prescription-period-202612"
+      },
+      "stock": {
+        "status": "pending",
+        "sourceUrl": "https://koyomi-clinic.com/blogs/news/overseas-patients-prescription-period-202612"
+      },
+      "pickup": {
+        "status": "pending",
+        "sourceUrl": "https://koyomi-clinic.com/blogs/news/overseas-patients-prescription-period-202612"
+      },
+      "coldChain": {
+        "status": "pending",
+        "sourceUrl": "https://koyomi-clinic.com/blogs/news/overseas-patients-prescription-period-202612"
+      },
+      "verdict": "infeasible",
+      "actuallyBookable": "unverified",
+      "notes": [
+        "해외 단기 방문객 최대 1개월 제한으로 A/B/C 3개월·12펜 계획과 불일치."
+      ]
+    },
+    {
+      "recordId": "gpt12x-feas-11",
+      "clinicId": "koyomi_clinic",
+      "scenarioId": "B",
+      "travelWindow": [
+        "2027-02-15",
+        "2027-03-03"
+      ],
+      "outbound": {
+        "status": "pending"
+      },
+      "return": {
+        "status": "pending"
+      },
+      "clinicHours": {
+        "status": "pending"
+      },
+      "appointment": {
+        "status": "pending"
+      },
+      "visitorPolicy": {
+        "status": "verified_restricted",
+        "sourceUrl": "https://koyomi-clinic.com/blogs/news/overseas-patients-prescription-period-202612"
+      },
+      "prescription": {
+        "status": "infeasible_for_3month_12pen",
+        "sourceUrl": "https://koyomi-clinic.com/blogs/news/overseas-patients-prescription-period-202612"
+      },
+      "stock": {
+        "status": "pending",
+        "sourceUrl": "https://koyomi-clinic.com/blogs/news/overseas-patients-prescription-period-202612"
+      },
+      "pickup": {
+        "status": "pending",
+        "sourceUrl": "https://koyomi-clinic.com/blogs/news/overseas-patients-prescription-period-202612"
+      },
+      "coldChain": {
+        "status": "pending",
+        "sourceUrl": "https://koyomi-clinic.com/blogs/news/overseas-patients-prescription-period-202612"
+      },
+      "verdict": "infeasible",
+      "actuallyBookable": "unverified",
+      "notes": [
+        "해외 단기 방문객 최대 1개월 제한으로 A/B/C 3개월·12펜 계획과 불일치."
+      ]
+    },
+    {
+      "recordId": "gpt12x-feas-12",
+      "clinicId": "koyomi_clinic",
+      "scenarioId": "C",
+      "travelWindow": [
+        "2027-02-15",
+        "2027-03-03"
+      ],
+      "outbound": {
+        "status": "pending"
+      },
+      "return": {
+        "status": "pending"
+      },
+      "clinicHours": {
+        "status": "pending"
+      },
+      "appointment": {
+        "status": "pending"
+      },
+      "visitorPolicy": {
+        "status": "verified_restricted",
+        "sourceUrl": "https://koyomi-clinic.com/blogs/news/overseas-patients-prescription-period-202612"
+      },
+      "prescription": {
+        "status": "infeasible_for_3month_12pen",
+        "sourceUrl": "https://koyomi-clinic.com/blogs/news/overseas-patients-prescription-period-202612"
+      },
+      "stock": {
+        "status": "pending",
+        "sourceUrl": "https://koyomi-clinic.com/blogs/news/overseas-patients-prescription-period-202612"
+      },
+      "pickup": {
+        "status": "pending",
+        "sourceUrl": "https://koyomi-clinic.com/blogs/news/overseas-patients-prescription-period-202612"
+      },
+      "coldChain": {
+        "status": "pending",
+        "sourceUrl": "https://koyomi-clinic.com/blogs/news/overseas-patients-prescription-period-202612"
+      },
+      "verdict": "infeasible",
+      "actuallyBookable": "unverified",
+      "notes": [
+        "해외 단기 방문객 최대 1개월 제한으로 A/B/C 3개월·12펜 계획과 불일치."
+      ]
+    }
+  ]
+}

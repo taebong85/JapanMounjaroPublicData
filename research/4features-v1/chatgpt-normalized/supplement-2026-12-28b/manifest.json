@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceAgent": "chatgpt",
+  "namespace": "chatgpt",
+  "dataset": "chatgpt-official-source-supplement-2026-12-28b",
+  "generatedAt": "2026-12-28T12:49:59+09:00",
+  "baseMainSha": "7219734e21d0f8b7f8ac88c0b70a671d478f5066",
+  "pickleHead": "22113b6556406688d805c295704dfc508540ec78",
+  "museHead": "f3656eb385a271d53b1548a818df867f79cb70dc",
+  "gptBranch": "chatgpt/four-feature-crossaudit-v1.1-20261228",
+  "fileCount": 3,
+  "totalFileCount": 4,
+  "totalBytes": 54542,
+  "files": [
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-28b/clinic-shipping-certificate-verification.json",
+      "bytes": 27954,
+      "sha256": "774f26ac2cc195f52a0118ab72b671b94268a32a959cd65d4778891bc9cefd96",
+      "recordCount": 7
+    },
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-28b/tsushima-ferry-route-crosswalk.json",
+      "bytes": 19199,
+      "sha256": "32e9c718e9b638f75e1fecf72010787a9a33108d4e86329cbdef864d3f4eba8b",
+      "recordCount": 9
+    },
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-28b/2026-12-28-supplement-report.md",
+      "bytes": 7389,
+      "sha256": "6c0dff44656700fb940a0d9969723db3eef0e6929715cd28570e12fc810aa655",
+      "recordCount": null
+    }
+  ]
+}
