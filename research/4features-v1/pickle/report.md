@@ -13,12 +13,14 @@
 
 | 기능 | 산출물 | 규모 | 핵심 수치 |
 |---|---|---|---|
-| ① AI 조사 결과 대조 센터 | `cross-check-records.json` + `cross-check-records/part-01~02.json` | 218곳 × 24필드 = **5232건** | single_source 1144 · unverified 3607 · not_checked 480 · conflicting 1 |
-| ② 총비용 미확인 항목 해결 센터 | `cost-gaps.json` + `cost-gaps/part-01~05.json` + `cost-gaps/scenario-summaries.json` | 218곳 × 3시나리오 × 11항목 = **7194건** + 요약 **654건** | unpriced 453 · partial 201 · complete 0 |
-| ③ 일본 원정 실행 가능성 자동 판정 | `trip-feasibility.json` | 코리도어 **31** · 병원 시나리오 **436** (218×2) | pending 314 · conditional 98 · infeasible 22 · feasible 2 |
-| ④ 공개 가격과 실제 결제 가격 검증 | `price-verification.json` | **414건** (항공 31·선박 7·숙박 15·병원약값 201·진찰/증명서 160) | `finalPrice` 전건 **null** (실제 결제 확인 0건) |
+| ① AI 조사 결과 대조 센터 | `cross-check-records.json` + `cross-check-records/part-01~02.json` | 218곳 × 24필드 = **5232건** | single_source 1161 · unverified 3590 · not_checked 480 · conflicting 1 ※보완 후 |
+| ② 총비용 미확인 항목 해결 센터 | `cost-gaps.json` + `cost-gaps/part-01~05.json` + `cost-gaps/scenario-summaries.json` | 218곳 × 3시나리오 × 11항목 = **7194건** + 요약 **654건** | unpriced 451 · partial 203 · complete 0 ※보완 후 |
+| ③ 일본 원정 실행 가능성 자동 판정 | `trip-feasibility.json` | 코리도어 **31** · 병원 시나리오 **436** (218×2) | pending 314 · conditional 98 · infeasible 20 · feasible 4 ※보완 후 |
+| ④ 공개 가격과 실제 결제 가격 검증 | `price-verification.json` | **414건** (항공 31·선박 7·숙박 15·병원약값 201·진찰/증명서 160) | `finalPrice` 전건 **null** · `official_published` 10·`derived_from_official` 129·`official_listed` 47·`pickle_recorded` 179 ※보완 후 |
 
-함께 제출: `report.md`(이 문서) · `unverified-and-conflicts.md` · `recommended-schemas.json` · `sources.json` · `manifest.json`.
+함께 제출: `report.md`(이 문서) · `unverified-and-conflicts.md` · `recommended-schemas.json` · `sources.json` · `manifest.json` · `supplement-2026-12-28/`(2026-12-28 보완 재검증 7파일).
+
+> ※ 2026-12-28 10:02~10:12 KST **보완 재검증(A~D + 6상태)** 을 반영했다. 위 표는 보완 후 수치다. 1~11절 본문의 세부 표 중 일부는 08:33 최초 제출 시점 값이며, 최신 수치·변경 전후는 **12절**과 `manifest.json`을 기준으로 한다.
 
 **주요 발견 요약**
 
@@ -154,7 +156,7 @@
 
 - **414건**: 항공 31(검색 목록·프로모션·과거 기록) · 선박 7 · 숙박 15(호텔·날짜 중복 제거, 15개 고유 조합) · 병원 약값 201(A/B/C) · 병원 진찰료·증명서 160.
 - 필수 필드: `productOrService`, `listedPrice`, `finalPrice`(전건 null), `currency`, `baggageIncluded`, `mandatoryFees`, `taxIncluded`, `bookingStage`, `checkedAt`, `sourceUrl`, `verificationStatus`.
-- 분류: `verificationStatus` = listing_observed 32 · official_published 5 · official_listed 43 · official_listed_conflicting 1 · derived_from_official 131 · pickle_recorded 186 · promo_advertised 7 · historical 9.
+- 분류: `verificationStatus` = listing_observed 32 · official_published 10 · official_listed 47 · official_listed_conflicting 1 · derived_from_official 129 · pickle_recorded 179 · promo_advertised 7 · historical 9. (※2026-12-28 보완 후 — 최초 제출 시점은 official_published 5·official_listed 43·derived 131·pickle_recorded 186)
 - **검색 목록가 예시**: ICN↔NGO 3/3 ₩249,200 · ICN↔KIX 3/2→3/3 1박 ₩267,700 · ICN↔KIX 3/3 당일치기 ₩271,500 · GMP↔KIX 3/3 ₩363,200 · ICN↔FUK 3/3 ₩293,500 — 모두 `bookingStage=search_listing_only`, `finalPrice=null`.
 - **선박 공시가**: 고려훼리 부산↔하카타 왕복 ₩372,510(TAX ₩72,510 별도) · 부관훼리 ₩309,812 / 얼리버드 ₩156,000 · 동해↔사카이미나토 ₩322,620.
 - **숙박 목록가**: 15곳 ₩35,830~₩225,819 (2027-02-17~18 1인1실 검색 목록가, 세금 포함 표기, `finalPrice=null`).
@@ -230,3 +232,91 @@
 | `manifest.json` | (자기 자신 제외) | — | — |
 
 작업 브랜치: `pickle/4features-v1-2026-12-28` (base `main` 8f9a7d5, 데이터 기준선 973ecb0) · PR 본문은 report.md와 동일한 요약.
+
+
+## 12. 2026-12-28 보완 재검증 (PR #34 후속 지시 — A~D + 3절 6상태)
+
+- 재확인 시각: **2026-12-28 10:02~10:12 KST** (공식 페이지·FAQ 직접 HTTP 200 확인, 일부 curl HEAD)
+- 산출물: `supplement-2026-12-28/change-records.json`(변경 기록 40건: A 30·B 4·C 4·D 1·E 1) · `reverification-summary.json` · `lodging-transfer-recheck.json` · `medicine-price-reverification.json` · `mil-clinic-paths.json` · `slim-certificate-policy.json` · `clinic-availability-status.json`
+- 기존 기록 보존: 삭제 0건. 모든 수정에 `previousValue`/`proposedValue`/`reason`/`sourceUrl`/`checkedAt`/`sourceType`/`verificationStatus`/`formula`/`unverifiedNotes`을 남겼다. `data/` 기준 데이터·다른 팀 namespace·앱 로더/화면 변경 0줄.
+
+### 12.1 A. 숙박비 ↔ 병원 왕복 교통비 분리 (전수 스크립트 30곳 중 23곳 혼입)
+
+| 구분 | 건수 | 내용 |
+|---|---:|---|
+| `lodging.extraTransferYen` 필드 보유(218곳 기준) | **30** | legacy `clinics-001~005.json`(216곳)에서도 30곳 동일 |
+| 값 > 0 → `costBreakdown.lodging.amount` ≠ `costTotals.*.lodgingYen` (**혼입 23곳**) | **23** | GPT 교차검증 지적 23건과 정확히 일치 |
+| 값 = 0 → 불일치 없음(변경 불필요) | **7** | korea_minyoung_ginza·pertica_ginza·mirai_medical_hakata·muse_hiro_hakata·sapporo_odori_park_mens·sapporo_kisui·muse_odoripark_sapporo |
+
+- 23곳 내역: Tokyo 호텔 몬토레 긴자 ¥420(8곳: aichi_east_ekimae_chain·almond_tokyo·muse_tokyo_players·muse_tokyofit·oshima_shibuya·soma_clinic·tokyo_silk + fast_clinic_omori ¥620) / Fukuoka 컴포트 호텔 하카타 ¥420(baba_totalcare)·¥520(lpc_tenjin·modena_tenjin·muse_nanairo_fukuoka) / Sapporo 삿포로 뷰 호텔 오도리 파크 ¥420(muse_clara_sapporo·sapporo_clara_beauty·sapporo_yushin_naika·sapporo_ssc_beauty)·¥580(sapporo_nishi_naika) / Kagoshima 호텔 우르빅 가고시마 ¥340(kagoshima_mitsui_chuo·kagoshima_ramyu·kagoshima_atoll·kagoshima_femtech·kagoshima_fukumoto·muse_kagoshima_mitsui).
+- 검산: 23/23에서 `hotelPriceKrw ÷ 8.2679 = lodging.amount`(반올림)이고 `lodging.amount + extraTransferYen = 기존 costTotals.lodgingYen` 일치.
+- **분리 제안(선택 필드, 하위호환)**: `costBreakdown.clinicLocalTransfer`(amount·estimated·assumption)와 `costTotals.A/B/C.clinicLocalTransferYen`. 기존 `lodging.extraTransferYen`은 **삭제하지 않고 호환 alias로 유지**. `costTotals.lodgingYen`은 숙박만으로 분리 제안(기존 합산값 유지 시 로더가 clinicLocalTransferYen을 더하지 않도록 이중 계산 금지 규칙 명시 — `recommended-schemas.json`).
+- **추정→공식 승격 금지**: extraTransferYen은 백필 당시 "대중교통·도보 왕복 추정"이며 공식 요금표·경로 확인이 없다 → `verificationStatus: "estimated"` 유지. 연구 namespace `cost-gaps`의 `localTransfer`(A/B/C) 69건 중 66건은 null/unverified → amount=extra·`estimated`로 분리 기록, **kagoshima_mitsui_chuo 3건은 기존 official 0엔(역→병원 도보)을 덮어쓰지 않고 유지 + `clinicLocalTransfer`(estimated) 병기**. `lodging` 69건 note에 순수 숙박비·분리 사실 명시.
+- **japanLocalTransport와 중복 없음(23/23)**: JLT는 공항·항만↔도시 중심 왕복(NRT↔도쿄 ¥3,000·FUK↔하카타 ¥520·CTS↔삿포로 ¥2,880·KOJ↔가고시마 ¥3,000)이고 주석에 "최종 도착역→병원 지하철·도보 비용은 별도(미포함)" 명시. pickupTransfer=0(대면 수령)와도 별개.
+- 숙박 출처 4개 호텔 URL HTTP 200 재확인(2026-12-28 10:05 KST). 동적 가격 재조회는 하지 않아 목록가(2026-12-24 20:35) 유지.
+
+### 12.2 B. 마운자로 약품 가격 4건 독립 재검증 (공식 가격표 직접 확인)
+
+| # | 병원·시나리오 | 기존 | 보완 후 | 판정 | 공식 근거 |
+|---|---|---:|---:|---|---|
+| 1 | kyoto_ginza_biyo (銀座美容クリニック京都院) · C (10mg 4펜+12.5mg 8펜) | ¥398,320 | **¥209,400** | `derived`(공식 4본 세트 산술 환산) | kyoto-sclinic.com/price-page/ (dateModified 2026-12-14): 10mg 4本セット ¥59,800 + 12.5mg 4本セット ¥74,800×2 |
+| 2 | niigata_shimura_skin (しむら皮膚科) · A (7.5mg 12펜) | ¥171,600 | **¥137,280** | `official`(한국 방문객 전용 12펜 게시가) | shimuraskinclinic.jp/beauty/diet/GLP1KOREA.html: 7.5mg 12펜 ¥137,280(20% 할인·세금 포함) |
+| 3 | niigata_shimura_skin · B (10mg 12펜) | ¥224,400 | **¥179,520** | `official`(한국 방문객 전용 12펜 게시가) | 동 페이지: 10mg 12펜 ¥179,520 |
+| 4 | online_megacli (メガクリ) · A (7.5mg 12펜) | ¥84,840 | **¥76,870** | `official`(공식 90일 게시가) | megacli.jp/2026/08/mounjaro-drug-price/ (最終更新 2026-12-06): 90日 7.5mg ¥76,870(세금·진찰료 포함, 쿨배송 ¥2,200 별도) |
+
+- 기존 4개 값의 출처 문제: kyoto는 제3자 칼럼(南多摩クリニック 2026-12-18)의 1본 정가×4, shimura A/B·megacli A는 4펜×3 단순 환산이었다. 공식 12본 패키지가 아닌 4펜×3 환산은 `derived`로만 표기하고 공식 12본 패키지로 표시하지 않았다(kyoto A/B/C는 derived 유지; shimura 12펜·megacli 90일은 공식 게시가라 official).
+- 같은 공식 페이지에서 확인된 부수 정정: kyoto 1본(通常1本 13,800/16,800/21,800)·4본 세트(49,800/59,800/74,800)·12본 derived(149,400/179,400/224,400) 및 초진료 ¥3,300(기존 0엔 오기), shimura 4펜 ¥57,200/¥74,800·초진 ¥3,300 출처 공식화, megacli 10mg(30日 35,780·90日 91,780)·12.5mg(30日 45,350·90日 120,890)·C 119,360(30日+60日 조합 derived). shimura 일반 일본 가격표(12본 154,440/201,960·送料無料)와 한국 방문객 특별가(137,280/179,520)를 구분 기록.
+- 각 건 확인 항목(용량·펜 수·기간·상담료 포함·배송료 포함·세금·일반/방문객 전용·공식 패키지/환산·처방·수령 조건)은 `supplement-2026-12-28/medicine-price-reverification.json`의 `checks`에 기록.
+- 반영: `cross-check-records`(kyoto 10필드·shimura 6필드·megacli 9필드), `price-verification.json`(4F4-0128~0130·0162·0163·0181·0290·0305·0313), `cost-gaps` medicine·consultation.
+
+### 12.3 C. MIL 클리닉 (mill_clinic_osaka) 수령 경로 2종 분리 — 공식 방문객 페이지
+
+- 전제 정정: 기존 `trip-feasibility`의 `infeasible`·"비거주 여행객 처방 불가·운영 중단 기록: unavailable"은 pickle-history `latestStatus=unavailable`(예약 가능 여부)을 비거주자 처방 불가로 일반화한 것. 공식 FAQ "일본 비거주 외국인도 처방받을 수 있나요? **네**, 외국인도 의사의 진료 후 처방받으실 수 있습니다." → 2 시나리오 `feasible`(산술 가능·외국인 가능), `actuallyBookable=unverified` 유지.
+- **경로 1 — 방문 진료·당일 수령(클리닉 수령 플랜)**: 사전 온라인 진료 불요 · 웹 예약 필요 · 국적 무관 의사 판단 · **신분증·진단서 불요**(한국어 방문객 페이지) · 재고 있으면 당일 수령 · 평일 원칙 매영업일 입고, 10박스 이상/12.5mg 이상은 방문 전 LINE 사전 문의(예약금 10,000~40,000엔, 취소 시 원칙 전액 취소 수수료), 일요일 오후·공휴일 오후 품절 위험 · 배송비 0 · 진찰료 0 · 4박스 이상 처방증명서 무료 · 12펜(6박스) 7.5mg ¥88,000·10mg ¥118,000·12.5mg ¥157,000·15mg ¥196,000.
+- **경로 2 — 출국 전 온라인 진료 후 호텔 배송(호텔 배송 플랜)**: 출국 전 온라인 진료(Google Meet, 日·英) · **진료 시작 시 여권 사진면 제시** · 출국 전 카드 결제(1회 10만엔 한도, 분할 가능, Visa/Mastercard) · 사가와 익스프레스 냉장 배송 · **호텔에 냉장 의약품 배송 사전 연락 필수**, Airbnb·프런트 상시 아님 조건부 · **수취인 이름 = 호텔 예약자 이름** · 결제 후 통상 1~2영업일 발송·약 1~2일, 수령 약 1주 전 완료 권장(당일 배송은 간사이 일부 별도) · 배송비 6박스 이하 ¥2,200·7박스 이상 ¥3,300 · 12펜 실효 합계 7.5mg **¥90,200**·10mg ¥120,200·12.5mg ¥159,200·15mg ¥198,200.
+- 공통: **1박스 = 2펜**, 최대 24박스(48펜), 정기구독은 일본 거주자 전용(여행객 해당 없음), 의사 판단·재고 조건, 현재 용량 연속 처방 가능.
+- 공식 페이지 간 불일치 병기: 홋카이도·오키나와 호텔 배송(한·일 방문객 페이지: 가능 +¥1,500 ↔ 일반 LP 영문: excl. Okinawa & Hokkaido) → `conflicting`.
+- 반영: `cross-check-records` MIL visitor 10필드·price 10필드, `price-verification` 4F4-0141~0143·0296·0297, `cost-gaps` MIL medicine·consultation·certificate, `trip-feasibility` 2 시나리오.
+
+### 12.4 D. Slim Clinic 증명서 비용 정책 — conflicting 유지
+
+- 공식 FAQ(`kr.slim-clinic.beauty/guide/`) **업데이트 2026-12-20** 확인: "3,300엔은 처방 증명서 발급 비용, 약값과는 별도, 처방을 받으시는 모든 분께 필수" · "예약할 때 고른 처방 증명서를 빼고 싶어요 — **빼실 수 없어요**" → 예약 시 제외 불가. 공식 웹에는 현장 선택 가능 문구 없음.
+- 기존 직접 이용 경험(2026-12-16, 개인정보·영수증 원문 제외 경험 기록만 보존): 현장 종이 문진표 7번 "원칙적으로 모든 분께 발행(3,300엔). ※처방 증명서가 필요하지 않으신 경우에는 스태프에게 말씀해 주세요" + 약값과 별도 ¥3,300 결제·영문 PDF 발급.
+- 두 근거를 통합하지 않고 **`conflicting` 유지**(기본 최저가 자동 포함 안 함).
+- 가격 계산 시나리오 분리: **증명서 포함**(A ¥100,500·B ¥114,900·C ¥143,900) / **제외 가능 시나리오**(A ¥97,200·B ¥111,600·C ¥140,600 — 공식 웹상 제외 불가이므로 참고 병기만).
+
+### 12.5 3절. 병원별 실제 이용 가능 여부 6개 상태 분리 (218곳)
+
+- `supplement-2026-12-28/clinic-availability-status.json`: 218곳 × `visitorPolicy`·`appointmentStatus`·`stockStatus`·`prescriptionStatus`·`pickupStatus`·`actuallyBookable`.
+- 분포: visitorPolicy eligible_verified 9·eligible_recorded 17·not_eligible 4·unconfirmed 143·not_checked 45 / appointmentStatus 대부분 booking_channel_known_slot_unverified·unverified(slim은 2월 예약 미오픈) / stockStatus 기록 있음 16·미확인 202 / prescriptionStatus doctor_decides(외국인 가능 확인 병원)·미확인 / pickupStatus clinic_pickup 18·hotel_delivery 11·둘 다 2·unverified 187 / **actuallyBookable 전 218곳 unverified**.
+- 완전한 총비용(`complete`) 시나리오 **0건** → **최저가 순위 미작성**(`lowestCostRanking: null`).
+
+### 12.6 보완 후 수치 (변경 전 → 후)
+
+| 항목 | 변경 전 | 변경 후 |
+|---|---:|---:|
+| 기능① evidenceStatus: single_source / unverified / not_checked / conflicting | 1144 / 3607 / 480 / 1 | **1161 / 3590 / 480 / 1** |
+| 기능① evidenceType: official_page / pickle_record / derived_arithmetic / pickle_cost_backfill | 63 / 649 / 315 / 39 | **93 / 633 / 318 / 36** |
+| 기능② 상태: unpriced / partial / complete | 453 / 201 / 0 | **451 / 203 / 0** |
+| 기능② 우선순위: high / medium / low | 562 / 65 / 27 | **562 / 57 / 35** |
+| 기능② verificationStatus: official / estimated / derived / pickle_cost_backfill / pickle_recorded / unverified | 1010 / 147 / 131 / 39 / 416 / 3876 | **1028 / 213 / 130 / 36 / 404 / 3808** |
+| 기능③ 판정: pending / conditional / infeasible / feasible | 314 / 98 / 22 / 2 | **314 / 98 / 20 / 4** |
+| 기능④ verificationStatus: official_published / official_listed / derived_from_official / pickle_recorded | 5 / 43 / 131 / 186 | **10 / 47 / 129 / 179** |
+| 기능④ finalPrice null | 414/414 | **414/414** |
+| complete 총비용 병원 | 0 | **0** |
+
+### 12.7 새로 추가한 공식 출처 (14건, `sources.json` `recheck2026_12_28_1000`)
+
+1. https://kyoto-sclinic.com/price-page/ — 銀座美容クリニック京都院 公式料金一覧 (HTTP 200, dateModified 2026-12-14)
+2. https://www.shimuraskinclinic.jp/beauty/diet/GLP1KOREA.html — しむら皮膚科 韓国語公式（韓国 방문객 가격） (200)
+3. https://www.shimuraskinclinic.jp/price/diet-ladysthinhair.html — しむら皮膚科 公式料金（일본 가격표） (200)
+4. https://megacli.jp/2026/08/mounjaro-drug-price/ — メガクリ 公式 마운자로 가격 (200, 最終更新 2026-12-06)
+5. https://milc.info/mnj/inbmnj/inbmnj-ko.html — MIL CLINIC OSAKA 공식 방문객 페이지(한국어) (200)
+6. https://milc.info/mnj/inbmnj/inbmnj-ja.html — MIL CLINIC OSAKA 공식 방문객 페이지(일본어) (200)
+7. https://mil-clinic.com/lp/mounjaro/ — MIL CLINIC OSAKA 공식 LP (200)
+8. https://kr.slim-clinic.beauty/guide/ — 슬림클리닉 공식 FAQ (200, 업데이트 2026-12-20)
+9. https://kr.slim-clinic.beauty/ — 슬림클리닉 공식 예약·가격 페이지 (200)
+10~13. 트립닷컴 호텔 4곳(몬토레 긴자·컴포트 호텔 하카타·삿포로 뷰 호텔 오도리 파크·호텔 우르빅 가고시마) — URL HTTP 200 재확인(가격 재조회 안 함)
+14. https://minamitama-clinic.com/contents/kyouto-mounjaro/ — 제3자 칼럼(기존 잘못된 398,320 출처 확인용, 공식 근거로 미사용) (200)
+
+`officialSources` 247 → **261건**(14건 추가), `sources.json` 갱신.

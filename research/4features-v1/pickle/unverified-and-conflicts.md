@@ -21,7 +21,7 @@
 | # | 대상 | 내용 | 상태 | 근거 |
 |---|---|---|---|---|
 | 1 | `baba_totalcare` (bookingPolicy.10mgPlus) | 일본어 自由診療 페이지: "10mg 이상은 재고 없음 → LINE 사전 상담" → 한국어 해외거주자 페이지: "10mg 이상도 예약 페이지에서 예약, 재고에 따라 준비 시간" | conflicting | https://fukuoka-medicaldiet.jp/ko/ |
-| 2 | `slim_clinic` (certificatePolicy) | 공식: 처방증명서 ¥3,300 "모든 분 필수" ↔ 2026-12-16 현장 이용 경험: 별도 결제(선택 여지) → 공식 표기·현장 이용 경험 충돌 그대로 유지 — 판단 보류 | conflicting | https://kr.slim-clinic.beauty/ |
+| 2 | `slim_clinic` (certificatePolicy) — 2026-12-28 재확인 | 공식 FAQ(업데이트 2026-12-20) "필수·예약 시 뺄 수 없음" vs 현장 문진표(12-16) "원칙 발행, 불필요 시 스태프에게 말씀" → conflicting 유지 / 기존: 처방증명서 ¥3,300 "모든 분 필수" ↔ 2026-12-16 현장 이용 경험: 별도 결제(선택 여지) | conflicting | https://kr.slim-clinic.beauty/ |
 | 3 | `ferry-busan-osaka-panstar-miracle-drydock` (operatingStatus) | 2027-02-11~2027-03-03 운항 중단(재개 3/3) — 기존 기록(공지별 종료일 구분 없음) → 공식 영문 공지(panstarcruise.com/support/notice/321): Dock Period February 11 – March 2, 2027 / Resumption March 3 ↔ 공식 일본어 공지(panstar.jp, 2026-12-24): パンスターミラクル号 2027年2月11日~3月3日 — 종료일 표기 불일치(3/2 vs 3/3). 두 | conflicting | https://www.panstarcruise.com/support/notice/321 |
 | 4 | `slim_clinic` (fee.certificate) | 공식 페이지 "처방 증명서 ¥3,300 모든 분 필수" ↔ 2026-12-16 현장 이용 경험 별도 결제(선택 여지) | conflicting (기본 최저가 자동 포함 안 함) | https://kr.slim-clinic.beauty/ · /guide/ |
 | 5 | `ecru_clinic_kyoto` (fee.additional) | 채혈 검사 ¥3,300(영문·한국어 페이지) ↔ ¥5,500(일본어 페이지) | conflicting (페이지 간 불일치) | https://ecru-clinic.com/mounjaro-en/ ↔ /menu/mounjaro/ |
@@ -30,7 +30,7 @@
 | 8 | `ckk_online` (contact.phone) | 정보 페이지에 전화번호 080-9410-5292 표기 ↔ 현 FAQ 전화 문의 불가 | conflicting | https://ckk-onlineclinic.tokyo/?page_id=26 |
 | 9 | `kireipas_online` (deliveryFee) | 배송비 기존 기록 ↔ 공식 페이지 상충 미확정 | conflicting | 공식 페이지 |
 
-### 2-2. 기존 데이터 내부 불일치 (기능② 비용 산정 관련 — 자동 계산)
+### 2-2. 기존 데이터 내부 불일치 (기능② 비용 산정 관련 — 자동 계산) → **2026-12-28 보완 재검증으로 해결(아래 §9-1)**
 
 | clinicId | 항목 | 기존 costBreakdown 값 | candidateTotals 값 | 비고 |
 |---|---|---|---|---|
@@ -39,7 +39,7 @@
 | `niigata_shimura_skin` | 시나리오 B 약값 | 224,400 | 179,520 | 두 백필 값 불일치 — 조사 우선 확인 대상 |
 | `online_megacli` | 시나리오 A 약값 | 84,840 | 76,870 | 두 백필 값 불일치 — 조사 우선 확인 대상 |
 
-### 2-3. 숙박비: costBreakdown.lodging ↔ costTotals.lodgingYen 불일치 (23곳)
+### 2-3. 숙박비: costBreakdown.lodging ↔ costTotals.lodgingYen 불일치 (23곳) → **2026-12-28 보완 재검증으로 원인 확인·분리(아래 §9-2)**
 
 | clinicId | costBreakdown.lodging | costTotals.lodgingYen |
 |---|---|---|
@@ -399,3 +399,40 @@
 - 기능③ `verdict`: feasible / conditional / pending / infeasible. `arithmeticFeasible`(산술)과 `actuallyBookable`(예약 확인, 전건 unverified) 분리.
 - 기능④ `verificationStatus`: listing_observed / official_listed / official_listed_conflicting / official_published / promo_advertised / historical / derived_from_official / pickle_recorded / unverified. `finalPrice` 전건 null.
 
+
+## 9. 2026-12-28 보완 재검증 결과 (PR #34 후속 — 변경 전후·해결/잔존)
+
+### 9-1. §2-2 내부 불일치 4건 — 해결 (공식 가격표 기준)
+
+| clinicId | 항목 | 기존 값 | 보완 값 | 판정 | 근거 |
+|---|---|---:|---:|---|---|
+| `kyoto_ginza_biyo` | C 약값 | 398,320 | **209,400** | derived(공식 4본 세트 산술) | 공식 가격표: 10mg 4本セット ¥59,800 + 12.5mg 4本セット ¥74,800×2. 기존 398,320은 제3자 칼럼 1본 정가(29,980/34,800)×4 |
+| `niigata_shimura_skin` | A 약값 | 171,600 | **137,280** | official(한국 방문객 12펜) | 공식 한국어 방문객 페이지 7.5mg 12펜 ¥137,280(20% 할인, 세금 포함) |
+| `niigata_shimura_skin` | B 약값 | 224,400 | **179,520** | official(한국 방문객 12펜) | 공식 한국어 방문객 페이지 10mg 12펜 ¥179,520 |
+| `online_megacli` | A 약값 | 84,840 | **76,870** | official(공식 90일) | 메가クリ 공식 90日 ¥76,870(세금·진찰료 포함, 쿨배송 ¥2,200 별도) |
+
+### 9-2. §2-3 숙박비 불일치 23곳 — 원인 확인·분리 제안(전수 30곳 중 23곳)
+
+- 원인: `costBreakdown.lodging.extraTransferYen`(숙소↔클리닉 왕복 **추정**)이 `costTotals.*.lodgingYen`에 합산(amount + extra = lodgingYen). 218곳 전수에서 필드 보유 30곳 중 값>0 23곳(GPT 지적 23건과 일치)·0원 7곳(불일치 없음).
+- 분리: `costBreakdown.clinicLocalTransfer` / `costTotals.A·B·C.clinicLocalTransferYen` 선택 필드 제안. 기존 `lodging.extraTransferYen`은 삭제하지 않고 유지. 금액은 공식 요금표가 아닌 추정이므로 `estimated` 유지.
+- `japanLocalTransport`(공항↔도시 중심)와 구간이 달라 중복 없음(23/23) — JLT 주석 "최종 도착역→병원 지하철·도보 비용은 별도(미포함)". `pickupTransfer=0`(대면 수령)와도 별개.
+- 상세: `supplement-2026-12-28/lodging-transfer-recheck.json`.
+
+### 9-3. 해결된 일반화 오류 — MIL 클리닉
+
+- 기존 `trip-feasibility` mill_clinic_osaka 2 시나리오 `infeasible`("비거주 여행객 처방 불가·운영 중단 기록: unavailable") → 공식 방문객 페이지 확인 후 `feasible`(산술·외국인 가능)로 정정. `actuallyBookable=unverified` 유지.
+- 두 수령 경로를 완전히 분리: 경로 1 방문 진료·당일 수령 / 경로 2 출국 전 온라인 진료·호텔 냉장 배송. 상세: `supplement-2026-12-28/mil-clinic-paths.json`.
+
+### 9-4. 잔존 미확인·상충 (2026-12-28 기준)
+
+| 항목 | 상태 | 내용 |
+|---|---|---|
+| `slim_clinic` 처방증명서 필수 여부 | **conflicting 유지** | 공식 FAQ(업데이트 2026-12-20) "모든 분 필수·예약 시 뺄 수 없음" ↔ 2026-12-16 현장 문진표 "원칙 발행, 불필요 시 스태프에게 말씀" + 별도 ¥3,300 결제 경험. 현장 선택 가능 여부 공식 웹 근거 없음. 증명서 포함(100,500/114,900/143,900)과 제외 가능 시나리오(97,200/111,600/140,600) 분리 기록, 기본 최저가 자동 포함 안 함. |
+| MIL 홋카이도·오키나와 호텔 배송 | conflicting | 한국어·일본어 방문객 페이지: 전국 가능 +¥1,500/포장 ↔ 일반 LP 영문: excl. Okinawa & Hokkaido |
+| 23곳 clinicLocalTransfer 금액 | estimated | 숙박 백필의 추정값 — 공식 교통요금표·경로 미확인. official 승격 안 함. |
+| kyoto_ginza_biyo 외국인 방문객 처방 가능 여부 | unconfirmed | 공식 가격표에 미기재 |
+| kyoto 초진료 ¥50,000 이상 시 무료 표기 | 불명확 | "※¥50,000-以上会計の場合 カウンセリング料 無料 診察料" 원문 해석 확인 필요 |
+| MIL 예약 슬롯·현재 재고·실제 처방 승인 | unverified | 12/22 기준 2/2까지 만석(비공식), 2/15~3/3 예약 가능 여부·재고 미확인 |
+| 병원별 6상태(actuallyBookable 등) | unverified | 218곳 전부 `actuallyBookable=unverified`, `complete` 시나리오 0건 → 최저가 순위 없음 (`supplement-2026-12-28/clinic-availability-status.json`) |
+| shimura 12.5mg 가격 | 미기재 | 공식 페이지 10mg까지 — C 시나리오 약값 미확인 유지 |
+| megacli 12.5mg 1펜 | 미기재 | 공식 30日(4본) ¥45,350만 게시(÷4 비정수) → 1펜 미확인 유지 |
