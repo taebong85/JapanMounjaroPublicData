@@ -1,0 +1,556 @@
+{
+  "schemaVersion": 1,
+  "datasetId": "archive-chatgpt",
+  "collection": "archive.chatgpt",
+  "generatedAt": "2026-12-28T10:56:02+09:00",
+  "part": 7,
+  "totalParts": 7,
+  "recordType": "object",
+  "recordCount": 14,
+  "records": {
+    "clinics": [
+      {
+        "entityId": "hiro_clinic_namba_shinsaibashi",
+        "entityName": "Hiro Clinic なんば心斎橋院",
+        "sourceAgent": "chatgpt",
+        "verifiedAt": "2026-12-28T10:56:02+09:00",
+        "verificationLevel": "official_first_party_mounjaro_and_access_pages",
+        "sourceUrls": [
+          "https://www.hiro-clinic.or.jp/diet/mounjaro/",
+          "https://www.hiro-clinic.or.jp/diet/access/",
+          "https://www.hiro-clinic.or.jp/diet/price/",
+          "https://www.hiro-clinic.or.jp/diet/hotel-pickup/",
+          "https://www.hiro-clinic.or.jp/diet/en/",
+          "https://www.hiro-clinic.or.jp/diet/en/hotel-pickup/"
+        ],
+        "status": "new_branch_officially_listed_mounjaro_service_confirmed_group_price_not_branch_specific",
+        "provider": {
+          "canonicalProviderId": "hiro_clinic_nationwide",
+          "aliasOf": null,
+          "relationshipToExistingRecord": "same Hiro Clinic group as existing muse_hiro_hakata record; no clinic-index merge or duplicate ranking until canonical mapping is reconciled",
+          "languagePageDiscrepancy": "Japanese original and Japanese access page list 11 clinics including Namba; English translation still lists 10 and omits Namba. Use Japanese original as authoritative; translation appears stale."
+        },
+        "branch": {
+          "branchNameJa": "ヒロクリニック なんば心斎橋院",
+          "branchNameKo": "히로클리닉 난바 신사이바시원",
+          "address": "〒542-0085 大阪府大阪市中央区心斎橋筋2丁目7-18 プライムスクエア心斎橋 7階",
+          "city": "大阪市",
+          "prefecture": "大阪府",
+          "phone": "06-6226-8631",
+          "hours": {
+            "monday": "10:00-13:00 / 14:30-18:00",
+            "tuesday": "10:00-13:00 / afternoon closed",
+            "wednesday": "10:00-13:00 / 14:30-18:00",
+            "thursday": "10:00-13:00 / 14:30-18:00",
+            "friday": "closed",
+            "saturday": "10:00-13:00 / 14:30-18:00",
+            "sunday": "10:00-13:00 / 14:30-18:00"
+          },
+          "hoursCheckedAt": "2026-12-28T10:56:02+09:00",
+          "hoursMayChange": true
+        },
+        "branchServiceConfirmed": true,
+        "serviceEvidence": "The official Mounjaro page states in-person Mounjaro consultations are available at 11 clinics and lists Namba Shinsaibashi among those clinics.",
+        "groupPriceReference": {
+          "currency": "JPY",
+          "taxIncluded": true,
+          "branchSpecificPricePublished": false,
+          "dosePrices": {
+            "7.5mg": {
+              "perPen": 8800,
+              "fourPens": 35200,
+              "twelvePens": 105600,
+              "twelvePensBasis": "official English page displays the 12-pen total and explicitly says per-pen price multiplied by 12; not a discounted bundle"
+            },
+            "10mg": {
+              "perPen": 10900,
+              "fourPens": 43600,
+              "twelvePens": 130800,
+              "twelvePensBasis": "official English page displays the 12-pen total and explicitly says per-pen price multiplied by 12; not a discounted bundle"
+            }
+          },
+          "12_5mg": "not listed",
+          "sourceDate": "Japanese price page says per-pen and 4-pen prices; English page says prices as of Dec 2026 and states 12-pen amounts are per-pen price ×12."
+        },
+        "consultationFee": {
+          "generalStandardYen": 0,
+          "visitorSpecificYen": 3300,
+          "visitorApplicability": "explicitly listed for overseas residents and visitors",
+          "inclusionInMedicinePrice": "unknown",
+          "status": "visitor_fee_amount_confirmed_inclusion_ambiguous",
+          "note": "The standard Japanese price page says first/revisit consultation ¥0, while the visitor-specific hotel page lists ¥3,300. The English price page says consultation is included in medicine price; it is not clear whether the visitor-specific ¥3,300 is additional or included. Do not assume either in a complete total."
+        },
+        "visitorPolicy": {
+          "status": "eligible_conditional_on_doctor",
+          "preArrival": "Free service counselling and booking only; no diagnosis or prescription before arrival.",
+          "afterArrival": "Patient must be in Japan for online consultation, or attend in person.",
+          "patientMustAttend": true,
+          "doctorDeterminesPrescription": true,
+          "maxPensPublished": 12,
+          "maxPensGuaranteed": false,
+          "firstTimeMayReceiveFewer": true
+        },
+        "pickup": {
+          "clinicPickup": true,
+          "clinicPickupFeeYen": 0,
+          "hotelDelivery": true,
+          "hotelColdDeliveryYen": 1650,
+          "hokkaidoOkinawaYen": 2200,
+          "hotelMustAcceptParcel": true,
+          "guestNameMustMatchPassport": true,
+          "deliveryWindow": "after consultation through the day before checkout",
+          "refrigeratedCelsius": [
+            2,
+            8
+          ],
+          "putInFridgeImmediately": true,
+          "courierOfficeHold": false,
+          "overseasShipping": false
+        },
+        "stock": {
+          "status": "daily_fluctuating_not_live_count",
+          "groupPageStatement": "7.5mg and 10mg inventory is generally prepared but changes daily; consult booking required before stock check/reservation.",
+          "branchSpecificStock": "unconfirmed"
+        },
+        "certificate": {
+          "policy": "optional",
+          "amountYen": 11000,
+          "description": "English travel medical certificate can be issued if needed; exclude from base total unless requested."
+        },
+        "booking": {
+          "bookingUrl": "https://mypage-online-reservation.hiro-clinic.or.jp/",
+          "bookingStatus": "booking_entry_available_date_specific_slots_unconfirmed"
+        },
+        "notes": "신규로 확인한 물리 지점 1곳. 그룹 Mounjaro 진료 대상 11개 지점 목록에 포함되어 지점의 서비스 취급은 확인했지만 지점별 재고·예약 슬롯·지점별 가격은 확인하지 않았다. 기존 Muse의 muse_hiro_hakata는 같은 Hiro Clinic 그룹으로 보이나 해당 행에 canonicalProviderId가 없어 clinics[]에 새 지점을 바로 추가하지 않고 GPT archive에서 별도 보존한다. 12펜 금액은 번들 할인/별도 패키지가 아니라 단가×12. 증명서 문구는 '필요하면 발급'으로 선택 발급으로 분류한다. 일본어 공식 Mounjaro/접근 페이지는 11개 지점과 난바를 포함하지만 영어 번역 페이지는 10개 지점만 표시해 번역본이 뒤처진 것으로 보인다. 방문객 진찰료 3,300엔은 방문객 전용 페이지에 명시되어 금액은 확인되지만, 영문 가격표의 '진찰료 포함'과의 관계상 약값에 추가인지 포함인지 미확인으로 둔다."
+      }
+    ],
+    "researchHistory": [
+      {
+        "recordId": "CHATGPT-RH-0036",
+        "entityId": "hiro_clinic_namba_shinsaibashi",
+        "entityName": "Hiro Clinic 난바 신사이바시 신규 지점·방일객 정책·증명서 조건 재검증",
+        "category": "new_branch_and_visitor_policy_verification",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-28T10:56:02+09:00",
+        "sourceUrl": "https://www.hiro-clinic.or.jp/diet/mounjaro/",
+        "sourceUrls": [
+          "https://www.hiro-clinic.or.jp/diet/mounjaro/",
+          "https://www.hiro-clinic.or.jp/diet/access/",
+          "https://www.hiro-clinic.or.jp/diet/price/",
+          "https://www.hiro-clinic.or.jp/diet/hotel-pickup/",
+          "https://www.hiro-clinic.or.jp/diet/en/"
+        ],
+        "status": "new_mounjaro_branch_confirmed_group_price_and_pickup_policy_confirmed_stock_and_booking_unconfirmed",
+        "verificationLevel": "direct_official_first_party_pages",
+        "previousValue": {
+          "existingHiroBranchCountInPriorGptRecord": 10,
+          "priorHiroRecord": "muse_hiro_hakata"
+        },
+        "currentValue": {
+          "officialMounjaroClinicCount": 11,
+          "newlyIndexedBranch": "なんば心斎橋院",
+          "address": "大阪府大阪市中央区心斎橋筋2丁目7-18 プライムスクエア心斎橋 7階",
+          "branchMounjaroService": "confirmed_by_group_Mounjaro_page_and_11-clinic listing",
+          "groupPrices": {
+            "7.5mg": {
+              "perPenYen": 8800,
+              "fourPensYen": 35200,
+              "twelvePensYen": 105600,
+              "twelvePenBasis": "per-pen×12 arithmetic"
+            },
+            "10mg": {
+              "perPenYen": 10900,
+              "fourPensYen": 43600,
+              "twelvePensYen": 130800,
+              "twelvePenBasis": "per-pen×12 arithmetic"
+            },
+            "12.5mg": "unpriced"
+          },
+          "visitorConsultationFee": {
+            "standardPageYen": 0,
+            "visitorSpecificPageYen": 3300,
+            "status": "visitor_fee_amount_confirmed_inclusion_ambiguous"
+          },
+          "certificate": {
+            "policy": "optional",
+            "amountYen": 11000
+          },
+          "prescription": {
+            "maximumPublishedPens": 12,
+            "actualQuantity": "doctor decides; not guaranteed"
+          },
+          "visitorConsultation": "pre-arrival free counseling only; patient consultation after entry into Japan",
+          "pickup": "clinic pickup free; hotel refrigerated delivery ¥1,650 (Hokkaido/Okinawa ¥2,200); hotel acceptance and passport-matching guest name; no courier-office hold",
+          "stock": "daily fluctuating; branch-specific live quantity unconfirmed",
+          "canonicalResolution": "same brand group as muse_hiro_hakata; do not add a separate price-ranking provider until canonical mapping is reconciled",
+          "englishTranslationClinicCount": 10,
+          "languageDiscrepancy": "Japanese original Mounjaro/access pages list 11 clinics including Namba; English translation lists 10 and omits Namba. Japanese original is authoritative."
+        },
+        "notes": "기존 가격·정책과 일치하는 항목은 새 가격 이력으로 중복 append하지 않았다. 이번에 새로 확인한 핵심은 11번째 난바 신사이바시 지점, 증명서 '필요 시' 발급이라는 선택성, 현재 일본어 공식 Mounjaro 페이지의 11개 지점 표기다. 방문객 진찰료 0엔 vs 3,300엔은 기존 충돌을 유지한다. 일본어 원문은 11개 지점, 영어 번역본은 10개 지점으로 난바를 누락한다. 일본어 원문을 우선하되 번역본 갱신 지연을 출처 충돌로 보존한다. 방문객 진찰료 3,300엔은 방문객 페이지에 명시되어 있으나 약값 포함 여부는 미확인이다."
+      },
+      {
+        "recordId": "CHATGPT-RH-0037",
+        "entityId": "mounjaro_japan_safety_label_20261223",
+        "entityName": "PMDA 2026-12-23 マンジャロ添付文書改訂・外国人旅行者処方方針の独立確認",
+        "category": "official_safety_label_update",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-28T10:56:02+09:00",
+        "sourceUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12",
+        "sourceUrls": [
+          "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12",
+          "https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/2499422G1024_1",
+          "https://www.mhlw.go.jp/stf/kaiken/daijin/0000194708_01005.html",
+          "https://www.mhlw.go.jp/stf/kaiken/daijin/0000194708_00997.html"
+        ],
+        "status": "official_package_insert_update_confirmed_and_mhlw_tourist_prescribing_position_reconfirmed",
+        "verificationLevel": "direct_official_pmda_and_mhlw_sources",
+        "currentValue": {
+          "packageInsertRevisionDate": null,
+          "seriousAdverseEffectWordingJa": [
+            "重度の食欲減退",
+            "下痢",
+            "嘔吐"
+          ],
+          "potentialConsequencesJa": [
+            "脱水",
+            "急性腎障害",
+            "栄養障害",
+            "ケトアシドーシス"
+          ],
+          "additionalSeriousSymptomJa": [
+            "重度の悪心・嘔吐からマロリー・ワイス症候群に至ることがある"
+          ],
+          "foreignVisitorPrescriptionPosition": {
+            "mhlw2026_12_01": "外国人旅行者には日本滞在中に必要な量を処方し、帰国後使用を目的とする過剰な期間分の処方は患者安全上適切でないとの大臣見解",
+            "mhlw2026_12_15": "複数医療機関に対し診察・診療録・処方体制・オンライン診療規制遵守の実態ヒアリングを行うと公表",
+            "blanketBanOrUniformPenCap": "검토한 해당 공식 회견문에는 외국인 전체에 대한 일률 금지 또는 일률 펜 수 상한 발표 없음",
+            "classification": "ministerial_position_and_fact_finding_not_a_new_universal_statutory_ban"
+          },
+          "clinicReplyJapaneseSafetyTerms": [
+            "重度の食欲減退",
+            "食欲が著しく低下",
+            "下痢",
+            "嘔吐",
+            "脱水",
+            "栄養障害",
+            "ケトアシドーシス",
+            "急性腎障害",
+            "マロリー・ワイス症候群"
+          ],
+          "appHandling": "안전 정보 참고 항목으로 보존; 병원별 재고·처방 자격·개별 처방량을 추론하지 않음",
+          "revisionMonth": "2026-12",
+          "edition": "第12版",
+          "previousEditionMonth": "2026-09",
+          "mhlw2026_12_01_supplyReview": "厚生労働大臣は、不適切な処方が疑われる医療機関等への供給見直しを含む適正使用の取組を製造販売業者が開始したと説明。個別院の供給停止・在庫状況は示されていない。"
+        },
+        "notes": "PMDA 첨부문서는 2026년 12월 개정 제12판(직전 제11판은 2026년 9월)으로 확인했다. 정확한 개정 일자는 PDF에 표시되지 않으므로 일자 필드는 null로 두고 월·판만 기록한다. MHLW 12/1은 부적절 처방 의심 의료기관에 대한 공급 재검토를 포함한 제조판매업자의 적정사용 조치를 설명했고, 12/15는 여러 의료기관의 진찰·기록·처방체계·온라인진료 준수 여부를 확인할 청취 계획을 밝혔다. 이는 일률적 외국인 처방 금지나 고정 펜 수 상한이 아니다."
+      },
+      {
+        "recordId": "CHATGPT-RH-0038",
+        "entityId": "ferry_tsushima_link_20270216_third_party_listing",
+        "entityName": "쓰시마링크호 2027-02-16 부산↔히타카츠 제3자 예약목록 관측",
+        "category": "transport_fare_listing_observation",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-28T10:56:02+09:00",
+        "sourceUrl": "https://miracletourresort.com/ferry/5451",
+        "sourceUrls": [
+          "https://miracletourresort.com/ferry/5451"
+        ],
+        "status": "date_specific_listing_observed_final_checkout_and_fare_direction_unconfirmed",
+        "verificationLevel": "direct_third_party_reseller_listing_page",
+        "currentValue": {
+          "transportType": "ferry",
+          "carrier": "쓰시마링크호",
+          "outboundDate": "2027-02-16",
+          "returnDate": "2027-02-16",
+          "origin": "부산항 국제여객터미널",
+          "destination": "대마도 히타카츠항",
+          "outboundTime": "08:40",
+          "returnTime": "16:40",
+          "displayedAdultPriceKrw": 24900,
+          "currency": "KRW",
+          "taxIncluded": false,
+          "taxes": "유류할증료·출국세 등 별도, 결제 시 계산",
+          "fareDirection": "one-adult-round-trip-confirmed_by_deal_index",
+          "bookingPage": "https://miracletourresort.com/ferry/5451",
+          "actualSeatAvailability": "unconfirmed",
+          "finalCheckoutTotal": "not observed; TAX separate",
+          "paymentRule": "reservation page states payment is required within 24 hours after booking",
+          "datasetDisposition": "not added to rankable transportDeals because final checkout total, taxes, fare direction and live seat availability are not verified; preserve as candidate observation only",
+          "clinicLink": "none; Tsushima has no verified clinic pickup/clinic connection in this observation",
+          "roundTripPricePerPersonKrw": 24900,
+          "dealIndex": "https://miracletourresort.com/ferry-deals",
+          "optionalSeatUpgradeKrw": 10000,
+          "optionalSeatUpgradeStatus": "optional_round_trip_premium_seat_upgrade_per_person_not_in_base_fare"
+        },
+        "notes": "날짜별 특가 목록이 성인 1인 왕복 ₩24,900임을 명시해 운임 방향을 왕복으로 확인했다. 예약 상세 페이지에는 왕복 프리미엄석 업그레이드 ₩10,000/인 선택 옵션이 별도로 표시되며 기본 운임에 포함되지 않는다. TAX 별도, 실제 좌석·세금 포함 결제 총액·수하물·취소조건은 미확인. 신규 deal은 unverified/listing_observed로 저장하며 complete 총액 순위에는 넣지 않는다."
+      },
+      {
+        "recordId": "CHATGPT-RH-0039",
+        "entityId": "fx_jpy_krw_kita_20261228",
+        "entityName": "KITA/KB 2026-12-28 JPY/KRW live rate observation",
+        "category": "fx_freshness_observation",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-28T10:56:02+09:00",
+        "sourceUrl": "https://www.kita.net/cmmrcInfo/ehgtGnrlzInfo/rltmEhgt.do?logGb=A9400_20260427",
+        "status": "official_market_aggregator_current_rate_observed_source_time_not_displayed",
+        "verificationLevel": "direct_public_kita_rate_page",
+        "currentValue": {
+          "effectiveDate": "2026-12-28",
+          "currencyPair": "JPY/KRW",
+          "baseAmount": 100,
+          "quoteAmountKrw": 825.4,
+          "rateType": "KB국민은행 매매기준율 13회차",
+          "displayedChangeKrwPer100Jpy": -1.39,
+          "sourceQuoteTime": "not displayed",
+          "validUntil": null,
+          "priorMainBaseline": {
+            "ratePer100Jpy": 826.79,
+            "source": "1KOOK 2026-12-27 20:07:32+09:00",
+            "comparison": "KITA 13회차 825.40 vs previous 1KOOK baseline 826.79; source/round basis differs, retain separate observation and do not overwrite baseline"
+          },
+          "comparison": "different source/round basis; retain as separate observation and do not overwrite prior baseline"
+        },
+        "notes": "KITA live page current 2026-12-28 view shows KB 국민은행 13회차, JPY 100=KRW 825.40, 전일대비 -1.39. Exact quote time is not shown; checkedAt and quote time are not conflated."
+      },
+      {
+        "recordId": "CHATGPT-RH-0040",
+        "entityId": "airfare_monthly_indicative_202702_sel_fuk_kix",
+        "entityName": "Skyscanner February 2027 monthly cheapest-date indicative fares — Seoul to Fukuoka/Osaka",
+        "category": "flight_monthly_indicative_price_observation",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-28T10:56:02+09:00",
+        "sourceUrl": "https://skyscanner.net/g/referrals/v1/flights/home?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app",
+        "sourceUrls": [
+          "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=SEL&destination=FUK&outboundDate=2027-02-09&cabinclass=economy&inboundDate=2027-02-17&locale=ko-KR&currency=KRW&market=KR",
+          "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=SEL&destination=KIX&outboundDate=2027-02-11&cabinclass=economy&inboundDate=2027-02-24&locale=ko-KR&currency=KRW&market=KR"
+        ],
+        "status": "indicative_monthly_quotes_found_but_cheapest_outbound_dates_outside_requested_window",
+        "verificationLevel": "skyscanner_monthly_cheapest_date_indicator_not_checkout",
+        "currentValue": {
+          "market": "KR",
+          "locale": "ko-KR",
+          "month": "2027-02",
+          "currency": "KRW",
+          "isReturn": true,
+          "selFuk": {
+            "lowestReturnedQuoteKrw": 250143,
+            "carrier": "Air Busan",
+            "direct": true,
+            "outboundDate": "2027-02-09",
+            "inboundDate": "2027-02-17",
+            "tripDurationDays": 8,
+            "outboundOutsideRequestedWindow": true
+          },
+          "selKix": {
+            "lowestReturnedQuoteKrw": 259856,
+            "carrier": "Peach",
+            "direct": true,
+            "outboundDate": "2027-02-11",
+            "inboundDate": "2027-02-24",
+            "tripDurationDays": 13,
+            "outboundOutsideRequestedWindow": true
+          },
+          "targetWindow": "2027-02-15 through 2027-03-03",
+          "targetWindowUsableQuoteFound": false,
+          "checkoutPriceVerified": false,
+          "baggageAndMandatoryFeesVerified": false,
+          "datasetDisposition": "do not add to target-window transportDeals or total-cost ranking; monthly cheapest results returned outbound dates before 2027-02-15"
+        },
+        "notes": "Skyscanner monthly cheapest-date search is indicative, not booking checkout. Both cheapest surfaced outbound dates precede the project window; no eligible target-window fare change is inferred."
+      }
+    ],
+    "sourceHistory": [
+      {
+        "sourceRecordId": "CHATGPT-SRC-0046",
+        "entityId": "hiro_clinic_namba_shinsaibashi",
+        "entityName": "Hiro Clinic — Mounjaro treatment at 11 clinics and Namba Shinsaibashi access",
+        "sourceType": "official_clinic_mounjaro_and_branch_access_pages",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-28T10:56:02+09:00",
+        "sourceUrl": "https://www.hiro-clinic.or.jp/diet/mounjaro/",
+        "sourceUrls": [
+          "https://www.hiro-clinic.or.jp/diet/mounjaro/",
+          "https://www.hiro-clinic.or.jp/diet/access/"
+        ],
+        "verificationLevel": "official_primary_source",
+        "factsVerified": [
+          "Mounjaro in-person consultations listed at 11 clinics",
+          "Namba Shinsaibashi branch included in the 11-clinic list",
+          "Namba address and weekly opening hours listed",
+          "Branch-level live stock and date-specific appointment slots not displayed",
+          "Japanese original Mounjaro/access pages list 11 clinics including Namba; English translation still lists 10 and omits Namba"
+        ],
+        "status": "accessible_reconfirmed",
+        "limitations": [
+          "English translation clinic list appears stale; Japanese original is authoritative"
+        ]
+      },
+      {
+        "sourceRecordId": "CHATGPT-SRC-0047",
+        "entityId": "hiro_clinic_namba_shinsaibashi",
+        "entityName": "Hiro Clinic — official Mounjaro prices, visitor hotel pickup and certificate terms",
+        "sourceType": "official_clinic_price_and_visitor_service_pages",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-28T10:56:02+09:00",
+        "sourceUrl": "https://www.hiro-clinic.or.jp/diet/price/",
+        "sourceUrls": [
+          "https://www.hiro-clinic.or.jp/diet/price/",
+          "https://www.hiro-clinic.or.jp/diet/mounjaro/",
+          "https://www.hiro-clinic.or.jp/diet/hotel-pickup/",
+          "https://www.hiro-clinic.or.jp/diet/en/",
+          "https://www.hiro-clinic.or.jp/diet/en/hotel-pickup/"
+        ],
+        "verificationLevel": "official_primary_source",
+        "factsVerified": [
+          "Visitor-specific page lists ¥3,300 for overseas residents/visitors; general standard price page lists ¥0 for first/revisit consultation",
+          "Visitor-specific page lists ¥3,300 for overseas residents/visitors; general standard price page lists ¥0 for first/revisit consultation",
+          "Visitor-specific page lists ¥3,300 for overseas residents/visitors; general standard price page lists ¥0 for first/revisit consultation",
+          "Visitor-specific page lists ¥3,300 for overseas residents/visitors; general standard price page lists ¥0 for first/revisit consultation",
+          "Visitor-specific page lists ¥3,300 for overseas residents/visitors; general standard price page lists ¥0 for first/revisit consultation",
+          "English price page says consultation fee is included in medicine price; inclusion of the visitor-specific ¥3,300 fee is not clear"
+        ],
+        "limitations": [
+          "Prices are group-level and not separately posted for Namba branch",
+          "12-pen figures are arithmetic unit-price multiples, not special package prices",
+          "Actual visitor prescription and quantity depend on physician",
+          "Visitor consultation fee conflict unresolved",
+          "Branch-specific stock and actual reservation slots unconfirmed",
+          "Whether the visitor-specific ¥3,300 is additional to or included in the medicine price is unresolved"
+        ],
+        "status": "accessible_reconfirmed"
+      },
+      {
+        "sourceRecordId": "CHATGPT-SRC-0048",
+        "entityId": "mounjaro_japan_safety_label_20261223",
+        "entityName": "PMDA — Mounjaro package insert revised 2026-12 (12th edition)",
+        "sourceType": "official_pmda_package_insert_pdf",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-28T10:56:02+09:00",
+        "sourceUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12",
+        "alternateUrls": [
+          "https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/2499422G1024_1"
+        ],
+        "verificationLevel": "official_primary_source",
+        "factsVerified": [
+          "PMDA PDF shows 2026年12月改訂（第12版）; previous edition is 2026年9月改訂（第11版）",
+          "serious adverse effect section includes 重度の食欲減退・下痢・嘔吐",
+          "dehydration may lead to acute kidney injury, nutritional disorder and ketoacidosis",
+          "severe nausea/vomiting may lead to Mallory-Weiss syndrome"
+        ],
+        "limitations": [
+          "PDF identifies revision month, not exact day",
+          "does not establish clinic-specific prescription eligibility or stock"
+        ],
+        "status": "accessible_reconfirmed"
+      },
+      {
+        "sourceRecordId": "CHATGPT-SRC-0049",
+        "entityId": "mhlw_foreign_visitor_prescription_position_20261215",
+        "entityName": "厚生労働省 — 2026-12-15 大臣記者会見（医療機関ヒアリング）",
+        "sourceType": "official_mhlw_minister_press_briefing",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-28T10:56:02+09:00",
+        "sourceUrl": "https://www.mhlw.go.jp/stf/kaiken/daijin/0000194708_01005.html",
+        "verificationLevel": "official_primary_source",
+        "factsVerified": [
+          "Ministry announced interviews with multiple medical institutions on consultation, medical records, prescription systems and compliance with online-care regulations"
+        ],
+        "limitations": [
+          "This briefing does not publish interview results or a new universal visitor ban/pen cap"
+        ],
+        "status": "accessible_reconfirmed"
+      },
+      {
+        "sourceRecordId": "CHATGPT-SRC-0050",
+        "entityId": "mhlw_foreign_visitor_prescription_position_20261201",
+        "entityName": "厚生労働省 — 2026-12-01 大臣記者会見（外国人旅行者への処方量）",
+        "sourceType": "official_mhlw_minister_press_briefing",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-28T10:56:02+09:00",
+        "sourceUrl": "https://www.mhlw.go.jp/stf/kaiken/daijin/0000194708_00997.html",
+        "verificationLevel": "official_primary_source",
+        "factsVerified": [
+          "Minister stated that foreign visitors should be prescribed the amount needed during their stay in Japan",
+          "Minister stated that excessive supply intended for use after return is inappropriate from patient-safety perspective",
+          "Minister also said the manufacturer had begun proper-use measures including reviewing supply to medical institutions suspected of inappropriate prescribing."
+        ],
+        "limitations": [
+          "Ministerial position, not a universal statutory ban or a fixed pen cap",
+          "This is not a published named-clinic supply suspension or a universal statutory visitor ban."
+        ],
+        "status": "accessible_reconfirmed"
+      },
+      {
+        "sourceRecordId": "CHATGPT-SRC-0051",
+        "entityId": "ferry_tsushima_link_20270216_third_party_listing",
+        "entityName": "Miracle Tour & Resort — Tsushima Link 2027-02-16 round-trip deal listing",
+        "sourceType": "third_party_ferry_reseller_listing",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-28T10:56:02+09:00",
+        "sourceUrl": "https://miracletourresort.com/ferry-deals",
+        "verificationLevel": "direct_third_party_listing_observation",
+        "factsVerified": [
+          "2027-02-16 Busan-Hitakatsu same-day listing with 08:40 outbound and 16:40 return departure",
+          "deal index explicitly labels adult one-person round-trip fare ₩24,900",
+          "taxes and fuel surcharge are separate and calculated during booking",
+          "date-specific booking form/button visible and payment within 24 hours after reservation stated",
+          "booking page shows optional round-trip premium-seat upgrade at ₩10,000 per person, separate from the base fare"
+        ],
+        "limitations": [
+          "third-party reseller, not carrier official fare page",
+          "final tax-included checkout total and live seat availability not verified",
+          "baggage and cancellation/change terms not verified",
+          "optional premium-seat upgrade is not mandatory and not included in base fare"
+        ],
+        "status": "round_trip_base_fare_observed_final_checkout_unverified",
+        "alternateUrls": [
+          "https://miracletourresort.com/ferry/5451"
+        ]
+      },
+      {
+        "sourceRecordId": "CHATGPT-SRC-0052",
+        "entityId": "fx_jpy_krw_kita_20261228",
+        "entityName": "KITA — 2026-12-28 live JPY/KRW rate, KB 13th round",
+        "sourceType": "kita_live_exchange_aggregate",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-28T10:56:02+09:00",
+        "sourceUrl": "https://www.kita.net/cmmrcInfo/ehgtGnrlzInfo/rltmEhgt.do?logGb=A9400_20260427",
+        "verificationLevel": "direct_public_rate_page",
+        "factsVerified": [
+          "2026-12-28 page shows JPY 100 = KRW 825.40",
+          "KB Kookmin Bank 13th round",
+          "displayed day-over-day change -KRW 1.39 per JPY 100"
+        ],
+        "limitations": [
+          "exact quote timestamp not displayed",
+          "different source from prior 1KOOK baseline; do not overwrite without same-source comparison"
+        ],
+        "status": "accessible_current_observation"
+      },
+      {
+        "sourceRecordId": "CHATGPT-SRC-0053",
+        "entityId": "airfare_monthly_indicative_202702_sel_fuk_kix",
+        "entityName": "Skyscanner — February 2027 monthly cheapest-date fare indicators",
+        "sourceType": "skyscanner_monthly_indicative_price_search",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-28T10:56:02+09:00",
+        "sourceUrl": "https://skyscanner.net/g/referrals/v1/flights/home?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app",
+        "alternateUrls": [
+          "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=SEL&destination=FUK&outboundDate=2027-02-09&cabinclass=economy&inboundDate=2027-02-17&locale=ko-KR&currency=KRW&market=KR",
+          "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=SEL&destination=KIX&outboundDate=2027-02-11&cabinclass=economy&inboundDate=2027-02-24&locale=ko-KR&currency=KRW&market=KR"
+        ],
+        "verificationLevel": "partner_monthly_cheapest_date_indicative",
+        "factsVerified": [
+          "SEL-FUK direct Air Busan monthly low quote KRW 250,143 for 2027-02-09 to 2027-02-17",
+          "SEL-KIX direct Peach monthly low quote KRW 259,856 for 2027-02-11 to 2027-02-24"
+        ],
+        "limitations": [
+          "both outbound dates precede 2027-02-15 target start",
+          "not a live checkout total; baggage, tax and mandatory fees not verified"
+        ],
+        "status": "monthly_indicator_not_usable_for_target_window_ranking"
+      }
+    ]
+  }
+}
