@@ -10,12 +10,12 @@
   "gptBranch": "chatgpt/four-feature-crossaudit-v1.1-20261228",
   "fileCount": 3,
   "totalFileCount": 4,
-  "totalBytes": 54516,
+  "totalBytes": 54542,
   "files": [
     {
       "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-28b/clinic-shipping-certificate-verification.json",
-      "bytes": 27928,
-      "sha256": "0f4479bd3cc940c36156b17d1df3837b3b6e4883af2f669fc2d62a4c4d5bc047",
+      "bytes": 27954,
+      "sha256": "774f26ac2cc195f52a0118ab72b671b94268a32a959cd65d4778891bc9cefd96",
       "recordCount": 7
     },
     {
