@@ -675,8 +675,8 @@
       "part": 1,
       "totalParts": 1,
       "recordCount": 40,
-      "bytes": 279554,
-      "sha256": "33d5dee6f8f9929f6802ed260081aa25b17a0fbafe420c68d025f8233e634002"
+      "bytes": 279785,
+      "sha256": "7a0b8579aa70b58a37a4bebb35a54f0fc5787431e42d40dc73c59d8c8d688666"
     },
     {
       "path": "data/travel-prep/part-01.json",
