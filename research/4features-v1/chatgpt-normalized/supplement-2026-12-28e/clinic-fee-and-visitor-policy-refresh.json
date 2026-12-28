@@ -78,7 +78,6 @@
       "certificateBaseMinimum": false,
       "clinicPickup": "available after in-person consultation if prescribed and in stock",
       "tsushimaShipment": "refused from 2026-12-10; this does not block Osaka in-clinic pickup",
-      "deliveryYen": 2200,
       "deliveryYenAppliesTo": "1-6 boxes for non-Tsushima destinations only",
       "depositStatus": "normally not required: under 10 boxes and all doses below 12.5mg",
       "sourceUrls": [
@@ -87,7 +86,8 @@
       ],
       "totalStatus": "partial",
       "finalPrice": null,
-      "actuallyBookable": "unverified"
+      "actuallyBookable": "unverified",
+      "standardHotelDeliveryYen": 2200
     },
     {
       "provider": "mill_clinic_osaka",
