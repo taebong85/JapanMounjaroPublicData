@@ -72,14 +72,28 @@ Pickle A ¥81,000 / B ¥99,000(4펜×3 파생)과 Muse의 약값 기록은 동�
 
 권장: `transportEvidenceUrl` / `clinicEligibilitySourceUrl` / `clinicBusinessHoursSourceUrl` / `appointmentSlotEvidenceUrl`.
 
-## 4. 비용 데이터 내부 불일치
+## 4. 비용 데이터 내부 불일치 — 원인 추적 결과 (2026-12-28)
 
-Pickle의 `unverified-and-conflicts.md`에 다음 데이터 무결성 이슈가 스스로 기록돼 있다.
+Pickle의 `unverified-and-conflicts.md`가 지적한 4개 약값 차이와 숙박 23건을 canonical split data 및 당시 가격 스냅샷과 대조했다.
 
-- 기존 `costBreakdown` 약값과 `candidateTotals` 약값 불일치 4건: Kyoto Ginza Biyo C, Niigata Shimura Skin A/B, Online MegaCli A.
-- `costBreakdown.lodging`과 `costTotals.lodgingYen` 불일치 23곳.
+### 4.1 약값 4건
 
-이 불일치가 계산 파이프라인에서 어느 필드가 source-of-truth인지 결정되기 전에는 해당 병원 총액을 합산·정렬하면 안 된다. 차이를 숨기거나 임의로 한쪽 값을 덮어쓰지 말고, 원본 보존 + 산식 + 기준 필드 + 확인 시각을 함께 기록해야 한다.
+| clinicId / 시나리오 | 과거 costBreakdown | 최신 candidateTotals | 확인된 원인·근거 |
+|---|---:|---:|---|
+| `kyoto_ginza_biyo` C | ¥398,320 | ¥209,400 | 과거 2차 출처 기반 12.5mg 2개월 환산값이 남아 있다. 현행 공식 4펜 가격은 10mg ¥59,800, 12.5mg ¥74,800이며 C=¥59,800+¥74,800×2=¥209,400은 파생 계산이다. 별도 혼합 12펜 패키지는 게시되지 않았다. |
+| `niigata_shimura_skin` A | ¥171,600 | ¥137,280 | 과거 4펜 가격 ¥57,200×3. 한국 방문객 공식 가격표는 7.5mg 12펜을 20% 할인 ¥137,280으로 직접 표시한다. |
+| `niigata_shimura_skin` B | ¥224,400 | ¥179,520 | 과거 4펜 가격 ¥74,800×3. 한국 방문객 공식 가격표는 10mg 12펜을 20% 할인 ¥179,520으로 직접 표시한다. |
+| `online_megacli` A | ¥84,840 | ¥76,870 | 과거 30일 가격 ¥28,280×3. 현행 공식 가격표(최종 갱신 2026-12-06)는 7.5mg 90일을 진찰료 포함 ¥76,870으로 직접 표시한다. |
+
+**판정:** 이 4건은 최신 후보값이 더 강한 출처에 기반하지만, 모든 값이 동일한 가격 상품은 아니다. Kyoto C는 공식 4펜 가격의 파생값, Shimura A/B는 한국 방문객 전용 공식 12펜 가격, MegaCli A는 공식 90일 가격이다. 과거 costBreakdown은 삭제하지 않고 과거 스냅샷으로 보존한다. 현행 비교 엔진은 최신 상품 근거를 선택하고 priceBasis를 구별해야 한다. Kyoto C는 provisional 유지가 적절하다.
+
+### 4.2 숙박비 23건
+
+23개 clinicId 모두에서 costTotals.A.lodgingYen - costBreakdown.lodging.amount가 costBreakdown.lodging.extraTransferYen와 정확히 일치했다. 즉 실제 숙박요금 값이 달라진 23건이 아니라, 숙소↔클리닉 왕복 추정 교통비가 lodgingYen에 더해진 필드 분류 문제다.
+
+차액은 420엔 12건, 340엔 6건, 520엔 3건, 620엔 1건, 580엔 1건으로 전 23건에서 일치했다. extraTransferAssumption은 모두 추정 이동비임을 명시한다.
+
+**권고:** lodgingYen은 숙소 요금만 담고, extraTransferYen은 별도 clinicLocalTransferYen(또는 동등한 일본 현지 이동 항목)으로 분리한다. 기존 합계에서 이동비를 누락하거나 중복하지 않도록 새 필드의 합산 규칙을 정한다. 이동 추정액을 확정 교통비로 승격하지 않는다. 이번 GPT 감사에서는 원본 canonical 데이터나 앱을 수정하지 않았다.
 
 ## 5. 아직 상충으로 유지할 항목
 
@@ -103,13 +117,14 @@ Pickle의 가격 키는 `price.7.5mg.12pens`, `fee.consultation` 등이고 Muse�
 - Slim FAQ 재확인: 2026-12-20 공개 안내는 ¥3,300 필수 발급이나, 2026-12-16 직접 이용 기록과 충돌하므로 conflicting 유지
 - Lapis 공식 증명서 선택 비용 재확인
 - Beans 신규 공식 페이지 재확인
-- 내부 비용 불일치 및 실행판정 오류 신호 기록
+- 약값 4건 불일치 원인 추적 완료(최신 상품 기준과 과거 스냅샷 분리)
+- 숙박비 23건 불일치 원인 추적 완료(모두 extraTransferYen 합산에 따른 필드 분류 문제)
 
 미완료:
 - MIL 실제 날짜 예약·재고·의사 처방량 및 여권/신분증 제시 요건 확인
 - 오사카 슬림클리닉의 2027-03-03 예약창 오픈 후 실제 슬롯 확인
 - 슬림클리닉 1박 귀국편 시간 확정
-- 4개 약값·23개 숙박비 불일치 원본 추적
+- 앱/정규화 스키마 차원의 숙박↔현지 이동 필드 재분류 및 계산 규칙 확정
 - 3개 팀의 공통키 매핑 및 동일조건 대조 실행
 - Ecru·PanStar·Baba 정책 충돌 직접 해결
 
