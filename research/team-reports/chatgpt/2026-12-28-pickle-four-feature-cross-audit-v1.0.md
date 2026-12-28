@@ -85,6 +85,8 @@ Pickle의 `unverified-and-conflicts.md`가 지적한 4개 약값 차이와 숙�
 | `niigata_shimura_skin` B | ¥224,400 | ¥179,520 | 과거 4펜 가격 ¥74,800×3. 한국 방문객 공식 가격표는 10mg 12펜을 20% 할인 ¥179,520으로 직접 표시한다. |
 | `online_megacli` A | ¥84,840 | ¥76,870 | 과거 30일 가격 ¥28,280×3. 현행 공식 가격표(최종 갱신 2026-12-06)는 7.5mg 90일을 진찰료 포함 ¥76,870으로 직접 표시한다. |
 
+공식 가격 근거: [銀座美容クリニック 京都院](https://kyoto-sclinic.com/price-page/), [しむら皮膚科クリニック 한국 방문객 전용 가격표](https://www.shimuraskinclinic.jp/beauty/diet/GLP1KOREA.html), [MEGACLI 90일 가격표](https://megacli.jp/2026/08/mounjaro-drug-price/).
+
 **판정:** 이 4건은 최신 후보값이 더 강한 출처에 기반하지만, 모든 값이 동일한 가격 상품은 아니다. Kyoto C는 공식 4펜 가격의 파생값, Shimura A/B는 한국 방문객 전용 공식 12펜 가격, MegaCli A는 공식 90일 가격이다. 과거 costBreakdown은 삭제하지 않고 과거 스냅샷으로 보존한다. 현행 비교 엔진은 최신 상품 근거를 선택하고 priceBasis를 구별해야 한다. Kyoto C는 provisional 유지가 적절하다.
 
 ### 4.2 숙박비 23건
