@@ -1,0 +1,474 @@
+{
+  "schemaVersion": "1.0.0",
+  "dataset": "chatgpt-tsushima-ferry-route-crosswalk",
+  "sourceAgent": "chatgpt",
+  "namespace": "chatgpt",
+  "generatedAt": "2026-12-28T12:49:59+09:00",
+  "baseMainSha": "7219734e21d0f8b7f8ac88c0b70a671d478f5066",
+  "targetPeriod": {
+    "from": "2027-02-15",
+    "to": "2027-03-03",
+    "timezone": "Asia/Seoul"
+  },
+  "purpose": "Candidate transport for receiving CKK refrigerated shipment in Tsushima; not a route to the Tokyo provider location.",
+  "summary": {
+    "datedSameDayFerryCandidates": 9,
+    "exactDatedSeatAvailabilityConfirmed": 0,
+    "ferryCheckoutFinalPriceConfirmed": 0,
+    "actuallyBookable": "unverified",
+    "ktxBaseRoundTripOneAdultKrw": 108800,
+    "completeDoorToDoorTotal": 0
+  },
+  "routeScope": {
+    "providerLocation": {
+      "clinic": "CKK ONLINE",
+      "city": "Tokyo"
+    },
+    "deliveryDestination": {
+      "city": "Tsushima",
+      "isClinicLocation": false
+    },
+    "embarkationPort": "Busan International Passenger Terminal",
+    "destinationPort": "Hitakatsu Port, Tsushima",
+    "onlineConsultationMeansNoTokyoClinicVisitNeeded": true,
+    "ckkDeliveryTiming": "approximately 3-4 days via sea mail; FAQ recommends arranging consultation/order about 7 days before desired receipt",
+    "receiptPrerequisite": "written confirmation from named hotel/front desk of consent and cold storage, or confirmation from a specific carrier/Japan Post location that refrigerated parcels can be stored and collected"
+  },
+  "candidates": [
+    {
+      "id": "panstar-busan-hitakatsu-2027-02-16",
+      "date": "2027-02-16",
+      "weekday": "Tuesday",
+      "transportType": "ferry",
+      "operator": "PanStar Cruise",
+      "outbound": {
+        "origin": "Busan International Passenger Terminal, South Korea",
+        "destination": "Hitakatsu Port, Tsushima, Japan",
+        "departureLocal": "08:40",
+        "arrivalLocal": "09:50"
+      },
+      "returnOptions": [
+        {
+          "origin": "Hitakatsu Port, Tsushima, Japan",
+          "destination": "Busan International Passenger Terminal, South Korea",
+          "departureLocal": "16:40",
+          "arrivalLocal": "18:00"
+        }
+      ],
+      "fare": {
+        "currency": "KRW",
+        "adultOneWayBaseKrw": 90000,
+        "adultSameDayRoundTripBaseKrw": 180000,
+        "mandatoryTerminalFuelWharfPassengerTaxesIncluded": false,
+        "checkoutTotalKrw": null,
+        "status": "official_published_base_not_checkout_verified",
+        "sourceUrl": "https://www.panstarcruise.com/product/daemado/price",
+        "checkedAt": "2026-12-28T12:49:59+09:00"
+      },
+      "scheduleStatus": "published_schedule_candidate",
+      "seatAvailability": "unverified",
+      "actuallyBookable": "unverified",
+      "scheduleSourceUrl": "https://www.panstarcruise.com/product/daemado/info",
+      "checkedAt": "2026-12-28T12:49:59+09:00",
+      "notes": [
+        "공식 시간표 후보이며 실제 운항·좌석은 미확인.",
+        "일요일은 귀국 시각 2개 후보 중 실제 운항·예약 조건을 재확인해야 함.",
+        "토요일 추가 12:20 출항편은 16:40 귀국편까지 체류 간격이 짧아 기본 후보에서 제외."
+      ]
+    },
+    {
+      "id": "panstar-busan-hitakatsu-2027-02-18",
+      "date": "2027-02-18",
+      "weekday": "Thursday",
+      "transportType": "ferry",
+      "operator": "PanStar Cruise",
+      "outbound": {
+        "origin": "Busan International Passenger Terminal, South Korea",
+        "destination": "Hitakatsu Port, Tsushima, Japan",
+        "departureLocal": "08:40",
+        "arrivalLocal": "09:50"
+      },
+      "returnOptions": [
+        {
+          "origin": "Hitakatsu Port, Tsushima, Japan",
+          "destination": "Busan International Passenger Terminal, South Korea",
+          "departureLocal": "16:40",
+          "arrivalLocal": "18:00"
+        }
+      ],
+      "fare": {
+        "currency": "KRW",
+        "adultOneWayBaseKrw": 90000,
+        "adultSameDayRoundTripBaseKrw": 180000,
+        "mandatoryTerminalFuelWharfPassengerTaxesIncluded": false,
+        "checkoutTotalKrw": null,
+        "status": "official_published_base_not_checkout_verified",
+        "sourceUrl": "https://www.panstarcruise.com/product/daemado/price",
+        "checkedAt": "2026-12-28T12:49:59+09:00"
+      },
+      "scheduleStatus": "published_schedule_candidate",
+      "seatAvailability": "unverified",
+      "actuallyBookable": "unverified",
+      "scheduleSourceUrl": "https://www.panstarcruise.com/product/daemado/info",
+      "checkedAt": "2026-12-28T12:49:59+09:00",
+      "notes": [
+        "공식 시간표 후보이며 실제 운항·좌석은 미확인.",
+        "일요일은 귀국 시각 2개 후보 중 실제 운항·예약 조건을 재확인해야 함.",
+        "토요일 추가 12:20 출항편은 16:40 귀국편까지 체류 간격이 짧아 기본 후보에서 제외."
+      ]
+    },
+    {
+      "id": "panstar-busan-hitakatsu-2027-02-20",
+      "date": "2027-02-20",
+      "weekday": "Saturday",
+      "transportType": "ferry",
+      "operator": "PanStar Cruise",
+      "outbound": {
+        "origin": "Busan International Passenger Terminal, South Korea",
+        "destination": "Hitakatsu Port, Tsushima, Japan",
+        "departureLocal": "08:40",
+        "arrivalLocal": "09:50"
+      },
+      "returnOptions": [
+        {
+          "origin": "Hitakatsu Port, Tsushima, Japan",
+          "destination": "Busan International Passenger Terminal, South Korea",
+          "departureLocal": "16:40",
+          "arrivalLocal": "18:00"
+        }
+      ],
+      "fare": {
+        "currency": "KRW",
+        "adultOneWayBaseKrw": 110000,
+        "adultSameDayRoundTripBaseKrw": 220000,
+        "mandatoryTerminalFuelWharfPassengerTaxesIncluded": false,
+        "checkoutTotalKrw": null,
+        "status": "official_published_base_not_checkout_verified",
+        "sourceUrl": "https://www.panstarcruise.com/product/daemado/price",
+        "checkedAt": "2026-12-28T12:49:59+09:00"
+      },
+      "scheduleStatus": "published_schedule_candidate",
+      "seatAvailability": "unverified",
+      "actuallyBookable": "unverified",
+      "scheduleSourceUrl": "https://www.panstarcruise.com/product/daemado/info",
+      "checkedAt": "2026-12-28T12:49:59+09:00",
+      "notes": [
+        "공식 시간표 후보이며 실제 운항·좌석은 미확인.",
+        "일요일은 귀국 시각 2개 후보 중 실제 운항·예약 조건을 재확인해야 함.",
+        "토요일 추가 12:20 출항편은 16:40 귀국편까지 체류 간격이 짧아 기본 후보에서 제외."
+      ]
+    },
+    {
+      "id": "panstar-busan-hitakatsu-2027-02-21",
+      "date": "2027-02-21",
+      "weekday": "Sunday",
+      "transportType": "ferry",
+      "operator": "PanStar Cruise",
+      "outbound": {
+        "origin": "Busan International Passenger Terminal, South Korea",
+        "destination": "Hitakatsu Port, Tsushima, Japan",
+        "departureLocal": "08:40",
+        "arrivalLocal": "09:50"
+      },
+      "returnOptions": [
+        {
+          "origin": "Hitakatsu Port, Tsushima, Japan",
+          "destination": "Busan International Passenger Terminal, South Korea",
+          "departureLocal": "13:30",
+          "arrivalLocal": "14:50"
+        },
+        {
+          "origin": "Hitakatsu Port, Tsushima, Japan",
+          "destination": "Busan International Passenger Terminal, South Korea",
+          "departureLocal": "17:10",
+          "arrivalLocal": "18:20"
+        }
+      ],
+      "fare": {
+        "currency": "KRW",
+        "adultOneWayBaseKrw": 110000,
+        "adultSameDayRoundTripBaseKrw": 220000,
+        "mandatoryTerminalFuelWharfPassengerTaxesIncluded": false,
+        "checkoutTotalKrw": null,
+        "status": "official_published_base_not_checkout_verified",
+        "sourceUrl": "https://www.panstarcruise.com/product/daemado/price",
+        "checkedAt": "2026-12-28T12:49:59+09:00"
+      },
+      "scheduleStatus": "published_schedule_candidate",
+      "seatAvailability": "unverified",
+      "actuallyBookable": "unverified",
+      "scheduleSourceUrl": "https://www.panstarcruise.com/product/daemado/info",
+      "checkedAt": "2026-12-28T12:49:59+09:00",
+      "notes": [
+        "공식 시간표 후보이며 실제 운항·좌석은 미확인.",
+        "일요일은 귀국 시각 2개 후보 중 실제 운항·예약 조건을 재확인해야 함.",
+        "토요일 추가 12:20 출항편은 16:40 귀국편까지 체류 간격이 짧아 기본 후보에서 제외."
+      ]
+    },
+    {
+      "id": "panstar-busan-hitakatsu-2027-02-23",
+      "date": "2027-02-23",
+      "weekday": "Tuesday",
+      "transportType": "ferry",
+      "operator": "PanStar Cruise",
+      "outbound": {
+        "origin": "Busan International Passenger Terminal, South Korea",
+        "destination": "Hitakatsu Port, Tsushima, Japan",
+        "departureLocal": "08:40",
+        "arrivalLocal": "09:50"
+      },
+      "returnOptions": [
+        {
+          "origin": "Hitakatsu Port, Tsushima, Japan",
+          "destination": "Busan International Passenger Terminal, South Korea",
+          "departureLocal": "16:40",
+          "arrivalLocal": "18:00"
+        }
+      ],
+      "fare": {
+        "currency": "KRW",
+        "adultOneWayBaseKrw": 90000,
+        "adultSameDayRoundTripBaseKrw": 180000,
+        "mandatoryTerminalFuelWharfPassengerTaxesIncluded": false,
+        "checkoutTotalKrw": null,
+        "status": "official_published_base_not_checkout_verified",
+        "sourceUrl": "https://www.panstarcruise.com/product/daemado/price",
+        "checkedAt": "2026-12-28T12:49:59+09:00"
+      },
+      "scheduleStatus": "published_schedule_candidate",
+      "seatAvailability": "unverified",
+      "actuallyBookable": "unverified",
+      "scheduleSourceUrl": "https://www.panstarcruise.com/product/daemado/info",
+      "checkedAt": "2026-12-28T12:49:59+09:00",
+      "notes": [
+        "공식 시간표 후보이며 실제 운항·좌석은 미확인.",
+        "일요일은 귀국 시각 2개 후보 중 실제 운항·예약 조건을 재확인해야 함.",
+        "토요일 추가 12:20 출항편은 16:40 귀국편까지 체류 간격이 짧아 기본 후보에서 제외."
+      ]
+    },
+    {
+      "id": "panstar-busan-hitakatsu-2027-02-25",
+      "date": "2027-02-25",
+      "weekday": "Thursday",
+      "transportType": "ferry",
+      "operator": "PanStar Cruise",
+      "outbound": {
+        "origin": "Busan International Passenger Terminal, South Korea",
+        "destination": "Hitakatsu Port, Tsushima, Japan",
+        "departureLocal": "08:40",
+        "arrivalLocal": "09:50"
+      },
+      "returnOptions": [
+        {
+          "origin": "Hitakatsu Port, Tsushima, Japan",
+          "destination": "Busan International Passenger Terminal, South Korea",
+          "departureLocal": "16:40",
+          "arrivalLocal": "18:00"
+        }
+      ],
+      "fare": {
+        "currency": "KRW",
+        "adultOneWayBaseKrw": 90000,
+        "adultSameDayRoundTripBaseKrw": 180000,
+        "mandatoryTerminalFuelWharfPassengerTaxesIncluded": false,
+        "checkoutTotalKrw": null,
+        "status": "official_published_base_not_checkout_verified",
+        "sourceUrl": "https://www.panstarcruise.com/product/daemado/price",
+        "checkedAt": "2026-12-28T12:49:59+09:00"
+      },
+      "scheduleStatus": "published_schedule_candidate",
+      "seatAvailability": "unverified",
+      "actuallyBookable": "unverified",
+      "scheduleSourceUrl": "https://www.panstarcruise.com/product/daemado/info",
+      "checkedAt": "2026-12-28T12:49:59+09:00",
+      "notes": [
+        "공식 시간표 후보이며 실제 운항·좌석은 미확인.",
+        "일요일은 귀국 시각 2개 후보 중 실제 운항·예약 조건을 재확인해야 함.",
+        "토요일 추가 12:20 출항편은 16:40 귀국편까지 체류 간격이 짧아 기본 후보에서 제외."
+      ]
+    },
+    {
+      "id": "panstar-busan-hitakatsu-2027-02-27",
+      "date": "2027-02-27",
+      "weekday": "Saturday",
+      "transportType": "ferry",
+      "operator": "PanStar Cruise",
+      "outbound": {
+        "origin": "Busan International Passenger Terminal, South Korea",
+        "destination": "Hitakatsu Port, Tsushima, Japan",
+        "departureLocal": "08:40",
+        "arrivalLocal": "09:50"
+      },
+      "returnOptions": [
+        {
+          "origin": "Hitakatsu Port, Tsushima, Japan",
+          "destination": "Busan International Passenger Terminal, South Korea",
+          "departureLocal": "16:40",
+          "arrivalLocal": "18:00"
+        }
+      ],
+      "fare": {
+        "currency": "KRW",
+        "adultOneWayBaseKrw": 110000,
+        "adultSameDayRoundTripBaseKrw": 220000,
+        "mandatoryTerminalFuelWharfPassengerTaxesIncluded": false,
+        "checkoutTotalKrw": null,
+        "status": "official_published_base_not_checkout_verified",
+        "sourceUrl": "https://www.panstarcruise.com/product/daemado/price",
+        "checkedAt": "2026-12-28T12:49:59+09:00"
+      },
+      "scheduleStatus": "published_schedule_candidate",
+      "seatAvailability": "unverified",
+      "actuallyBookable": "unverified",
+      "scheduleSourceUrl": "https://www.panstarcruise.com/product/daemado/info",
+      "checkedAt": "2026-12-28T12:49:59+09:00",
+      "notes": [
+        "공식 시간표 후보이며 실제 운항·좌석은 미확인.",
+        "일요일은 귀국 시각 2개 후보 중 실제 운항·예약 조건을 재확인해야 함.",
+        "토요일 추가 12:20 출항편은 16:40 귀국편까지 체류 간격이 짧아 기본 후보에서 제외."
+      ]
+    },
+    {
+      "id": "panstar-busan-hitakatsu-2027-02-28",
+      "date": "2027-02-28",
+      "weekday": "Sunday",
+      "transportType": "ferry",
+      "operator": "PanStar Cruise",
+      "outbound": {
+        "origin": "Busan International Passenger Terminal, South Korea",
+        "destination": "Hitakatsu Port, Tsushima, Japan",
+        "departureLocal": "08:40",
+        "arrivalLocal": "09:50"
+      },
+      "returnOptions": [
+        {
+          "origin": "Hitakatsu Port, Tsushima, Japan",
+          "destination": "Busan International Passenger Terminal, South Korea",
+          "departureLocal": "13:30",
+          "arrivalLocal": "14:50"
+        },
+        {
+          "origin": "Hitakatsu Port, Tsushima, Japan",
+          "destination": "Busan International Passenger Terminal, South Korea",
+          "departureLocal": "17:10",
+          "arrivalLocal": "18:20"
+        }
+      ],
+      "fare": {
+        "currency": "KRW",
+        "adultOneWayBaseKrw": 110000,
+        "adultSameDayRoundTripBaseKrw": 220000,
+        "mandatoryTerminalFuelWharfPassengerTaxesIncluded": false,
+        "checkoutTotalKrw": null,
+        "status": "official_published_base_not_checkout_verified",
+        "sourceUrl": "https://www.panstarcruise.com/product/daemado/price",
+        "checkedAt": "2026-12-28T12:49:59+09:00"
+      },
+      "scheduleStatus": "published_schedule_candidate",
+      "seatAvailability": "unverified",
+      "actuallyBookable": "unverified",
+      "scheduleSourceUrl": "https://www.panstarcruise.com/product/daemado/info",
+      "checkedAt": "2026-12-28T12:49:59+09:00",
+      "notes": [
+        "공식 시간표 후보이며 실제 운항·좌석은 미확인.",
+        "일요일은 귀국 시각 2개 후보 중 실제 운항·예약 조건을 재확인해야 함.",
+        "토요일 추가 12:20 출항편은 16:40 귀국편까지 체류 간격이 짧아 기본 후보에서 제외."
+      ]
+    },
+    {
+      "id": "panstar-busan-hitakatsu-2027-03-02",
+      "date": "2027-03-02",
+      "weekday": "Tuesday",
+      "transportType": "ferry",
+      "operator": "PanStar Cruise",
+      "outbound": {
+        "origin": "Busan International Passenger Terminal, South Korea",
+        "destination": "Hitakatsu Port, Tsushima, Japan",
+        "departureLocal": "08:40",
+        "arrivalLocal": "09:50"
+      },
+      "returnOptions": [
+        {
+          "origin": "Hitakatsu Port, Tsushima, Japan",
+          "destination": "Busan International Passenger Terminal, South Korea",
+          "departureLocal": "16:40",
+          "arrivalLocal": "18:00"
+        }
+      ],
+      "fare": {
+        "currency": "KRW",
+        "adultOneWayBaseKrw": 90000,
+        "adultSameDayRoundTripBaseKrw": 180000,
+        "mandatoryTerminalFuelWharfPassengerTaxesIncluded": false,
+        "checkoutTotalKrw": null,
+        "status": "official_published_base_not_checkout_verified",
+        "sourceUrl": "https://www.panstarcruise.com/product/daemado/price",
+        "checkedAt": "2026-12-28T12:49:59+09:00"
+      },
+      "scheduleStatus": "published_schedule_candidate",
+      "seatAvailability": "unverified",
+      "actuallyBookable": "unverified",
+      "scheduleSourceUrl": "https://www.panstarcruise.com/product/daemado/info",
+      "checkedAt": "2026-12-28T12:49:59+09:00",
+      "notes": [
+        "공식 시간표 후보이며 실제 운항·좌석은 미확인.",
+        "일요일은 귀국 시각 2개 후보 중 실제 운항·예약 조건을 재확인해야 함.",
+        "토요일 추가 12:20 출항편은 16:40 귀국편까지 체류 간격이 짧아 기본 후보에서 제외."
+      ]
+    }
+  ],
+  "connectingRail": {
+    "mode": "KTX",
+    "route": "Seoul Station ↔ Busan Station",
+    "adultOneWayBaseKrw": 54400,
+    "adultRoundTripBaseKrw": 108800,
+    "currency": "KRW",
+    "sourceUrl": "https://www.korail.com",
+    "checkedAt": "2026-12-28T12:49:59+09:00",
+    "actualTrainTimeAndSeatAvailability": "unverified"
+  },
+  "excludedOrUnknownCostLines": {
+    "seoulHomeToSeoulStationKrw": null,
+    "busanStationToInternationalPassengerTerminalKrw": null,
+    "hitakatsuPortToHotelOrPickupKrw": null,
+    "hotelAccommodationKrw": null,
+    "ferryMandatoryFeesAndTaxesKrw": null,
+    "ktxDateSpecificSeatAvailability": null,
+    "hotelOrPickupOfficeAcceptance": null,
+    "actualColdStorageAtDestination": null
+  },
+  "decision": {
+    "verdict": "candidate_only_not_confirmed_feasible",
+    "actuallyBookable": "unverified",
+    "sameDayClinicVisitRequired": false,
+    "receiptTimingGuaranteed": false,
+    "blockers": [
+      "CKK 배송도착일은 보장되지 않음",
+      "특정 호텔/영업소의 냉장 수령 동의 미확인",
+      "선박 좌석 및 최종 결제액 미확인",
+      "KTX 시간·좌석 미확인",
+      "왕복 국내·쓰시마 현지 이동비 미확인",
+      "비거주 여행객 처방과 실제 펜 수량은 의사 판단"
+    ]
+  },
+  "sourceRegister": [
+    {
+      "id": "chatgpt-panstar-schedule-20261228",
+      "url": "https://www.panstarcruise.com/product/daemado/info",
+      "sourceType": "official_schedule",
+      "checkedAt": "2026-12-28T12:49:59+09:00"
+    },
+    {
+      "id": "chatgpt-panstar-fare-20261228",
+      "url": "https://www.panstarcruise.com/product/daemado/price",
+      "sourceType": "official_fare_table",
+      "checkedAt": "2026-12-28T12:49:59+09:00"
+    },
+    {
+      "id": "chatgpt-korail-fare-20261228",
+      "url": "https://www.korail.com",
+      "sourceType": "official_rail_fare_announcement",
+      "checkedAt": "2026-12-28T12:49:59+09:00"
+    }
+  ]
+}
