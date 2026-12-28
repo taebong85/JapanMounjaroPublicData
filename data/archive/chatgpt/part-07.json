@@ -232,9 +232,13 @@
             "急性腎障害",
             "マロリー・ワイス症候群"
           ],
-          "appHandling": "안전 정보 참고 항목으로 보존; 병원별 재고·처방 자격·개별 처방량을 추론하지 않음"
+          "appHandling": "안전 정보 참고 항목으로 보존; 병원별 재고·처방 자격·개별 처방량을 추론하지 않음",
+          "revisionMonth": "2026-12",
+          "edition": "第12版",
+          "previousEditionMonth": "2026-09",
+          "mhlw2026_12_01_supplyReview": "厚生労働大臣は、不適切な処方が疑われる医療機関等への供給見直しを含む適正使用の取組を製造販売業者が開始したと説明。個別院の供給停止・在庫状況は示されていない。"
         },
-        "notes": "PMDA의 2026-12-23 개정 첨부문서에서 중대한 이상반응 문구를 직접 확인했다. 후생노동성 12/1·12/15 회견은 여행객의 체류 중 필요량 처방 원칙 및 의료기관 실태 청취 계획을 확인한다. 이는 일률적인 외국인 처방 금지나 모든 병원에 적용되는 고정 펜 수 상한으로 과장하지 않는다. 이 기록은 안전 라벨/정책 맥락이며 가격·재고·예약 changeEvent를 만들지 않는다."
+        "notes": "PMDA 첨부문서는 2026년 12월 개정 제12판(직전 제11판은 2026년 9월)으로 확인했다. 정확한 개정 일자는 PDF에 일자까지 표시되지 않아 월 단위로 기록한다. MHLW 12/1은 부적절 처방 의심 의료기관에 대한 공급 재검토를 포함한 제조판매업자의 적정사용 조치를 설명했고, 12/15는 여러 의료기관의 진찰·기록·처방체계·온라인진료 준수 여부를 확인할 청취 계획을 밝혔다. 이는 일률적 외국인 처방 금지나 고정 펜 수 상한이 아니다."
       },
       {
         "recordId": "CHATGPT-RH-0038",
@@ -262,15 +266,17 @@
           "currency": "KRW",
           "taxIncluded": false,
           "taxes": "유류할증료·출국세 등 별도, 결제 시 계산",
-          "fareDirection": "page shows same-day outbound/return itinerary but does not unambiguously label the displayed 24,900 KRW as final round-trip checkout amount",
-          "bookingPage": "reachable; one-adult reservation form and booking button shown",
+          "fareDirection": "one-adult-round-trip-confirmed_by_deal_index",
+          "bookingPage": "https://miracletourresort.com/ferry/5451",
           "actualSeatAvailability": "unconfirmed",
-          "finalCheckoutTotal": "not observed",
+          "finalCheckoutTotal": "not observed; TAX separate",
           "paymentRule": "reservation page states payment is required within 24 hours after booking",
           "datasetDisposition": "not added to rankable transportDeals because final checkout total, taxes, fare direction and live seat availability are not verified; preserve as candidate observation only",
-          "clinicLink": "none; Tsushima has no verified clinic pickup/clinic connection in this observation"
+          "clinicLink": "none; Tsushima has no verified clinic pickup/clinic connection in this observation",
+          "roundTripPricePerPersonKrw": 24900,
+          "dealIndex": "https://miracletourresort.com/ferry-deals"
         },
-        "notes": "기존 transportDeals의 2027-02-16 부산-히타카츠 운항 시간표와 다른 제3자 예약목록 가격 관측이다. 기존 운임을 덮어쓰지 않고 별도 후보로 보존한다. ¥/KRW 환산·세금·항만비·수하물·취소조건은 임의 보정하지 않았다."
+        "notes": "날짜별 특가 목록이 성인 1인 왕복 ₩24,900임을 명시해 운임 방향을 왕복으로 정정했다. TAX 별도이며 실제 좌석·세금 포함 결제 총액·수하물·취소조건은 미확인. 신규 deal 레코드는 unverified/listing_observed로 transportDeals에 추가하되 complete 총액 순위에는 넣지 않는다."
       },
       {
         "recordId": "CHATGPT-RH-0039",
@@ -403,7 +409,7 @@
       {
         "sourceRecordId": "CHATGPT-SRC-0048",
         "entityId": "mounjaro_japan_safety_label_20261223",
-        "entityName": "PMDA — マンジャロ皮下注 添付文書（2026年12月23日改訂）",
+        "entityName": "PMDA — Mounjaro package insert revised 2026-12 (12th edition)",
         "sourceType": "official_pmda_package_insert_pdf",
         "sourceAgent": "chatgpt",
         "checkedAt": "2026-12-28T10:56:02+09:00",
@@ -413,13 +419,14 @@
         ],
         "verificationLevel": "official_primary_source",
         "factsVerified": [
-          "PMDA medical drug page lists the package insert revised on 2026-12-23",
-          "Serious adverse effect section includes 重度の食欲減退・下痢・嘔吐",
-          "Dehydration may be followed by acute kidney injury, nutritional disorder and ketoacidosis",
-          "Severe nausea/vomiting may lead to Mallory-Weiss syndrome"
+          "PMDA PDF shows 2026年12月改訂（第12版）; previous edition is 2026年9月改訂（第11版）",
+          "serious adverse effect section includes 重度の食欲減退・下痢・嘔吐",
+          "dehydration may lead to acute kidney injury, nutritional disorder and ketoacidosis",
+          "severe nausea/vomiting may lead to Mallory-Weiss syndrome"
         ],
         "limitations": [
-          "Safety label update does not establish any individual clinic's prescription eligibility or stock"
+          "PDF identifies revision month, not exact day",
+          "does not establish clinic-specific prescription eligibility or stock"
         ],
         "status": "accessible_reconfirmed"
       },
@@ -451,34 +458,39 @@
         "verificationLevel": "official_primary_source",
         "factsVerified": [
           "Minister stated that foreign visitors should be prescribed the amount needed during their stay in Japan",
-          "Minister stated that excessive supply intended for use after return is inappropriate from patient-safety perspective"
+          "Minister stated that excessive supply intended for use after return is inappropriate from patient-safety perspective",
+          "Minister also said the manufacturer had begun proper-use measures including reviewing supply to medical institutions suspected of inappropriate prescribing."
         ],
         "limitations": [
-          "Ministerial position, not a universal statutory ban or a fixed pen cap"
+          "Ministerial position, not a universal statutory ban or a fixed pen cap",
+          "This is not a published named-clinic supply suspension or a universal statutory visitor ban."
         ],
         "status": "accessible_reconfirmed"
       },
       {
         "sourceRecordId": "CHATGPT-SRC-0051",
         "entityId": "ferry_tsushima_link_20270216_third_party_listing",
-        "entityName": "Miracle Tour & Resort — Tsushima Link 2027-02-16 booking listing",
+        "entityName": "Miracle Tour & Resort — Tsushima Link 2027-02-16 round-trip deal listing",
         "sourceType": "third_party_ferry_reseller_listing",
         "sourceAgent": "chatgpt",
         "checkedAt": "2026-12-28T10:56:02+09:00",
-        "sourceUrl": "https://miracletourresort.com/ferry/5451",
+        "sourceUrl": "https://miracletourresort.com/ferry-deals",
         "verificationLevel": "direct_third_party_listing_observation",
         "factsVerified": [
-          "2027-02-16 Busan-Hitakatsu same-day listing with 08:40 outbound and 16:40 return times",
-          "Adult displayed price ₩24,900",
-          "Taxes and fuel surcharge are separate and calculated during booking",
-          "Booking button/form visible and payment within 24 hours after reservation stated"
+          "2027-02-16 Busan-Hitakatsu same-day listing with 08:40 outbound and 16:40 return departure",
+          "deal index explicitly labels adult one-person round-trip fare ₩24,900",
+          "taxes and fuel surcharge are separate and calculated during booking",
+          "date-specific booking form/button visible and payment within 24 hours after reservation stated"
         ],
         "limitations": [
-          "Not a carrier official fare page",
-          "Final checkout amount, seat availability, baggage and cancellation terms not verified",
-          "Fare direction not unambiguously stated as final round-trip total"
+          "third-party reseller, not carrier official fare page",
+          "final tax-included checkout total and live seat availability not verified",
+          "baggage and cancellation/change terms not verified"
         ],
-        "status": "listing_observed_not_final_booking_verified"
+        "status": "round_trip_base_fare_observed_final_checkout_unverified",
+        "alternateUrls": [
+          "https://miracletourresort.com/ferry/5451"
+        ]
       },
       {
         "sourceRecordId": "CHATGPT-SRC-0052",
