@@ -1,0 +1,139 @@
+{
+  "schemaVersion": "1.0.0",
+  "dataset": "chatgpt-sagawa-tsushima-receipt-compatibility",
+  "sourceAgent": "chatgpt",
+  "namespace": "chatgpt",
+  "generatedAt": "2026-12-28T13:02:00+09:00",
+  "baseMainSha": "7219734e21d0f8b7f8ac88c0b70a671d478f5066",
+  "summary": {
+    "carrierGeneralOfficeHoldSupportsCoolPackage": true,
+    "tsushimaHandoverPointIdentified": true,
+    "tsushimaLocalCoolStorageConfirmed": false,
+    "acceptedIdentityListExplicitlyIncludesKoreanPassport": false,
+    "temperatureRangeCompatibleWithMounjaroLabelConfirmed": false,
+    "verifiedColdChainReceiptPath": 0,
+    "status": "conditional_candidate_only"
+  },
+  "findings": [
+    {
+      "recordId": "sagawa-national-office-hold-cool-service-20261228",
+      "carrier": "Sagawa Express",
+      "service": "営業所受取サービス / 飛脚クール便",
+      "ruleStatus": "national_service_rule_published",
+      "coolPackageEligible": true,
+      "extraOfficeHoldSurchargeYen": 0,
+      "limit": {
+        "maximumCombinedDimensionsCm": 140,
+        "maximumWeightKg": 30
+      },
+      "storagePeriodDays": 4,
+      "storagePeriodBasis": "including first delivery day",
+      "acceptedIdentityDocuments": [
+        "Japanese driving licence",
+        "My Number card",
+        "Japanese-issued passport",
+        "Residence card",
+        "Special permanent resident certificate"
+      ],
+      "koreanPassportListed": false,
+      "foreignPassportAcceptance": "unconfirmed; must obtain direct written confirmation before relying on receipt",
+      "sourceUrl": "https://www.sagawa-exp.co.jp/business/send/service/option/eiuke/",
+      "sourceType": "official_carrier_general_rule",
+      "checkedAt": "2026-12-28T13:02:00+09:00"
+    },
+    {
+      "recordId": "sagawa-tsushima-office-and-hitakatsu-handover-20261228",
+      "carrier": "Sagawa Express",
+      "officeCode": "0181",
+      "officeName": "対馬営業所",
+      "officeAddress": "〒817-0031 長崎県対馬市厳原町久田道1480",
+      "officeHoldServiceListed": true,
+      "officeHoldServiceReceptionTime": "08:00-17:00 daily",
+      "physicalHandoverLocationIsSagawaBranch": false,
+      "actualHandoverOperator": "博多海陸",
+      "hitakatsuHandoverAddress": "長崎県対馬市上対馬町網代549-5",
+      "localColdStorageForIncomingHikyakuCool": "unconfirmed",
+      "localOfficeHoldOfRefrigeratedMedicine": "unconfirmed",
+      "namedHandoverPointAcceptanceOfCoolParcel": "unconfirmed",
+      "sourceUrl": "https://www2.sagawa-exp.co.jp/branch_search/locate/?kyoten_id=0e181",
+      "sourceType": "official_carrier_branch_listing",
+      "checkedAt": "2026-12-28T13:02:00+09:00"
+    },
+    {
+      "recordId": "sagawa-hikyaku-cool-temperature-band-20261228",
+      "carrier": "Sagawa Express",
+      "service": "飛脚クール便 (chilled)",
+      "declaredTemperatureRangeC": {
+        "minimum": 2,
+        "maximum": 10
+      },
+      "sourceUrl": "https://www.sagawa-exp.co.jp/business/send/service/h-cool/",
+      "sourceType": "official_carrier_service_specification",
+      "checkedAt": "2026-12-28T13:02:00+09:00",
+      "note": "General transport temperature band; not a promise that the package interior remains within a stricter 2-8°C medicine range."
+    },
+    {
+      "recordId": "mounjaro-japan-storage-requirement-20261228",
+      "product": "マンジャロ皮下注 アテオス",
+      "regulator": "PMDA / Japan package insert",
+      "storageTemperatureC": {
+        "minimum": 2,
+        "maximum": 8
+      },
+      "lightProtection": "keep protected from light",
+      "freezing": "avoid freezing; do not use if frozen",
+      "roomTemperatureException": "if stored at room temperature, at no more than 30°C and within 21 days, in the outer carton",
+      "labelRevision": "2026-12 revision, 12th edition",
+      "sourceUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12#page=1",
+      "additionalStorageCautionUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12#page=6",
+      "sourceType": "official_japanese_package_insert",
+      "checkedAt": "2026-12-28T13:02:00+09:00"
+    },
+    {
+      "recordId": "clinic-carrier-path-fit-20261228",
+      "scope": "clinic/carrier routing",
+      "ckk": {
+        "faqNamedAlternativeCarriers": [
+          "Yamato",
+          "Japan Post"
+        ],
+        "sagawaNamedAsAlternative": false,
+        "carrierIdentityForStandardTsushimaRoute": "not established",
+        "canAssumeSagawaOfficeHoldForCkk": "no",
+        "status": "unverified"
+      },
+      "otherClinicPath": {
+        "generalPrinciple": "A clinic must explicitly approve office-hold delivery and the exact receiver address; general carrier functionality alone is insufficient.",
+        "milPublishedPathType": "Sagawa refrigerated hotel delivery documented in prior independent GPT research; office-hold redirection not confirmed by the clinic.",
+        "status": "not_approved_for_office_hold"
+      },
+      "sourceUrls": [
+        "https://ckk-onlineclinic.tokyo/?page_id=26",
+        "https://www.sagawa-exp.co.jp/business/send/service/option/eiuke/"
+      ],
+      "checkedAt": "2026-12-28T13:02:00+09:00"
+    }
+  ],
+  "decision": {
+    "status": "conditional_candidate_only_not_verified_medicine_receipt",
+    "reasons": [
+      "Sagawa's general office-hold rules allow Hikyaku Cool, but that does not prove the Tsushima subcontracted handover point has refrigerated storage.",
+      "The Tsushima office page says the actual handover is at Hakata Kairiku's Hitakatsu point, not the Sagawa branch building.",
+      "Sagawa's chilled-service published band is 2-10°C while the current Japanese Mounjaro package insert requires 2-8°C; no validated inner-package temperature control evidence has been found.",
+      "Sagawa's listed identity documents do not explicitly include a Korean passport; foreign-passport acceptance is unconfirmed.",
+      "CKK FAQ does not name Sagawa as its fallback office-hold carrier; no clinic-specific approval exists."
+    ],
+    "proofRequired": [
+      "Written confirmation from Hakata Kairiku Hitakatsu that the exact service/consignment can be received and kept refrigerated, with temperature maintenance appropriate to the medicine's 2-8°C label.",
+      "Written confirmation from Sagawa that a Korean passport is acceptable for this recipient's collection, or an explicitly accepted alternative identity document.",
+      "Written confirmation from the clinic/shipper that it will dispatch this prescription to that exact office-hold address under Sagawa Hikyaku Cool.",
+      "Confirmed first-arrival date and a pickup plan within the four-day cold-parcel retention window."
+    ],
+    "useForCurrentRanking": false,
+    "currentVerifiedColdChainPickupPoints": 0,
+    "actualLocalTransferYen": null,
+    "receiverFeeYen": null,
+    "finalPrice": null,
+    "actuallyBookable": "unverified"
+  }
+}
