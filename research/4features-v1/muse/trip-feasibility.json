@@ -1,0 +1,1203 @@
+{
+ "schemaVersion": 1,
+ "sourceAgent": "muse",
+ "namespace": "muse",
+ "dataset": "trip-feasibility.json",
+ "generatedAt": "2026-12-28T12:18:58+09:00",
+ "baseMainSha": "7219734e21d0f8b8f7ac88c0b70a671d478f5066",
+ "recordCount": 15,
+ "records": [
+  {
+   "recordId": "muse-2026-12-28-0930-baba_totalcare-planA",
+   "clinicId": "baba_totalcare",
+   "scenarioId": "A",
+   "tripType": "day_trip",
+   "corridorId": "인천-후쿠오카 당일왕복(2026-12-25 확인값 유지, 미재검증)",
+   "comparisonKey": "baba_totalcare|A|day_trip",
+   "verdict": "pending",
+   "actuallyBookable": "unverified",
+   "returnTimeConfirmed": false,
+   "segments": {
+    "homeToDeparture": {
+     "status": "partial",
+     "minutes": null,
+     "costKrw": 11700
+    },
+    "internationalTransport": {
+     "status": "partial",
+     "minutes": null,
+     "costKrw": 290388,
+     "note": "carry-forward unverified"
+    },
+    "arrivalToClinic": {
+     "status": "partial",
+     "minutes": null,
+     "costYen": 520
+    },
+    "clinicVisit": {
+     "status": "conditional",
+     "minutes": null,
+     "note": "booking/stock/prescribable quantity unconfirmed"
+    },
+    "pickup": {
+     "status": "partial",
+     "minutes": null,
+     "note": "same-day pickup subject to stock/policy"
+    },
+    "returnToDeparture": {
+     "status": "partial",
+     "minutes": null,
+     "costYen": null
+    },
+    "returnHome": {
+     "status": "partial",
+     "minutes": null,
+     "costKrw": null
+    },
+    "lodgingIfNeeded": {
+     "status": "unpriced",
+     "costYen": null,
+     "note": "room fridge does not prove medicine-storage suitability"
+    },
+    "coldChain": {
+     "status": "partial",
+     "note": "2-8C, do not freeze; cabin carriage of 12 pens unconfirmed"
+    },
+    "customs": {
+     "status": "partial",
+     "note": "Korea 3-month dosage rule; Japan export side unconfirmed"
+    }
+   },
+   "transportSchedule": {
+    "transportType": "flight",
+    "route": "인천-후쿠오카 당일왕복(2026-12-25 확인값 유지, 미재검증)",
+    "fareKrw": 290388,
+    "fareStatus": "candidate_unverified",
+    "priceTier": "search_list_carry_forward",
+    "finalPaymentPriceKrw": null,
+    "finalPaymentStatus": "unconfirmed",
+    "localLeg": "후쿠오카공항-하카타 지하철 왕복 520엔, 국제선 무료연락버스 첫차06:18 막차23:21, 공항역 첫차05:43 막차00:35",
+    "linkedClinicCities": [
+     "Fukuoka"
+    ]
+   },
+   "checkedAt": "2026-12-28T09:29:00+09:00",
+   "sourceUrl": "https://baba-totalcareclinic.com/jiyu/",
+   "sourceAgent": "muse",
+   "namespace": "muse",
+   "note": "귀국편 시각 미확인이라 feasible 판정 없음. 산술 가능성과 예약 가능성 분리."
+  },
+  {
+   "recordId": "muse-2026-12-28-0930-lpc_tenjin-planA",
+   "clinicId": "lpc_tenjin",
+   "scenarioId": "A",
+   "tripType": "day_trip",
+   "corridorId": "인천-후쿠오카 당일왕복(2026-12-25 확인값 유지, 미재검증)",
+   "comparisonKey": "lpc_tenjin|A|day_trip",
+   "verdict": "conditional",
+   "actuallyBookable": "unverified",
+   "returnTimeConfirmed": false,
+   "segments": {
+    "homeToDeparture": {
+     "status": "partial",
+     "minutes": null,
+     "costKrw": 11700
+    },
+    "internationalTransport": {
+     "status": "partial",
+     "minutes": null,
+     "costKrw": 290388,
+     "note": "carry-forward unverified"
+    },
+    "arrivalToClinic": {
+     "status": "partial",
+     "minutes": null,
+     "costYen": 520
+    },
+    "clinicVisit": {
+     "status": "conditional",
+     "minutes": null,
+     "note": "booking/stock/prescribable quantity unconfirmed"
+    },
+    "pickup": {
+     "status": "partial",
+     "minutes": null,
+     "note": "same-day pickup subject to stock/policy"
+    },
+    "returnToDeparture": {
+     "status": "partial",
+     "minutes": null,
+     "costYen": null
+    },
+    "returnHome": {
+     "status": "partial",
+     "minutes": null,
+     "costKrw": null
+    },
+    "lodgingIfNeeded": {
+     "status": "unpriced",
+     "costYen": null,
+     "note": "room fridge does not prove medicine-storage suitability"
+    },
+    "coldChain": {
+     "status": "partial",
+     "note": "2-8C, do not freeze; cabin carriage of 12 pens unconfirmed"
+    },
+    "customs": {
+     "status": "partial",
+     "note": "Korea 3-month dosage rule; Japan export side unconfirmed"
+    }
+   },
+   "transportSchedule": {
+    "transportType": "flight",
+    "route": "인천-후쿠오카 당일왕복(2026-12-25 확인값 유지, 미재검증)",
+    "fareKrw": 290388,
+    "fareStatus": "candidate_unverified",
+    "priceTier": "search_list_carry_forward",
+    "finalPaymentPriceKrw": null,
+    "finalPaymentStatus": "unconfirmed",
+    "localLeg": "후쿠오카공항-하카타 지하철 왕복 520엔, 국제선 무료연락버스 첫차06:18 막차23:21, 공항역 첫차05:43 막차00:35",
+    "linkedClinicCities": [
+     "Fukuoka"
+    ]
+   },
+   "checkedAt": "2026-12-28T09:29:00+09:00",
+   "sourceUrl": "https://tenjin.lapis-clinic.com/ko/column/tirzepatide-news-consultation-policy/",
+   "sourceAgent": "muse",
+   "namespace": "muse",
+   "note": "귀국편 시각 미확인이라 feasible 판정 없음. 산술 가능성과 예약 가능성 분리."
+  },
+  {
+   "recordId": "muse-2026-12-28-0930-mill_clinic_osaka-planA",
+   "clinicId": "mill_clinic_osaka",
+   "scenarioId": "A",
+   "tripType": "day_trip",
+   "corridorId": "인천-간사이 2027-03-03 당일왕복 Peach MM712 07:30-09:15/MM709 18:10-20:15, 2026-12-27 21:31-21:35 예약 선택화면 합계 303,200원 carry-forward(2026-12-28 09:30 미재검증, 최종결제가 아님)",
+   "comparisonKey": "mill_clinic_osaka|A|day_trip",
+   "verdict": "conditional",
+   "actuallyBookable": "unverified",
+   "returnTimeConfirmed": false,
+   "segments": {
+    "homeToDeparture": {
+     "status": "partial",
+     "minutes": null,
+     "costKrw": 11700
+    },
+    "internationalTransport": {
+     "status": "partial",
+     "minutes": null,
+     "costKrw": 303200,
+     "note": "carry-forward unverified"
+    },
+    "arrivalToClinic": {
+     "status": "partial",
+     "minutes": null,
+     "costYen": 1940
+    },
+    "clinicVisit": {
+     "status": "conditional",
+     "minutes": null,
+     "note": "booking/stock/prescribable quantity unconfirmed"
+    },
+    "pickup": {
+     "status": "partial",
+     "minutes": null,
+     "note": "same-day pickup subject to stock/policy"
+    },
+    "returnToDeparture": {
+     "status": "partial",
+     "minutes": null,
+     "costYen": null
+    },
+    "returnHome": {
+     "status": "partial",
+     "minutes": null,
+     "costKrw": null
+    },
+    "lodgingIfNeeded": {
+     "status": "unpriced",
+     "costYen": null,
+     "note": "room fridge does not prove medicine-storage suitability"
+    },
+    "coldChain": {
+     "status": "partial",
+     "note": "2-8C, do not freeze; cabin carriage of 12 pens unconfirmed"
+    },
+    "customs": {
+     "status": "partial",
+     "note": "Korea 3-month dosage rule; Japan export side unconfirmed"
+    }
+   },
+   "transportSchedule": {
+    "transportType": "flight",
+    "route": "인천-간사이 2027-03-03 당일왕복 Peach MM712 07:30-09:15/MM709 18:10-20:15, 2026-12-27 21:31-21:35 예약 선택화면 합계 303,200원 carry-forward(2026-12-28 09:30 미재검증, 최종결제가 아님)",
+    "fareKrw": 303200,
+    "fareStatus": "selection_screen_total_checked_2026-12-27_carry_forward_unverified_2026-12-28",
+    "priceTier": "booking_selection_screen_incl_taxes_fees_not_final_payment",
+    "finalPaymentPriceKrw": null,
+    "finalPaymentStatus": "unconfirmed",
+    "localLeg": "간사이공항-난바 난카이 공항급행 왕복 1,940엔 약43-45분, 공항발 첫차05:45 막차23:55, 난바발 첫차05:15 막차23:02",
+    "linkedClinicCities": [
+     "Osaka"
+    ]
+   },
+   "checkedAt": "2026-12-28T09:29:00+09:00",
+   "sourceUrl": "https://milc.info/mnj/inbmnj/inbmnj-ja.html",
+   "sourceAgent": "muse",
+   "namespace": "muse",
+   "note": "귀국편 시각 미확인이라 feasible 판정 없음. 산술 가능성과 예약 가능성 분리."
+  },
+  {
+   "recordId": "muse-2026-12-28-0930-ckk_online-planA",
+   "clinicId": "ckk_online",
+   "scenarioId": "A",
+   "tripType": "day_trip",
+   "corridorId": "부산-쓰시마 배 특가 하한 83,000원(미재확인) + KTX 서울-부산 왕복 108,800원",
+   "comparisonKey": "ckk_online|A|day_trip",
+   "verdict": "conditional",
+   "actuallyBookable": "unverified",
+   "returnTimeConfirmed": false,
+   "segments": {
+    "homeToDeparture": {
+     "status": "partial",
+     "minutes": null,
+     "costKrw": 108800
+    },
+    "internationalTransport": {
+     "status": "partial",
+     "minutes": null,
+     "costKrw": 83000,
+     "note": "carry-forward unverified"
+    },
+    "arrivalToClinic": {
+     "status": "partial",
+     "minutes": null,
+     "costYen": 3500
+    },
+    "clinicVisit": {
+     "status": "conditional",
+     "minutes": null,
+     "note": "booking/stock/prescribable quantity unconfirmed"
+    },
+    "pickup": {
+     "status": "conditional",
+     "minutes": null,
+     "note": "same-day pickup subject to stock/policy"
+    },
+    "returnToDeparture": {
+     "status": "partial",
+     "minutes": null,
+     "costYen": null
+    },
+    "returnHome": {
+     "status": "partial",
+     "minutes": null,
+     "costKrw": null
+    },
+    "lodgingIfNeeded": {
+     "status": "unpriced",
+     "costYen": null,
+     "note": "room fridge does not prove medicine-storage suitability"
+    },
+    "coldChain": {
+     "status": "partial",
+     "note": "2-8C, do not freeze; cabin carriage of 12 pens unconfirmed"
+    },
+    "customs": {
+     "status": "partial",
+     "note": "Korea 3-month dosage rule; Japan export side unconfirmed"
+    }
+   },
+   "transportSchedule": {
+    "transportType": "ferry",
+    "route": "부산-쓰시마 배 특가 하한 83,000원(미재확인) + KTX 서울-부산 왕복 108,800원",
+    "fareKrw": 83000,
+    "fareStatus": "candidate_unverified",
+    "priceTier": "promo_advertised_carry_forward",
+    "finalPaymentStatus": "unconfirmed",
+    "localLeg": "쓰시마 현지교통 3,500엔 반영, 영업소/호텔 수령 미확인. 2027-03-03 씨플라워 휴항, 팬스타/노바호 패턴 운항 가능·당일 시간표 미확정",
+    "linkedClinicCities": [
+     "Tsushima"
+    ]
+   },
+   "checkedAt": "2026-12-28T09:29:00+09:00",
+   "sourceUrl": "http://ckk-onlineclinic.tokyo/?page_id=16",
+   "sourceAgent": "muse",
+   "namespace": "muse",
+   "note": "귀국편 시각 미확인이라 feasible 판정 없음. 산술 가능성과 예약 가능성 분리."
+  },
+  {
+   "recordId": "muse-2026-12-28-0930-marugoto_beauty-planA",
+   "clinicId": "marugoto_beauty",
+   "scenarioId": "A",
+   "tripType": "day_trip",
+   "corridorId": "부산-쓰시마 배 특가 하한 83,000원(미재확인) + KTX 서울-부산 왕복 108,800원",
+   "comparisonKey": "marugoto_beauty|A|day_trip",
+   "verdict": "conditional",
+   "actuallyBookable": "unverified",
+   "returnTimeConfirmed": false,
+   "segments": {
+    "homeToDeparture": {
+     "status": "partial",
+     "minutes": null,
+     "costKrw": 108800
+    },
+    "internationalTransport": {
+     "status": "partial",
+     "minutes": null,
+     "costKrw": 83000,
+     "note": "carry-forward unverified"
+    },
+    "arrivalToClinic": {
+     "status": "partial",
+     "minutes": null,
+     "costYen": 3500
+    },
+    "clinicVisit": {
+     "status": "conditional",
+     "minutes": null,
+     "note": "booking/stock/prescribable quantity unconfirmed"
+    },
+    "pickup": {
+     "status": "conditional",
+     "minutes": null,
+     "note": "same-day pickup subject to stock/policy"
+    },
+    "returnToDeparture": {
+     "status": "partial",
+     "minutes": null,
+     "costYen": null
+    },
+    "returnHome": {
+     "status": "partial",
+     "minutes": null,
+     "costKrw": null
+    },
+    "lodgingIfNeeded": {
+     "status": "unpriced",
+     "costYen": null,
+     "note": "room fridge does not prove medicine-storage suitability"
+    },
+    "coldChain": {
+     "status": "partial",
+     "note": "2-8C, do not freeze; cabin carriage of 12 pens unconfirmed"
+    },
+    "customs": {
+     "status": "partial",
+     "note": "Korea 3-month dosage rule; Japan export side unconfirmed"
+    }
+   },
+   "transportSchedule": {
+    "transportType": "ferry",
+    "route": "부산-쓰시마 배 특가 하한 83,000원(미재확인) + KTX 서울-부산 왕복 108,800원",
+    "fareKrw": 83000,
+    "fareStatus": "candidate_unverified",
+    "priceTier": "promo_advertised_carry_forward",
+    "finalPaymentStatus": "unconfirmed",
+    "localLeg": "쓰시마 현지교통 3,500엔 반영, 영업소/호텔 수령 미확인. 2027-03-03 씨플라워 휴항, 팬스타/노바호 패턴 운항 가능·당일 시간표 미확정",
+    "linkedClinicCities": [
+     "Tsushima"
+    ]
+   },
+   "checkedAt": "2026-12-28T09:29:00+09:00",
+   "sourceUrl": "https://marugotoclinic.jp/beauty.html",
+   "sourceAgent": "muse",
+   "namespace": "muse",
+   "note": "귀국편 시각 미확인이라 feasible 판정 없음. 산술 가능성과 예약 가능성 분리."
+  },
+  {
+   "recordId": "muse-2026-12-28-0930-lpc_tenjin-planB",
+   "clinicId": "lpc_tenjin",
+   "scenarioId": "B",
+   "tripType": "day_trip",
+   "corridorId": "인천-후쿠오카 당일왕복(2026-12-25 확인값 유지, 미재검증)",
+   "comparisonKey": "lpc_tenjin|B|day_trip",
+   "verdict": "conditional",
+   "actuallyBookable": "unverified",
+   "returnTimeConfirmed": false,
+   "segments": {
+    "homeToDeparture": {
+     "status": "partial",
+     "minutes": null,
+     "costKrw": 11700
+    },
+    "internationalTransport": {
+     "status": "partial",
+     "minutes": null,
+     "costKrw": 290388,
+     "note": "carry-forward unverified"
+    },
+    "arrivalToClinic": {
+     "status": "partial",
+     "minutes": null,
+     "costYen": 520
+    },
+    "clinicVisit": {
+     "status": "conditional",
+     "minutes": null,
+     "note": "booking/stock/prescribable quantity unconfirmed"
+    },
+    "pickup": {
+     "status": "partial",
+     "minutes": null,
+     "note": "same-day pickup subject to stock/policy"
+    },
+    "returnToDeparture": {
+     "status": "partial",
+     "minutes": null,
+     "costYen": null
+    },
+    "returnHome": {
+     "status": "partial",
+     "minutes": null,
+     "costKrw": null
+    },
+    "lodgingIfNeeded": {
+     "status": "unpriced",
+     "costYen": null,
+     "note": "room fridge does not prove medicine-storage suitability"
+    },
+    "coldChain": {
+     "status": "partial",
+     "note": "2-8C, do not freeze; cabin carriage of 12 pens unconfirmed"
+    },
+    "customs": {
+     "status": "partial",
+     "note": "Korea 3-month dosage rule; Japan export side unconfirmed"
+    }
+   },
+   "transportSchedule": {
+    "transportType": "flight",
+    "route": "인천-후쿠오카 당일왕복(2026-12-25 확인값 유지, 미재검증)",
+    "fareKrw": 290388,
+    "fareStatus": "candidate_unverified",
+    "priceTier": "search_list_carry_forward",
+    "finalPaymentPriceKrw": null,
+    "finalPaymentStatus": "unconfirmed",
+    "localLeg": "후쿠오카공항-하카타 지하철 왕복 520엔, 국제선 무료연락버스 첫차06:18 막차23:21, 공항역 첫차05:43 막차00:35",
+    "linkedClinicCities": [
+     "Fukuoka"
+    ]
+   },
+   "checkedAt": "2026-12-28T09:29:00+09:00",
+   "sourceUrl": "https://tenjin.lapis-clinic.com/ko/column/tirzepatide-news-consultation-policy/",
+   "sourceAgent": "muse",
+   "namespace": "muse",
+   "note": "귀국편 시각 미확인이라 feasible 판정 없음. 산술 가능성과 예약 가능성 분리."
+  },
+  {
+   "recordId": "muse-2026-12-28-0930-slim_nagoya-planB",
+   "clinicId": "slim_nagoya",
+   "scenarioId": "B",
+   "tripType": "day_trip",
+   "corridorId": "인천-나고야 당일왕복(2026-12-25 확인값 유지, 미재검증)",
+   "comparisonKey": "slim_nagoya|B|day_trip",
+   "verdict": "infeasible",
+   "actuallyBookable": "unverified",
+   "returnTimeConfirmed": false,
+   "segments": {
+    "homeToDeparture": {
+     "status": "partial",
+     "minutes": null,
+     "costKrw": 11700
+    },
+    "internationalTransport": {
+     "status": "partial",
+     "minutes": null,
+     "costKrw": 250300,
+     "note": "carry-forward unverified"
+    },
+    "arrivalToClinic": {
+     "status": "partial",
+     "minutes": null,
+     "costYen": 1960
+    },
+    "clinicVisit": {
+     "status": "conditional",
+     "minutes": null,
+     "note": "booking/stock/prescribable quantity unconfirmed"
+    },
+    "pickup": {
+     "status": "partial",
+     "minutes": null,
+     "note": "same-day pickup subject to stock/policy"
+    },
+    "returnToDeparture": {
+     "status": "partial",
+     "minutes": null,
+     "costYen": null
+    },
+    "returnHome": {
+     "status": "partial",
+     "minutes": null,
+     "costKrw": null
+    },
+    "lodgingIfNeeded": {
+     "status": "unpriced",
+     "costYen": null,
+     "note": "room fridge does not prove medicine-storage suitability"
+    },
+    "coldChain": {
+     "status": "partial",
+     "note": "2-8C, do not freeze; cabin carriage of 12 pens unconfirmed"
+    },
+    "customs": {
+     "status": "partial",
+     "note": "Korea 3-month dosage rule; Japan export side unconfirmed"
+    }
+   },
+   "transportSchedule": {
+    "transportType": "flight",
+    "route": "인천-나고야 당일왕복(2026-12-25 확인값 유지, 미재검증)",
+    "fareKrw": 250300,
+    "fareStatus": "candidate_unverified",
+    "priceTier": "search_list_carry_forward",
+    "finalPaymentStatus": "unconfirmed",
+    "localLeg": "센트레아-메이테쓰나고야 특급 왕복 1,960엔 38분, 공항발 첫차05:24 막차23:31",
+    "linkedClinicCities": [
+     "Nagoya"
+    ]
+   },
+   "checkedAt": "2026-12-28T09:29:00+09:00",
+   "sourceUrl": "https://kr.slim-clinic.beauty/articles/mounjaro-price-when/",
+   "sourceAgent": "muse",
+   "namespace": "muse",
+   "note": "귀국편 시각 미확인이라 feasible 판정 없음. 산술 가능성과 예약 가능성 분리."
+  },
+  {
+   "recordId": "muse-2026-12-28-0930-slim_osaka-planB",
+   "clinicId": "slim_osaka",
+   "scenarioId": "B",
+   "tripType": "day_trip",
+   "corridorId": "인천-간사이 2027-03-03 당일왕복 Peach MM712 07:30-09:15/MM709 18:10-20:15, 2026-12-27 21:31-21:35 예약 선택화면 합계 303,200원 carry-forward(2026-12-28 09:30 미재검증, 최종결제가 아님)",
+   "comparisonKey": "slim_osaka|B|day_trip",
+   "verdict": "conditional",
+   "actuallyBookable": "unverified",
+   "returnTimeConfirmed": false,
+   "segments": {
+    "homeToDeparture": {
+     "status": "partial",
+     "minutes": null,
+     "costKrw": 11700
+    },
+    "internationalTransport": {
+     "status": "partial",
+     "minutes": null,
+     "costKrw": 303200,
+     "note": "carry-forward unverified"
+    },
+    "arrivalToClinic": {
+     "status": "partial",
+     "minutes": null,
+     "costYen": 1940
+    },
+    "clinicVisit": {
+     "status": "conditional",
+     "minutes": null,
+     "note": "booking/stock/prescribable quantity unconfirmed"
+    },
+    "pickup": {
+     "status": "partial",
+     "minutes": null,
+     "note": "same-day pickup subject to stock/policy"
+    },
+    "returnToDeparture": {
+     "status": "partial",
+     "minutes": null,
+     "costYen": null
+    },
+    "returnHome": {
+     "status": "partial",
+     "minutes": null,
+     "costKrw": null
+    },
+    "lodgingIfNeeded": {
+     "status": "unpriced",
+     "costYen": null,
+     "note": "room fridge does not prove medicine-storage suitability"
+    },
+    "coldChain": {
+     "status": "partial",
+     "note": "2-8C, do not freeze; cabin carriage of 12 pens unconfirmed"
+    },
+    "customs": {
+     "status": "partial",
+     "note": "Korea 3-month dosage rule; Japan export side unconfirmed"
+    }
+   },
+   "transportSchedule": {
+    "transportType": "flight",
+    "route": "인천-간사이 2027-03-03 당일왕복 Peach MM712 07:30-09:15/MM709 18:10-20:15, 2026-12-27 21:31-21:35 예약 선택화면 합계 303,200원 carry-forward(2026-12-28 09:30 미재검증, 최종결제가 아님)",
+    "fareKrw": 303200,
+    "fareStatus": "selection_screen_total_checked_2026-12-27_carry_forward_unverified_2026-12-28",
+    "priceTier": "booking_selection_screen_incl_taxes_fees_not_final_payment",
+    "finalPaymentPriceKrw": null,
+    "finalPaymentStatus": "unconfirmed",
+    "localLeg": "간사이공항-난바 난카이 공항급행 왕복 1,940엔 약43-45분, 공항발 첫차05:45 막차23:55, 난바발 첫차05:15 막차23:02",
+    "linkedClinicCities": [
+     "Osaka"
+    ]
+   },
+   "checkedAt": "2026-12-28T09:29:00+09:00",
+   "sourceUrl": "https://kr.slim-clinic.beauty/articles/mounjaro-price-when/",
+   "sourceAgent": "muse",
+   "namespace": "muse",
+   "note": "귀국편 시각 미확인이라 feasible 판정 없음. 산술 가능성과 예약 가능성 분리."
+  },
+  {
+   "recordId": "muse-2026-12-28-0930-ckk_online-planB",
+   "clinicId": "ckk_online",
+   "scenarioId": "B",
+   "tripType": "day_trip",
+   "corridorId": "부산-쓰시마 배 특가 하한 83,000원(미재확인) + KTX 서울-부산 왕복 108,800원",
+   "comparisonKey": "ckk_online|B|day_trip",
+   "verdict": "conditional",
+   "actuallyBookable": "unverified",
+   "returnTimeConfirmed": false,
+   "segments": {
+    "homeToDeparture": {
+     "status": "partial",
+     "minutes": null,
+     "costKrw": 108800
+    },
+    "internationalTransport": {
+     "status": "partial",
+     "minutes": null,
+     "costKrw": 83000,
+     "note": "carry-forward unverified"
+    },
+    "arrivalToClinic": {
+     "status": "partial",
+     "minutes": null,
+     "costYen": 3500
+    },
+    "clinicVisit": {
+     "status": "conditional",
+     "minutes": null,
+     "note": "booking/stock/prescribable quantity unconfirmed"
+    },
+    "pickup": {
+     "status": "conditional",
+     "minutes": null,
+     "note": "same-day pickup subject to stock/policy"
+    },
+    "returnToDeparture": {
+     "status": "partial",
+     "minutes": null,
+     "costYen": null
+    },
+    "returnHome": {
+     "status": "partial",
+     "minutes": null,
+     "costKrw": null
+    },
+    "lodgingIfNeeded": {
+     "status": "unpriced",
+     "costYen": null,
+     "note": "room fridge does not prove medicine-storage suitability"
+    },
+    "coldChain": {
+     "status": "partial",
+     "note": "2-8C, do not freeze; cabin carriage of 12 pens unconfirmed"
+    },
+    "customs": {
+     "status": "partial",
+     "note": "Korea 3-month dosage rule; Japan export side unconfirmed"
+    }
+   },
+   "transportSchedule": {
+    "transportType": "ferry",
+    "route": "부산-쓰시마 배 특가 하한 83,000원(미재확인) + KTX 서울-부산 왕복 108,800원",
+    "fareKrw": 83000,
+    "fareStatus": "candidate_unverified",
+    "priceTier": "promo_advertised_carry_forward",
+    "finalPaymentStatus": "unconfirmed",
+    "localLeg": "쓰시마 현지교통 3,500엔 반영, 영업소/호텔 수령 미확인. 2027-03-03 씨플라워 휴항, 팬스타/노바호 패턴 운항 가능·당일 시간표 미확정",
+    "linkedClinicCities": [
+     "Tsushima"
+    ]
+   },
+   "checkedAt": "2026-12-28T09:29:00+09:00",
+   "sourceUrl": "http://ckk-onlineclinic.tokyo/?page_id=16",
+   "sourceAgent": "muse",
+   "namespace": "muse",
+   "note": "귀국편 시각 미확인이라 feasible 판정 없음. 산술 가능성과 예약 가능성 분리."
+  },
+  {
+   "recordId": "muse-2026-12-28-0930-marugoto_beauty-planB",
+   "clinicId": "marugoto_beauty",
+   "scenarioId": "B",
+   "tripType": "day_trip",
+   "corridorId": "부산-쓰시마 배 특가 하한 83,000원(미재확인) + KTX 서울-부산 왕복 108,800원",
+   "comparisonKey": "marugoto_beauty|B|day_trip",
+   "verdict": "conditional",
+   "actuallyBookable": "unverified",
+   "returnTimeConfirmed": false,
+   "segments": {
+    "homeToDeparture": {
+     "status": "partial",
+     "minutes": null,
+     "costKrw": 108800
+    },
+    "internationalTransport": {
+     "status": "partial",
+     "minutes": null,
+     "costKrw": 83000,
+     "note": "carry-forward unverified"
+    },
+    "arrivalToClinic": {
+     "status": "partial",
+     "minutes": null,
+     "costYen": 3500
+    },
+    "clinicVisit": {
+     "status": "conditional",
+     "minutes": null,
+     "note": "booking/stock/prescribable quantity unconfirmed"
+    },
+    "pickup": {
+     "status": "conditional",
+     "minutes": null,
+     "note": "same-day pickup subject to stock/policy"
+    },
+    "returnToDeparture": {
+     "status": "partial",
+     "minutes": null,
+     "costYen": null
+    },
+    "returnHome": {
+     "status": "partial",
+     "minutes": null,
+     "costKrw": null
+    },
+    "lodgingIfNeeded": {
+     "status": "unpriced",
+     "costYen": null,
+     "note": "room fridge does not prove medicine-storage suitability"
+    },
+    "coldChain": {
+     "status": "partial",
+     "note": "2-8C, do not freeze; cabin carriage of 12 pens unconfirmed"
+    },
+    "customs": {
+     "status": "partial",
+     "note": "Korea 3-month dosage rule; Japan export side unconfirmed"
+    }
+   },
+   "transportSchedule": {
+    "transportType": "ferry",
+    "route": "부산-쓰시마 배 특가 하한 83,000원(미재확인) + KTX 서울-부산 왕복 108,800원",
+    "fareKrw": 83000,
+    "fareStatus": "candidate_unverified",
+    "priceTier": "promo_advertised_carry_forward",
+    "finalPaymentStatus": "unconfirmed",
+    "localLeg": "쓰시마 현지교통 3,500엔 반영, 영업소/호텔 수령 미확인. 2027-03-03 씨플라워 휴항, 팬스타/노바호 패턴 운항 가능·당일 시간표 미확정",
+    "linkedClinicCities": [
+     "Tsushima"
+    ]
+   },
+   "checkedAt": "2026-12-28T09:29:00+09:00",
+   "sourceUrl": "https://marugotoclinic.jp/beauty.html",
+   "sourceAgent": "muse",
+   "namespace": "muse",
+   "note": "귀국편 시각 미확인이라 feasible 판정 없음. 산술 가능성과 예약 가능성 분리."
+  },
+  {
+   "recordId": "muse-2026-12-28-0930-slim_nagoya-planC",
+   "clinicId": "slim_nagoya",
+   "scenarioId": "C",
+   "tripType": "day_trip",
+   "corridorId": "인천-나고야 당일왕복(2026-12-25 확인값 유지, 미재검증)",
+   "comparisonKey": "slim_nagoya|C|day_trip",
+   "verdict": "infeasible",
+   "actuallyBookable": "unverified",
+   "returnTimeConfirmed": false,
+   "segments": {
+    "homeToDeparture": {
+     "status": "partial",
+     "minutes": null,
+     "costKrw": 11700
+    },
+    "internationalTransport": {
+     "status": "partial",
+     "minutes": null,
+     "costKrw": 250300,
+     "note": "carry-forward unverified"
+    },
+    "arrivalToClinic": {
+     "status": "partial",
+     "minutes": null,
+     "costYen": 1960
+    },
+    "clinicVisit": {
+     "status": "conditional",
+     "minutes": null,
+     "note": "booking/stock/prescribable quantity unconfirmed"
+    },
+    "pickup": {
+     "status": "partial",
+     "minutes": null,
+     "note": "same-day pickup subject to stock/policy"
+    },
+    "returnToDeparture": {
+     "status": "partial",
+     "minutes": null,
+     "costYen": null
+    },
+    "returnHome": {
+     "status": "partial",
+     "minutes": null,
+     "costKrw": null
+    },
+    "lodgingIfNeeded": {
+     "status": "unpriced",
+     "costYen": null,
+     "note": "room fridge does not prove medicine-storage suitability"
+    },
+    "coldChain": {
+     "status": "partial",
+     "note": "2-8C, do not freeze; cabin carriage of 12 pens unconfirmed"
+    },
+    "customs": {
+     "status": "partial",
+     "note": "Korea 3-month dosage rule; Japan export side unconfirmed"
+    }
+   },
+   "transportSchedule": {
+    "transportType": "flight",
+    "route": "인천-나고야 당일왕복(2026-12-25 확인값 유지, 미재검증)",
+    "fareKrw": 250300,
+    "fareStatus": "candidate_unverified",
+    "priceTier": "search_list_carry_forward",
+    "finalPaymentStatus": "unconfirmed",
+    "localLeg": "센트레아-메이테쓰나고야 특급 왕복 1,960엔 38분, 공항발 첫차05:24 막차23:31",
+    "linkedClinicCities": [
+     "Nagoya"
+    ]
+   },
+   "checkedAt": "2026-12-28T09:29:00+09:00",
+   "sourceUrl": "https://kr.slim-clinic.beauty/articles/mounjaro-price-when/",
+   "sourceAgent": "muse",
+   "namespace": "muse",
+   "note": "귀국편 시각 미확인이라 feasible 판정 없음. 산술 가능성과 예약 가능성 분리."
+  },
+  {
+   "recordId": "muse-2026-12-28-0930-slim_osaka-planC",
+   "clinicId": "slim_osaka",
+   "scenarioId": "C",
+   "tripType": "day_trip",
+   "corridorId": "인천-간사이 2027-03-03 당일왕복 Peach MM712 07:30-09:15/MM709 18:10-20:15, 2026-12-27 21:31-21:35 예약 선택화면 합계 303,200원 carry-forward(2026-12-28 09:30 미재검증, 최종결제가 아님)",
+   "comparisonKey": "slim_osaka|C|day_trip",
+   "verdict": "conditional",
+   "actuallyBookable": "unverified",
+   "returnTimeConfirmed": false,
+   "segments": {
+    "homeToDeparture": {
+     "status": "partial",
+     "minutes": null,
+     "costKrw": 11700
+    },
+    "internationalTransport": {
+     "status": "partial",
+     "minutes": null,
+     "costKrw": 303200,
+     "note": "carry-forward unverified"
+    },
+    "arrivalToClinic": {
+     "status": "partial",
+     "minutes": null,
+     "costYen": 1940
+    },
+    "clinicVisit": {
+     "status": "conditional",
+     "minutes": null,
+     "note": "booking/stock/prescribable quantity unconfirmed"
+    },
+    "pickup": {
+     "status": "partial",
+     "minutes": null,
+     "note": "same-day pickup subject to stock/policy"
+    },
+    "returnToDeparture": {
+     "status": "partial",
+     "minutes": null,
+     "costYen": null
+    },
+    "returnHome": {
+     "status": "partial",
+     "minutes": null,
+     "costKrw": null
+    },
+    "lodgingIfNeeded": {
+     "status": "unpriced",
+     "costYen": null,
+     "note": "room fridge does not prove medicine-storage suitability"
+    },
+    "coldChain": {
+     "status": "partial",
+     "note": "2-8C, do not freeze; cabin carriage of 12 pens unconfirmed"
+    },
+    "customs": {
+     "status": "partial",
+     "note": "Korea 3-month dosage rule; Japan export side unconfirmed"
+    }
+   },
+   "transportSchedule": {
+    "transportType": "flight",
+    "route": "인천-간사이 2027-03-03 당일왕복 Peach MM712 07:30-09:15/MM709 18:10-20:15, 2026-12-27 21:31-21:35 예약 선택화면 합계 303,200원 carry-forward(2026-12-28 09:30 미재검증, 최종결제가 아님)",
+    "fareKrw": 303200,
+    "fareStatus": "selection_screen_total_checked_2026-12-27_carry_forward_unverified_2026-12-28",
+    "priceTier": "booking_selection_screen_incl_taxes_fees_not_final_payment",
+    "finalPaymentPriceKrw": null,
+    "finalPaymentStatus": "unconfirmed",
+    "localLeg": "간사이공항-난바 난카이 공항급행 왕복 1,940엔 약43-45분, 공항발 첫차05:45 막차23:55, 난바발 첫차05:15 막차23:02",
+    "linkedClinicCities": [
+     "Osaka"
+    ]
+   },
+   "checkedAt": "2026-12-28T09:29:00+09:00",
+   "sourceUrl": "https://kr.slim-clinic.beauty/articles/mounjaro-price-when/",
+   "sourceAgent": "muse",
+   "namespace": "muse",
+   "note": "귀국편 시각 미확인이라 feasible 판정 없음. 산술 가능성과 예약 가능성 분리."
+  },
+  {
+   "recordId": "muse-2026-12-28-0930-mill_clinic_osaka-planC",
+   "clinicId": "mill_clinic_osaka",
+   "scenarioId": "C",
+   "tripType": "day_trip",
+   "corridorId": "인천-간사이 2027-03-03 당일왕복 Peach MM712 07:30-09:15/MM709 18:10-20:15, 2026-12-27 21:31-21:35 예약 선택화면 합계 303,200원 carry-forward(2026-12-28 09:30 미재검증, 최종결제가 아님)",
+   "comparisonKey": "mill_clinic_osaka|C|day_trip",
+   "verdict": "conditional",
+   "actuallyBookable": "unverified",
+   "returnTimeConfirmed": false,
+   "segments": {
+    "homeToDeparture": {
+     "status": "partial",
+     "minutes": null,
+     "costKrw": 11700
+    },
+    "internationalTransport": {
+     "status": "partial",
+     "minutes": null,
+     "costKrw": 303200,
+     "note": "carry-forward unverified"
+    },
+    "arrivalToClinic": {
+     "status": "partial",
+     "minutes": null,
+     "costYen": 1940
+    },
+    "clinicVisit": {
+     "status": "conditional",
+     "minutes": null,
+     "note": "booking/stock/prescribable quantity unconfirmed"
+    },
+    "pickup": {
+     "status": "partial",
+     "minutes": null,
+     "note": "same-day pickup subject to stock/policy"
+    },
+    "returnToDeparture": {
+     "status": "partial",
+     "minutes": null,
+     "costYen": null
+    },
+    "returnHome": {
+     "status": "partial",
+     "minutes": null,
+     "costKrw": null
+    },
+    "lodgingIfNeeded": {
+     "status": "unpriced",
+     "costYen": null,
+     "note": "room fridge does not prove medicine-storage suitability"
+    },
+    "coldChain": {
+     "status": "partial",
+     "note": "2-8C, do not freeze; cabin carriage of 12 pens unconfirmed"
+    },
+    "customs": {
+     "status": "partial",
+     "note": "Korea 3-month dosage rule; Japan export side unconfirmed"
+    }
+   },
+   "transportSchedule": {
+    "transportType": "flight",
+    "route": "인천-간사이 2027-03-03 당일왕복 Peach MM712 07:30-09:15/MM709 18:10-20:15, 2026-12-27 21:31-21:35 예약 선택화면 합계 303,200원 carry-forward(2026-12-28 09:30 미재검증, 최종결제가 아님)",
+    "fareKrw": 303200,
+    "fareStatus": "selection_screen_total_checked_2026-12-27_carry_forward_unverified_2026-12-28",
+    "priceTier": "booking_selection_screen_incl_taxes_fees_not_final_payment",
+    "finalPaymentPriceKrw": null,
+    "finalPaymentStatus": "unconfirmed",
+    "localLeg": "간사이공항-난바 난카이 공항급행 왕복 1,940엔 약43-45분, 공항발 첫차05:45 막차23:55, 난바발 첫차05:15 막차23:02",
+    "linkedClinicCities": [
+     "Osaka"
+    ]
+   },
+   "checkedAt": "2026-12-28T09:29:00+09:00",
+   "sourceUrl": "https://milc.info/mnj/inbmnj/inbmnj-ja.html",
+   "sourceAgent": "muse",
+   "namespace": "muse",
+   "note": "귀국편 시각 미확인이라 feasible 판정 없음. 산술 가능성과 예약 가능성 분리."
+  },
+  {
+   "recordId": "muse-2026-12-28-0930-ckk_online-planC",
+   "clinicId": "ckk_online",
+   "scenarioId": "C",
+   "tripType": "day_trip",
+   "corridorId": "부산-쓰시마 배 특가 하한 83,000원(미재확인) + KTX 서울-부산 왕복 108,800원",
+   "comparisonKey": "ckk_online|C|day_trip",
+   "verdict": "conditional",
+   "actuallyBookable": "unverified",
+   "returnTimeConfirmed": false,
+   "segments": {
+    "homeToDeparture": {
+     "status": "partial",
+     "minutes": null,
+     "costKrw": 108800
+    },
+    "internationalTransport": {
+     "status": "partial",
+     "minutes": null,
+     "costKrw": 83000,
+     "note": "carry-forward unverified"
+    },
+    "arrivalToClinic": {
+     "status": "partial",
+     "minutes": null,
+     "costYen": 3500
+    },
+    "clinicVisit": {
+     "status": "conditional",
+     "minutes": null,
+     "note": "booking/stock/prescribable quantity unconfirmed"
+    },
+    "pickup": {
+     "status": "conditional",
+     "minutes": null,
+     "note": "same-day pickup subject to stock/policy"
+    },
+    "returnToDeparture": {
+     "status": "partial",
+     "minutes": null,
+     "costYen": null
+    },
+    "returnHome": {
+     "status": "partial",
+     "minutes": null,
+     "costKrw": null
+    },
+    "lodgingIfNeeded": {
+     "status": "unpriced",
+     "costYen": null,
+     "note": "room fridge does not prove medicine-storage suitability"
+    },
+    "coldChain": {
+     "status": "partial",
+     "note": "2-8C, do not freeze; cabin carriage of 12 pens unconfirmed"
+    },
+    "customs": {
+     "status": "partial",
+     "note": "Korea 3-month dosage rule; Japan export side unconfirmed"
+    }
+   },
+   "transportSchedule": {
+    "transportType": "ferry",
+    "route": "부산-쓰시마 배 특가 하한 83,000원(미재확인) + KTX 서울-부산 왕복 108,800원",
+    "fareKrw": 83000,
+    "fareStatus": "candidate_unverified",
+    "priceTier": "promo_advertised_carry_forward",
+    "finalPaymentStatus": "unconfirmed",
+    "localLeg": "쓰시마 현지교통 3,500엔 반영, 영업소/호텔 수령 미확인. 2027-03-03 씨플라워 휴항, 팬스타/노바호 패턴 운항 가능·당일 시간표 미확정",
+    "linkedClinicCities": [
+     "Tsushima"
+    ]
+   },
+   "checkedAt": "2026-12-28T09:29:00+09:00",
+   "sourceUrl": "http://ckk-onlineclinic.tokyo/?page_id=16",
+   "sourceAgent": "muse",
+   "namespace": "muse",
+   "note": "귀국편 시각 미확인이라 feasible 판정 없음. 산술 가능성과 예약 가능성 분리."
+  },
+  {
+   "recordId": "muse-2026-12-28-0930-marugoto_beauty-planC",
+   "clinicId": "marugoto_beauty",
+   "scenarioId": "C",
+   "tripType": "day_trip",
+   "corridorId": "부산-쓰시마 배 특가 하한 83,000원(미재확인) + KTX 서울-부산 왕복 108,800원",
+   "comparisonKey": "marugoto_beauty|C|day_trip",
+   "verdict": "conditional",
+   "actuallyBookable": "unverified",
+   "returnTimeConfirmed": false,
+   "segments": {
+    "homeToDeparture": {
+     "status": "partial",
+     "minutes": null,
+     "costKrw": 108800
+    },
+    "internationalTransport": {
+     "status": "partial",
+     "minutes": null,
+     "costKrw": 83000,
+     "note": "carry-forward unverified"
+    },
+    "arrivalToClinic": {
+     "status": "partial",
+     "minutes": null,
+     "costYen": 3500
+    },
+    "clinicVisit": {
+     "status": "conditional",
+     "minutes": null,
+     "note": "booking/stock/prescribable quantity unconfirmed"
+    },
+    "pickup": {
+     "status": "conditional",
+     "minutes": null,
+     "note": "same-day pickup subject to stock/policy"
+    },
+    "returnToDeparture": {
+     "status": "partial",
+     "minutes": null,
+     "costYen": null
+    },
+    "returnHome": {
+     "status": "partial",
+     "minutes": null,
+     "costKrw": null
+    },
+    "lodgingIfNeeded": {
+     "status": "unpriced",
+     "costYen": null,
+     "note": "room fridge does not prove medicine-storage suitability"
+    },
+    "coldChain": {
+     "status": "partial",
+     "note": "2-8C, do not freeze; cabin carriage of 12 pens unconfirmed"
+    },
+    "customs": {
+     "status": "partial",
+     "note": "Korea 3-month dosage rule; Japan export side unconfirmed"
+    }
+   },
+   "transportSchedule": {
+    "transportType": "ferry",
+    "route": "부산-쓰시마 배 특가 하한 83,000원(미재확인) + KTX 서울-부산 왕복 108,800원",
+    "fareKrw": 83000,
+    "fareStatus": "candidate_unverified",
+    "priceTier": "promo_advertised_carry_forward",
+    "finalPaymentStatus": "unconfirmed",
+    "localLeg": "쓰시마 현지교통 3,500엔 반영, 영업소/호텔 수령 미확인. 2027-03-03 씨플라워 휴항, 팬스타/노바호 패턴 운항 가능·당일 시간표 미확정",
+    "linkedClinicCities": [
+     "Tsushima"
+    ]
+   },
+   "checkedAt": "2026-12-28T09:29:00+09:00",
+   "sourceUrl": "https://marugotoclinic.jp/beauty.html",
+   "sourceAgent": "muse",
+   "namespace": "muse",
+   "note": "귀국편 시각 미확인이라 feasible 판정 없음. 산술 가능성과 예약 가능성 분리."
+  }
+ ]
+}

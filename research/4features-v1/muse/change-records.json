@@ -1,0 +1,31 @@
+{
+ "schemaVersion": 1,
+ "sourceAgent": "muse",
+ "namespace": "muse",
+ "dataset": "change-records.json",
+ "generatedAt": "2026-12-28T12:18:58+09:00",
+ "baseMainSha": "7219734e21d0f8b8f7ac88c0b70a671d478f5066",
+ "recordCount": 2,
+ "records": [
+  {
+   "recordId": "muse-4feat-v11-fx-20261228",
+   "targetField": "exchangeRateJpyKrw",
+   "previousValue": 8.2708,
+   "newValue": 8.2445,
+   "reason": "09:30 정기조사 Finnhub market quote 갱신, ECOS 공식 기준환율과 별도 관리",
+   "sourceUrl": "https://finnhub.io/?q=%22JPY%2FKRW%22",
+   "checkedAt": "2026-12-28T09:21:00+09:00",
+   "verificationStatus": "market_quote"
+  },
+  {
+   "recordId": "muse-4feat-v11-packaging-20261228",
+   "targetField": "research/4features-v1/muse/",
+   "previousValue": null,
+   "newValue": "dedicated submission folder created from existing Muse records",
+   "reason": "기존 Muse 4대 기능 결과가 main history에만 있어 전용 폴더로 복원·구조화. 신규 가격 조사 없음",
+   "sourceUrl": null,
+   "checkedAt": "2026-12-28T12:18:58+09:00",
+   "verificationStatus": "preserved_existing"
+  }
+ ]
+}
