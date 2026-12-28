@@ -4,7 +4,7 @@
   "collection": "transportDeals",
   "part": 1,
   "totalParts": 1,
-  "recordCount": 39,
+  "recordCount": 40,
   "window": {
     "from": "2027-02-15",
     "to": "2027-03-03",
@@ -17,8 +17,8 @@
     "quote": "KRW",
     "ratePer100Jpy": 826.79,
     "ratePerJpy": 8.2679,
-    "asOf": "2026-12-27T20:07:32+09:00",
-    "source": "한국수출입은행 매매기준율 고시(고시일 2026-12-24), 1KOOK 환율조회 기준일시 2026-12-27 20:07:32 확인 — 12/25 성탄절 휴장·12/26~27 주말로 새 고시 없음"
+    "asOf": "2026-12-28T08:04:20+09:00",
+    "source": "한국수출입은행 매매기준율 고시(고시일 2026-12-24), 1KOOK 환율조회 기준일시 2026-12-28 08:00:59 확인 — 12/28 새 고시는 08:04 현재 미게시"
   },
   "sourceNote": {
     "method": "독립 실조회: 트립닷컴 실시간 운임 목록(2026-12-25 21:28~21:42 KST, 로그인·예약 없음) · 공식 운임표/스케줄(고려훼리·부관훼리·대아고속해운·두원상선·팬스타) · 항공사 공식 프로모션 공지. Muse/ChatGPT 결과는 복사하지 않음.",
@@ -34,20 +34,20 @@
     "correctionNote": "2026-12-26 22:49 KST PR #7 검토 지적 반영: 항공 17건 actuallyBookable \"unverified\"·priceType \"unverified\"로 정정, 8건 dealValidityAndTerms를 12/26 21:37~21:42 목록 기준으로 정정하고 이전 원문·과거 가격은 previousDealValidityAndTerms·farePriceHistory에 보존, GMP↔NGO bookingPageUrl dcity=sel→gmp 정정."
   },
   "summary": {
-    "totalDeals": 39,
+    "totalDeals": 40,
     "byTransportType": {
-      "flight": 31,
+      "flight": 32,
       "ferry": 8
     },
     "byPriceType": {
-      "unverified": 18,
+      "unverified": 19,
       "historical": 9,
       "promo_advertised": 7,
       "live_verified": 5
     },
     "byPriceTypeAndType": {
       "flight": {
-        "unverified": 17,
+        "unverified": 18,
         "historical": 8,
         "promo_advertised": 6
       },
@@ -59,8 +59,8 @@
       }
     },
     "liveVerifiedCheckTimes": "2026-12-25T21:45~22:00+09:00 (선박 5건 — 공식 운임표·운항 스케줄 페이지, actuallyBookable=unverified/false)",
-    "cheapestDayTripAndOverall": "ICN↔FUK 2027-03-03 Jeju 06:30→07:55 = ₩293,500 (검색 목록 조회가, 12/27 20:16) / ICN↔KIX 2027-03-03 Peach 07:30 + Air Busan 18:00 = ₩271,500 (검색 목록 조회가, 12/27 20:15) / ICN↔NGO 3/3 Jin Air 07:30 = ₩249,200 (검색 목록 조회가, 전 노선 최저 왕복, 12/27 20:13) — 모두 actuallyBookable=\"unverified\"·priceType=\"unverified\"(최종 결제 화면 미확인)",
-    "listingObservedCheckTimes": "2026-12-25T21:28~2026-12-27T20:18+09:00 (항공 17건 — 트립닷컴 검색 목록만 조회, actuallyBookable=\"unverified\"·priceType=\"unverified\")"
+    "cheapestDayTripAndOverall": "ICN↔FUK 2027-03-03 Jeju 06:30→07:55 = ₩293,500 (검색 목록 조회가, 12/28 08:10, 동일) / ICN↔KIX 2027-03-03 Peach 07:30 + Peach 18:10 = ₩280,600 (검색 목록 조회가, 12/28 08:09, +9,100) / ICN↔NGO 3/3 Jin Air 07:30 = ₩249,800 (검색 목록 조회가, 전 노선 최저 왕복, 12/28 08:11, +600) — 모두 actuallyBookable=\"unverified\"·priceType=\"unverified\"(최종 결제 화면 미확인)",
+    "listingObservedCheckTimes": "2026-12-25T21:28~2026-12-28T08:11+09:00 (항공 18건 — 트립닷컴 검색 목록만 조회, actuallyBookable=\"unverified\"·priceType=\"unverified\")"
   },
   "rankingAnalysis": {
     "fxJpyKrw100": 826.79,
@@ -388,7 +388,7 @@
       "returnDate": "2027-03-03",
       "outboundSchedule": "Peach MM 07:30 ICN T1 → 09:15 KIX T2 (1h45m)",
       "returnSchedule": "Air Busan BX 18:00 KIX → 20:15 ICN (2h15m)",
-      "roundTripPricePerPerson": 271500,
+      "roundTripPricePerPerson": 291600,
       "currency": "KRW",
       "exchangeRate": {
         "base": "JPY",
@@ -405,10 +405,10 @@
       },
       "actuallyBookable": "unverified",
       "priceType": "unverified",
-      "checkedAt": "2026-12-27T20:15:01+09:00",
+      "checkedAt": "2026-12-28T08:09:30+09:00",
       "officialSourceUrl": "https://www.flypeach.com/",
       "bookingPageUrl": "https://www.trip.com/flights/showfarefirst?dcity=sel&acity=osa&ddate=2027-03-03&rdate=2027-03-03&triptype=rt&class=y&quantity=1&locale=ko-KR&curr=KRW",
-      "dealValidityAndTerms": "트립닷컴 검색 목록 표시 운임(성인 1명·이코노미·왕복·세금·유류할증료 포함 표시). 2026-12-27 20:15 KST 재조회: Peach 07:30 ICN→09:15 KIX 출발 선택 후 귀국편 목록(20:15 확인)에서 Air Busan 18:00 KIX→20:15 ICN이 추가금 0원(최저, 합계 ₩271,500)으로 표시됨. 결제 화면 금액과 다를 수 있고 수하물·좌석은 운임 등급별로 상이(최종 결제 화면 미확인). 로그인·예약·결제는 하지 않음(읽기 전용 목록 조회). 귀국 후 인천공항철도 막차·첫차 확인 필요(20:15 도착은 막차 이전).",
+      "dealValidityAndTerms": "트립닷컴 검색 목록 표시 운임(성인 1명·이코노미·왕복·세금·유류할증료 포함 표시). 2026-12-28 08:09 KST 재조회: Peach 07:30 ICN→09:15 KIX 출발 선택 후 귀국편 목록에서 Air Busan 18:00 KIX→20:15 ICN은 추가금 +11,000원(합계 ₩291,600)으로 표시됨. 이번 회차 최저 귀국편은 Peach 18:10→20:15 ICN(추가금 0원, 합계 ₩280,600)로 변경됨(별도 레코드 flight-icn-kix-20270303-daytrip-peach0730-peach1810). 결제 화면 금액과 다를 수 있고 수하물·좌석은 운임 등급별로 상이(최종 결제 화면 미확인). 로그인·예약·결제는 하지 않음(읽기 전용 목록 조회). 귀국 후 인천공항철도 막차·첫차 확인 필요(20:15 도착은 막차 이전).",
       "linkedClinicCities": [
         "오사카",
         "교토",
@@ -418,7 +418,7 @@
       "seoulTransitCostKrw": 12000,
       "japanLocalTransitKrw": 16040,
       "estimatedTotalWithTransitKrw": 296240,
-      "notes": "2027-03-03 당일치기 최저 조합 — 12/27 20:15 KST 재조회 ₩271,500(전회 08:15 ₩271,500 동일). 07:30 출발→09:15 KIX→약 10:50~11:10 신사이바시→18:00 귀국편. 같은 날 귀국편(추가금, 20:15 목록): Air Busan 18:00 +0(271,500)·Peach 18:10→20:15 +8,600(280,100)·Air Seoul 16:00→17:55 +10,900(282,400)·Jeju UKB 16:10 +15,000(286,500)·Jin Air 23:25(+1) +15,400(286,900)·Peach 14:10 GMP/16:00 GMP/19:50 ICN +20,600(292,100). 출발 목록(20:14:35): Jin Air 14:50 ₩267,700(전체 최저·오후)·Peach 07:30 ₩271,500(아침 최저)·Jin Air 15:05 ₩278,300·Air Seoul 15:20 ₩280,400·Peach 10:35 ₩283,700·Jin Air 12:50 UKB ₩288,900·Air Seoul 13:10 ₩291,000·Eastar 09:55 ₩292,900·Jin Air 08:05 ₩299,500.",
+      "notes": "2027-03-03 당일치기 — Peach 07:30 + Air Busan 18:00 조합 12/28 08:09 KST 재조회 ₩291,600(전회 ₩271,500 대비 +₩20,100; Air Busan 18:00이 추가금 +11,000원으로 변경). 같은 날 귀국편(Peach 07:30 선택 후 귀국편 목록, 08:09): Peach 14:10→GMP 16:10 +0(280,600)·Peach 18:10→ICN 20:15 +0(280,600)·Jeju UKB 16:10 +4,000(284,600)·Jin Air 23:25(+1) +4,000(284,600)·Air Seoul 16:00 +4,300(284,900)·Air Busan 18:00 +11,000(291,600)·Air Busan 15:40 +11,000(291,600)·Peach 16:00→GMP +11,500(292,100). 출발 목록(08:08:03): Jin Air 14:50 ₩268,300(전체 최저·오후)·Jin Air 15:05 ₩278,900·Peach 07:30 ₩280,600(아침 최저)·Air Seoul 15:20 ₩282,000·Jin Air 12:50→UKB ₩289,600·Jin Air 12:00 ₩289,600·Air Seoul 13:10 ₩292,600·Peach 10:35 ₩293,000·Peach GMP 13:10 ₩297,000·Peach GMP 17:00 ₩297,000·Peach ICN 15:05 ₩297,000·Trinity 14:10→UKB ₩298,800·Jin Air 08:05 ₩300,200·Jeju GMP 08:00 ₩317,200.",
       "previousDealValidityAndTerms": [
         {
           "recordedInCommit": "ec53a7f7ce9aa6a16dfde9a13173a8cebc5643c5",
@@ -435,6 +435,11 @@
           "supersededAt": "2026-12-27T20:15:01+09:00",
           "text": "트립닷컴 검색 목록 표시 운임(성인 1명·이코노미·왕복·세금·유류할증료 포함 표시). 2026-12-27 08:15 KST 재조회: Peach 07:30 ICN→09:15 KIX 출발 선택 후 귀국편 목록(08:16 확인)에서 Air Busan 18:00 KIX→20:15 ICN이 추가금 0원(최저, 합계 ₩271,500)으로 표시됨. 결제 화면 금액과 다를 수 있고 수하물·좌석은 운임 등급별로 상이(최종 결제 화면 미확인). 로그인·예약·결제는 하지 않음(읽기 전용 목록 조회). 귀국 후 인천공항철도 막차·첫차 확인 필요(20:15 도착은 막차 이전).",
           "reason": "2026-12-27 20:00 정기 체크 재조회로 가격·조건 갱신(이전 원문 보존)."
+        },
+        {
+          "supersededAt": "2026-12-28T08:09:30+09:00",
+          "text": "트립닷컴 검색 목록 표시 운임(성인 1명·이코노미·왕복·세금·유류할증료 포함 표시). 2026-12-27 20:15 KST 재조회: Peach 07:30 ICN→09:15 KIX 출발 선택 후 귀국편 목록(20:15 확인)에서 Air Busan 18:00 KIX→20:15 ICN이 추가금 0원(최저, 합계 ₩271,500)으로 표시됨. 결제 화면 금액과 다를 수 있고 수하물·좌석은 운임 등급별로 상이(최종 결제 화면 미확인). 로그인·예약·결제는 하지 않음(읽기 전용 목록 조회). 귀국 후 인천공항철도 막차·첫차 확인 필요(20:15 도착은 막차 이전).",
+          "reason": "2026-12-28 08:00 정기 체크 재조회로 가격·조건 갱신(이전 원문 보존)."
         }
       ],
       "farePriceHistory": [
@@ -472,6 +477,13 @@
           "currency": "KRW",
           "source": "트립닷컴 검색 목록(로그인·예약 없음, 읽기 전용)",
           "note": "12/27 20:00 정기 체크 — 동일(₩271,500)"
+        },
+        {
+          "checkedAt": "2026-12-28T08:09:30+09:00",
+          "roundTripPricePerPerson": 291600,
+          "currency": "KRW",
+          "source": "트립닷컴 검색 목록(로그인·예약 없음, 읽기 전용)",
+          "note": "12/28 08:00 정기 체크 (+20,100 — Air Busan 18:00 추가금 +11,000)"
         }
       ],
       "priceTypeDetail": "listing_observed",
@@ -516,10 +528,10 @@
         }
       ],
       "previousPrice": 271500,
-      "priceChange": 0,
-      "priceChangeCheckedAt": "2026-12-27T20:15:01+09:00",
+      "priceChange": 20100,
+      "priceChangeCheckedAt": "2026-12-28T08:09:30+09:00",
       "transportSchedule": {
-        "checkedAt": "2026-12-27T08:15:06+09:00",
+        "checkedAt": "2026-12-28T08:09:30+09:00",
         "sourceVerification": "search_listing_observed (트립닷컴 검색 목록, 로그인·예약 없음)",
         "segments": [
           {
@@ -588,7 +600,7 @@
       "returnDate": "2027-03-03",
       "outboundSchedule": "Peach MM 10:35 ICN T1 → 12:20 KIX T2 (1h45m)",
       "returnSchedule": "2027-03-03 최저 결합 귀국편(트립닷컴 목록 표시가 기준, 세부 편명·시각 미확인)",
-      "roundTripPricePerPerson": 283700,
+      "roundTripPricePerPerson": 293000,
       "currency": "KRW",
       "exchangeRate": {
         "base": "JPY",
@@ -604,10 +616,10 @@
       },
       "actuallyBookable": "unverified",
       "priceType": "unverified",
-      "checkedAt": "2026-12-27T20:14:35+09:00",
+      "checkedAt": "2026-12-28T08:08:03+09:00",
       "officialSourceUrl": "https://www.flypeach.com/",
       "bookingPageUrl": "https://www.trip.com/flights/showfarefirst?dcity=sel&acity=osa&ddate=2027-03-03&rdate=2027-03-03&triptype=rt&class=y&quantity=1&locale=ko-KR&curr=KRW",
-      "dealValidityAndTerms": "트립닷컴 검색 목록 표시 운임(성인 1명·이코노미·왕복·세금·유류할증료 포함 표시). 2026-12-27 20:14 KST 재조회: Peach 10:35 ICN→12:20 KIX 출발 카드에 왕복 최저 결합가 ₩283,700 표시. 레코드 id는 2026-12-25 최초 관측가 기준으로 유지(현재가 아님, 조회 시점별 가격은 farePriceHistory 참고). 12:20 도착이라 당일 진료는 오후 일정만 가능(오전 진료 불가). 결제 화면 금액과 다를 수 있고 수하물·좌석은 운임 등급별로 상이(최종 결제 화면 미확인). 로그인·예약·결제는 하지 않음(읽기 전용 목록 조회).",
+      "dealValidityAndTerms": "트립닷컴 검색 목록 표시 운임(성인 1명·이코노미·왕복·세금·유류할증료 포함 표시). 2026-12-28 08:08 KST 재조회: Peach 10:35 ICN→12:20 KIX 출발 카드에 왕복 최저 결합가 ₩293,000 표시. 레코드 id는 2026-12-25 최초 관측가 기준으로 유지(현재가 아님, 조회 시점별 가격은 farePriceHistory 참고). 12:20 도착이라 당일 진료는 오후 일정만 가능(오전 진료 불가). 결제 화면 금액과 다를 수 있고 수하물·좌석은 운임 등급별로 상이(최종 결제 화면 미확인). 로그인·예약·결제는 하지 않음(읽기 전용 목록 조회).",
       "linkedClinicCities": [
         "오사카",
         "교토",
@@ -617,7 +629,7 @@
       "seoulTransitCostKrw": 12000,
       "japanLocalTransitKrw": 16040,
       "estimatedTotalWithTransitKrw": 296040,
-      "notes": "12/27 20:14 목록: Peach 10:35→12:20 카드 ₩283,700(전회 08:15 ₩283,900 대비 −₩200). 오전 진료 가능 시간대지만 아침 최저(07:30 ₩271,500)보다 비쌈.",
+      "notes": "12/28 08:08 목록: Peach 10:35→12:20 카드 ₩293,000(전회 20:14 ₩283,700 대비 +₩9,300). 오전 진료 가능 시간대지만 아침 최저(07:30 ₩280,600)보다 비쌈.",
       "previousDealValidityAndTerms": [
         {
           "recordedInCommit": "ec53a7f7ce9aa6a16dfde9a13173a8cebc5643c5",
@@ -634,6 +646,11 @@
           "supersededAt": "2026-12-27T20:14:35+09:00",
           "text": "트립닷컴 검색 목록 표시 운임(성인 1명·이코노미·왕복·세금·유류할증료 포함 표시). 2026-12-27 08:15 KST 재조회: Peach 10:35 ICN→12:20 KIX 출발 카드에 왕복 최저 결합가 ₩283,900 표시. 레코드 id는 2026-12-25 최초 관측가 기준으로 유지(현재가 아님, 조회 시점별 가격은 farePriceHistory 참고). 12:20 도착이라 당일 진료는 오후 일정만 가능(오전 진료 불가). 결제 화면 금액과 다를 수 있고 수하물·좌석은 운임 등급별로 상이(최종 결제 화면 미확인). 로그인·예약·결제는 하지 않음(읽기 전용 목록 조회).",
           "reason": "2026-12-27 20:00 정기 체크 재조회로 가격·조건 갱신(이전 원문 보존)."
+        },
+        {
+          "supersededAt": "2026-12-28T08:08:03+09:00",
+          "text": "트립닷컴 검색 목록 표시 운임(성인 1명·이코노미·왕복·세금·유류할증료 포함 표시). 2026-12-27 20:14 KST 재조회: Peach 10:35 ICN→12:20 KIX 출발 카드에 왕복 최저 결합가 ₩283,700 표시. 레코드 id는 2026-12-25 최초 관측가 기준으로 유지(현재가 아님, 조회 시점별 가격은 farePriceHistory 참고). 12:20 도착이라 당일 진료는 오후 일정만 가능(오전 진료 불가). 결제 화면 금액과 다를 수 있고 수하물·좌석은 운임 등급별로 상이(최종 결제 화면 미확인). 로그인·예약·결제는 하지 않음(읽기 전용 목록 조회).",
+          "reason": "2026-12-28 08:00 정기 체크 재조회로 가격·조건 갱신(이전 원문 보존)."
         }
       ],
       "farePriceHistory": [
@@ -671,6 +688,13 @@
           "currency": "KRW",
           "source": "트립닷컴 검색 목록(로그인·예약 없음, 읽기 전용)",
           "note": "12/27 20:00 정기 체크 (−200)"
+        },
+        {
+          "checkedAt": "2026-12-28T08:08:03+09:00",
+          "roundTripPricePerPerson": 293000,
+          "currency": "KRW",
+          "source": "트립닷컴 검색 목록(로그인·예약 없음, 읽기 전용)",
+          "note": "12/28 08:00 정기 체크 (+9,300)"
         }
       ],
       "priceTypeDetail": "listing_observed",
@@ -714,11 +738,11 @@
           ]
         }
       ],
-      "previousPrice": 283900,
-      "priceChange": -200,
-      "priceChangeCheckedAt": "2026-12-27T20:14:35+09:00",
+      "previousPrice": 283700,
+      "priceChange": 9300,
+      "priceChangeCheckedAt": "2026-12-28T08:08:03+09:00",
       "transportSchedule": {
-        "checkedAt": "2026-12-27T08:15:06+09:00",
+        "checkedAt": "2026-12-28T08:08:03+09:00",
         "sourceVerification": "search_listing_observed (트립닷컴 검색 목록, 로그인·예약 없음)",
         "segments": [
           {
@@ -778,7 +802,7 @@
       "returnDate": "2027-03-03",
       "outboundSchedule": "Jin Air LJ 20:40 ICN T2 → 22:25 KIX T1 (1h45m) — 12/26 10:15 최저",
       "returnSchedule": "2027-03-03 Jin Air KIX→ICN 최저 결합 귀국편(편명·시각 이번 조회 미확인)",
-      "roundTripPricePerPerson": 267700,
+      "roundTripPricePerPerson": 268300,
       "currency": "KRW",
       "exchangeRate": {
         "base": "JPY",
@@ -794,10 +818,10 @@
       },
       "actuallyBookable": "unverified",
       "priceType": "unverified",
-      "checkedAt": "2026-12-27T20:16:50+09:00",
+      "checkedAt": "2026-12-28T08:09:49+09:00",
       "officialSourceUrl": "https://www.jinair.com/",
       "bookingPageUrl": "https://www.trip.com/flights/showfarefirst?dcity=sel&acity=osa&ddate=2027-03-02&rdate=2027-03-03&triptype=rt&class=y&quantity=1&locale=ko-KR&curr=KRW",
-      "dealValidityAndTerms": "트립닷컴 검색 목록 표시 운임(성인 1명·이코노미·왕복·세금·유류할증료 포함 표시). 2026-12-27 20:16 KST 재조회: 3/2→3/3 1박 왕복 목록 최저 Jin Air 20:40 ICN→22:25 KIX ₩267,700(동일). 같은 목록: Jin Air 12:50→UKB·15:05 ₩278,300·Jin Air 14:50 ₩288,900·Eastar 09:55 ₩293,600·Air Seoul 15:20 ₩303,900·Parata 08:55/14:45 ₩304,900. 결제 화면 금액과 다를 수 있고 수하물·좌석은 운임 등급별로 상이(최종 결제 화면 미확인). 로그인·예약·결제는 하지 않음(읽기 전용 목록 조회).",
+      "dealValidityAndTerms": "트립닷컴 검색 목록 표시 운임(성인 1명·이코노미·왕복·세금·유류할증료 포함 표시). 2026-12-28 08:09 KST 재조회: 3/2→3/3 1박 왕복 목록 최저 Jin Air 20:40 ICN→22:25 KIX ₩268,300. 같은 목록: Peach 07:30 ₩271,800·Jin Air 12:50→UKB/15:05 ₩278,900·Peach 10:35 ₩284,200·Peach GMP 11:20/13:10 ₩284,200·Peach ICN 15:05 ₩284,200·Jin Air 14:50 ₩289,600·Eastar 09:55 ₩293,500·Air Seoul 15:20 ₩303,900·Parata 08:55/14:45 ₩304,900. 결제 화면 금액과 다를 수 있고 수하물·좌석은 운임 등급별로 상이(최종 결제 화면 미확인). 로그인·예약·결제는 하지 않음(읽기 전용 목록 조회).",
       "linkedClinicCities": [
         "오사카",
         "교토",
@@ -807,7 +831,7 @@
       "seoulTransitCostKrw": 12000,
       "japanLocalTransitKrw": 16040,
       "estimatedTotalWithTransitKrw": 288740,
-      "notes": "12/27 20:16 목록: 3/2→3/3 1박 최저 Jin Air 20:40→22:25 ₩267,700(동일).",
+      "notes": "12/28 08:09 목록: 3/2→3/3 1박 최저 Jin Air 20:40→22:25 ₩268,300(전회 ₩267,700 대비 +₩600).",
       "previousDealValidityAndTerms": [
         {
           "recordedInCommit": "ec53a7f7ce9aa6a16dfde9a13173a8cebc5643c5",
@@ -824,6 +848,11 @@
           "supersededAt": "2026-12-27T20:16:50+09:00",
           "text": "트립닷컴 검색 목록 표시 운임(성인 1명·이코노미·왕복·세금·유류할증료 포함 표시). 2026-12-27 08:16 KST 재조회: 3/2→3/3 1박 왕복 목록 최저 Jin Air 20:40 ICN→22:25 KIX ₩267,700(동일). 같은 목록: Peach 07:30 ₩271,500·Jin Air 12:50→UKB·15:05 ₩278,300·Peach GMP 13:10/18:50 ₩283,600·Peach GMP 11:20 ₩283,900·Jin Air 14:50 ₩288,900·Eastar 09:55 ₩293,600·Air Seoul 15:20 ₩303,900·Parata 08:55 ₩304,900. 결제 화면 금액과 다를 수 있고 수하물·좌석은 운임 등급별로 상이(최종 결제 화면 미확인). 로그인·예약·결제는 하지 않음(읽기 전용 목록 조회).",
           "reason": "2026-12-27 20:00 정기 체크 재조회로 가격·조건 갱신(이전 원문 보존)."
+        },
+        {
+          "supersededAt": "2026-12-28T08:09:49+09:00",
+          "text": "트립닷컴 검색 목록 표시 운임(성인 1명·이코노미·왕복·세금·유류할증료 포함 표시). 2026-12-27 20:16 KST 재조회: 3/2→3/3 1박 왕복 목록 최저 Jin Air 20:40 ICN→22:25 KIX ₩267,700(동일). 같은 목록: Jin Air 12:50→UKB·15:05 ₩278,300·Jin Air 14:50 ₩288,900·Eastar 09:55 ₩293,600·Air Seoul 15:20 ₩303,900·Parata 08:55/14:45 ₩304,900. 결제 화면 금액과 다를 수 있고 수하물·좌석은 운임 등급별로 상이(최종 결제 화면 미확인). 로그인·예약·결제는 하지 않음(읽기 전용 목록 조회).",
+          "reason": "2026-12-28 08:00 정기 체크 재조회로 가격·조건 갱신(이전 원문 보존)."
         }
       ],
       "farePriceHistory": [
@@ -861,6 +890,13 @@
           "currency": "KRW",
           "source": "트립닷컴 검색 목록(로그인·예약 없음, 읽기 전용)",
           "note": "12/27 20:00 정기 체크 — 동일"
+        },
+        {
+          "checkedAt": "2026-12-28T08:09:49+09:00",
+          "roundTripPricePerPerson": 268300,
+          "currency": "KRW",
+          "source": "트립닷컴 검색 목록(로그인·예약 없음, 읽기 전용)",
+          "note": "12/28 08:00 정기 체크 (+600)"
         }
       ],
       "priceTypeDetail": "listing_observed",
@@ -905,10 +941,10 @@
         }
       ],
       "previousPrice": 267700,
-      "priceChange": 0,
-      "priceChangeCheckedAt": "2026-12-27T20:16:50+09:00",
+      "priceChange": 600,
+      "priceChangeCheckedAt": "2026-12-28T08:09:49+09:00",
       "transportSchedule": {
-        "checkedAt": "2026-12-27T08:16:00+09:00",
+        "checkedAt": "2026-12-28T08:09:49+09:00",
         "sourceVerification": "search_listing_observed (트립닷컴 검색 목록, 로그인·예약 없음)",
         "segments": [
           {
@@ -968,7 +1004,7 @@
       "returnDate": "2027-03-03",
       "outboundSchedule": "Jeju Air 7C 08:00 GMP I → 09:45 KIX T2 (1h45m)",
       "returnSchedule": "2027-03-03 최저 결합 귀국편(트립닷컴 GMP 목록 표시가 기준, 세부 편명·시각 미확인)",
-      "roundTripPricePerPerson": 363200,
+      "roundTripPricePerPerson": 325300,
       "currency": "KRW",
       "exchangeRate": {
         "base": "JPY",
@@ -984,10 +1020,10 @@
       },
       "actuallyBookable": "unverified",
       "priceType": "unverified",
-      "checkedAt": "2026-12-27T20:17:30+09:00",
+      "checkedAt": "2026-12-28T08:10:14+09:00",
       "officialSourceUrl": "https://www.jejuair.net/",
       "bookingPageUrl": "https://www.trip.com/flights/showfarefirst?dcity=gmp&acity=osa&ddate=2027-03-03&rdate=2027-03-03&triptype=rt&class=y&quantity=1&locale=ko-KR&curr=KRW",
-      "dealValidityAndTerms": "트립닷컴 검색 목록 표시 운임(성인 1명·이코노미·왕복·세금·유류할증료 포함 표시). 김포(GMP) 출발만 필터한 2026-12-27 20:17 KST 목록(11 flights): Jeju Air 08:00 GMP→09:45 KIX ₩363,200(아침·전체 최저). 대안: Korean Air 07:55→09:45 ₩370,700·09:25→11:15 ₩380,900, ANA(GMP→HND 경유) 07:45 ₩521,600~. 결제 화면 금액과 다를 수 있고 수하물·좌석은 운임 등급별로 상이(최종 결제 화면 미확인). 로그인·예약·결제는 하지 않음(읽기 전용 목록 조회).",
+      "dealValidityAndTerms": "트립닷컴 검색 목록 표시 운임(성인 1명·이코노미·왕복·세금·유류할증료 포함 표시). 김포(GMP) 출발만 필터한 2026-12-28 08:10 KST 목록: Jeju Air 08:00 GMP→09:45 KIX ₩325,300(아침·전체 최저). 대안: Korean Air 07:55→09:45 ₩327,600·09:25→11:15 ₩339,100, Peach 13:10 ₩353,000, Peach 11:20 ₩377,900, Jeju 13:40 ₩385,300, ANA(GMP→HND 경유) ₩522,800~. 결제 화면 금액과 다를 수 있고 수하물·좌석은 운임 등급별로 상이(최종 결제 화면 미확인). 로그인·예약·결제는 하지 않음(읽기 전용 목록 조회).",
       "linkedClinicCities": [
         "오사카",
         "교토",
@@ -997,7 +1033,7 @@
       "seoulTransitCostKrw": 12000,
       "japanLocalTransitKrw": 16040,
       "estimatedTotalWithTransitKrw": 381240,
-      "notes": "12/27 20:17 목록(GMP 출발만): 3/3 아침·전체 최저 Jeju 08:00→09:45 ₩363,200(전회 08:17 ₩324,400 대비 +₩38,800). Korean Air 07:55 ₩370,700·09:25 ₩380,900. 참고: 서울 전체 공항 검색에서는 GMP 13:10 Peach ₩295,400·GMP Jeju 08:00 ₩317,200(귀국 ICN 도착 조합)도 표시.",
+      "notes": "12/28 08:10 목록(GMP 출발만): 3/3 아침·전체 최저 Jeju 08:00→09:45 ₩325,300(전회 20:17 ₩363,200 대비 −₩37,900). Korean Air 07:55 ₩327,600·09:25 ₩339,100. 참고: 서울 전체 공항 검색에서는 GMP Jeju 08:00 ₩317,200(귀국 ICN 도착 조합)·Peach GMP 13:10/17:00 ₩297,000도 표시.",
       "previousDealValidityAndTerms": [
         {
           "recordedInCommit": "ec53a7f7ce9aa6a16dfde9a13173a8cebc5643c5",
@@ -1014,6 +1050,11 @@
           "supersededAt": "2026-12-27T20:17:30+09:00",
           "text": "트립닷컴 검색 목록 표시 운임(성인 1명·이코노미·왕복·세금·유류할증료 포함 표시). 김포(GMP) 출발만 필터한 2026-12-27 08:17 KST 목록: Jeju Air 08:00 GMP→09:45 KIX ₩324,400(아침·전체 최저). 대안: Korean Air 07:55 ₩328,100·09:25 ₩328,100, Peach 13:10 ₩352,200·11:20 ₩377,000, Jeju 13:40 ₩384,400, ANA(GMP→HND→KIX) 07:45→13:30 ₩528,100. 결제 화면 금액과 다를 수 있고 수하물·좌석은 운임 등급별로 상이(최종 결제 화면 미확인). 로그인·예약·결제는 하지 않음(읽기 전용 목록 조회).",
           "reason": "2026-12-27 20:00 정기 체크 재조회로 가격·조건 갱신(이전 원문 보존)."
+        },
+        {
+          "supersededAt": "2026-12-28T08:10:14+09:00",
+          "text": "트립닷컴 검색 목록 표시 운임(성인 1명·이코노미·왕복·세금·유류할증료 포함 표시). 김포(GMP) 출발만 필터한 2026-12-27 20:17 KST 목록(11 flights): Jeju Air 08:00 GMP→09:45 KIX ₩363,200(아침·전체 최저). 대안: Korean Air 07:55→09:45 ₩370,700·09:25→11:15 ₩380,900, ANA(GMP→HND 경유) 07:45 ₩521,600~. 결제 화면 금액과 다를 수 있고 수하물·좌석은 운임 등급별로 상이(최종 결제 화면 미확인). 로그인·예약·결제는 하지 않음(읽기 전용 목록 조회).",
+          "reason": "2026-12-28 08:00 정기 체크 재조회로 가격·조건 갱신(이전 원문 보존)."
         }
       ],
       "farePriceHistory": [
@@ -1051,6 +1092,13 @@
           "currency": "KRW",
           "source": "트립닷컴 검색 목록(로그인·예약 없음, 읽기 전용)",
           "note": "12/27 20:00 정기 체크 (+38,800)"
+        },
+        {
+          "checkedAt": "2026-12-28T08:10:14+09:00",
+          "roundTripPricePerPerson": 325300,
+          "currency": "KRW",
+          "source": "트립닷컴 검색 목록(로그인·예약 없음, 읽기 전용)",
+          "note": "12/28 08:00 정기 체크 (−37,900)"
         }
       ],
       "priceTypeDetail": "listing_observed",
@@ -1094,11 +1142,11 @@
           ]
         }
       ],
-      "previousPrice": 324400,
-      "priceChange": 38800,
-      "priceChangeCheckedAt": "2026-12-27T20:17:30+09:00",
+      "previousPrice": 363200,
+      "priceChange": -37900,
+      "priceChangeCheckedAt": "2026-12-28T08:10:14+09:00",
       "transportSchedule": {
-        "checkedAt": "2026-12-27T08:17:49+09:00",
+        "checkedAt": "2026-12-28T08:10:14+09:00",
         "sourceVerification": "search_listing_observed (트립닷컴 검색 목록, 로그인·예약 없음)",
         "segments": [
           {
@@ -1158,7 +1206,7 @@
       "returnDate": "2027-03-03",
       "outboundSchedule": "Peach MM 13:10 ICN → 14:55 KIX T2 (1h45m) — 동일가 18:50→20:35",
       "returnSchedule": "2027-03-03 최저 결합 귀국편(편명·시각 미확인)",
-      "roundTripPricePerPerson": 337200,
+      "roundTripPricePerPerson": 293000,
       "currency": "KRW",
       "exchangeRate": {
         "base": "JPY",
@@ -1174,10 +1222,10 @@
       },
       "actuallyBookable": "unverified",
       "priceType": "unverified",
-      "checkedAt": "2026-12-27T20:18:20+09:00",
+      "checkedAt": "2026-12-28T08:10:34+09:00",
       "officialSourceUrl": "https://www.flypeach.com/",
       "bookingPageUrl": "https://www.trip.com/flights/showfarefirst?dcity=gmp&acity=osa&ddate=2027-03-02&rdate=2027-03-03&triptype=rt&class=y&quantity=1&locale=ko-KR&curr=KRW",
-      "dealValidityAndTerms": "트립닷컴 검색 목록 표시 운임(성인 1명·이코노미·왕복·세금·유류할증료 포함 표시). 김포 출발만 필터한 3/2→3/3 1박 2026-12-27 20:18 KST 목록(14 flights): Peach 11:20→13:05 / 13:10→14:55 / 18:50→20:35 ₩337,200(최저). 같은 목록: Peach 17:00 ₩349,700, Jeju 08:00·13:40 ₩365,500, Korean Air 07:55·17:20 ₩370,700. 이전 조회 대비 변동은 notes·farePriceHistory 참고. 결제 화면 금액과 다를 수 있고 수하물·좌석은 운임 등급별로 상이(최종 결제 화면 미확인). 로그인·예약·결제는 하지 않음(읽기 전용 목록 조회).",
+      "dealValidityAndTerms": "트립닷컴 검색 목록 표시 운임(성인 1명·이코노미·왕복·세금·유류할증료 포함 표시). 김포 출발만 필터한 3/2→3/3 1박 2026-12-28 08:10 KST 목록: Peach 11:20→13:05 / 13:10→14:55 / 18:50→20:35 ₩293,000(최저). 같은 목록: Peach 17:00 ₩305,500, Jeju 08:00·13:40 ₩325,300, Korean Air 07:55·17:20 ₩327,600. 결제 화면 금액과 다를 수 있고 수하물·좌석은 운임 등급별로 상이(최종 결제 화면 미확인). 로그인·예약·결제는 하지 않음(읽기 전용 목록 조회).",
       "linkedClinicCities": [
         "오사카",
         "교토",
@@ -1187,9 +1235,9 @@
       "seoulTransitCostKrw": 12000,
       "japanLocalTransitKrw": 16040,
       "estimatedTotalWithTransitKrw": 322440,
-      "notes": "12/27 20:18 목록(GMP 출발만): 3/2→3/3 1박 최저 Peach 11:20/13:10/18:50 ₩337,200(전회 08:18 ₩292,200 대비 +₩45,000). Peach 17:00 ₩349,700, Jeju 08:00·13:40 ₩365,500, Korean Air ₩370,700.",
-      "previousPrice": 292200,
-      "priceChange": 45000,
+      "notes": "12/28 08:10 목록(GMP 출발만): 3/2→3/3 1박 최저 Peach 11:20/13:10/18:50 ₩293,000(전회 20:18 ₩337,200 대비 −₩44,200). Peach 17:00 ₩305,500, Jeju 08:00·13:40 ₩325,300, Korean Air ₩327,600.",
+      "previousPrice": 337200,
+      "priceChange": -44200,
       "previousDealValidityAndTerms": [
         {
           "recordedInCommit": "ec53a7f7ce9aa6a16dfde9a13173a8cebc5643c5",
@@ -1206,6 +1254,11 @@
           "supersededAt": "2026-12-27T20:18:20+09:00",
           "text": "트립닷컴 검색 목록 표시 운임(성인 1명·이코노미·왕복·세금·유류할증료 포함 표시). 김포 출발만 필터한 3/2→3/3 1박 2026-12-27 08:18 KST 목록: Peach 13:10→14:55 / 18:50→20:35 ₩292,200(최저), 11:20→13:05 ₩292,500. 같은 목록: Peach 17:00 ₩305,000, Jeju 08:00·13:40 ₩324,400, Korean Air 07:55·17:20 ₩328,100. 이전 조회 대비 변동은 notes·farePriceHistory 참고. 결제 화면 금액과 다를 수 있고 수하물·좌석은 운임 등급별로 상이(최종 결제 화면 미확인). 로그인·예약·결제는 하지 않음(읽기 전용 목록 조회).",
           "reason": "2026-12-27 20:00 정기 체크 재조회로 가격·조건 갱신(이전 원문 보존)."
+        },
+        {
+          "supersededAt": "2026-12-28T08:10:34+09:00",
+          "text": "트립닷컴 검색 목록 표시 운임(성인 1명·이코노미·왕복·세금·유류할증료 포함 표시). 김포 출발만 필터한 3/2→3/3 1박 2026-12-27 20:18 KST 목록(14 flights): Peach 11:20→13:05 / 13:10→14:55 / 18:50→20:35 ₩337,200(최저). 같은 목록: Peach 17:00 ₩349,700, Jeju 08:00·13:40 ₩365,500, Korean Air 07:55·17:20 ₩370,700. 이전 조회 대비 변동은 notes·farePriceHistory 참고. 결제 화면 금액과 다를 수 있고 수하물·좌석은 운임 등급별로 상이(최종 결제 화면 미확인). 로그인·예약·결제는 하지 않음(읽기 전용 목록 조회).",
+          "reason": "2026-12-28 08:00 정기 체크 재조회로 가격·조건 갱신(이전 원문 보존)."
         }
       ],
       "farePriceHistory": [
@@ -1243,6 +1296,13 @@
           "currency": "KRW",
           "source": "트립닷컴 검색 목록(로그인·예약 없음, 읽기 전용)",
           "note": "12/27 20:00 정기 체크 (+45,000)"
+        },
+        {
+          "checkedAt": "2026-12-28T08:10:34+09:00",
+          "roundTripPricePerPerson": 293000,
+          "currency": "KRW",
+          "source": "트립닷컴 검색 목록(로그인·예약 없음, 읽기 전용)",
+          "note": "12/28 08:00 정기 체크 (−44,200)"
         }
       ],
       "priceTypeDetail": "listing_observed",
@@ -1286,9 +1346,9 @@
           ]
         }
       ],
-      "priceChangeCheckedAt": "2026-12-27T20:18:20+09:00",
+      "priceChangeCheckedAt": "2026-12-28T08:10:34+09:00",
       "transportSchedule": {
-        "checkedAt": "2026-12-27T08:18:08+09:00",
+        "checkedAt": "2026-12-28T08:10:34+09:00",
         "sourceVerification": "search_listing_observed (트립닷컴 검색 목록, 로그인·예약 없음)",
         "segments": [
           {
@@ -1348,7 +1408,7 @@
       "returnDate": "2027-03-03",
       "outboundSchedule": "Jin Air LJ 06:55 ICN T2 → 08:15 FUK I (1h20m)",
       "returnSchedule": "2027-03-03 최저 결합 귀국편(편명·시각 미확인)",
-      "roundTripPricePerPerson": 301800,
+      "roundTripPricePerPerson": 303900,
       "currency": "KRW",
       "exchangeRate": {
         "base": "JPY",
@@ -1364,10 +1424,10 @@
       },
       "actuallyBookable": "unverified",
       "priceType": "unverified",
-      "checkedAt": "2026-12-27T20:16:31+09:00",
+      "checkedAt": "2026-12-28T08:10:51+09:00",
       "officialSourceUrl": "https://www.jinair.com/",
       "bookingPageUrl": "https://www.trip.com/flights/showfarefirst?dcity=sel&acity=fuk&ddate=2027-03-03&rdate=2027-03-03&triptype=rt&class=y&quantity=1&locale=ko-KR&curr=KRW",
-      "dealValidityAndTerms": "트립닷컴 검색 목록 표시 운임(성인 1명·이코노미·왕복·세금·유류할증료 포함 표시). 2026-12-27 20:16 KST 목록: 아침·전체 최저 Jeju 06:30→07:55 ₩293,500(별도 레코드 flight-icn-fuk-20270303-daytrip-jeju0630)·Jin Air 06:55→08:15 ₩301,800(이 레코드)·Air Busan 07:25→08:55 ₩309,600·Trinity 14:45→16:20 ₩318,000·Korean Air 06:10 ₩328,500·Eastar 12:40 ₩339,000·Jin Air 08:30 ₩340,500·Air Busan 11:10 ₩340,600. 결제 화면 금액과 다를 수 있고 수하물·좌석은 운임 등급별로 상이(최종 결제 화면 미확인). 로그인·예약·결제는 하지 않음(읽기 전용 목록 조회).",
+      "dealValidityAndTerms": "트립닷컴 검색 목록 표시 운임(성인 1명·이코노미·왕복·세금·유류할증료 포함 표시). 2026-12-28 08:10 KST 목록: 아침·전체 최저 Jeju 06:30→07:55 ₩293,500(별도 레코드 flight-icn-fuk-20270303-daytrip-jeju0630)·Jin Air 06:55→08:15 ₩303,900(이 레코드)·Trinity 14:45→16:20 ₩308,400·Air Busan 07:25→08:55 ₩310,700·Korean Air 06:10 ₩329,600·Eastar 12:40 ₩339,800·Jin Air 08:30 ₩341,600·Air Busan 11:10 ₩342,300. 결제 화면 금액과 다를 수 있고 수하물·좌석은 운임 등급별로 상이(최종 결제 화면 미확인). 로그인·예약·결제는 하지 않음(읽기 전용 목록 조회).",
       "linkedClinicCities": [
         "후쿠오카"
       ],
@@ -1375,7 +1435,7 @@
       "seoulTransitCostKrw": 12000,
       "japanLocalTransitKrw": 4300,
       "estimatedTotalWithTransitKrw": 342200,
-      "notes": "12/27 20:16 목록: 아침·전체 최저 Jeju 06:30→07:55 ₩293,500(동일). Jin Air 06:55→08:15 ₩301,800(동일). Trinity 14:45 ₩318,000(+12,900), Air Busan 07:25 ₩309,600, Korean Air 06:10 ₩328,500.",
+      "notes": "12/28 08:10 목록: 아침·전체 최저 Jeju 06:30→07:55 ₩293,500(동일). Jin Air 06:55→08:15 ₩303,900(+2,100). Trinity 14:45 ₩308,400(−9,600), Air Busan 07:25 ₩310,700, Korean Air 06:10 ₩329,600.",
       "previousDealValidityAndTerms": [
         {
           "recordedInCommit": "ec53a7f7ce9aa6a16dfde9a13173a8cebc5643c5",
@@ -1392,6 +1452,11 @@
           "supersededAt": "2026-12-27T20:16:31+09:00",
           "text": "트립닷컴 검색 목록 표시 운임(성인 1명·이코노미·왕복·세금·유류할증료 포함 표시). 2026-12-27 08:17 KST 목록: 아침·전체 최저 Jeju 06:30→07:55 ₩293,500(별도 레코드 flight-icn-fuk-20270303-daytrip-jeju0630)·Jin Air 06:55→08:15 ₩301,800(이 레코드)·Trinity 14:45→16:20 ₩305,100·Air Busan 07:25→08:55 ₩309,600·Korean Air 06:10 ₩328,500·Eastar 12:40 ₩339,000·Jin Air 08:30 ₩340,500·Air Busan 11:10 ₩340,600. 결제 화면 금액과 다를 수 있고 수하물·좌석은 운임 등급별로 상이(최종 결제 화면 미확인). 로그인·예약·결제는 하지 않음(읽기 전용 목록 조회).",
           "reason": "2026-12-27 20:00 정기 체크 재조회로 가격·조건 갱신(이전 원문 보존)."
+        },
+        {
+          "supersededAt": "2026-12-28T08:10:51+09:00",
+          "text": "트립닷컴 검색 목록 표시 운임(성인 1명·이코노미·왕복·세금·유류할증료 포함 표시). 2026-12-27 20:16 KST 목록: 아침·전체 최저 Jeju 06:30→07:55 ₩293,500(별도 레코드 flight-icn-fuk-20270303-daytrip-jeju0630)·Jin Air 06:55→08:15 ₩301,800(이 레코드)·Air Busan 07:25→08:55 ₩309,600·Trinity 14:45→16:20 ₩318,000·Korean Air 06:10 ₩328,500·Eastar 12:40 ₩339,000·Jin Air 08:30 ₩340,500·Air Busan 11:10 ₩340,600. 결제 화면 금액과 다를 수 있고 수하물·좌석은 운임 등급별로 상이(최종 결제 화면 미확인). 로그인·예약·결제는 하지 않음(읽기 전용 목록 조회).",
+          "reason": "2026-12-28 08:00 정기 체크 재조회로 가격·조건 갱신(이전 원문 보존)."
         }
       ],
       "farePriceHistory": [
@@ -1429,6 +1494,13 @@
           "currency": "KRW",
           "source": "트립닷컴 검색 목록(로그인·예약 없음, 읽기 전용)",
           "note": "12/27 20:00 정기 체크 — 동일"
+        },
+        {
+          "checkedAt": "2026-12-28T08:10:51+09:00",
+          "roundTripPricePerPerson": 303900,
+          "currency": "KRW",
+          "source": "트립닷컴 검색 목록(로그인·예약 없음, 읽기 전용)",
+          "note": "12/28 08:00 정기 체크 (+2,100)"
         }
       ],
       "priceTypeDetail": "listing_observed",
@@ -1473,10 +1545,10 @@
         }
       ],
       "previousPrice": 301800,
-      "priceChange": 0,
-      "priceChangeCheckedAt": "2026-12-27T20:16:31+09:00",
+      "priceChange": 2100,
+      "priceChangeCheckedAt": "2026-12-28T08:10:51+09:00",
       "transportSchedule": {
-        "checkedAt": "2026-12-27T08:17:10+09:00",
+        "checkedAt": "2026-12-28T08:10:51+09:00",
         "sourceVerification": "search_listing_observed (트립닷컴 검색 목록, 로그인·예약 없음)",
         "segments": [
           {
@@ -1536,7 +1608,7 @@
       "returnDate": "2027-03-03",
       "outboundSchedule": "Trinity Airways TW 14:45 ICN T1 → 16:20 FUK I (1h35m)",
       "returnSchedule": "2027-03-03 최저 결합 귀국편(미확인)",
-      "roundTripPricePerPerson": 318000,
+      "roundTripPricePerPerson": 308400,
       "currency": "KRW",
       "exchangeRate": {
         "base": "JPY",
@@ -1552,10 +1624,10 @@
       },
       "actuallyBookable": "unverified",
       "priceType": "unverified",
-      "checkedAt": "2026-12-27T20:16:31+09:00",
+      "checkedAt": "2026-12-28T08:10:51+09:00",
       "officialSourceUrl": "https://www.trinityairways.com/",
       "bookingPageUrl": "https://www.trip.com/flights/showfarefirst?dcity=sel&acity=fuk&ddate=2027-03-03&rdate=2027-03-03&triptype=rt&class=y&quantity=1&locale=ko-KR&curr=KRW",
-      "dealValidityAndTerms": "트립닷컴 검색 목록 표시 운임(성인 1명·이코노미·왕복·세금·유류할증료 포함). 2026-12-27 20:16 KST 목록: Trinity Airways 14:45 ICN→16:20 FUK ₩318,000. 결제 화면 금액과 다를 수 있고 수하물·좌석은 운임 등급별로 상이(최종 결제 화면 미확인). 로그인·예약·결제는 하지 않음(읽기 전용 조회). 오후 16:20 도착이라 당일 진료는 불가(참고용).",
+      "dealValidityAndTerms": "트립닷컴 검색 목록 표시 운임(성인 1명·이코노미·왕복·세금·유류할증료 포함). 2026-12-28 08:10 KST 목록: Trinity Airways 14:45 ICN→16:20 FUK ₩308,400. 결제 화면 금액과 다를 수 있고 수하물·좌석은 운임 등급별로 상이(최종 결제 화면 미확인). 로그인·예약·결제는 하지 않음(읽기 전용 조회). 오후 16:20 도착이라 당일 진료는 불가(참고용).",
       "linkedClinicCities": [
         "후쿠오카"
       ],
@@ -1563,7 +1635,7 @@
       "seoulTransitCostKrw": 12000,
       "japanLocalTransitKrw": 4300,
       "estimatedTotalWithTransitKrw": 334300,
-      "notes": "3/3 오후 16:20 도착으로 당일 진료 불가(참고용). 12/27 20:16 목록 ₩318,000(08:17 ₩305,100 대비 +₩12,900; 12/25 21:35 최초 관측 ₩318,000과 동일). 후쿠오카 전체 최저는 Jeju 06:30 ₩293,500.",
+      "notes": "3/3 오후 16:20 도착으로 당일 진료 불가(참고용). 12/28 08:10 목록 ₩308,400(20:16 ₩318,000 대비 −₩9,600). 후쿠오카 전체 최저는 Jeju 06:30 ₩293,500.",
       "priceTypeDetail": "listing_observed",
       "bookingStageChecked": "search_listing_only",
       "finalBookingPriceVerified": false,
@@ -1621,11 +1693,16 @@
           "supersededAt": "2026-12-27T20:16:31+09:00",
           "text": "트립닷컴 검색 목록 표시 운임(성인 1명·이코노미·왕복·세금·유류할증료 포함). 2026-12-27 08:17 KST 목록: Trinity Airways 14:45 ICN→16:20 FUK ₩305,100. 결제 화면 금액과 다를 수 있고 수하물·좌석은 운임 등급별로 상이(최종 결제 화면 미확인). 로그인·예약·결제는 하지 않음(읽기 전용 조회). 오후 16:20 도착이라 당일 진료는 불가(참고용).",
           "reason": "2026-12-27 20:00 정기 체크 재조회로 가격·조건 갱신(이전 원문 보존)."
+        },
+        {
+          "supersededAt": "2026-12-28T08:10:51+09:00",
+          "text": "트립닷컴 검색 목록 표시 운임(성인 1명·이코노미·왕복·세금·유류할증료 포함). 2026-12-27 20:16 KST 목록: Trinity Airways 14:45 ICN→16:20 FUK ₩318,000. 결제 화면 금액과 다를 수 있고 수하물·좌석은 운임 등급별로 상이(최종 결제 화면 미확인). 로그인·예약·결제는 하지 않음(읽기 전용 조회). 오후 16:20 도착이라 당일 진료는 불가(참고용).",
+          "reason": "2026-12-28 08:00 정기 체크 재조회로 가격·조건 갱신(이전 원문 보존)."
         }
       ],
-      "previousPrice": 305100,
-      "priceChange": 12900,
-      "priceChangeCheckedAt": "2026-12-27T20:16:31+09:00",
+      "previousPrice": 318000,
+      "priceChange": -9600,
+      "priceChangeCheckedAt": "2026-12-28T08:10:51+09:00",
       "farePriceHistory": [
         {
           "checkedAt": "2026-12-27T08:17:10+09:00",
@@ -1640,10 +1717,17 @@
           "currency": "KRW",
           "source": "트립닷컴 검색 목록(로그인·예약 없음, 읽기 전용)",
           "note": "12/27 20:00 정기 체크 (+12,900)"
+        },
+        {
+          "checkedAt": "2026-12-28T08:10:51+09:00",
+          "roundTripPricePerPerson": 308400,
+          "currency": "KRW",
+          "source": "트립닷컴 검색 목록(로그인·예약 없음, 읽기 전용)",
+          "note": "12/28 08:00 정기 체크 (−9,600)"
         }
       ],
       "transportSchedule": {
-        "checkedAt": "2026-12-27T08:17:10+09:00",
+        "checkedAt": "2026-12-28T08:10:51+09:00",
         "sourceVerification": "search_listing_observed (트립닷컴 검색 목록, 로그인·예약 없음)",
         "segments": [
           {
@@ -1832,7 +1916,7 @@
       "returnDate": "2027-03-03",
       "outboundSchedule": "Jin Air LJ 07:30 ICN T2 → 09:30 NGO T1 (2h)",
       "returnSchedule": "2027-03-03 최저 결합 귀국편(미확인)",
-      "roundTripPricePerPerson": 249200,
+      "roundTripPricePerPerson": 249800,
       "currency": "KRW",
       "exchangeRate": {
         "base": "JPY",
@@ -1848,10 +1932,10 @@
       },
       "actuallyBookable": "unverified",
       "priceType": "unverified",
-      "checkedAt": "2026-12-27T20:13:30+09:00",
+      "checkedAt": "2026-12-28T08:11:09+09:00",
       "officialSourceUrl": "https://www.jinair.com/",
       "bookingPageUrl": "https://www.trip.com/flights/showfarefirst?dcity=sel&acity=ngo&ddate=2027-03-03&rdate=2027-03-03&triptype=rt&class=y&quantity=1&locale=ko-KR&curr=KRW",
-      "dealValidityAndTerms": "트립닷컴 검색 목록 표시 운임(성인 1명·이코노미·왕복·세금·유류할증료 포함 표시). 2026-12-27 20:13 KST 목록: Jin Air 07:30 ICN→09:30 NGO ₩249,200(최저·전 노선 최저 왕복, 잔여 9석 미만 표시)·Korean Air 08:00→09:55 ₩369,000·10:35→12:30 ₩379,200·Jeju 09:10→10:55 ₩386,100·Korean Air운항 Jin Air 07:30 ₩420,100·JAL 10:35 ₩627,800. 결제 화면 금액과 다를 수 있고 수하물·좌석은 운임 등급별로 상이(최종 결제 화면 미확인). 로그인·예약·결제는 하지 않음(읽기 전용 목록 조회).",
+      "dealValidityAndTerms": "트립닷컴 검색 목록 표시 운임(성인 1명·이코노미·왕복·세금·유류할증료 포함 표시). 2026-12-28 08:11 KST 목록: Jin Air 07:30 ICN→09:30 NGO ₩249,800(최저·전 노선 최저 왕복, 잔여 9석 미만 표시)·Peach GMP 11:10→13:00 ₩285,000·Trinity 08:00→09:55 ₩292,300·Jeju 09:10→10:55 ₩350,100·Korean Air 08:00→09:55 ₩373,000·10:35→12:30 ₩383,400·Korean Air운항 Jin Air 07:30 ₩419,700·JAL 10:35 ₩621,400. 결제 화면 금액과 다를 수 있고 수하물·좌석은 운임 등급별로 상이(최종 결제 화면 미확인). 로그인·예약·결제는 하지 않음(읽기 전용 목록 조회).",
       "linkedClinicCities": [
         "나고야"
       ],
@@ -1859,7 +1943,7 @@
       "seoulTransitCostKrw": 12000,
       "japanLocalTransitKrw": 14717,
       "estimatedTotalWithTransitKrw": 279917,
-      "notes": "12/27 20:13 목록: ICN↔NGO 3/3 최저 Jin Air 07:30→09:30 ₩249,200(동일) — 전 노선 최저 왕복, 잔여 9석 미만 표시.",
+      "notes": "12/28 08:11 목록: ICN↔NGO 3/3 최저 Jin Air 07:30→09:30 ₩249,800(전회 ₩249,200 대비 +₩600) — 전 노선 최저 왕복, 잔여 9석 미만 표시.",
       "previousDealValidityAndTerms": [
         {
           "recordedInCommit": "ec53a7f7ce9aa6a16dfde9a13173a8cebc5643c5",
@@ -1876,6 +1960,11 @@
           "supersededAt": "2026-12-27T20:13:30+09:00",
           "text": "트립닷컴 검색 목록 표시 운임(성인 1명·이코노미·왕복·세금·유류할증료 포함 표시). 2026-12-27 08:17 KST 목록: Jin Air 07:30 ICN→09:30 NGO ₩249,200(최저·전 노선 최저 왕복, 잔여 9석 미만 표시)·Korean Air 08:00→09:55 ₩372,500·10:35→12:30 ₩382,800·Jeju 09:10→10:55 ₩386,100·Korean Air운항 Jin Air 07:30 ₩420,100·JAL 10:35 ₩627,800. 결제 화면 금액과 다를 수 있고 수하물·좌석은 운임 등급별로 상이(최종 결제 화면 미확인). 로그인·예약·결제는 하지 않음(읽기 전용 목록 조회).",
           "reason": "2026-12-27 20:00 정기 체크 재조회로 가격·조건 갱신(이전 원문 보존)."
+        },
+        {
+          "supersededAt": "2026-12-28T08:11:09+09:00",
+          "text": "트립닷컴 검색 목록 표시 운임(성인 1명·이코노미·왕복·세금·유류할증료 포함 표시). 2026-12-27 20:13 KST 목록: Jin Air 07:30 ICN→09:30 NGO ₩249,200(최저·전 노선 최저 왕복, 잔여 9석 미만 표시)·Korean Air 08:00→09:55 ₩369,000·10:35→12:30 ₩379,200·Jeju 09:10→10:55 ₩386,100·Korean Air운항 Jin Air 07:30 ₩420,100·JAL 10:35 ₩627,800. 결제 화면 금액과 다를 수 있고 수하물·좌석은 운임 등급별로 상이(최종 결제 화면 미확인). 로그인·예약·결제는 하지 않음(읽기 전용 목록 조회).",
+          "reason": "2026-12-28 08:00 정기 체크 재조회로 가격·조건 갱신(이전 원문 보존)."
         }
       ],
       "farePriceHistory": [
@@ -1913,6 +2002,13 @@
           "currency": "KRW",
           "source": "트립닷컴 검색 목록(로그인·예약 없음, 읽기 전용)",
           "note": "12/27 20:00 정기 체크 — 동일"
+        },
+        {
+          "checkedAt": "2026-12-28T08:11:09+09:00",
+          "roundTripPricePerPerson": 249800,
+          "currency": "KRW",
+          "source": "트립닷컴 검색 목록(로그인·예약 없음, 읽기 전용)",
+          "note": "12/28 08:00 정기 체크 (+600)"
         }
       ],
       "priceTypeDetail": "listing_observed",
@@ -1957,10 +2053,10 @@
         }
       ],
       "previousPrice": 249200,
-      "priceChange": 0,
-      "priceChangeCheckedAt": "2026-12-27T20:13:30+09:00",
+      "priceChange": 600,
+      "priceChangeCheckedAt": "2026-12-28T08:11:09+09:00",
       "transportSchedule": {
-        "checkedAt": "2026-12-27T08:17:20+09:00",
+        "checkedAt": "2026-12-28T08:11:09+09:00",
         "sourceVerification": "search_listing_observed (트립닷컴 검색 목록, 로그인·예약 없음)",
         "segments": [
           {
@@ -4543,10 +4639,10 @@
       },
       "actuallyBookable": "unverified",
       "priceType": "unverified",
-      "checkedAt": "2026-12-27T20:16:31+09:00",
+      "checkedAt": "2026-12-28T08:10:51+09:00",
       "officialSourceUrl": "https://www.jejuair.net/",
       "bookingPageUrl": "https://www.trip.com/flights/showfarefirst?dcity=sel&acity=fuk&ddate=2027-03-03&rdate=2027-03-03&triptype=rt&class=y&quantity=1&locale=ko-KR&curr=KRW",
-      "dealValidityAndTerms": "트립닷컴 검색 목록 표시 운임(성인 1명·이코노미·왕복·세금·유류할증료 포함 표시). 2026-12-27 20:16 KST 목록: Jeju Air 06:30 ICN→07:55 FUK ₩293,500(3/3 후쿠오카 아침·전체 최저). 같은 목록: Jin Air 06:55 ₩301,800·Air Busan 07:25 ₩309,600·Trinity 14:45 ₩318,000·Korean Air 06:10 ₩328,500·Eastar 12:40 ₩339,000·Jin Air 08:30 ₩340,500. 결제 화면 금액과 다를 수 있고 수하물·좌석은 운임 등급별로 상이(최종 결제 화면 미확인). 로그인·예약·결제는 하지 않음(읽기 전용 목록 조회).",
+      "dealValidityAndTerms": "트립닷컴 검색 목록 표시 운임(성인 1명·이코노미·왕복·세금·유류할증료 포함 표시). 2026-12-28 08:10 KST 목록: Jeju Air 06:30 ICN→07:55 FUK ₩293,500(3/3 후쿠오카 아침·전체 최저). 같은 목록: Jin Air 06:55 ₩303,900·Trinity 14:45 ₩308,400·Air Busan 07:25 ₩310,700·Korean Air 06:10 ₩329,600·Eastar 12:40 ₩339,800·Jin Air 08:30 ₩341,600. 결제 화면 금액과 다를 수 있고 수하물·좌석은 운임 등급별로 상이(최종 결제 화면 미확인). 로그인·예약·결제는 하지 않음(읽기 전용 목록 조회).",
       "linkedClinicCities": [
         "후쿠오카"
       ],
@@ -4554,7 +4650,7 @@
       "seoulTransitCostKrw": 12000,
       "japanLocalTransitKrw": 4300,
       "estimatedTotalWithTransitKrw": 309800,
-      "notes": "12/27 20:16 목록: 3/3 후쿠오카 아침·전체 최저 Jeju 06:30→07:55 ₩293,500(동일). 최저 후보 바바 토털케어 A ₩961,910·B ₩1,110,732 유지.",
+      "notes": "12/28 08:10 목록: 3/3 후쿠오카 아침·전체 최저 Jeju 06:30→07:55 ₩293,500(동일). 최저 후보 바바 토털케어 A ₩961,910·B ₩1,110,732 유지.",
       "previousDealValidityAndTerms": [
         {
           "recordedInCommit": "492cf4d693b1d3ec4ab59afabcf7c025f38a2130",
@@ -4571,6 +4667,11 @@
           "supersededAt": "2026-12-27T20:16:31+09:00",
           "text": "트립닷컴 검색 목록 표시 운임(성인 1명·이코노미·왕복·세금·유류할증료 포함 표시). 2026-12-27 08:17 KST 목록: Jeju Air 06:30 ICN→07:55 FUK ₩293,500(3/3 후쿠오카 아침·전체 최저). 같은 목록: Jin Air 06:55 ₩301,800·Trinity 14:45 ₩305,100·Air Busan 07:25 ₩309,600·Korean Air 06:10 ₩328,500·Eastar 12:40 ₩339,000·Jin Air 08:30 ₩340,500. 결제 화면 금액과 다를 수 있고 수하물·좌석은 운임 등급별로 상이(최종 결제 화면 미확인). 로그인·예약·결제는 하지 않음(읽기 전용 목록 조회).",
           "reason": "2026-12-27 20:00 정기 체크 재조회로 가격·조건 갱신(이전 원문 보존)."
+        },
+        {
+          "supersededAt": "2026-12-28T08:10:51+09:00",
+          "text": "트립닷컴 검색 목록 표시 운임(성인 1명·이코노미·왕복·세금·유류할증료 포함 표시). 2026-12-27 20:16 KST 목록: Jeju Air 06:30 ICN→07:55 FUK ₩293,500(3/3 후쿠오카 아침·전체 최저). 같은 목록: Jin Air 06:55 ₩301,800·Air Busan 07:25 ₩309,600·Trinity 14:45 ₩318,000·Korean Air 06:10 ₩328,500·Eastar 12:40 ₩339,000·Jin Air 08:30 ₩340,500. 결제 화면 금액과 다를 수 있고 수하물·좌석은 운임 등급별로 상이(최종 결제 화면 미확인). 로그인·예약·결제는 하지 않음(읽기 전용 목록 조회).",
+          "reason": "2026-12-28 08:00 정기 체크 재조회로 가격·조건 갱신(이전 원문 보존)."
         }
       ],
       "farePriceHistory": [
@@ -4615,6 +4716,13 @@
           "currency": "KRW",
           "source": "트립닷컴 검색 목록(로그인·예약 없음, 읽기 전용)",
           "note": "12/27 20:00 정기 체크 — 동일"
+        },
+        {
+          "checkedAt": "2026-12-28T08:10:51+09:00",
+          "roundTripPricePerPerson": 293500,
+          "currency": "KRW",
+          "source": "트립닷컴 검색 목록(로그인·예약 없음, 읽기 전용)",
+          "note": "12/28 08:00 정기 체크 — 동일"
         }
       ],
       "priceTypeDetail": "listing_observed",
@@ -4660,9 +4768,9 @@
       ],
       "previousPrice": 293500,
       "priceChange": 0,
-      "priceChangeCheckedAt": "2026-12-27T20:16:31+09:00",
+      "priceChangeCheckedAt": "2026-12-28T08:10:51+09:00",
       "transportSchedule": {
-        "checkedAt": "2026-12-27T08:17:10+09:00",
+        "checkedAt": "2026-12-28T08:10:51+09:00",
         "sourceVerification": "search_listing_observed (트립닷컴 검색 목록, 로그인·예약 없음)",
         "segments": [
           {
@@ -4712,6 +4820,129 @@
         "bookableNote": "트립닷컴 검색 목록 표시가 — 최종 결제 화면·예약·로그인 미확인",
         "disruptionBackup": "미확인 — 결항·지연 시 대체편·환불 규정 공식 확인 안 함"
       }
+    },
+    {
+      "id": "flight-icn-kix-20270303-daytrip-peach0730-peach1810",
+      "transportType": "flight",
+      "carrier": "Peach (동일 항공사)",
+      "origin": "서울(인천 ICN)",
+      "destination": "오사카(간사이 KIX)",
+      "outboundDate": "2027-03-03",
+      "returnDate": "2027-03-03",
+      "outboundSchedule": "Peach MM 07:30 ICN T1 → 09:15 KIX T2 (1h45m)",
+      "returnSchedule": "Peach MM 18:10 KIX → 20:15 ICN (2h05m)",
+      "roundTripPricePerPerson": 280600,
+      "currency": "KRW",
+      "exchangeRate": {
+        "base": "JPY",
+        "quote": "KRW",
+        "ratePer100Jpy": 826.79,
+        "ratePerJpy": 8.2679,
+        "asOf": "2026-12-25T21:18:47+09:00",
+        "source": "한국수출입은행 매매기준율 고시(고시일 2026-12-24), 1KOOK 환율조회 2026-12-25 21:18:47 확인 — 12/25 고시는 미게시"
+      },
+      "baggageIncluded": "기내 수하물 포함(Peach·Air Busan 운임 등급별 위탁 별도)",
+      "mandatoryExtraFees": {
+        "includedInPrice": "유류할증료·공항세 포함(트립닷컴 표기)",
+        "checkedBaggage": "별도(운임 등급별)"
+      },
+      "actuallyBookable": "unverified",
+      "priceType": "unverified",
+      "checkedAt": "2026-12-28T08:09:30+09:00",
+      "officialSourceUrl": "https://www.flypeach.com/",
+      "bookingPageUrl": "https://www.trip.com/flights/showfarefirst?dcity=sel&acity=osa&ddate=2027-03-03&rdate=2027-03-03&triptype=rt&class=y&quantity=1&locale=ko-KR&curr=KRW",
+      "dealValidityAndTerms": "트립닷컴 검색 목록 표시 운임(성인 1명·이코노미·왕복·세금·유류할증료 포함 표시). 2026-12-28 08:09 KST 재조회: Peach 07:30 ICN→09:15 KIX 출발 카드에 왕복 최저 결합가 ₩280,600 표시, 출발 선택 후 귀국편 목록에서 Peach 18:10 KIX→20:15 ICN이 추가금 0원(최저, 합계 ₩280,600)으로 확인됨. 결제 화면 금액과 다를 수 있고 수하물·좌석은 운임 등급별로 상이(최종 결제 화면 미확인). 로그인·예약·결제는 하지 않음(읽기 전용 목록 조회). 귀국 후 인천공항철도 막차·첫차 확인 필요(20:15 도착은 막차 이전).",
+      "linkedClinicCities": [
+        "오사카",
+        "교토",
+        "고베"
+      ],
+      "tripType": "day_trip",
+      "seoulTransitCostKrw": 12000,
+      "japanLocalTransitKrw": 16040,
+      "estimatedTotalWithTransitKrw": 308640,
+      "notes": "2027-03-03 당일치기 최저 조합 신규 관측 — 12/28 08:09 KST ₩280,600(전회 최저 조합 Peach 07:30+Air Busan 18:00은 ₩291,600으로 상승). 07:30 출발→09:15 KIX→약 10:50~11:10 신사이바시→18:10 귀국편(Peach→20:15 ICN). 같은 날 귀국편(Peach 07:30 선택 후 목록, 08:09): Peach 14:10→GMP 16:10 +0(280,600)·Peach 18:10→ICN 20:15 +0(280,600)·Jeju UKB 16:10 +4,000(284,600)·Jin Air 23:25(+1) +4,000(284,600)·Air Seoul 16:00 +4,300(284,900)·Air Busan 18:00 +11,000(291,600)·Air Busan 15:40 +11,000(291,600)·Peach 16:00→GMP +11,500(292,100).",
+      "previousDealValidityAndTerms": [],
+      "farePriceHistory": [
+        {
+          "checkedAt": "2026-12-28T08:09:30+09:00",
+          "roundTripPricePerPerson": 280600,
+          "currency": "KRW",
+          "source": "트립닷컴 검색 목록(로그인·예약 없음, 읽기 전용)",
+          "note": "최초 관측(2026-12-28 08:09 KST) — Peach 07:30 + Peach 18:10 조합, 당일치기 최저. 전회 최저 조합(Peach+Air Busan 18:00) ₩271,500은 ₩291,600으로 상승."
+        }
+      ],
+      "priceTypeDetail": "listing_observed",
+      "bookingStageChecked": "search_listing_only",
+      "finalBookingPriceVerified": false,
+      "availabilityStatus": "unverified",
+      "availabilityNote": "트립닷컴 검색 목록 표시가 — 최종 결제 화면·예약·로그인 미확인",
+      "fareConditionsVerified": {
+        "baggage": "unverified",
+        "seat": "unverified",
+        "mandatoryFees": "unverified"
+      },
+      "transportSchedule": {
+        "checkedAt": "2026-12-28T08:09:30+09:00",
+        "sourceVerification": "search_listing_observed (트립닷컴 검색 목록, 로그인·예약 없음)",
+        "segments": [
+          {
+            "direction": "outbound",
+            "date": "2027-03-03",
+            "carrier": "Peach",
+            "flightNumber": null,
+            "departure": {
+              "airport": "ICN",
+              "terminal": "T1",
+              "time": "07:30"
+            },
+            "arrival": {
+              "airport": "KIX",
+              "terminal": "T2",
+              "time": "09:15"
+            },
+            "duration": "1h45m",
+            "sourceText": "Peach MM 07:30 ICN T1 → 09:15 KIX T2 (1h45m)",
+            "status": "search_listing_observed"
+          },
+          {
+            "direction": "return",
+            "date": "2027-03-03",
+            "carrier": "Peach",
+            "flightNumber": null,
+            "departure": {
+              "airport": "KIX",
+              "terminal": null,
+              "time": "18:10"
+            },
+            "arrival": {
+              "airport": "ICN",
+              "terminal": null,
+              "time": "20:15"
+            },
+            "duration": "2h05m",
+            "sourceText": "Peach MM 18:10 KIX → 20:15 ICN (2h05m)",
+            "status": "search_listing_observed"
+          }
+        ],
+        "operatingDays": null,
+        "operatingDaysStatus": "unverified",
+        "checkInCutoff": null,
+        "checkInCutoffStatus": "unverified",
+        "boardingCutoff": null,
+        "boardingCutoffStatus": "unverified",
+        "baggage": "기내 수하물 포함(Peach·Air Busan 운임 등급별 위탁 별도)",
+        "mandatoryExtraFees": {
+          "includedInPrice": "유류할증료·공항세 포함(트립닷컴 표기)",
+          "checkedBaggage": "별도(운임 등급별)"
+        },
+        "cancelChangeTerms": "미확인 — 검색 목록 조회만(운임 규칙·환불 조건 미확인)",
+        "actuallyBookable": "unverified",
+        "bookableNote": "트립닷컴 검색 목록 표시가 — 최종 결제 화면·예약·로그인 미확인",
+        "disruptionBackup": "미확인 — 결항·지연 시 대체편·환불 규정 공식 확인 안 함"
+      },
+      "firstObservedAt": "2026-12-28T08:09:30+09:00",
+      "changeType": "new"
     },
     {
       "id": "ferry-tsushima-link-busan-hitakatsu-20270216-miracle-24900",
@@ -4765,10 +4996,11 @@
     }
   ],
   "lastRecheck": {
-    "checkedAt": "2026-12-27T20:18:20+09:00",
-    "source": "트립닷컴 실시간 목록(로그인·예약 없음) 2026-12-27 20:13~20:18 KST",
+    "checkedAt": "2026-12-28T08:11:09+09:00",
+    "source": "트립닷컴 실시간 목록(로그인·예약 없음) 2026-12-28 08:08~08:11 KST",
     "updatedDealIds": [
       "flight-icn-kix-20270303-daytrip-peach0730-airbusan1800",
+      "flight-icn-kix-20270303-daytrip-peach0730-peach1810",
       "flight-icn-kix-20270303-peach1035-268000",
       "flight-icn-kix-20270302-0303-1night-jinair1450",
       "flight-gmp-kix-20270303-daytrip-jeju0800",
@@ -4778,22 +5010,24 @@
       "flight-icn-fuk-20270303-trinity1445-318000",
       "flight-icn-ngo-20270303-daytrip-jinair0730"
     ],
-    "newDealIds": [],
+    "newDealIds": [
+      "flight-icn-kix-20270303-daytrip-peach0730-peach1810"
+    ],
     "priceChanges": {
-      "icn-kix-peach1035": -200,
-      "gmp-kix-3/3-daytrip-jeju0800": 38800,
-      "gmp-kix-3/2-3/3-1night-peach": 45000,
-      "icn-fuk-3/3-trinity1445": 12900
+      "icn-kix-daytrip-peach0730+airbusan1800": 20100,
+      "icn-kix-peach1035": 9300,
+      "icn-kix-3/2-3/3-1night-jinair2040": 600,
+      "gmp-kix-3/3-daytrip-jeju0800": -37900,
+      "gmp-kix-3/2-3/3-1night-peach": -44200,
+      "icn-fuk-3/3-jinair0655": 2100,
+      "icn-fuk-3/3-trinity1445": -9600,
+      "icn-ngo-3/3-jinair0730": 600
     },
     "unchanged": [
-      "icn-kix-3/3-peach0730+airbusan1800",
-      "icn-kix-3/2-3/3-1night-jinair2040",
-      "icn-fuk-3/3-jeju0630",
-      "icn-fuk-3/3-jinair0655",
-      "icn-ngo-3/3-jinair0730"
+      "icn-fuk-3/3-jeju0630"
     ],
     "recomputedRankingWithTodayFares": {
-      "method": "당일치기 0박·환율 826.79원·국내이동 ₩12,600, 오늘 실조회 항공(ICN↔KIX 3/3 ₩271,500·ICN↔FUK 3/3 ₩293,500·ICN↔NGO 3/3 ₩249,200). 히로시마순환기 제외, 온라인 마루고토·CKK 제외(접수 중단).",
+      "method": "당일치기 0박·환율 826.79원·국내이동 ₩12,600, 오늘 실조회 항공(ICN↔KIX 3/3 Peach 07:30+Peach 18:10 ₩280,600·ICN↔FUK 3/3 ₩293,500·ICN↔NGO 3/3 ₩249,800). 히로시마순환기 제외, 온라인 마루고토·CKK 제외(접수 중단).",
       "A_7.5mg_3mo": [
         {
           "rank": 1,
@@ -4806,22 +5040,22 @@
           "rank": 2,
           "clinicId": "geunal_clinic",
           "gateway": "KIX",
-          "totalKrw": 984722,
-          "delta": 0
+          "totalKrw": 993822,
+          "delta": 9100
         },
         {
           "rank": 3,
           "clinicId": "muse_velvaere_nagoya",
           "gateway": "NGO",
-          "totalKrw": 1018147,
-          "delta": 0
+          "totalKrw": 1018747,
+          "delta": 600
         },
         {
           "rank": 4,
           "clinicId": "mill_clinic_osaka",
           "gateway": "KIX",
-          "totalKrw": 1027715,
-          "delta": 0
+          "totalKrw": 1036815,
+          "delta": 9100
         },
         {
           "rank": 5,
@@ -4841,37 +5075,37 @@
         },
         {
           "rank": 2,
-          "clinicId": "geunal_clinic",
-          "gateway": "KIX",
-          "totalKrw": 1183151,
-          "delta": 0
-        },
-        {
-          "rank": 3,
           "clinicId": "lpc_tenjin",
           "gateway": "FUK",
           "totalKrw": 1186796,
           "delta": 0
         },
         {
+          "rank": 3,
+          "clinicId": "geunal_clinic",
+          "gateway": "KIX",
+          "totalKrw": 1192251,
+          "delta": 9100
+        },
+        {
           "rank": 4,
           "clinicId": "slim_clinic",
           "gateway": "KIX",
-          "totalKrw": 1250120,
-          "delta": 0
+          "totalKrw": 1259220,
+          "delta": 9100
         },
         {
           "rank": 5,
           "clinicId": "muse_velvaere_nagoya",
           "gateway": "NGO",
-          "totalKrw": 1266184,
-          "delta": 0
+          "totalKrw": 1266784,
+          "delta": 600
         }
       ],
       "alertThresholdMet": false,
-      "note": "최저 경로 항공(ICN↔KIX 3/3 ₩271,500·ICN↔FUK 3/3 ₩293,500·ICN↔NGO 3/3 ₩249,200) 모두 08:00과 동일 → 최저 총액 순위 변동 없음. GMP↔KIX 상승(+38,800/+45,000)은 최저 경로 아님."
+      "note": "최저 후보 A·B 1위 바바 토털케어 유지(변동 없음). KIX 항공 최저 조합이 Peach 07:30+Peach 18:10 ₩280,600으로 +9,100 → 오사카 계열 총액 소폭 상승. A 순위 변동 없음. B는 그날 클리닉 +9,100으로 LPC 텐진(1,186,796)이 2위, 그날(1,192,251)이 3위로 순서가 바뀜(금액 순 재정렬)."
     },
-    "note": "12/27 20:13~20:18 KST 트립닷컴 검색 목록(비로그인·읽기 전용) 재조회 — 항공 9건 갱신(가격 변동 4건: Peach 10:35 −200, GMP↔KIX 3/3 +38,800·1박 +45,000, ICN↔FUK Trinity +12,900). ICN↔KIX 3/3 당일치기 ₩271,500·1박 ₩267,700·FUK ₩293,500·NGO ₩249,200 동일. 모두 actuallyBookable=\"unverified\"·priceType=\"unverified\"(listing_observed, 최종 결제 미확인)."
+    "note": "12/28 08:08~08:11 KST 트립닷컴 검색 목록(비로그인·읽기 전용) 재조회 — 항공 10건 갱신(가격 변동 8건, 신규 1건: Peach 07:30+Peach 18:10 ₩280,600, 동일 1건 FUK Jeju 06:30). 최저 조합이 Air Busan 18:00 조합에서 Peach 18:10 조합으로 변경. 모두 actuallyBookable=\"unverified\"·priceType=\"unverified\"(listing_observed, 최종 결제 미확인)."
   },
   "corrections": [
     {
@@ -5175,15 +5409,113 @@
       "note": "12/27 08:15~08:18 KST 트립닷컴 검색 목록(비로그인·읽기 전용) 재조회 — 항공 9건 갱신(가격 변동 6건: ICN↔KIX 3/3 +200·Peach 10:35 +400, GMP↔KIX 3/3 −37,900·1박 −10,600, ICN↔FUK Jin Air 06:55 −23,900·Trinity 14:45 −12,900). 모두 actuallyBookable=\"unverified\"·priceType=\"unverified\"(listing_observed, 최종 결제 미확인)."
     },
     {
-      "checkedAt": "2026-12-28T10:56:02+09:00",
-      "source": "미라클투어앤리조트 날짜별 특가/예약 페이지(2027-02-16 1인 왕복 목록 관측; 전수 재조회 아님)",
-      "updatedDealIds": [],
-      "newDealIds": [
-        "ferry-tsushima-link-busan-hitakatsu-20270216-miracle-24900"
+      "checkedAt": "2026-12-27T20:18:20+09:00",
+      "source": "트립닷컴 실시간 목록(로그인·예약 없음) 2026-12-27 20:13~20:18 KST",
+      "updatedDealIds": [
+        "flight-icn-kix-20270303-daytrip-peach0730-airbusan1800",
+        "flight-icn-kix-20270303-peach1035-268000",
+        "flight-icn-kix-20270302-0303-1night-jinair1450",
+        "flight-gmp-kix-20270303-daytrip-jeju0800",
+        "flight-gmp-kix-20270302-0303-1night-peach1310",
+        "flight-icn-fuk-20270303-daytrip-jinair0655",
+        "flight-icn-fuk-20270303-daytrip-jeju0630",
+        "flight-icn-fuk-20270303-trinity1445-318000",
+        "flight-icn-ngo-20270303-daytrip-jinair0730"
       ],
-      "priceChanges": {},
-      "unchanged": [],
-      "note": "신규 제3자 왕복 운임 목록 관측만 추가. TAX 포함 최종 결제액·좌석 가능 여부·취소조건은 미확인; 전체 운송 deal 재검증이나 최저가 순위 갱신으로 간주하지 않음."
+      "newDealIds": [],
+      "priceChanges": {
+        "icn-kix-peach1035": -200,
+        "gmp-kix-3/3-daytrip-jeju0800": 38800,
+        "gmp-kix-3/2-3/3-1night-peach": 45000,
+        "icn-fuk-3/3-trinity1445": 12900
+      },
+      "unchanged": [
+        "icn-kix-3/3-peach0730+airbusan1800",
+        "icn-kix-3/2-3/3-1night-jinair2040",
+        "icn-fuk-3/3-jeju0630",
+        "icn-fuk-3/3-jinair0655",
+        "icn-ngo-3/3-jinair0730"
+      ],
+      "recomputedRankingWithTodayFares": {
+        "method": "당일치기 0박·환율 826.79원·국내이동 ₩12,600, 오늘 실조회 항공(ICN↔KIX 3/3 ₩271,500·ICN↔FUK 3/3 ₩293,500·ICN↔NGO 3/3 ₩249,200). 히로시마순환기 제외, 온라인 마루고토·CKK 제외(접수 중단).",
+        "A_7.5mg_3mo": [
+          {
+            "rank": 1,
+            "clinicId": "baba_totalcare",
+            "gateway": "FUK",
+            "totalKrw": 961910,
+            "delta": 0
+          },
+          {
+            "rank": 2,
+            "clinicId": "geunal_clinic",
+            "gateway": "KIX",
+            "totalKrw": 984722,
+            "delta": 0
+          },
+          {
+            "rank": 3,
+            "clinicId": "muse_velvaere_nagoya",
+            "gateway": "NGO",
+            "totalKrw": 1018147,
+            "delta": 0
+          },
+          {
+            "rank": 4,
+            "clinicId": "mill_clinic_osaka",
+            "gateway": "KIX",
+            "totalKrw": 1027715,
+            "delta": 0
+          },
+          {
+            "rank": 5,
+            "clinicId": "lpc_tenjin",
+            "gateway": "FUK",
+            "totalKrw": 1037975,
+            "delta": 0
+          }
+        ],
+        "B_10mg_3mo": [
+          {
+            "rank": 1,
+            "clinicId": "baba_totalcare",
+            "gateway": "FUK",
+            "totalKrw": 1110732,
+            "delta": 0
+          },
+          {
+            "rank": 2,
+            "clinicId": "geunal_clinic",
+            "gateway": "KIX",
+            "totalKrw": 1183151,
+            "delta": 0
+          },
+          {
+            "rank": 3,
+            "clinicId": "lpc_tenjin",
+            "gateway": "FUK",
+            "totalKrw": 1186796,
+            "delta": 0
+          },
+          {
+            "rank": 4,
+            "clinicId": "slim_clinic",
+            "gateway": "KIX",
+            "totalKrw": 1250120,
+            "delta": 0
+          },
+          {
+            "rank": 5,
+            "clinicId": "muse_velvaere_nagoya",
+            "gateway": "NGO",
+            "totalKrw": 1266184,
+            "delta": 0
+          }
+        ],
+        "alertThresholdMet": false,
+        "note": "최저 경로 항공(ICN↔KIX 3/3 ₩271,500·ICN↔FUK 3/3 ₩293,500·ICN↔NGO 3/3 ₩249,200) 모두 08:00과 동일 → 최저 총액 순위 변동 없음. GMP↔KIX 상승(+38,800/+45,000)은 최저 경로 아님."
+      },
+      "note": "12/27 20:13~20:18 KST 트립닷컴 검색 목록(비로그인·읽기 전용) 재조회 — 항공 9건 갱신(가격 변동 4건: Peach 10:35 −200, GMP↔KIX 3/3 +38,800·1박 +45,000, ICN↔FUK Trinity +12,900). ICN↔KIX 3/3 당일치기 ₩271,500·1박 ₩267,700·FUK ₩293,500·NGO ₩249,200 동일. 모두 actuallyBookable=\"unverified\"·priceType=\"unverified\"(listing_observed, 최종 결제 미확인)."
     }
   ]
 }
