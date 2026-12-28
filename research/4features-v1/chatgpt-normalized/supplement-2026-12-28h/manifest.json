@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceAgent": "chatgpt",
+  "namespace": "chatgpt",
+  "dataset": "chatgpt-international-fare-and-baggage-policy-crosswalk",
+  "generatedAt": "2026-12-28T13:11:08+09:00",
+  "baseMainSha": "7219734e21d0f8b7f8ac88c0b70a671d478f5066",
+  "gptBranch": "chatgpt/four-feature-crossaudit-v1.1-20261228",
+  "fileCount": 2,
+  "totalFileCount": 3,
+  "totalBytes": 26417,
+  "files": [
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-28h/international-fare-and-baggage-crosswalk.json",
+      "bytes": 17548,
+      "sha256": "d31992a333194ac7861fd793d313e2107ddbbe1820241626a9ae268011c48e7a",
+      "recordCount": 7
+    },
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-28h/2026-12-28-international-fare-baggage-report.md",
+      "bytes": 8869,
+      "sha256": "17209bb74424a0541e62a6db87485dde9209a5eeea3df001dd9cfe1746ce98c9",
+      "recordCount": null
+    }
+  ]
+}

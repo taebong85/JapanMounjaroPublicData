@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceAgent": "chatgpt",
+  "namespace": "chatgpt",
+  "dataset": "normalized-cross-team-common-schema-v1",
+  "generatedDate": "2026-12-28",
+  "baseMainSha": "7219734e21d0f8b8f7ac88c0b70a671d478f5066",
+  "pickleHead": "22113b6556406688d805c295704dfc508540ec78",
+  "museHead": "f3656eb385a271d53b1548a818df867f79cb70dc",
+  "fileCount": 4,
+  "totalFileCount": 5,
+  "totalBytes": 351917,
+  "files": [
+    {
+      "path": "research/4features-v1/chatgpt-normalized/normalized-overlap-scenarios.json",
+      "bytes": 91431,
+      "sha256": "a09f6e2356824ffc9500448a7bf5dd75ef1ae9c27970b0a182a37f28f0761ee5",
+      "recordCount": 15
+    },
+    {
+      "path": "research/4features-v1/chatgpt-normalized/normalized-cost-component-crosswalk.json",
+      "bytes": 205093,
+      "sha256": "27b9d9e4d6820ba60ab9b5d3ef50701a638812c00fd621976a7d4f5cb72d429f",
+      "recordCount": 171
+    },
+    {
+      "path": "research/4features-v1/chatgpt-normalized/normalized-trip-crosswalk.json",
+      "bytes": 47971,
+      "sha256": "1aeab7dd207417a3ce958d40c1d6afd829936330457c605b7e56db84ce82c47d",
+      "recordCount": 15
+    },
+    {
+      "path": "research/team-reports/chatgpt/2026-12-28-normalized-cross-team-common-schema-v1.md",
+      "bytes": 7422,
+      "sha256": "cbb8a91ab0bc00b5220fe3df06818151e676559c3a0d1b10d0a96fa3ff23189e",
+      "recordCount": null
+    }
+  ]
+}

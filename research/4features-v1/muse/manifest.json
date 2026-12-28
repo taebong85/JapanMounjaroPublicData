@@ -1,0 +1,86 @@
+{
+ "schemaVersion": 1,
+ "sourceAgent": "muse",
+ "namespace": "muse",
+ "generatedAt": "2026-12-28T12:28:00+09:00",
+ "baseMainSha": "7219734e21d0f8b8f7ac88c0b70a671d478f5066",
+ "fileCount": 9,
+ "totalBytes": 343911,
+ "totalRecords": 272,
+ "files": [
+  {
+   "path": "research/4features-v1/muse/change-records.json",
+   "bytes": 3901,
+   "sha256": "f4a1116fbdec042e98b537034099e1d9b93a231a2d32a1ea8d4a351785089b3a",
+   "recordCount": 7,
+   "part": 1,
+   "totalParts": 1
+  },
+  {
+   "path": "research/4features-v1/muse/cost-gaps.json",
+   "bytes": 174259,
+   "sha256": "fb6e2cd739992b477ee272d079e42f76d3d9c0da7f9caa650b85b799392933cc",
+   "recordCount": 165,
+   "part": 1,
+   "totalParts": 1
+  },
+  {
+   "path": "research/4features-v1/muse/cross-check-records.json",
+   "bytes": 54801,
+   "sha256": "0d81805c1c0ef7f668c5e73b278a15343d7457271facdd28bc6de5412f890615",
+   "recordCount": 45,
+   "part": 1,
+   "totalParts": 1
+  },
+  {
+   "path": "research/4features-v1/muse/price-verification.json",
+   "bytes": 16255,
+   "sha256": "dd804ab58144e56c20b964c05b229f76d0db7255b6a4360bc42c21f598fdb33c",
+   "recordCount": 15,
+   "part": 1,
+   "totalParts": 1
+  },
+  {
+   "path": "research/4features-v1/muse/report.md",
+   "bytes": 3087,
+   "sha256": "a48438592194dd5ac58af4a1b875ce1ac7f2b844fbbef777abda35fc12be6723",
+   "recordCount": null,
+   "part": 1,
+   "totalParts": 1
+  },
+  {
+   "path": "research/4features-v1/muse/scenario-summaries.json",
+   "bytes": 23079,
+   "sha256": "e0c0b42d5db4db7a9f5ddfcb0051997f4590fd1c49f34a183dfc69c9c8509b4f",
+   "recordCount": 15,
+   "part": 1,
+   "totalParts": 1
+  },
+  {
+   "path": "research/4features-v1/muse/sources.json",
+   "bytes": 17118,
+   "sha256": "85876a432b9b405e51bb615de62312e96494ca2c1225ba0d389a96173e2e018c",
+   "recordCount": 10,
+   "part": 1,
+   "totalParts": 1
+  },
+  {
+   "path": "research/4features-v1/muse/trip-feasibility.json",
+   "bytes": 49669,
+   "sha256": "e72b43578b4cceb90c44b485911bffbe6502fb88a10d0e6b352b58c938259447",
+   "recordCount": 15,
+   "part": 1,
+   "totalParts": 1
+  },
+  {
+   "path": "research/4features-v1/muse/unverified-and-conflicts.md",
+   "bytes": 1742,
+   "sha256": "d5bc163a847066514812fd96d200a44b378c4c1d89e711cb196f50cd8cf2de2b",
+   "recordCount": null,
+   "part": 1,
+   "totalParts": 1
+  }
+ ],
+ "note": "fileCount=payload files excluding manifest (9); totalFileCount=including manifest (10); totalBytes=payload bytes excluding manifest",
+ "totalFileCount": 10
+}

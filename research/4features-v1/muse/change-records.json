@@ -1,0 +1,93 @@
+{
+ "schemaVersion": 1,
+ "sourceAgent": "muse",
+ "namespace": "muse",
+ "dataset": "change-records.json",
+ "generatedAt": "2026-12-28T12:28:00+09:00",
+ "baseMainSha": "7219734e21d0f8b8f7ac88c0b70a671d478f5066",
+ "recordCount": 7,
+ "records": [
+  {
+   "recordId": "muse-4feat-v11-fx-20261228",
+   "targetField": "exchangeRateJpyKrw",
+   "previousValue": 8.2708,
+   "newValue": 8.2445,
+   "reason": "09:30 정기조사 Finnhub market quote 갱신, ECOS 공식 기준환율과 별도 관리",
+   "sourceUrl": "https://finnhub.io/?q=%22JPY%2FKRW%22",
+   "checkedAt": "2026-12-28T09:21:00+09:00",
+   "verificationStatus": "market_quote"
+  },
+  {
+   "recordId": "muse-4feat-v11-packaging-20261228",
+   "targetField": "research/4features-v1/muse/",
+   "previousValue": null,
+   "newValue": "dedicated submission folder created from existing Muse records",
+   "reason": "기존 Muse 4대 기능 결과가 main history에만 있어 전용 폴더로 복원·구조화. 신규 가격 조사 없음",
+   "sourceUrl": null,
+   "checkedAt": "2026-12-28T12:18:58+09:00",
+   "verificationStatus": "preserved_existing"
+  },
+  {
+   "recordId": "muse-pr38-fix1-slim-nagoya-verdict",
+   "targetField": "trip-feasibility.json:slim_nagoya B/C verdict",
+   "previousValue": "infeasible",
+   "newValue": "pending",
+   "reason": "Return time/timetable unconfirmed; unconfirmed does not prove infeasible. arithmeticFeasible=null, actuallyBookable=unverified retained.",
+   "sourceUrl": null,
+   "checkedAt": "2026-12-28T12:28:00+09:00",
+   "verificationStatus": "corrected_per_pr38_audit"
+  },
+  {
+   "recordId": "muse-pr38-fix2-ckk-marugoto-location-delivery",
+   "targetField": "ckk_online/marugoto_beauty locationAndDelivery + localTransportJapan",
+   "previousValue": "Tsushima linked as clinic city; local transport ¥3,500",
+   "newValue": "Provider location Tokyo separated from Tsushima delivery destination; actual local transport null/unverified; legacy ¥3,500 preserved only in historical total",
+   "reason": "CKK official: refrigerated shipping ¥2,000, remote-area ¥3,500 excluding Tsushima. Marugoto operator in Shinagawa, Tokyo; Tsushima delivery unverified.",
+   "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=16",
+   "checkedAt": "2026-12-28T12:28:00+09:00",
+   "verificationStatus": "corrected_per_pr38_audit"
+  },
+  {
+   "recordId": "muse-pr38-fix3-slim-canonical-provider",
+   "targetField": "slim_nagoya/slim_osaka canonicalProviderId+branchId",
+   "previousValue": null,
+   "newValue": {
+    "canonicalProviderId": "slim_clinic",
+    "branchIds": [
+     "slim_nagoya",
+     "slim_osaka"
+    ]
+   },
+   "reason": "Same provider, separate branches; branch costs/routes preserved separately.",
+   "sourceUrl": null,
+   "checkedAt": "2026-12-28T12:28:00+09:00",
+   "verificationStatus": "corrected_per_pr38_audit"
+  },
+  {
+   "recordId": "muse-pr38-fix4-marugoto-c-derived",
+   "targetField": "marugoto_beauty plan C drugYen price type",
+   "previousValue": "derived_total_from_official_and_listing_observed (component basis unstated)",
+   "newValue": {
+    "priceType": "derived_component_sum",
+    "calculation": "36000 + 78500 = 114500"
+   },
+   "reason": "¥114,500 unchanged; official components 10mg 4 pens ¥36,000 + 12.5mg 8 pens ¥78,500; consultation/shipping/tax included; table revised 2026-08-01.",
+   "sourceUrl": "https://marugotoclinic.jp/beauty.html",
+   "checkedAt": "2026-12-28T12:28:00+09:00",
+   "verificationStatus": "corrected_per_pr38_audit"
+  },
+  {
+   "recordId": "muse-pr38-fix5-manifest-filecount",
+   "targetField": "manifest.json fileCount",
+   "previousValue": 10,
+   "newValue": {
+    "fileCount": 9,
+    "totalFileCount": 10
+   },
+   "reason": "fileCount = payload files excluding manifest; totalBytes = payload bytes excluding manifest.",
+   "sourceUrl": null,
+   "checkedAt": "2026-12-28T12:28:00+09:00",
+   "verificationStatus": "corrected_per_pr38_audit"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "1.2.0",
+  "dataset": "gpt-4features-v1.2-immediate",
+  "sourceAgent": "chatgpt",
+  "namespace": "chatgpt",
+  "baseMainSha": "7219734e21d0f8b8f7ac88c0b70a671d478f5066",
+  "generatedAt": "2026-12-28T14:50:00+09:00",
+  "checkedAt": "2026-12-28T14:50:00+09:00",
+  "folder": "research/4features-v1/chatgpt-normalized/supplement-2026-12-28x/",
+  "fileCount": 6,
+  "payloadFileCount": 5,
+  "totalBytes": 84162,
+  "payloadTotalBytes": 84162,
+  "maxFileBytesExclusive": 1048576,
+  "manifestSelfHashExcluded": true,
+  "recordCounts": {
+    "aiCrosscheck": 14,
+    "costComponents": 90,
+    "feasibility": 12,
+    "priceStages": 8
+  },
+  "files": [
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-28x/ai-crosscheck.json",
+      "bytes": 9592,
+      "sha256": "ec0734f5f6ba261b5913f3fc7f1a1ae2e43f6350879f519b027908f7e67f44d8",
+      "recordCount": 14
+    },
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-28x/cost-completeness.json",
+      "bytes": 44106,
+      "sha256": "7ea209456a0e3d48e05a21168f1a74bcb989b6379006beaaf3f11a7790e6d78e",
+      "recordCount": 90
+    },
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-28x/feasibility-matrix.json",
+      "bytes": 20592,
+      "sha256": "578a53dbd8ba92ba24d675185bd0f022ce65b9b85f92d9f36ff4bb0d31d44458",
+      "recordCount": 12
+    },
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-28x/price-stage-verification.json",
+      "bytes": 5759,
+      "sha256": "dd3edfe1314fa7a98b28caa169220d6057e0f91f184cc916b001f98a44baa50d",
+      "recordCount": 8
+    },
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-28x/report.md",
+      "bytes": 4113,
+      "sha256": "99ed8602f38754b59ad644d435713d70ff407e32c0445263cadb30ebe86ef227",
+      "recordCount": null
+    }
+  ],
+  "validation": {
+    "sha256": "verified_against_GitHub_redownload",
+    "jsonParse": "PASS_for_all_four_JSON_payloads",
+    "privacy": "new_public_payloads_checked_for_personal_payment_identifiers",
+    "ci": "not_checked"
+  }
+}

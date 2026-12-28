@@ -1,0 +1,266 @@
+{
+  "schemaVersion": "1.0.0",
+  "dataset": "chatgpt-inperson-clinic-lastmile-fares",
+  "sourceAgent": "chatgpt",
+  "namespace": "chatgpt",
+  "generatedAt": "2026-12-28T13:11:08+09:00",
+  "baseMainSha": "7219734e21d0f8b7f8ac88c0b70a671d478f5066",
+  "input": {
+    "tripCrosswalkPath": "research/4features-v1/chatgpt-normalized/normalized-trip-crosswalk.json",
+    "tripCrosswalkBlobSha": "acb159f523a096c05c9abc33d680d47846f6ff75"
+  },
+  "summary": {
+    "inPersonScenarios": 9,
+    "routeCostOrWalkRecords": 7,
+    "exactDestinationPendingRecords": 2,
+    "completeTotals": 0,
+    "actuallyBookable": "unverified"
+  },
+  "rules": {
+    "fareUnit": "JPY per adult",
+    "roundTrip": true,
+    "localTransferMeaning": "city hub/station to clinic, separate from airport/port to city",
+    "walkingDoesNotMeanHotelTransferFree": true,
+    "hotelOriginUnknown": true,
+    "noCrossCityRouteMixing": true
+  },
+  "records": [
+    {
+      "scenarioKey": "baba_totalcare|A",
+      "provider": "baba_totalcare",
+      "origin": "Nishitetsu Fukuoka (Tenjin)",
+      "destination": "Baba TotalCare Clinic, Kasuga Hoshimigaoka 2-27",
+      "legs": [
+        {
+          "mode": "Nishitetsu",
+          "from": "Fukuoka (Tenjin)",
+          "to": "Kasugabaru",
+          "oneWayYen": 360,
+          "source": "https://www.nishitetsu.co.jp/ja/news/news20251224_1/main/0/link/25_094.pdf"
+        },
+        {
+          "mode": "Kasuga Yayoi route 7",
+          "from": "Kasugabaru Station",
+          "to": "Kasuga Bus Center",
+          "oneWayYen": 100,
+          "source": "https://www.city.kasuga.fukuoka.jp/kurashi/douro/yayoi/1001364/1005211.html"
+        },
+        {
+          "mode": "Kasuga Yayoi route 4",
+          "from": "Kasuga Bus Center",
+          "to": "Hoshimigaoka 2-chome",
+          "oneWayYen": 100,
+          "source": "https://www.city.kasuga.fukuoka.jp/kurashi/douro/yayoi/1001364/1005208.html"
+        }
+      ],
+      "roundTripCalculation": {
+        "rail": 720,
+        "busBoardings": 4,
+        "busFareEach": 100,
+        "total": 1120
+      },
+      "lastWalk": "about 1 minute",
+      "status": "derived_from_official_fares_route_candidate",
+      "schedule2027Confirmed": false,
+      "sourceUrls": [
+        "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=2400073260&kikanKbn=2&prefCd=40",
+        "https://www.city.kasuga.fukuoka.jp/miryoku/yayoi/1002693.html"
+      ],
+      "note": "Tenjin-hub route only. Does not include hotel-to-Tenjin. Transfer at Bus Center; actual 2027 schedule/wait must be rechecked.",
+      "finalPrice": null,
+      "actuallyBookable": "unverified"
+    },
+    {
+      "scenarioKey": "lpc_tenjin|A",
+      "provider": "lpc_tenjin",
+      "origin": "Nishitetsu Fukuoka (Tenjin) Station south exit",
+      "destination": "T&J Building 5F, 2-2-12 Tenjin",
+      "lastWalk": "1 minute",
+      "additionalFareYen": 0,
+      "status": "walk_no_paid_last_mile",
+      "source": "https://tenjin.lapis-clinic.com/ko/access/",
+      "note": "Fukuoka Airport-Tenjin fare is separate; station-to-clinic only.",
+      "finalPrice": null,
+      "actuallyBookable": "unverified"
+    },
+    {
+      "scenarioKey": "lpc_tenjin|B",
+      "provider": "lpc_tenjin",
+      "origin": "Nishitetsu Fukuoka (Tenjin) Station south exit",
+      "destination": "T&J Building 5F, 2-2-12 Tenjin",
+      "lastWalk": "1 minute",
+      "additionalFareYen": 0,
+      "status": "walk_no_paid_last_mile",
+      "source": "https://tenjin.lapis-clinic.com/ko/access/",
+      "note": "Fukuoka Airport-Tenjin fare is separate; station-to-clinic only.",
+      "finalPrice": null,
+      "actuallyBookable": "unverified"
+    },
+    {
+      "scenarioKey": "mill_clinic_osaka|A",
+      "provider": "mill_clinic_osaka",
+      "origin": "Namba (Osaka Metro)",
+      "destination": "MIL Clinic Osaka, Fukuoka Shinsaibashi Building 7F, 1-5-27 Nishi-Shinsaibashi",
+      "legs": [
+        {
+          "mode": "Osaka Metro Midosuji",
+          "from": "Namba",
+          "to": "Shinsaibashi",
+          "distanceKm": 0.9,
+          "oneWayYen": 190,
+          "source": "https://subway.osakametro.co.jp/guide/fare/fare/price.php"
+        }
+      ],
+      "roundTripYen": 380,
+      "lastWalk": "about 1 minute from Shinsaibashi Station exit 7",
+      "status": "official_fare_route_candidate_conditional_on_namba_origin",
+      "source": "https://mil-clinic.com/clinic/access",
+      "note": "Separate from KIX-Namba airport-city fare. Do not add hotel-delivery fee to clinic pickup path.",
+      "finalPrice": null,
+      "actuallyBookable": "unverified"
+    },
+    {
+      "scenarioKey": "mill_clinic_osaka|C",
+      "provider": "mill_clinic_osaka",
+      "origin": "Namba (Osaka Metro)",
+      "destination": "MIL Clinic Osaka, Fukuoka Shinsaibashi Building 7F, 1-5-27 Nishi-Shinsaibashi",
+      "legs": [
+        {
+          "mode": "Osaka Metro Midosuji",
+          "from": "Namba",
+          "to": "Shinsaibashi",
+          "distanceKm": 0.9,
+          "oneWayYen": 190,
+          "source": "https://subway.osakametro.co.jp/guide/fare/fare/price.php"
+        }
+      ],
+      "roundTripYen": 380,
+      "lastWalk": "about 1 minute from Shinsaibashi Station exit 7",
+      "status": "official_fare_route_candidate_conditional_on_namba_origin",
+      "source": "https://mil-clinic.com/clinic/access",
+      "note": "Separate from KIX-Namba airport-city fare. Do not add hotel-delivery fee to clinic pickup path.",
+      "finalPrice": null,
+      "actuallyBookable": "unverified"
+    },
+    {
+      "scenarioKey": "slim_clinic@slim_nagoya|B",
+      "provider": "slim_clinic",
+      "branchId": "slim_nagoya",
+      "partner": "AND Beauty Surgery Nagoya",
+      "origin": "Meitetsu Nagoya / JR Nagoya Station",
+      "destination": "Ohashi Building, 3-25-3 Meieki",
+      "lastWalk": "about 4 minutes from Nagoya Station or Kokusai Center",
+      "additionalFareYen": 0,
+      "status": "walk_no_paid_last_mile",
+      "airportCityTransfer": {
+        "CentrairToMeitetsuNagoyaOneWayYen": 980,
+        "roundTripYen": 1960,
+        "source": "https://trainbus.meitetsu.co.jp/meitetsu-transfer/pc/transfer/TransferSearch?basis=0&day=01&dnvName=Meitetsu+Nagoya%28NH36%29&goal=00004372&hour=12&method=0&minute=05&month=2026%2F12&orvName=Central+Japan+International+Airport%28TA24%29&sort=2&start=00009406&unuse=&wspeed=standard"
+      },
+      "floorStatus": "conflicting_official_pages_3F_vs_5F",
+      "sourceUrls": [
+        "https://kr.slim-clinic.beauty/guide/",
+        "https://and-bg.com/medical-diet/access/nagoya/",
+        "https://and-bg.com/clinic/nagoya/",
+        "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=2232311570&kikanKbn=2&prefCd=23"
+      ],
+      "comparisonAlert": "Pickle ¥1,940 is KIX-Namba in Osaka and does not apply to Nagoya. Muse ¥1,960 matches Meitetsu Centrair-Nagoya.",
+      "finalPrice": null,
+      "actuallyBookable": "unverified"
+    },
+    {
+      "scenarioKey": "slim_clinic@slim_nagoya|C",
+      "provider": "slim_clinic",
+      "branchId": "slim_nagoya",
+      "partner": "AND Beauty Surgery Nagoya",
+      "origin": "Meitetsu Nagoya / JR Nagoya Station",
+      "destination": "Ohashi Building, 3-25-3 Meieki",
+      "lastWalk": "about 4 minutes from Nagoya Station or Kokusai Center",
+      "additionalFareYen": 0,
+      "status": "walk_no_paid_last_mile",
+      "airportCityTransfer": {
+        "CentrairToMeitetsuNagoyaOneWayYen": 980,
+        "roundTripYen": 1960,
+        "source": "https://trainbus.meitetsu.co.jp/meitetsu-transfer/pc/transfer/TransferSearch?basis=0&day=01&dnvName=Meitetsu+Nagoya%28NH36%29&goal=00004372&hour=12&method=0&minute=05&month=2026%2F12&orvName=Central+Japan+International+Airport%28TA24%29&sort=2&start=00009406&unuse=&wspeed=standard"
+      },
+      "floorStatus": "conflicting_official_pages_3F_vs_5F",
+      "sourceUrls": [
+        "https://kr.slim-clinic.beauty/guide/",
+        "https://and-bg.com/medical-diet/access/nagoya/",
+        "https://and-bg.com/clinic/nagoya/",
+        "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=2232311570&kikanKbn=2&prefCd=23"
+      ],
+      "comparisonAlert": "Pickle ¥1,940 is KIX-Namba in Osaka and does not apply to Nagoya. Muse ¥1,960 matches Meitetsu Centrair-Nagoya.",
+      "finalPrice": null,
+      "actuallyBookable": "unverified"
+    },
+    {
+      "scenarioKey": "slim_clinic@slim_osaka|B",
+      "provider": "slim_clinic",
+      "branchId": "slim_osaka",
+      "possibleBranches": [
+        "Shinsaibashi",
+        "Umeda",
+        "Tennoji",
+        "East Shinsaibashi second location"
+      ],
+      "exactReservationAddress": null,
+      "localTransferYen": null,
+      "status": "pending_booking_location",
+      "candidateOnly": {
+        "nambaToShinsaibashiOneWayYen": 190,
+        "roundTripYen": 380
+      },
+      "source": "https://kr.slim-clinic.beauty/guide/",
+      "note": "Exact branch and address are shown only in My Reservation after booking. Do not allocate Shinsaibashi fare until confirmed.",
+      "finalPrice": null,
+      "actuallyBookable": "unverified"
+    },
+    {
+      "scenarioKey": "slim_clinic@slim_osaka|C",
+      "provider": "slim_clinic",
+      "branchId": "slim_osaka",
+      "possibleBranches": [
+        "Shinsaibashi",
+        "Umeda",
+        "Tennoji",
+        "East Shinsaibashi second location"
+      ],
+      "exactReservationAddress": null,
+      "localTransferYen": null,
+      "status": "pending_booking_location",
+      "candidateOnly": {
+        "nambaToShinsaibashiOneWayYen": 190,
+        "roundTripYen": 380
+      },
+      "source": "https://kr.slim-clinic.beauty/guide/",
+      "note": "Exact branch and address are shown only in My Reservation after booking. Do not allocate Shinsaibashi fare until confirmed.",
+      "finalPrice": null,
+      "actuallyBookable": "unverified"
+    }
+  ],
+  "routeReconciliation": {
+    "slimNagoya": {
+      "pickle": {
+        "amountYen": 1940,
+        "route": "KIX-Namba Nankai airport express round-trip",
+        "city": "Osaka",
+        "appliesToNagoya": false
+      },
+      "muse": {
+        "amountYen": 1960,
+        "route": "Centrair-Meitetsu Nagoya round-trip",
+        "city": "Nagoya",
+        "appliesToNagoya": true
+      },
+      "rule": "Preserve both observations; do not merge or rewrite source files."
+    }
+  },
+  "unresolved": [
+    "hotel-to-hub route for all nine scenarios",
+    "2027 dated timetable confirmation",
+    "Baba actual bus transfer timing",
+    "Slim Osaka exact booking address",
+    "Slim Nagoya exact floor per My Reservation"
+  ]
+}

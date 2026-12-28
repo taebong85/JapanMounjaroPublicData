@@ -1,0 +1,391 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceAgent": "chatgpt",
+  "namespace": "chatgpt",
+  "dataset": "chatgpt-kr-market-flight-clinic-time-window-crosscheck",
+  "generatedAt": "2026-12-28T13:27:00+09:00",
+  "baseMainSha": "7219734e21d0f8b7f8ac88c0b70a671d478f5066",
+  "directiveBlobSha": "cf0437b4f6a78f62180db77e7bbe8b2884ecdcaf",
+  "searchScope": {
+    "market": "KR",
+    "locale": "ko-KR",
+    "currency": "KRW",
+    "travelDate": "2027-03-03",
+    "adults": 1,
+    "cabin": "economy",
+    "origin": "ICN",
+    "destinations": [
+      "FUK",
+      "NGO"
+    ],
+    "provider": "Trip.com fixed-date flight inventory",
+    "checkedAt": "2026-12-28T13:27:00+09:00"
+  },
+  "summary": {
+    "fukOptions": 3,
+    "ngoOptions": 3,
+    "sameCarrierRoundTrips": 4,
+    "optionsWithCheckedBaggageFlag": true,
+    "exactCheckedBaggageKgConfirmed": 0,
+    "finalCheckoutPricesConfirmed": 0,
+    "liveSeatInventoryConfirmed": 0,
+    "clinicHoursReviewed": 3,
+    "exactClinicAppointmentSlotsConfirmed": 0,
+    "fukLapisDayTripStatus": "very_tight_unverified",
+    "fukBabaDayTripStatus": "tight_conditional_unverified",
+    "nagoyaSlimDayTripStatus": "schedule_window_plausible_but_unbooked",
+    "actuallyBookable": "unverified",
+    "finalPrice": null,
+    "completeTripTotals": 0,
+    "lowestCostRanking": null
+  },
+  "flightOptions": [
+    {
+      "id": "tripcom-kr-fuk-7C1401-7C1404-20270303",
+      "route": "ICN-FUK-ICN",
+      "market": "KR",
+      "currency": "KRW",
+      "price": 292200,
+      "priceTier": "Trip.com live inventory search result",
+      "outbound": {
+        "carrier": "Jeju Air",
+        "flightNo": "7C1401",
+        "departure": "06:30",
+        "arrival": "07:55",
+        "stops": 0
+      },
+      "return": {
+        "carrier": "Jeju Air",
+        "flightNo": "7C1404",
+        "departure": "13:00",
+        "arrival": "14:30",
+        "stops": 0
+      },
+      "checkedBaggageIncluded": true,
+      "cabinBaggageIncluded": true,
+      "checkedBaggageKg": null,
+      "selfTransfer": false,
+      "separatelyTicketed": false,
+      "oldObservation": {
+        "sourceAgent": "pickle",
+        "recordId": "4F4-0038",
+        "priceKrw": 293500,
+        "checkedAt": "2026-12-27T20:16:31+09:00",
+        "outbound": "Jeju 06:30-07:55",
+        "returnTime": null
+      },
+      "priceComparison": {
+        "differenceKrw": -1300,
+        "percentage": -0.443,
+        "interpretation": "Reference listing difference only. The Pickle listing did not retain the exact return flight, so this is not proof of the same fare changing."
+      },
+      "deeplinkUrl": "https://kr.trip.com/flights/showfarefirst?dcity=SEL&acity=FUK&ddate=2027-03-03&class=Y&triptype=RT&quantity=1&childqty=0&babyqty=0&topflightno=7C1401%2C7C1404&rdate=2027-03-03&sort=price&locale=ko-KR&curr=KRW&from=chatgpt&allianceid=8006699&sid=302809151&ouid=v1%2FpLEeWEwIAjgDgIhtle4pH7s1wxH0LjX9B4Tbro32SKTYYFZwtbEgYz",
+      "finalPrice": null,
+      "actuallyBookable": "unverified"
+    },
+    {
+      "id": "tripcom-kr-fuk-TW205-TW208-20270303",
+      "route": "ICN-FUK-ICN",
+      "market": "KR",
+      "currency": "KRW",
+      "price": 306550,
+      "priceTier": "Trip.com live inventory search result",
+      "outbound": {
+        "carrier": "T'way Air",
+        "flightNo": "TW205",
+        "departure": "14:45",
+        "arrival": "16:20",
+        "stops": 0
+      },
+      "return": {
+        "carrier": "T'way Air",
+        "flightNo": "TW208",
+        "departure": "20:20",
+        "arrival": "22:05",
+        "stops": 0
+      },
+      "checkedBaggageIncluded": true,
+      "cabinBaggageIncluded": true,
+      "checkedBaggageKg": null,
+      "selfTransfer": false,
+      "separatelyTicketed": false,
+      "clinicWindowNote": "Late arrival might allow a weekday evening Lapis appointment only if the direct Airport Express bus/alternative shuttle+subway transfer and return airport check-in buffer work. Published Airport Express schedule appears too tight; subway/free-shuttle alternative remains to be verified on exact date. Do not label feasible.",
+      "deeplinkUrl": "https://kr.trip.com/flights/showfarefirst?dcity=SEL&acity=FUK&ddate=2027-03-03&class=Y&triptype=RT&quantity=1&childqty=0&babyqty=0&topflightno=TW205%2CTW208&rdate=2027-03-03&sort=price&locale=ko-KR&curr=KRW&from=chatgpt&allianceid=8006699&sid=302809151&ouid=v1%2FpLEeWEwIAjgDgIhtle4pH7s1wxH0LjX9B4Tbro32SKTYYFZwtbEgYz",
+      "finalPrice": null,
+      "actuallyBookable": "unverified"
+    },
+    {
+      "id": "tripcom-kr-fuk-LJ421-7C1404-20270303",
+      "route": "ICN-FUK-ICN",
+      "market": "KR",
+      "currency": "KRW",
+      "price": 309800,
+      "priceTier": "Trip.com live inventory search result",
+      "outbound": {
+        "carrier": "Jin Air",
+        "flightNo": "LJ421",
+        "departure": "06:55",
+        "arrival": "08:15",
+        "stops": 0
+      },
+      "return": {
+        "carrier": "Jeju Air",
+        "flightNo": "7C1404",
+        "departure": "13:00",
+        "arrival": "14:30",
+        "stops": 0
+      },
+      "checkedBaggageIncluded": true,
+      "cabinBaggageIncluded": true,
+      "checkedBaggageKg": null,
+      "selfTransfer": false,
+      "separatelyTicketed": true,
+      "bookingNote": "Trip.com described this as a separately-ticketed combined product. Do not assume a protected through-ticket or through-checked baggage.",
+      "deeplinkUrl": "https://kr.trip.com/flights/showfarefirst?dcity=SEL&acity=FUK&ddate=2027-03-03&class=Y&triptype=RT&quantity=1&childqty=0&babyqty=0&topflightno=LJ421%2C7C1404&rdate=2027-03-03&sort=price&locale=ko-KR&curr=KRW&from=chatgpt&allianceid=8006699&sid=302809151&ouid=v1%2FpLEeWEwIAjgDgIhtle4pH7s1wxH0LjX9B4Tbro32SKTYYFZwtbEgYz",
+      "finalPrice": null,
+      "actuallyBookable": "unverified"
+    },
+    {
+      "id": "tripcom-kr-ngo-LJ289-LJ294-20270303",
+      "route": "ICN-NGO-ICN",
+      "market": "KR",
+      "currency": "KRW",
+      "price": 268300,
+      "priceTier": "Trip.com live inventory search result",
+      "outbound": {
+        "carrier": "Jin Air",
+        "flightNo": "LJ289",
+        "departure": "07:30",
+        "arrival": "09:30",
+        "stops": 0
+      },
+      "return": {
+        "carrier": "Jin Air",
+        "flightNo": "LJ294",
+        "departure": "18:30",
+        "arrival": "20:55",
+        "stops": 0
+      },
+      "checkedBaggageIncluded": true,
+      "cabinBaggageIncluded": true,
+      "checkedBaggageKg": null,
+      "selfTransfer": false,
+      "separatelyTicketed": false,
+      "oldObservation": {
+        "sourceAgent": "pickle",
+        "recordId": "4F4-0009",
+        "priceKrw": 249200,
+        "checkedAt": "2026-12-27T20:13:30+09:00",
+        "outbound": "Jin Air 07:30-09:30",
+        "returnTime": null
+      },
+      "priceComparison": {
+        "differenceKrw": 19100,
+        "percentage": 7.664,
+        "interpretation": "Reference listing difference only. The older Pickle record had no return-flight identity; same booking cannot be proven."
+      },
+      "deeplinkUrl": "https://kr.trip.com/flights/showfarefirst?dcity=SEL&acity=NGO&ddate=2027-03-03&class=Y&triptype=RT&quantity=1&childqty=0&babyqty=0&topflightno=LJ289%2CLJ294&rdate=2027-03-03&sort=price&locale=ko-KR&curr=KRW&from=chatgpt&allianceid=8006699&sid=302809151&ouid=v1%2FpLEeWEwIAjgDgIhtle4pH7s1wxH0LjX9B4Tbro32SKTYYFZwtbEgYz",
+      "finalPrice": null,
+      "actuallyBookable": "unverified"
+    },
+    {
+      "id": "tripcom-kr-ngo-LJ289-LJ292-20270303",
+      "route": "ICN-NGO-ICN",
+      "market": "KR",
+      "currency": "KRW",
+      "price": 268300,
+      "priceTier": "Trip.com live inventory search result",
+      "outbound": {
+        "carrier": "Jin Air",
+        "flightNo": "LJ289",
+        "departure": "07:30",
+        "arrival": "09:30",
+        "stops": 0
+      },
+      "return": {
+        "carrier": "Jin Air",
+        "flightNo": "LJ292",
+        "departure": "20:00",
+        "arrival": "22:15",
+        "stops": 0
+      },
+      "checkedBaggageIncluded": true,
+      "cabinBaggageIncluded": true,
+      "checkedBaggageKg": null,
+      "selfTransfer": false,
+      "separatelyTicketed": false,
+      "deeplinkUrl": "https://kr.trip.com/flights/showfarefirst?dcity=SEL&acity=NGO&ddate=2027-03-03&class=Y&triptype=RT&quantity=1&childqty=0&babyqty=0&topflightno=LJ289%2CLJ292&rdate=2027-03-03&sort=price&locale=ko-KR&curr=KRW&from=chatgpt&allianceid=8006699&sid=302809151&ouid=v1%2FpLEeWEwIAjgDgIhtle4pH7s1wxH0LjX9B4Tbro32SKTYYFZwtbEgYz",
+      "finalPrice": null,
+      "actuallyBookable": "unverified"
+    },
+    {
+      "id": "tripcom-kr-ngo-TW341-LJ294-20270303",
+      "route": "ICN-NGO-ICN",
+      "market": "KR",
+      "currency": "KRW",
+      "price": 310000,
+      "priceTier": "Trip.com live inventory search result",
+      "outbound": {
+        "carrier": "T'way Air",
+        "flightNo": "TW341",
+        "departure": "08:00",
+        "arrival": "09:55",
+        "stops": 0
+      },
+      "return": {
+        "carrier": "Jin Air",
+        "flightNo": "LJ294",
+        "departure": "18:30",
+        "arrival": "20:55",
+        "stops": 0
+      },
+      "checkedBaggageByLeg": {
+        "outbound": false,
+        "return": true
+      },
+      "checkedBaggageIncluded": false,
+      "cabinBaggageIncluded": true,
+      "checkedBaggageKg": null,
+      "selfTransfer": false,
+      "separatelyTicketed": true,
+      "bookingNote": "Trip.com content labels this as separately ticketed. The outbound T'way leg has no checked baggage in the result; do not rank this on base fare alone.",
+      "deeplinkUrl": "https://kr.trip.com/flights/showfarefirst?dcity=SEL&acity=NGO&ddate=2027-03-03&class=Y&triptype=RT&quantity=1&childqty=0&babyqty=0&topflightno=TW341%2CLJ294&rdate=2027-03-03&sort=price&locale=ko-KR&curr=KRW&from=chatgpt&allianceid=8006699&sid=302809151&ouid=v1%2FpLEeWEwIAjgDgIhtle4pH7s1wxH0LjX9B4Tbro32SKTYYFZwtbEgYz",
+      "finalPrice": null,
+      "actuallyBookable": "unverified"
+    }
+  ],
+  "clinicFacts": [
+    {
+      "provider": "baba_totalcare",
+      "branch": "Kasuga Hoshimigaoka",
+      "date": "2027-03-03",
+      "weekday": "Wednesday",
+      "hours": "09:00-13:00",
+      "lastReception": "12:30",
+      "afternoonClosed": true,
+      "access": "Kasugabaru Station + Kasuga Yayoi bus to Hoshimigaoka, then walk 1 minute; alternatively Nishitetsu bus Tsukinoura line to Tsukinoura Ken-ei Jutaku-mae, walk 5 minutes",
+      "scheduleStatus": "official_weekly_hours_not_date_specific appointment inventory",
+      "sourceUrls": [
+        "https://baba-totalcareclinic.com/",
+        "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=2400073260&kikanKbn=2&prefCd=40"
+      ],
+      "dayTripAssessment": "tight_conditional_unverified",
+      "reason": "The Jeju return leaves FUK at 13:00; clinic's Wednesday morning ends 13:00, reception closes at 12:30. Airport arrival is 07:55, so immigration and the airport-to-Kasuga trip leave a narrow window. Exact date appointment, route/timetable, treatment duration, and time to return to FUK before departure are not verified."
+    },
+    {
+      "provider": "lpc_tenjin",
+      "branch": "T&J Building 5F, Tenjin 2-2-12",
+      "date": "2027-03-03",
+      "weekday": "Wednesday",
+      "hours": "18:00-22:00",
+      "lastReception": "21:30",
+      "medicalDietReservation": "official LINE only; booking is available in advance and can be accepted on visit day/previous day subject to confirmation",
+      "medicineProcessBaseline": "about 15 minutes from reception to medicine issue if prescribed; may vary with congestion; doctor decides eligibility/dose/quantity",
+      "sourceUrls": [
+        "https://tenjin.lapis-clinic.com/ko/",
+        "https://tenjin.lapis-clinic.com/ko/access/"
+      ],
+      "dayTripAssessments": {
+        "jeju13Return": "not_compatible_opening_hours",
+        "tway2020Return": "very_tight_unverified",
+        "reason": "T'way arrives 16:20 and returns 20:20. Direct Airport Express timetable from FUK international terminal has weekday departures 16:44→17:24 and 17:44→18:24 (current posted schedule; exact March 2027 schedule unconfirmed). The 17:44 bus reaches Tenjin after clinic opens; returning to airport requires the subway + free inter-terminal shuttle because the published express-bus departure pattern ends at 17:58 from Tenjin. Short appointment and a narrow airport buffer may fit only if every connection aligns. Not confirmed feasible."
+      }
+    },
+    {
+      "provider": "slim_clinic",
+      "branch": "AND Beauty Surgery Nagoya, 3-25-3 Meieki, Nakamura-ku",
+      "date": "2027-03-03",
+      "weekday": "Wednesday",
+      "partnerClinicHours": "10:00-20:00",
+      "slimBookingHours": "10:00-18:00 in 30-minute slots; exact slots vary by branch/date; online reservation required; walk-in not appropriate",
+      "visitDuration": "about 30-60 minutes from reservation time, arrive 10-15 minutes early",
+      "nearestStationWalk": "about 4 minutes from Nagoya Station/Kokusai Center",
+      "sourceUrls": [
+        "https://kr.slim-clinic.beauty/guide/",
+        "https://and-bg.com/medical-diet/access/nagoya/"
+      ],
+      "dayTripAssessment": "schedule_window_plausible_but_unbooked",
+      "reason": "LJ289 arrives NGO 09:30. Airport to Nagoya transfer takes about 36 minutes on a standard ¥980 Meitetsu train (current itinerary example) or as quickly as 28 minutes on μ-Sky with an additional ¥450 μ Ticket (¥1,430 total one way). With a booked 10:30-14:30 slot and 30-60 minute visit, leaving the clinic around 15:00 and travelling to the airport provides time ahead of the LJ294 18:30 or LJ292 20:00 return. Exact 2027 train schedule, clinic slot, doctor approval, medicine stock and checked-bag weight remain unverified."
+    }
+  ],
+  "transitFacts": [
+    {
+      "route": "Fukuoka International Terminal-Tenjin Airport Express",
+      "operator": "Nishitetsu",
+      "weekdayCurrentTimetableEffective": "2026-10-25",
+      "weekdayExamples": [
+        {
+          "from": "Fukuoka Airport International Terminal",
+          "depart": "16:44",
+          "to": "Nishitetsu Tenjin Expressway Bus Terminal",
+          "arrive": "17:24"
+        },
+        {
+          "from": "Fukuoka Airport International Terminal",
+          "depart": "17:44",
+          "to": "Nishitetsu Tenjin Expressway Bus Terminal",
+          "arrive": "18:24"
+        }
+      ],
+      "fareYen": 500,
+      "cashlessFareYen": 480,
+      "returnDirectionLastShownDepartureFromTenjin": "17:58",
+      "sourceUrls": [
+        "https://www.nishitetsu.jp/bus/rosen/airportexpress/",
+        "https://www.nishitetsu.co.jp/bus/rosen/airportexpress/"
+      ],
+      "caution": "Current posted 2026 schedule, not a guaranteed 2027-03-03 timetable; clinic return trip after 18:00 must use subway/domestic shuttle or another verified route."
+    },
+    {
+      "route": "Fukuoka International-Domestic terminal connection",
+      "operator": "Fukuoka Airport free shuttle",
+      "durationMinutes": 10,
+      "weekdayFrequency": "every 5-6 minutes in main daytime period",
+      "sourceUrls": [
+        "https://www.fukuoka-airport.jp/en/flight/transit/",
+        "https://www.fukuoka-airport.jp/en/access/bus2.html"
+      ],
+      "caution": "traffic-dependent and exact travel date may differ"
+    },
+    {
+      "route": "Centrair-Meitetsu Nagoya",
+      "operator": "Meitetsu",
+      "standardOneWayFareYen": 980,
+      "standardSampleDurationMinutes": 36,
+      "muSkyFastestDurationMinutes": 28,
+      "muSkyExtraTicketYen": 450,
+      "muSkyTotalOneWayYen": 1430,
+      "airportStationWalkFromArrivalLobbyMinutes": 5,
+      "sourceUrls": [
+        "https://www.meitetsu.co.jp/exp-nagoya/eng/1270186_8916.html",
+        "https://trainbus.meitetsu.co.jp/meitetsu-transfer/pc/transfer/TransferSearch?basis=0&day=28&dnvName=%E4%B8%AD%E9%83%A8%E5%9B%BD%E9%9A%9B%E7%A9%BA%E6%B8%AF&goal=00009406&hour=11&method=0&minute=31&month=2026%2F12&orvName=%E5%90%8D%E9%89%84%E5%90%8D%E5%8F%A4%E5%B1%8B&sort=2&start=00004372&unuse=&wspeed=standard"
+      ],
+      "caution": "The 36-minute ¥980 result is a current sample itinerary; no exact 2027-03-03 train time was confirmed. The 28-minute μ-Sky requires the extra ¥450 reserved-seat μ Ticket."
+    }
+  ],
+  "statusRules": {
+    "noExactClinicReservation": "unverified",
+    "noDoctorPrescriptionGuarantee": true,
+    "noStockGuarantee": true,
+    "checkedBaggageKg": "null when the Trip.com result only shows hasCheckedBaggage=true",
+    "finalPrice": null,
+    "actuallyBookable": "unverified",
+    "bookingStage": "search result; no user reservation, login or payment",
+    "priceComparison": "Do not use previous price difference as a confirmed fare-price movement where the old return flight was not known.",
+    "noCompleteCostRanking": true
+  },
+  "sourceList": [
+    "https://baba-totalcareclinic.com/",
+    "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=2400073260&kikanKbn=2&prefCd=40",
+    "https://tenjin.lapis-clinic.com/ko/",
+    "https://tenjin.lapis-clinic.com/ko/access/",
+    "https://kr.slim-clinic.beauty/guide/",
+    "https://and-bg.com/medical-diet/access/nagoya/",
+    "https://www.nishitetsu.jp/bus/rosen/airportexpress/",
+    "https://www.nishitetsu.co.jp/bus/rosen/airportexpress/",
+    "https://www.fukuoka-airport.jp/en/access/subway.html",
+    "https://www.fukuoka-airport.jp/en/flight/transit/",
+    "https://www.meitetsu.co.jp/exp-nagoya/eng/1270186_8916.html",
+    "https://www.centrair.jp/en/flight/airline/1283454_2039.html"
+  ]
+}

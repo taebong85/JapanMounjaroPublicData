@@ -1,0 +1,1198 @@
+{
+  "schemaVersion": "1.0.0",
+  "dataset": "chatgpt-normalized-trip-crosswalk",
+  "sourceAgent": "chatgpt",
+  "namespace": "chatgpt",
+  "generatedDate": "2026-12-28",
+  "baseMainSha": "7219734e21d0f8b8f7ac88c0b70a671d478f5066",
+  "pickleHead": "22113b6556406688d805c295704dfc508540ec78",
+  "museHead": "f3656eb385a271d53b1548a818df867f79cb70dc",
+  "recordCount": 15,
+  "summary": {
+    "routePairs": 15,
+    "exactSameRouteKeys": 0,
+    "allFinalBookabilityUnverified": true,
+    "branchOrDestinationScopeMismatch": 8
+  },
+  "rules": {
+    "routeJoinRequiresExactDateOriginDestinationModeOutboundAndReturnLeg": true,
+    "sameCityNotSufficient": true,
+    "branchRouteNotInherited": true,
+    "missingReturnTimeNotFeasible": true
+  },
+  "records": [
+    {
+      "normalizedScenarioKey": "baba_totalcare|A",
+      "canonicalProviderId": "baba_totalcare",
+      "clinicId": "baba_totalcare",
+      "branchId": null,
+      "scenarioCode": "A",
+      "comparisonStatus": "same_city_legacy_vs_dated_listing",
+      "reason": "Muse route is 2026-12-25 carry-forward without confirmed return time; Pickle uses a 2027-03-03 dated listing with missing return time. Not the same booked round trip.",
+      "pickle": {
+        "scenarioId": "clinic|baba_totalcare__day_trip",
+        "tripType": "day_trip",
+        "verdict": "pending",
+        "arithmeticFeasible": null,
+        "actuallyBookable": "unverified",
+        "routeId": "corr-flight-icn-fuk-20270303-daytrip-jeju0630",
+        "clinicCity": "후쿠오카",
+        "gatewayCode": "FUK",
+        "legs": [
+          {
+            "origin": "서울(인천 ICN)",
+            "destination": "후쿠오카(FUK)",
+            "mode": "flight",
+            "departureTime": "06:30",
+            "arrivalTime": "07:55",
+            "fare": 293500,
+            "currency": "KRW",
+            "verificationStatus": "listing_observed",
+            "checkedAt": "2026-12-27T08:17:10+09:00",
+            "sourceUrl": "https://www.jejuair.net/"
+          },
+          {
+            "origin": "후쿠오카(FUK)",
+            "destination": "서울(인천 ICN)",
+            "mode": "flight",
+            "departureTime": null,
+            "arrivalTime": null,
+            "fare": 293500,
+            "currency": "KRW",
+            "verificationStatus": "listing_observed",
+            "checkedAt": "2026-12-27T08:17:10+09:00",
+            "sourceUrl": "https://www.jejuair.net/"
+          }
+        ],
+        "blockers": [
+          "귀국편 출발 시각 미확인(검색 목록 기준)"
+        ]
+      },
+      "muse": {
+        "tripType": "day_trip",
+        "verdict": "pending",
+        "returnTimeConfirmed": false,
+        "actuallyBookable": "unverified",
+        "routeDescription": "인천-후쿠오카 당일왕복(2026-12-25 확인값 유지, 미재검증)",
+        "transportType": "flight",
+        "fareKrw": 290388,
+        "fareStatus": "candidate_unverified",
+        "priceTier": "search_list_carry_forward",
+        "outboundArrivalToCity": {
+          "status": "partial",
+          "minutes": null,
+          "costYen": 520
+        },
+        "returnLeg": {
+          "status": "partial",
+          "minutes": null,
+          "costYen": null
+        },
+        "deliveryDestination": null,
+        "clinicLocationCity": null,
+        "linkedClinicCities": [
+          "Fukuoka"
+        ],
+        "checkedAt": "2026-12-28T09:29:00+09:00",
+        "sourceUrl": "https://baba-totalcareclinic.com/jiyu/",
+        "note": "귀국편 시각 미확인이라 feasible 판정 없음. 산술 가능성과 예약 가능성 분리."
+      },
+      "normalizedVerdict": "pending_or_unverified_until_exact_return_leg_and_booking_conditions_verified",
+      "finalBookability": "unverified"
+    },
+    {
+      "normalizedScenarioKey": "ckk_online|A",
+      "canonicalProviderId": "ckk_online",
+      "clinicId": "ckk_online",
+      "branchId": null,
+      "scenarioCode": "A",
+      "comparisonStatus": "delivery_destination_unverified",
+      "reason": "Muse's candidate destination is Tsushima, not provider location. Pickle city travel evidence does not prove delivery/pickup at Tsushima.",
+      "pickle": {
+        "scenarioId": "clinic|ckk_online__day_trip",
+        "tripType": "day_trip",
+        "verdict": "pending",
+        "arithmeticFeasible": null,
+        "actuallyBookable": "unverified",
+        "routeId": "corr-flight-icn-tyo-20270303-daytrip-eastar0715",
+        "clinicCity": "도쿄",
+        "gatewayCode": "NRT",
+        "legs": [
+          {
+            "origin": "서울(인천 ICN)",
+            "destination": "도쿄(나리타 NRT)",
+            "mode": "flight",
+            "departureTime": "07:15",
+            "arrivalTime": "10:10",
+            "fare": 379300,
+            "currency": "KRW",
+            "verificationStatus": "listing_observed",
+            "checkedAt": "2026-12-25T21:36:00+09:00",
+            "sourceUrl": "https://www.eastarjet.com/"
+          },
+          {
+            "origin": "도쿄(나리타 NRT)",
+            "destination": "서울(인천 ICN)",
+            "mode": "flight",
+            "departureTime": null,
+            "arrivalTime": null,
+            "fare": 379300,
+            "currency": "KRW",
+            "verificationStatus": "listing_observed",
+            "checkedAt": "2026-12-25T21:36:00+09:00",
+            "sourceUrl": "https://www.eastarjet.com/"
+          }
+        ],
+        "blockers": [
+          "귀국편 출발 시각 미확인(검색 목록 기준)"
+        ]
+      },
+      "muse": {
+        "tripType": "day_trip",
+        "verdict": "conditional",
+        "returnTimeConfirmed": false,
+        "actuallyBookable": "unverified",
+        "routeDescription": "부산-쓰시마 배 특가 하한 83,000원(미재확인) + KTX 서울-부산 왕복 108,800원",
+        "transportType": "ferry",
+        "fareKrw": 83000,
+        "fareStatus": "candidate_unverified",
+        "priceTier": "promo_advertised_carry_forward",
+        "outboundArrivalToCity": {
+          "status": "unverified",
+          "minutes": null,
+          "costYen": null,
+          "previousCostYen": 3500,
+          "note": "Tsushima is delivery/pickup destination, not clinic location; actual local transport unverified. Legacy ¥3,500 remains only in preserved historical total."
+        },
+        "returnLeg": {
+          "status": "partial",
+          "minutes": null,
+          "costYen": null
+        },
+        "deliveryDestination": "Tsushima",
+        "clinicLocationCity": "Tokyo",
+        "linkedClinicCities": [],
+        "checkedAt": "2026-12-28T09:29:00+09:00",
+        "sourceUrl": "http://ckk-onlineclinic.tokyo/?page_id=16",
+        "note": "귀국편 시각 미확인이라 feasible 판정 없음. 산술 가능성과 예약 가능성 분리."
+      },
+      "normalizedVerdict": "pending_or_unverified_until_exact_return_leg_and_booking_conditions_verified",
+      "finalBookability": "unverified"
+    },
+    {
+      "normalizedScenarioKey": "ckk_online|B",
+      "canonicalProviderId": "ckk_online",
+      "clinicId": "ckk_online",
+      "branchId": null,
+      "scenarioCode": "B",
+      "comparisonStatus": "delivery_destination_unverified",
+      "reason": "Muse's candidate destination is Tsushima, not provider location. Pickle city travel evidence does not prove delivery/pickup at Tsushima.",
+      "pickle": {
+        "scenarioId": "clinic|ckk_online__day_trip",
+        "tripType": "day_trip",
+        "verdict": "pending",
+        "arithmeticFeasible": null,
+        "actuallyBookable": "unverified",
+        "routeId": "corr-flight-icn-tyo-20270303-daytrip-eastar0715",
+        "clinicCity": "도쿄",
+        "gatewayCode": "NRT",
+        "legs": [
+          {
+            "origin": "서울(인천 ICN)",
+            "destination": "도쿄(나리타 NRT)",
+            "mode": "flight",
+            "departureTime": "07:15",
+            "arrivalTime": "10:10",
+            "fare": 379300,
+            "currency": "KRW",
+            "verificationStatus": "listing_observed",
+            "checkedAt": "2026-12-25T21:36:00+09:00",
+            "sourceUrl": "https://www.eastarjet.com/"
+          },
+          {
+            "origin": "도쿄(나리타 NRT)",
+            "destination": "서울(인천 ICN)",
+            "mode": "flight",
+            "departureTime": null,
+            "arrivalTime": null,
+            "fare": 379300,
+            "currency": "KRW",
+            "verificationStatus": "listing_observed",
+            "checkedAt": "2026-12-25T21:36:00+09:00",
+            "sourceUrl": "https://www.eastarjet.com/"
+          }
+        ],
+        "blockers": [
+          "귀국편 출발 시각 미확인(검색 목록 기준)"
+        ]
+      },
+      "muse": {
+        "tripType": "day_trip",
+        "verdict": "conditional",
+        "returnTimeConfirmed": false,
+        "actuallyBookable": "unverified",
+        "routeDescription": "부산-쓰시마 배 특가 하한 83,000원(미재확인) + KTX 서울-부산 왕복 108,800원",
+        "transportType": "ferry",
+        "fareKrw": 83000,
+        "fareStatus": "candidate_unverified",
+        "priceTier": "promo_advertised_carry_forward",
+        "outboundArrivalToCity": {
+          "status": "unverified",
+          "minutes": null,
+          "costYen": null,
+          "previousCostYen": 3500,
+          "note": "Tsushima is delivery/pickup destination, not clinic location; actual local transport unverified. Legacy ¥3,500 remains only in preserved historical total."
+        },
+        "returnLeg": {
+          "status": "partial",
+          "minutes": null,
+          "costYen": null
+        },
+        "deliveryDestination": "Tsushima",
+        "clinicLocationCity": "Tokyo",
+        "linkedClinicCities": [],
+        "checkedAt": "2026-12-28T09:29:00+09:00",
+        "sourceUrl": "http://ckk-onlineclinic.tokyo/?page_id=16",
+        "note": "귀국편 시각 미확인이라 feasible 판정 없음. 산술 가능성과 예약 가능성 분리."
+      },
+      "normalizedVerdict": "pending_or_unverified_until_exact_return_leg_and_booking_conditions_verified",
+      "finalBookability": "unverified"
+    },
+    {
+      "normalizedScenarioKey": "ckk_online|C",
+      "canonicalProviderId": "ckk_online",
+      "clinicId": "ckk_online",
+      "branchId": null,
+      "scenarioCode": "C",
+      "comparisonStatus": "delivery_destination_unverified",
+      "reason": "Muse's candidate destination is Tsushima, not provider location. Pickle city travel evidence does not prove delivery/pickup at Tsushima.",
+      "pickle": {
+        "scenarioId": "clinic|ckk_online__day_trip",
+        "tripType": "day_trip",
+        "verdict": "pending",
+        "arithmeticFeasible": null,
+        "actuallyBookable": "unverified",
+        "routeId": "corr-flight-icn-tyo-20270303-daytrip-eastar0715",
+        "clinicCity": "도쿄",
+        "gatewayCode": "NRT",
+        "legs": [
+          {
+            "origin": "서울(인천 ICN)",
+            "destination": "도쿄(나리타 NRT)",
+            "mode": "flight",
+            "departureTime": "07:15",
+            "arrivalTime": "10:10",
+            "fare": 379300,
+            "currency": "KRW",
+            "verificationStatus": "listing_observed",
+            "checkedAt": "2026-12-25T21:36:00+09:00",
+            "sourceUrl": "https://www.eastarjet.com/"
+          },
+          {
+            "origin": "도쿄(나리타 NRT)",
+            "destination": "서울(인천 ICN)",
+            "mode": "flight",
+            "departureTime": null,
+            "arrivalTime": null,
+            "fare": 379300,
+            "currency": "KRW",
+            "verificationStatus": "listing_observed",
+            "checkedAt": "2026-12-25T21:36:00+09:00",
+            "sourceUrl": "https://www.eastarjet.com/"
+          }
+        ],
+        "blockers": [
+          "귀국편 출발 시각 미확인(검색 목록 기준)"
+        ]
+      },
+      "muse": {
+        "tripType": "day_trip",
+        "verdict": "conditional",
+        "returnTimeConfirmed": false,
+        "actuallyBookable": "unverified",
+        "routeDescription": "부산-쓰시마 배 특가 하한 83,000원(미재확인) + KTX 서울-부산 왕복 108,800원",
+        "transportType": "ferry",
+        "fareKrw": 83000,
+        "fareStatus": "candidate_unverified",
+        "priceTier": "promo_advertised_carry_forward",
+        "outboundArrivalToCity": {
+          "status": "unverified",
+          "minutes": null,
+          "costYen": null,
+          "previousCostYen": 3500,
+          "note": "Tsushima is delivery/pickup destination, not clinic location; actual local transport unverified. Legacy ¥3,500 remains only in preserved historical total."
+        },
+        "returnLeg": {
+          "status": "partial",
+          "minutes": null,
+          "costYen": null
+        },
+        "deliveryDestination": "Tsushima",
+        "clinicLocationCity": "Tokyo",
+        "linkedClinicCities": [],
+        "checkedAt": "2026-12-28T09:29:00+09:00",
+        "sourceUrl": "http://ckk-onlineclinic.tokyo/?page_id=16",
+        "note": "귀국편 시각 미확인이라 feasible 판정 없음. 산술 가능성과 예약 가능성 분리."
+      },
+      "normalizedVerdict": "pending_or_unverified_until_exact_return_leg_and_booking_conditions_verified",
+      "finalBookability": "unverified"
+    },
+    {
+      "normalizedScenarioKey": "lpc_tenjin|A",
+      "canonicalProviderId": "lpc_tenjin",
+      "clinicId": "lpc_tenjin",
+      "branchId": null,
+      "scenarioCode": "A",
+      "comparisonStatus": "same_city_legacy_vs_dated_listing",
+      "reason": "Muse route is 2026-12-25 carry-forward without confirmed return time; Pickle uses a 2027-03-03 dated listing with missing return time. Not the same booked round trip.",
+      "pickle": {
+        "scenarioId": "clinic|lpc_tenjin__day_trip",
+        "tripType": "day_trip",
+        "verdict": "pending",
+        "arithmeticFeasible": null,
+        "actuallyBookable": "unverified",
+        "routeId": "corr-flight-icn-fuk-20270303-daytrip-jeju0630",
+        "clinicCity": "후쿠오카",
+        "gatewayCode": "FUK",
+        "legs": [
+          {
+            "origin": "서울(인천 ICN)",
+            "destination": "후쿠오카(FUK)",
+            "mode": "flight",
+            "departureTime": "06:30",
+            "arrivalTime": "07:55",
+            "fare": 293500,
+            "currency": "KRW",
+            "verificationStatus": "listing_observed",
+            "checkedAt": "2026-12-27T08:17:10+09:00",
+            "sourceUrl": "https://www.jejuair.net/"
+          },
+          {
+            "origin": "후쿠오카(FUK)",
+            "destination": "서울(인천 ICN)",
+            "mode": "flight",
+            "departureTime": null,
+            "arrivalTime": null,
+            "fare": 293500,
+            "currency": "KRW",
+            "verificationStatus": "listing_observed",
+            "checkedAt": "2026-12-27T08:17:10+09:00",
+            "sourceUrl": "https://www.jejuair.net/"
+          }
+        ],
+        "blockers": [
+          "귀국편 출발 시각 미확인(검색 목록 기준)"
+        ]
+      },
+      "muse": {
+        "tripType": "day_trip",
+        "verdict": "conditional",
+        "returnTimeConfirmed": false,
+        "actuallyBookable": "unverified",
+        "routeDescription": "인천-후쿠오카 당일왕복(2026-12-25 확인값 유지, 미재검증)",
+        "transportType": "flight",
+        "fareKrw": 290388,
+        "fareStatus": "candidate_unverified",
+        "priceTier": "search_list_carry_forward",
+        "outboundArrivalToCity": {
+          "status": "partial",
+          "minutes": null,
+          "costYen": 520
+        },
+        "returnLeg": {
+          "status": "partial",
+          "minutes": null,
+          "costYen": null
+        },
+        "deliveryDestination": null,
+        "clinicLocationCity": null,
+        "linkedClinicCities": [
+          "Fukuoka"
+        ],
+        "checkedAt": "2026-12-28T09:29:00+09:00",
+        "sourceUrl": "https://tenjin.lapis-clinic.com/ko/column/tirzepatide-news-consultation-policy/",
+        "note": "귀국편 시각 미확인이라 feasible 판정 없음. 산술 가능성과 예약 가능성 분리."
+      },
+      "normalizedVerdict": "pending_or_unverified_until_exact_return_leg_and_booking_conditions_verified",
+      "finalBookability": "unverified"
+    },
+    {
+      "normalizedScenarioKey": "lpc_tenjin|B",
+      "canonicalProviderId": "lpc_tenjin",
+      "clinicId": "lpc_tenjin",
+      "branchId": null,
+      "scenarioCode": "B",
+      "comparisonStatus": "same_city_legacy_vs_dated_listing",
+      "reason": "Muse route is 2026-12-25 carry-forward without confirmed return time; Pickle uses a 2027-03-03 dated listing with missing return time. Not the same booked round trip.",
+      "pickle": {
+        "scenarioId": "clinic|lpc_tenjin__day_trip",
+        "tripType": "day_trip",
+        "verdict": "pending",
+        "arithmeticFeasible": null,
+        "actuallyBookable": "unverified",
+        "routeId": "corr-flight-icn-fuk-20270303-daytrip-jeju0630",
+        "clinicCity": "후쿠오카",
+        "gatewayCode": "FUK",
+        "legs": [
+          {
+            "origin": "서울(인천 ICN)",
+            "destination": "후쿠오카(FUK)",
+            "mode": "flight",
+            "departureTime": "06:30",
+            "arrivalTime": "07:55",
+            "fare": 293500,
+            "currency": "KRW",
+            "verificationStatus": "listing_observed",
+            "checkedAt": "2026-12-27T08:17:10+09:00",
+            "sourceUrl": "https://www.jejuair.net/"
+          },
+          {
+            "origin": "후쿠오카(FUK)",
+            "destination": "서울(인천 ICN)",
+            "mode": "flight",
+            "departureTime": null,
+            "arrivalTime": null,
+            "fare": 293500,
+            "currency": "KRW",
+            "verificationStatus": "listing_observed",
+            "checkedAt": "2026-12-27T08:17:10+09:00",
+            "sourceUrl": "https://www.jejuair.net/"
+          }
+        ],
+        "blockers": [
+          "귀국편 출발 시각 미확인(검색 목록 기준)"
+        ]
+      },
+      "muse": {
+        "tripType": "day_trip",
+        "verdict": "conditional",
+        "returnTimeConfirmed": false,
+        "actuallyBookable": "unverified",
+        "routeDescription": "인천-후쿠오카 당일왕복(2026-12-25 확인값 유지, 미재검증)",
+        "transportType": "flight",
+        "fareKrw": 290388,
+        "fareStatus": "candidate_unverified",
+        "priceTier": "search_list_carry_forward",
+        "outboundArrivalToCity": {
+          "status": "partial",
+          "minutes": null,
+          "costYen": 520
+        },
+        "returnLeg": {
+          "status": "partial",
+          "minutes": null,
+          "costYen": null
+        },
+        "deliveryDestination": null,
+        "clinicLocationCity": null,
+        "linkedClinicCities": [
+          "Fukuoka"
+        ],
+        "checkedAt": "2026-12-28T09:29:00+09:00",
+        "sourceUrl": "https://tenjin.lapis-clinic.com/ko/column/tirzepatide-news-consultation-policy/",
+        "note": "귀국편 시각 미확인이라 feasible 판정 없음. 산술 가능성과 예약 가능성 분리."
+      },
+      "normalizedVerdict": "pending_or_unverified_until_exact_return_leg_and_booking_conditions_verified",
+      "finalBookability": "unverified"
+    },
+    {
+      "normalizedScenarioKey": "marugoto_beauty|A",
+      "canonicalProviderId": "marugoto_beauty",
+      "clinicId": "marugoto_beauty",
+      "branchId": null,
+      "scenarioCode": "A",
+      "comparisonStatus": "delivery_destination_unverified",
+      "reason": "Muse's candidate destination is Tsushima, not provider location. Pickle city travel evidence does not prove delivery/pickup at Tsushima.",
+      "pickle": {
+        "scenarioId": "clinic|marugoto_beauty__day_trip",
+        "tripType": "day_trip",
+        "verdict": "pending",
+        "arithmeticFeasible": null,
+        "actuallyBookable": "unverified",
+        "routeId": "corr-flight-icn-tyo-20270303-daytrip-eastar0715",
+        "clinicCity": "도쿄",
+        "gatewayCode": "NRT",
+        "legs": [
+          {
+            "origin": "서울(인천 ICN)",
+            "destination": "도쿄(나리타 NRT)",
+            "mode": "flight",
+            "departureTime": "07:15",
+            "arrivalTime": "10:10",
+            "fare": 379300,
+            "currency": "KRW",
+            "verificationStatus": "listing_observed",
+            "checkedAt": "2026-12-25T21:36:00+09:00",
+            "sourceUrl": "https://www.eastarjet.com/"
+          },
+          {
+            "origin": "도쿄(나리타 NRT)",
+            "destination": "서울(인천 ICN)",
+            "mode": "flight",
+            "departureTime": null,
+            "arrivalTime": null,
+            "fare": 379300,
+            "currency": "KRW",
+            "verificationStatus": "listing_observed",
+            "checkedAt": "2026-12-25T21:36:00+09:00",
+            "sourceUrl": "https://www.eastarjet.com/"
+          }
+        ],
+        "blockers": [
+          "온라인 진료·일본 내 배송 수령 — 당일 수령 불가, 수령 도시·배송 소요일 미확인"
+        ]
+      },
+      "muse": {
+        "tripType": "day_trip",
+        "verdict": "conditional",
+        "returnTimeConfirmed": false,
+        "actuallyBookable": "unverified",
+        "routeDescription": "부산-쓰시마 배 특가 하한 83,000원(미재확인) + KTX 서울-부산 왕복 108,800원",
+        "transportType": "ferry",
+        "fareKrw": 83000,
+        "fareStatus": "candidate_unverified",
+        "priceTier": "promo_advertised_carry_forward",
+        "outboundArrivalToCity": {
+          "status": "unverified",
+          "minutes": null,
+          "costYen": null,
+          "previousCostYen": 3500,
+          "note": "Tsushima is delivery/pickup destination, not clinic location; actual local transport unverified. Legacy ¥3,500 remains only in preserved historical total."
+        },
+        "returnLeg": {
+          "status": "partial",
+          "minutes": null,
+          "costYen": null
+        },
+        "deliveryDestination": "Tsushima",
+        "clinicLocationCity": "Tokyo",
+        "linkedClinicCities": [],
+        "checkedAt": "2026-12-28T09:29:00+09:00",
+        "sourceUrl": "https://marugotoclinic.jp/beauty.html",
+        "note": "귀국편 시각 미확인이라 feasible 판정 없음. 산술 가능성과 예약 가능성 분리."
+      },
+      "normalizedVerdict": "pending_or_unverified_until_exact_return_leg_and_booking_conditions_verified",
+      "finalBookability": "unverified"
+    },
+    {
+      "normalizedScenarioKey": "marugoto_beauty|B",
+      "canonicalProviderId": "marugoto_beauty",
+      "clinicId": "marugoto_beauty",
+      "branchId": null,
+      "scenarioCode": "B",
+      "comparisonStatus": "delivery_destination_unverified",
+      "reason": "Muse's candidate destination is Tsushima, not provider location. Pickle city travel evidence does not prove delivery/pickup at Tsushima.",
+      "pickle": {
+        "scenarioId": "clinic|marugoto_beauty__day_trip",
+        "tripType": "day_trip",
+        "verdict": "pending",
+        "arithmeticFeasible": null,
+        "actuallyBookable": "unverified",
+        "routeId": "corr-flight-icn-tyo-20270303-daytrip-eastar0715",
+        "clinicCity": "도쿄",
+        "gatewayCode": "NRT",
+        "legs": [
+          {
+            "origin": "서울(인천 ICN)",
+            "destination": "도쿄(나리타 NRT)",
+            "mode": "flight",
+            "departureTime": "07:15",
+            "arrivalTime": "10:10",
+            "fare": 379300,
+            "currency": "KRW",
+            "verificationStatus": "listing_observed",
+            "checkedAt": "2026-12-25T21:36:00+09:00",
+            "sourceUrl": "https://www.eastarjet.com/"
+          },
+          {
+            "origin": "도쿄(나리타 NRT)",
+            "destination": "서울(인천 ICN)",
+            "mode": "flight",
+            "departureTime": null,
+            "arrivalTime": null,
+            "fare": 379300,
+            "currency": "KRW",
+            "verificationStatus": "listing_observed",
+            "checkedAt": "2026-12-25T21:36:00+09:00",
+            "sourceUrl": "https://www.eastarjet.com/"
+          }
+        ],
+        "blockers": [
+          "온라인 진료·일본 내 배송 수령 — 당일 수령 불가, 수령 도시·배송 소요일 미확인"
+        ]
+      },
+      "muse": {
+        "tripType": "day_trip",
+        "verdict": "conditional",
+        "returnTimeConfirmed": false,
+        "actuallyBookable": "unverified",
+        "routeDescription": "부산-쓰시마 배 특가 하한 83,000원(미재확인) + KTX 서울-부산 왕복 108,800원",
+        "transportType": "ferry",
+        "fareKrw": 83000,
+        "fareStatus": "candidate_unverified",
+        "priceTier": "promo_advertised_carry_forward",
+        "outboundArrivalToCity": {
+          "status": "unverified",
+          "minutes": null,
+          "costYen": null,
+          "previousCostYen": 3500,
+          "note": "Tsushima is delivery/pickup destination, not clinic location; actual local transport unverified. Legacy ¥3,500 remains only in preserved historical total."
+        },
+        "returnLeg": {
+          "status": "partial",
+          "minutes": null,
+          "costYen": null
+        },
+        "deliveryDestination": "Tsushima",
+        "clinicLocationCity": "Tokyo",
+        "linkedClinicCities": [],
+        "checkedAt": "2026-12-28T09:29:00+09:00",
+        "sourceUrl": "https://marugotoclinic.jp/beauty.html",
+        "note": "귀국편 시각 미확인이라 feasible 판정 없음. 산술 가능성과 예약 가능성 분리."
+      },
+      "normalizedVerdict": "pending_or_unverified_until_exact_return_leg_and_booking_conditions_verified",
+      "finalBookability": "unverified"
+    },
+    {
+      "normalizedScenarioKey": "marugoto_beauty|C",
+      "canonicalProviderId": "marugoto_beauty",
+      "clinicId": "marugoto_beauty",
+      "branchId": null,
+      "scenarioCode": "C",
+      "comparisonStatus": "delivery_destination_unverified",
+      "reason": "Muse's candidate destination is Tsushima, not provider location. Pickle city travel evidence does not prove delivery/pickup at Tsushima.",
+      "pickle": {
+        "scenarioId": "clinic|marugoto_beauty__day_trip",
+        "tripType": "day_trip",
+        "verdict": "pending",
+        "arithmeticFeasible": null,
+        "actuallyBookable": "unverified",
+        "routeId": "corr-flight-icn-tyo-20270303-daytrip-eastar0715",
+        "clinicCity": "도쿄",
+        "gatewayCode": "NRT",
+        "legs": [
+          {
+            "origin": "서울(인천 ICN)",
+            "destination": "도쿄(나리타 NRT)",
+            "mode": "flight",
+            "departureTime": "07:15",
+            "arrivalTime": "10:10",
+            "fare": 379300,
+            "currency": "KRW",
+            "verificationStatus": "listing_observed",
+            "checkedAt": "2026-12-25T21:36:00+09:00",
+            "sourceUrl": "https://www.eastarjet.com/"
+          },
+          {
+            "origin": "도쿄(나리타 NRT)",
+            "destination": "서울(인천 ICN)",
+            "mode": "flight",
+            "departureTime": null,
+            "arrivalTime": null,
+            "fare": 379300,
+            "currency": "KRW",
+            "verificationStatus": "listing_observed",
+            "checkedAt": "2026-12-25T21:36:00+09:00",
+            "sourceUrl": "https://www.eastarjet.com/"
+          }
+        ],
+        "blockers": [
+          "온라인 진료·일본 내 배송 수령 — 당일 수령 불가, 수령 도시·배송 소요일 미확인"
+        ]
+      },
+      "muse": {
+        "tripType": "day_trip",
+        "verdict": "conditional",
+        "returnTimeConfirmed": false,
+        "actuallyBookable": "unverified",
+        "routeDescription": "부산-쓰시마 배 특가 하한 83,000원(미재확인) + KTX 서울-부산 왕복 108,800원",
+        "transportType": "ferry",
+        "fareKrw": 83000,
+        "fareStatus": "candidate_unverified",
+        "priceTier": "promo_advertised_carry_forward",
+        "outboundArrivalToCity": {
+          "status": "unverified",
+          "minutes": null,
+          "costYen": null,
+          "previousCostYen": 3500,
+          "note": "Tsushima is delivery/pickup destination, not clinic location; actual local transport unverified. Legacy ¥3,500 remains only in preserved historical total."
+        },
+        "returnLeg": {
+          "status": "partial",
+          "minutes": null,
+          "costYen": null
+        },
+        "deliveryDestination": "Tsushima",
+        "clinicLocationCity": "Tokyo",
+        "linkedClinicCities": [],
+        "checkedAt": "2026-12-28T09:29:00+09:00",
+        "sourceUrl": "https://marugotoclinic.jp/beauty.html",
+        "note": "귀국편 시각 미확인이라 feasible 판정 없음. 산술 가능성과 예약 가능성 분리."
+      },
+      "normalizedVerdict": "pending_or_unverified_until_exact_return_leg_and_booking_conditions_verified",
+      "finalBookability": "unverified"
+    },
+    {
+      "normalizedScenarioKey": "mill_clinic_osaka|A",
+      "canonicalProviderId": "mill_clinic_osaka",
+      "clinicId": "mill_clinic_osaka",
+      "branchId": null,
+      "scenarioCode": "A",
+      "comparisonStatus": "same_city_different_itinerary",
+      "reason": "Both relate to Osaka/KIX but return times/flight observations and price snapshots differ (e.g. Muse 18:10 vs Pickle 18:00). Separate itinerary records.",
+      "pickle": {
+        "scenarioId": "clinic|mill_clinic_osaka__day_trip",
+        "tripType": "day_trip",
+        "verdict": "feasible",
+        "arithmeticFeasible": true,
+        "actuallyBookable": "unverified",
+        "routeId": "corr-flight-icn-kix-20270303-daytrip-peach0730-airbusan1800",
+        "clinicCity": "오사카",
+        "gatewayCode": "KIX",
+        "legs": [
+          {
+            "origin": "서울(인천 ICN)",
+            "destination": "오사카(간사이 KIX)",
+            "mode": "flight",
+            "departureTime": "07:30",
+            "arrivalTime": "09:15",
+            "fare": 271500,
+            "currency": "KRW",
+            "verificationStatus": "listing_observed",
+            "checkedAt": "2026-12-27T08:15:06+09:00",
+            "sourceUrl": "https://www.flypeach.com/"
+          },
+          {
+            "origin": "오사카(간사이 KIX)",
+            "destination": "서울(인천 ICN)",
+            "mode": "flight",
+            "departureTime": "18:00",
+            "arrivalTime": "20:15",
+            "fare": 271500,
+            "currency": "KRW",
+            "verificationStatus": "listing_observed",
+            "checkedAt": "2026-12-27T08:15:06+09:00",
+            "sourceUrl": "https://www.flypeach.com/"
+          }
+        ],
+        "blockers": []
+      },
+      "muse": {
+        "tripType": "day_trip",
+        "verdict": "conditional",
+        "returnTimeConfirmed": false,
+        "actuallyBookable": "unverified",
+        "routeDescription": "인천-간사이 2027-03-03 당일왕복 Peach MM712 07:30-09:15/MM709 18:10-20:15, 2026-12-27 21:31-21:35 예약 선택화면 합계 303,200원 carry-forward(2026-12-28 09:30 미재검증, 최종결제가 아님)",
+        "transportType": "flight",
+        "fareKrw": 303200,
+        "fareStatus": "selection_screen_total_checked_2026-12-27_carry_forward_unverified_2026-12-28",
+        "priceTier": "booking_selection_screen_incl_taxes_fees_not_final_payment",
+        "outboundArrivalToCity": {
+          "status": "partial",
+          "minutes": null,
+          "costYen": 1940
+        },
+        "returnLeg": {
+          "status": "partial",
+          "minutes": null,
+          "costYen": null
+        },
+        "deliveryDestination": null,
+        "clinicLocationCity": null,
+        "linkedClinicCities": [
+          "Osaka"
+        ],
+        "checkedAt": "2026-12-28T09:29:00+09:00",
+        "sourceUrl": "https://milc.info/mnj/inbmnj/inbmnj-ja.html",
+        "note": "귀국편 시각 미확인이라 feasible 판정 없음. 산술 가능성과 예약 가능성 분리."
+      },
+      "normalizedVerdict": "pending_or_unverified_until_exact_return_leg_and_booking_conditions_verified",
+      "finalBookability": "unverified"
+    },
+    {
+      "normalizedScenarioKey": "mill_clinic_osaka|C",
+      "canonicalProviderId": "mill_clinic_osaka",
+      "clinicId": "mill_clinic_osaka",
+      "branchId": null,
+      "scenarioCode": "C",
+      "comparisonStatus": "same_city_different_itinerary",
+      "reason": "Both relate to Osaka/KIX but return times/flight observations and price snapshots differ (e.g. Muse 18:10 vs Pickle 18:00). Separate itinerary records.",
+      "pickle": {
+        "scenarioId": "clinic|mill_clinic_osaka__day_trip",
+        "tripType": "day_trip",
+        "verdict": "feasible",
+        "arithmeticFeasible": true,
+        "actuallyBookable": "unverified",
+        "routeId": "corr-flight-icn-kix-20270303-daytrip-peach0730-airbusan1800",
+        "clinicCity": "오사카",
+        "gatewayCode": "KIX",
+        "legs": [
+          {
+            "origin": "서울(인천 ICN)",
+            "destination": "오사카(간사이 KIX)",
+            "mode": "flight",
+            "departureTime": "07:30",
+            "arrivalTime": "09:15",
+            "fare": 271500,
+            "currency": "KRW",
+            "verificationStatus": "listing_observed",
+            "checkedAt": "2026-12-27T08:15:06+09:00",
+            "sourceUrl": "https://www.flypeach.com/"
+          },
+          {
+            "origin": "오사카(간사이 KIX)",
+            "destination": "서울(인천 ICN)",
+            "mode": "flight",
+            "departureTime": "18:00",
+            "arrivalTime": "20:15",
+            "fare": 271500,
+            "currency": "KRW",
+            "verificationStatus": "listing_observed",
+            "checkedAt": "2026-12-27T08:15:06+09:00",
+            "sourceUrl": "https://www.flypeach.com/"
+          }
+        ],
+        "blockers": []
+      },
+      "muse": {
+        "tripType": "day_trip",
+        "verdict": "conditional",
+        "returnTimeConfirmed": false,
+        "actuallyBookable": "unverified",
+        "routeDescription": "인천-간사이 2027-03-03 당일왕복 Peach MM712 07:30-09:15/MM709 18:10-20:15, 2026-12-27 21:31-21:35 예약 선택화면 합계 303,200원 carry-forward(2026-12-28 09:30 미재검증, 최종결제가 아님)",
+        "transportType": "flight",
+        "fareKrw": 303200,
+        "fareStatus": "selection_screen_total_checked_2026-12-27_carry_forward_unverified_2026-12-28",
+        "priceTier": "booking_selection_screen_incl_taxes_fees_not_final_payment",
+        "outboundArrivalToCity": {
+          "status": "partial",
+          "minutes": null,
+          "costYen": 1940
+        },
+        "returnLeg": {
+          "status": "partial",
+          "minutes": null,
+          "costYen": null
+        },
+        "deliveryDestination": null,
+        "clinicLocationCity": null,
+        "linkedClinicCities": [
+          "Osaka"
+        ],
+        "checkedAt": "2026-12-28T09:29:00+09:00",
+        "sourceUrl": "https://milc.info/mnj/inbmnj/inbmnj-ja.html",
+        "note": "귀국편 시각 미확인이라 feasible 판정 없음. 산술 가능성과 예약 가능성 분리."
+      },
+      "normalizedVerdict": "pending_or_unverified_until_exact_return_leg_and_booking_conditions_verified",
+      "finalBookability": "unverified"
+    },
+    {
+      "normalizedScenarioKey": "slim_clinic@slim_nagoya|B",
+      "canonicalProviderId": "slim_clinic",
+      "clinicId": "slim_nagoya",
+      "branchId": "slim_nagoya",
+      "scenarioCode": "B",
+      "comparisonStatus": "branch_location_mismatch",
+      "reason": "Pickle chain-level route is Osaka/KIX; Muse branch is Nagoya. Never transfer Osaka route evidence to Nagoya.",
+      "pickle": {
+        "scenarioId": "clinic|slim_clinic__day_trip",
+        "tripType": "day_trip",
+        "verdict": "feasible",
+        "arithmeticFeasible": true,
+        "actuallyBookable": "unverified",
+        "routeId": "corr-flight-icn-kix-20270303-daytrip-peach0730-airbusan1800",
+        "clinicCity": "오사카",
+        "gatewayCode": "KIX",
+        "legs": [
+          {
+            "origin": "서울(인천 ICN)",
+            "destination": "오사카(간사이 KIX)",
+            "mode": "flight",
+            "departureTime": "07:30",
+            "arrivalTime": "09:15",
+            "fare": 271500,
+            "currency": "KRW",
+            "verificationStatus": "listing_observed",
+            "checkedAt": "2026-12-27T08:15:06+09:00",
+            "sourceUrl": "https://www.flypeach.com/"
+          },
+          {
+            "origin": "오사카(간사이 KIX)",
+            "destination": "서울(인천 ICN)",
+            "mode": "flight",
+            "departureTime": "18:00",
+            "arrivalTime": "20:15",
+            "fare": 271500,
+            "currency": "KRW",
+            "verificationStatus": "listing_observed",
+            "checkedAt": "2026-12-27T08:15:06+09:00",
+            "sourceUrl": "https://www.flypeach.com/"
+          }
+        ],
+        "blockers": []
+      },
+      "muse": {
+        "tripType": "day_trip",
+        "verdict": "pending",
+        "returnTimeConfirmed": false,
+        "actuallyBookable": "unverified",
+        "routeDescription": "인천-나고야 당일왕복(2026-12-25 확인값 유지, 미재검증)",
+        "transportType": "flight",
+        "fareKrw": 250300,
+        "fareStatus": "candidate_unverified",
+        "priceTier": "search_list_carry_forward",
+        "outboundArrivalToCity": {
+          "status": "partial",
+          "minutes": null,
+          "costYen": 1960
+        },
+        "returnLeg": {
+          "status": "partial",
+          "minutes": null,
+          "costYen": null
+        },
+        "deliveryDestination": null,
+        "clinicLocationCity": null,
+        "linkedClinicCities": [
+          "Nagoya"
+        ],
+        "checkedAt": "2026-12-28T09:29:00+09:00",
+        "sourceUrl": "https://kr.slim-clinic.beauty/articles/mounjaro-price-when/",
+        "note": "귀국편 시각·구체 운항 근거 미확인이라 infeasible에서 pending으로 정정. arithmeticFeasible=null, actuallyBookable=unverified, returnTimeConfirmed=false를 분리 유지."
+      },
+      "normalizedVerdict": "pending_or_unverified_until_exact_return_leg_and_booking_conditions_verified",
+      "finalBookability": "unverified"
+    },
+    {
+      "normalizedScenarioKey": "slim_clinic@slim_nagoya|C",
+      "canonicalProviderId": "slim_clinic",
+      "clinicId": "slim_nagoya",
+      "branchId": "slim_nagoya",
+      "scenarioCode": "C",
+      "comparisonStatus": "branch_location_mismatch",
+      "reason": "Pickle chain-level route is Osaka/KIX; Muse branch is Nagoya. Never transfer Osaka route evidence to Nagoya.",
+      "pickle": {
+        "scenarioId": "clinic|slim_clinic__day_trip",
+        "tripType": "day_trip",
+        "verdict": "feasible",
+        "arithmeticFeasible": true,
+        "actuallyBookable": "unverified",
+        "routeId": "corr-flight-icn-kix-20270303-daytrip-peach0730-airbusan1800",
+        "clinicCity": "오사카",
+        "gatewayCode": "KIX",
+        "legs": [
+          {
+            "origin": "서울(인천 ICN)",
+            "destination": "오사카(간사이 KIX)",
+            "mode": "flight",
+            "departureTime": "07:30",
+            "arrivalTime": "09:15",
+            "fare": 271500,
+            "currency": "KRW",
+            "verificationStatus": "listing_observed",
+            "checkedAt": "2026-12-27T08:15:06+09:00",
+            "sourceUrl": "https://www.flypeach.com/"
+          },
+          {
+            "origin": "오사카(간사이 KIX)",
+            "destination": "서울(인천 ICN)",
+            "mode": "flight",
+            "departureTime": "18:00",
+            "arrivalTime": "20:15",
+            "fare": 271500,
+            "currency": "KRW",
+            "verificationStatus": "listing_observed",
+            "checkedAt": "2026-12-27T08:15:06+09:00",
+            "sourceUrl": "https://www.flypeach.com/"
+          }
+        ],
+        "blockers": []
+      },
+      "muse": {
+        "tripType": "day_trip",
+        "verdict": "pending",
+        "returnTimeConfirmed": false,
+        "actuallyBookable": "unverified",
+        "routeDescription": "인천-나고야 당일왕복(2026-12-25 확인값 유지, 미재검증)",
+        "transportType": "flight",
+        "fareKrw": 250300,
+        "fareStatus": "candidate_unverified",
+        "priceTier": "search_list_carry_forward",
+        "outboundArrivalToCity": {
+          "status": "partial",
+          "minutes": null,
+          "costYen": 1960
+        },
+        "returnLeg": {
+          "status": "partial",
+          "minutes": null,
+          "costYen": null
+        },
+        "deliveryDestination": null,
+        "clinicLocationCity": null,
+        "linkedClinicCities": [
+          "Nagoya"
+        ],
+        "checkedAt": "2026-12-28T09:29:00+09:00",
+        "sourceUrl": "https://kr.slim-clinic.beauty/articles/mounjaro-price-when/",
+        "note": "귀국편 시각·구체 운항 근거 미확인이라 infeasible에서 pending으로 정정. arithmeticFeasible=null, actuallyBookable=unverified, returnTimeConfirmed=false를 분리 유지."
+      },
+      "normalizedVerdict": "pending_or_unverified_until_exact_return_leg_and_booking_conditions_verified",
+      "finalBookability": "unverified"
+    },
+    {
+      "normalizedScenarioKey": "slim_clinic@slim_osaka|B",
+      "canonicalProviderId": "slim_clinic",
+      "clinicId": "slim_osaka",
+      "branchId": "slim_osaka",
+      "scenarioCode": "B",
+      "comparisonStatus": "same_city_different_itinerary",
+      "reason": "Both relate to Osaka/KIX but return times/flight observations and price snapshots differ (e.g. Muse 18:10 vs Pickle 18:00). Separate itinerary records.",
+      "pickle": {
+        "scenarioId": "clinic|slim_clinic__day_trip",
+        "tripType": "day_trip",
+        "verdict": "feasible",
+        "arithmeticFeasible": true,
+        "actuallyBookable": "unverified",
+        "routeId": "corr-flight-icn-kix-20270303-daytrip-peach0730-airbusan1800",
+        "clinicCity": "오사카",
+        "gatewayCode": "KIX",
+        "legs": [
+          {
+            "origin": "서울(인천 ICN)",
+            "destination": "오사카(간사이 KIX)",
+            "mode": "flight",
+            "departureTime": "07:30",
+            "arrivalTime": "09:15",
+            "fare": 271500,
+            "currency": "KRW",
+            "verificationStatus": "listing_observed",
+            "checkedAt": "2026-12-27T08:15:06+09:00",
+            "sourceUrl": "https://www.flypeach.com/"
+          },
+          {
+            "origin": "오사카(간사이 KIX)",
+            "destination": "서울(인천 ICN)",
+            "mode": "flight",
+            "departureTime": "18:00",
+            "arrivalTime": "20:15",
+            "fare": 271500,
+            "currency": "KRW",
+            "verificationStatus": "listing_observed",
+            "checkedAt": "2026-12-27T08:15:06+09:00",
+            "sourceUrl": "https://www.flypeach.com/"
+          }
+        ],
+        "blockers": []
+      },
+      "muse": {
+        "tripType": "day_trip",
+        "verdict": "conditional",
+        "returnTimeConfirmed": false,
+        "actuallyBookable": "unverified",
+        "routeDescription": "인천-간사이 2027-03-03 당일왕복 Peach MM712 07:30-09:15/MM709 18:10-20:15, 2026-12-27 21:31-21:35 예약 선택화면 합계 303,200원 carry-forward(2026-12-28 09:30 미재검증, 최종결제가 아님)",
+        "transportType": "flight",
+        "fareKrw": 303200,
+        "fareStatus": "selection_screen_total_checked_2026-12-27_carry_forward_unverified_2026-12-28",
+        "priceTier": "booking_selection_screen_incl_taxes_fees_not_final_payment",
+        "outboundArrivalToCity": {
+          "status": "partial",
+          "minutes": null,
+          "costYen": 1940
+        },
+        "returnLeg": {
+          "status": "partial",
+          "minutes": null,
+          "costYen": null
+        },
+        "deliveryDestination": null,
+        "clinicLocationCity": null,
+        "linkedClinicCities": [
+          "Osaka"
+        ],
+        "checkedAt": "2026-12-28T09:29:00+09:00",
+        "sourceUrl": "https://kr.slim-clinic.beauty/articles/mounjaro-price-when/",
+        "note": "귀국편 시각 미확인이라 feasible 판정 없음. 산술 가능성과 예약 가능성 분리."
+      },
+      "normalizedVerdict": "pending_or_unverified_until_exact_return_leg_and_booking_conditions_verified",
+      "finalBookability": "unverified"
+    },
+    {
+      "normalizedScenarioKey": "slim_clinic@slim_osaka|C",
+      "canonicalProviderId": "slim_clinic",
+      "clinicId": "slim_osaka",
+      "branchId": "slim_osaka",
+      "scenarioCode": "C",
+      "comparisonStatus": "same_city_different_itinerary",
+      "reason": "Both relate to Osaka/KIX but return times/flight observations and price snapshots differ (e.g. Muse 18:10 vs Pickle 18:00). Separate itinerary records.",
+      "pickle": {
+        "scenarioId": "clinic|slim_clinic__day_trip",
+        "tripType": "day_trip",
+        "verdict": "feasible",
+        "arithmeticFeasible": true,
+        "actuallyBookable": "unverified",
+        "routeId": "corr-flight-icn-kix-20270303-daytrip-peach0730-airbusan1800",
+        "clinicCity": "오사카",
+        "gatewayCode": "KIX",
+        "legs": [
+          {
+            "origin": "서울(인천 ICN)",
+            "destination": "오사카(간사이 KIX)",
+            "mode": "flight",
+            "departureTime": "07:30",
+            "arrivalTime": "09:15",
+            "fare": 271500,
+            "currency": "KRW",
+            "verificationStatus": "listing_observed",
+            "checkedAt": "2026-12-27T08:15:06+09:00",
+            "sourceUrl": "https://www.flypeach.com/"
+          },
+          {
+            "origin": "오사카(간사이 KIX)",
+            "destination": "서울(인천 ICN)",
+            "mode": "flight",
+            "departureTime": "18:00",
+            "arrivalTime": "20:15",
+            "fare": 271500,
+            "currency": "KRW",
+            "verificationStatus": "listing_observed",
+            "checkedAt": "2026-12-27T08:15:06+09:00",
+            "sourceUrl": "https://www.flypeach.com/"
+          }
+        ],
+        "blockers": []
+      },
+      "muse": {
+        "tripType": "day_trip",
+        "verdict": "conditional",
+        "returnTimeConfirmed": false,
+        "actuallyBookable": "unverified",
+        "routeDescription": "인천-간사이 2027-03-03 당일왕복 Peach MM712 07:30-09:15/MM709 18:10-20:15, 2026-12-27 21:31-21:35 예약 선택화면 합계 303,200원 carry-forward(2026-12-28 09:30 미재검증, 최종결제가 아님)",
+        "transportType": "flight",
+        "fareKrw": 303200,
+        "fareStatus": "selection_screen_total_checked_2026-12-27_carry_forward_unverified_2026-12-28",
+        "priceTier": "booking_selection_screen_incl_taxes_fees_not_final_payment",
+        "outboundArrivalToCity": {
+          "status": "partial",
+          "minutes": null,
+          "costYen": 1940
+        },
+        "returnLeg": {
+          "status": "partial",
+          "minutes": null,
+          "costYen": null
+        },
+        "deliveryDestination": null,
+        "clinicLocationCity": null,
+        "linkedClinicCities": [
+          "Osaka"
+        ],
+        "checkedAt": "2026-12-28T09:29:00+09:00",
+        "sourceUrl": "https://kr.slim-clinic.beauty/articles/mounjaro-price-when/",
+        "note": "귀국편 시각 미확인이라 feasible 판정 없음. 산술 가능성과 예약 가능성 분리."
+      },
+      "normalizedVerdict": "pending_or_unverified_until_exact_return_leg_and_booking_conditions_verified",
+      "finalBookability": "unverified"
+    }
+  ]
+}
