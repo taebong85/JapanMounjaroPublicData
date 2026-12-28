@@ -23,7 +23,7 @@
     {
       "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-28x/ai-crosscheck.json",
       "bytes": 9592,
-      "sha256": "eb861d1f50670e62e18794a74b921a858217e3a14a30735a594180ff6d6fd347",
+      "sha256": "b11214ad60d6ecf249a7b613c082d961815772d27fd20682471f8ada67f78433",
       "recordCount": 14
     },
     {
@@ -47,7 +47,7 @@
     {
       "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-28x/report.md",
       "bytes": 4113,
-      "sha256": "c6d04b919863bcad60fd13408f8e2d59bf3d823a522ae999029542ccf63858e6",
+      "sha256": "e94beeaa0a776f5ab34a7f4684b5b375d28c9636dca9347b6e5ca807f7b30107",
       "recordCount": null
     }
   ],
