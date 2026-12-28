@@ -2,56 +2,56 @@
  "schemaVersion": 1,
  "sourceAgent": "muse",
  "namespace": "muse",
- "generatedAt": "2026-12-28T12:18:58+09:00",
+ "generatedAt": "2026-12-28T12:28:00+09:00",
  "baseMainSha": "7219734e21d0f8b8f7ac88c0b70a671d478f5066",
- "fileCount": 10,
- "totalBytes": 207501,
- "totalRecords": 267,
+ "fileCount": 9,
+ "totalBytes": 343911,
+ "totalRecords": 272,
  "files": [
   {
    "path": "research/4features-v1/muse/change-records.json",
-   "bytes": 1109,
-   "sha256": "efa0d0ccdfd8c2082e551e28a98e1c0d104c66b9f87c937cd68334e3fecc9131",
-   "recordCount": 2,
+   "bytes": 3901,
+   "sha256": "f4a1116fbdec042e98b537034099e1d9b93a231a2d32a1ea8d4a351785089b3a",
+   "recordCount": 7,
    "part": 1,
    "totalParts": 1
   },
   {
    "path": "research/4features-v1/muse/cost-gaps.json",
-   "bytes": 91898,
-   "sha256": "f34d366fd9db46b8fa736181d1b211e6257626b64f9c80cb4839d0989b0f5118",
+   "bytes": 174259,
+   "sha256": "fb6e2cd739992b477ee272d079e42f76d3d9c0da7f9caa650b85b799392933cc",
    "recordCount": 165,
    "part": 1,
    "totalParts": 1
   },
   {
    "path": "research/4features-v1/muse/cross-check-records.json",
-   "bytes": 32396,
-   "sha256": "76048b505aca19b24ee61538a55b5efd94f9dcae2b4b4a04b6ef352703031076",
+   "bytes": 54801,
+   "sha256": "0d81805c1c0ef7f668c5e73b278a15343d7457271facdd28bc6de5412f890615",
    "recordCount": 45,
    "part": 1,
    "totalParts": 1
   },
   {
    "path": "research/4features-v1/muse/price-verification.json",
-   "bytes": 8369,
-   "sha256": "c77f18fad53e640cd08e05cff268b37bce950be0b454b36c8fe3ca565d12bbe9",
+   "bytes": 16255,
+   "sha256": "dd804ab58144e56c20b964c05b229f76d0db7255b6a4360bc42c21f598fdb33c",
    "recordCount": 15,
    "part": 1,
    "totalParts": 1
   },
   {
    "path": "research/4features-v1/muse/report.md",
-   "bytes": 1998,
-   "sha256": "507bbeeac9fb5f3945f6601696b166086ab69d515d62938ffa9adefbc482493c",
+   "bytes": 3087,
+   "sha256": "a48438592194dd5ac58af4a1b875ce1ac7f2b844fbbef777abda35fc12be6723",
    "recordCount": null,
    "part": 1,
    "totalParts": 1
   },
   {
    "path": "research/4features-v1/muse/scenario-summaries.json",
-   "bytes": 14525,
-   "sha256": "5bd320a69f73ffabbf510effb2509ea4883aeba4ff3ba9a66cee79ebc87ec7a0",
+   "bytes": 23079,
+   "sha256": "e0c0b42d5db4db7a9f5ddfcb0051997f4590fd1c49f34a183dfc69c9c8509b4f",
    "recordCount": 15,
    "part": 1,
    "totalParts": 1
@@ -66,20 +66,21 @@
   },
   {
    "path": "research/4features-v1/muse/trip-feasibility.json",
-   "bytes": 38813,
-   "sha256": "c83ec5e7b3a102959e861863301ab9fcc9c8d7675e59320888ce34be5dc11805",
+   "bytes": 49669,
+   "sha256": "e72b43578b4cceb90c44b485911bffbe6502fb88a10d0e6b352b58c938259447",
    "recordCount": 15,
    "part": 1,
    "totalParts": 1
   },
   {
    "path": "research/4features-v1/muse/unverified-and-conflicts.md",
-   "bytes": 1275,
-   "sha256": "95ab4e548b65ba42eb394240886de3bd5ab321e2b41eb3b73b1b796683722e29",
+   "bytes": 1742,
+   "sha256": "d5bc163a847066514812fd96d200a44b378c4c1d89e711cb196f50cd8cf2de2b",
    "recordCount": null,
    "part": 1,
    "totalParts": 1
   }
  ],
- "note": "manifest 자체 바이트는 totalBytes에서 제외"
+ "note": "fileCount=payload files excluding manifest (9); totalFileCount=including manifest (10); totalBytes=payload bytes excluding manifest",
+ "totalFileCount": 10
 }

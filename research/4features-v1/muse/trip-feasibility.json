@@ -270,9 +270,11 @@
      "note": "carry-forward unverified"
     },
     "arrivalToClinic": {
-     "status": "partial",
+     "status": "unverified",
      "minutes": null,
-     "costYen": 3500
+     "costYen": null,
+     "previousCostYen": 3500,
+     "note": "Tsushima is delivery/pickup destination, not clinic location; actual local transport unverified. Legacy ¥3,500 remains only in preserved historical total."
     },
     "clinicVisit": {
      "status": "conditional",
@@ -315,16 +317,37 @@
     "fareStatus": "candidate_unverified",
     "priceTier": "promo_advertised_carry_forward",
     "finalPaymentStatus": "unconfirmed",
-    "localLeg": "쓰시마 현지교통 3,500엔 반영, 영업소/호텔 수령 미확인. 2027-03-03 씨플라워 휴항, 팬스타/노바호 패턴 운항 가능·당일 시간표 미확정",
-    "linkedClinicCities": [
-     "Tsushima"
-    ]
+    "localLeg": "쓰시마는 병원 소재지가 아닌 배송·수령 후보 목적지. 실제 현지교통비 미확인(null), 영업소/호텔 수령 미확인. 기존 총액의 ¥3,500은 미확인 레거시 허용액으로만 보존. 2027-03-03 씨플라워 휴항, 팬스타/노바호 패턴 운항 가능·당일 시간표 미확정",
+    "linkedClinicCities": [],
+    "deliveryDestination": "Tsushima",
+    "clinicLocationCity": "Tokyo"
    },
    "checkedAt": "2026-12-28T09:29:00+09:00",
    "sourceUrl": "http://ckk-onlineclinic.tokyo/?page_id=16",
    "sourceAgent": "muse",
    "namespace": "muse",
-   "note": "귀국편 시각 미확인이라 feasible 판정 없음. 산술 가능성과 예약 가능성 분리."
+   "note": "귀국편 시각 미확인이라 feasible 판정 없음. 산술 가능성과 예약 가능성 분리.",
+   "locationAndDelivery": {
+    "providerLocation": {
+     "city": "Tokyo",
+     "addressJa": "〒113-0023 東京都文京区向丘2-2-6 エスト本郷1F",
+     "operatorJa": "医療社団法人 同済会 えみクリニック東大前",
+     "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=13",
+     "checkedAt": "2026-12-28T12:28:00+09:00"
+    },
+    "onlineConsultation": true,
+    "deliveryMethod": "refrigerated_delivery",
+    "deliveryDestination": "Tsushima",
+    "deliveryDestinationIsClinicLocation": false,
+    "refrigeratedShippingYen": 2000,
+    "remoteAreaRefrigeratedShippingYen": 3500,
+    "remoteAreaSurchargeAppliesToTsushima": false,
+    "tsushimaLocalTransportYen": null,
+    "tsushimaLocalTransportStatus": "unverified",
+    "legacyLocalYenIncludedInPreservedTotal": 3500,
+    "legacyLocalYenClassification": "unverified_allowance_not_confirmed_local_transport_or_shipping",
+    "correctionNote": "¥3,500 is the official remote-area refrigerated-shipping fee and Tsushima is explicitly excluded from that surcharge; it must not be recorded as Tsushima local transport. Actual Tsushima local transport is unverified (null). The preserved historical total/formula still includes the legacy ¥3,500 allowance and remains partial."
+   }
   },
   {
    "recordId": "muse-2026-12-28-0930-marugoto_beauty-planA",
@@ -349,9 +372,11 @@
      "note": "carry-forward unverified"
     },
     "arrivalToClinic": {
-     "status": "partial",
+     "status": "unverified",
      "minutes": null,
-     "costYen": 3500
+     "costYen": null,
+     "previousCostYen": 3500,
+     "note": "Tsushima is delivery/pickup destination, not clinic location; actual local transport unverified. Legacy ¥3,500 remains only in preserved historical total."
     },
     "clinicVisit": {
      "status": "conditional",
@@ -394,16 +419,35 @@
     "fareStatus": "candidate_unverified",
     "priceTier": "promo_advertised_carry_forward",
     "finalPaymentStatus": "unconfirmed",
-    "localLeg": "쓰시마 현지교통 3,500엔 반영, 영업소/호텔 수령 미확인. 2027-03-03 씨플라워 휴항, 팬스타/노바호 패턴 운항 가능·당일 시간표 미확정",
-    "linkedClinicCities": [
-     "Tsushima"
-    ]
+    "localLeg": "쓰시마는 병원 소재지가 아닌 배송·수령 후보 목적지. 실제 현지교통비 미확인(null), 영업소/호텔 수령 미확인. 기존 총액의 ¥3,500은 미확인 레거시 허용액으로만 보존. 2027-03-03 씨플라워 휴항, 팬스타/노바호 패턴 운항 가능·당일 시간표 미확정",
+    "linkedClinicCities": [],
+    "deliveryDestination": "Tsushima",
+    "clinicLocationCity": "Tokyo"
    },
    "checkedAt": "2026-12-28T09:29:00+09:00",
    "sourceUrl": "https://marugotoclinic.jp/beauty.html",
    "sourceAgent": "muse",
    "namespace": "muse",
-   "note": "귀국편 시각 미확인이라 feasible 판정 없음. 산술 가능성과 예약 가능성 분리."
+   "note": "귀국편 시각 미확인이라 feasible 판정 없음. 산술 가능성과 예약 가능성 분리.",
+   "locationAndDelivery": {
+    "providerLocation": {
+     "city": "Tokyo (Shinagawa)",
+     "addressJa": "〒142-0041 東京都品川区戸越5丁目4-3 502号室",
+     "operatorJa": "医療法人社団かなた",
+     "sourceUrl": "https://marugotoclinic.jp/beauty.html",
+     "checkedAt": "2026-12-28T12:28:00+09:00"
+    },
+    "onlineConsultation": true,
+    "deliveryMethod": "delivery_unverified_for_tsushima",
+    "deliveryDestination": "Tsushima",
+    "deliveryDestinationIsClinicLocation": false,
+    "tsushimaDeliveryStatus": "unverified",
+    "tsushimaLocalTransportYen": null,
+    "tsushimaLocalTransportStatus": "unverified",
+    "legacyLocalYenIncludedInPreservedTotal": 3500,
+    "legacyLocalYenClassification": "unverified_allowance_not_confirmed_local_transport_or_shipping",
+    "correctionNote": "Tsushima is a candidate delivery/pickup destination, not the clinic/operator location. Tsushima delivery/pickup and actual local transport are unverified (null). The preserved historical total/formula still includes the legacy ¥3,500 allowance and remains partial."
+   }
   },
   {
    "recordId": "muse-2026-12-28-0930-lpc_tenjin-planB",
@@ -492,7 +536,7 @@
    "tripType": "day_trip",
    "corridorId": "인천-나고야 당일왕복(2026-12-25 확인값 유지, 미재검증)",
    "comparisonKey": "slim_nagoya|B|day_trip",
-   "verdict": "infeasible",
+   "verdict": "pending",
    "actuallyBookable": "unverified",
    "returnTimeConfirmed": false,
    "segments": {
@@ -562,7 +606,14 @@
    "sourceUrl": "https://kr.slim-clinic.beauty/articles/mounjaro-price-when/",
    "sourceAgent": "muse",
    "namespace": "muse",
-   "note": "귀국편 시각 미확인이라 feasible 판정 없음. 산술 가능성과 예약 가능성 분리."
+   "note": "귀국편 시각·구체 운항 근거 미확인이라 infeasible에서 pending으로 정정. arithmeticFeasible=null, actuallyBookable=unverified, returnTimeConfirmed=false를 분리 유지.",
+   "canonicalProviderId": "slim_clinic",
+   "branchId": "slim_nagoya",
+   "previousVerdict": "infeasible",
+   "arithmeticFeasible": null,
+   "verdictBasis": "Return flight time and concrete timetable evidence are unconfirmed; absence of a confirmed return time does not prove infeasibility. Nagoya ground-time concern is retained as an unresolved condition, not an infeasible verdict.",
+   "verdictSourceUrl": "https://kr.slim-clinic.beauty/articles/mounjaro-price-when/",
+   "verdictCheckedAt": "2026-12-28T12:28:00+09:00"
   },
   {
    "recordId": "muse-2026-12-28-0930-slim_osaka-planB",
@@ -642,7 +693,9 @@
    "sourceUrl": "https://kr.slim-clinic.beauty/articles/mounjaro-price-when/",
    "sourceAgent": "muse",
    "namespace": "muse",
-   "note": "귀국편 시각 미확인이라 feasible 판정 없음. 산술 가능성과 예약 가능성 분리."
+   "note": "귀국편 시각 미확인이라 feasible 판정 없음. 산술 가능성과 예약 가능성 분리.",
+   "canonicalProviderId": "slim_clinic",
+   "branchId": "slim_osaka"
   },
   {
    "recordId": "muse-2026-12-28-0930-ckk_online-planB",
@@ -667,9 +720,11 @@
      "note": "carry-forward unverified"
     },
     "arrivalToClinic": {
-     "status": "partial",
+     "status": "unverified",
      "minutes": null,
-     "costYen": 3500
+     "costYen": null,
+     "previousCostYen": 3500,
+     "note": "Tsushima is delivery/pickup destination, not clinic location; actual local transport unverified. Legacy ¥3,500 remains only in preserved historical total."
     },
     "clinicVisit": {
      "status": "conditional",
@@ -712,16 +767,37 @@
     "fareStatus": "candidate_unverified",
     "priceTier": "promo_advertised_carry_forward",
     "finalPaymentStatus": "unconfirmed",
-    "localLeg": "쓰시마 현지교통 3,500엔 반영, 영업소/호텔 수령 미확인. 2027-03-03 씨플라워 휴항, 팬스타/노바호 패턴 운항 가능·당일 시간표 미확정",
-    "linkedClinicCities": [
-     "Tsushima"
-    ]
+    "localLeg": "쓰시마는 병원 소재지가 아닌 배송·수령 후보 목적지. 실제 현지교통비 미확인(null), 영업소/호텔 수령 미확인. 기존 총액의 ¥3,500은 미확인 레거시 허용액으로만 보존. 2027-03-03 씨플라워 휴항, 팬스타/노바호 패턴 운항 가능·당일 시간표 미확정",
+    "linkedClinicCities": [],
+    "deliveryDestination": "Tsushima",
+    "clinicLocationCity": "Tokyo"
    },
    "checkedAt": "2026-12-28T09:29:00+09:00",
    "sourceUrl": "http://ckk-onlineclinic.tokyo/?page_id=16",
    "sourceAgent": "muse",
    "namespace": "muse",
-   "note": "귀국편 시각 미확인이라 feasible 판정 없음. 산술 가능성과 예약 가능성 분리."
+   "note": "귀국편 시각 미확인이라 feasible 판정 없음. 산술 가능성과 예약 가능성 분리.",
+   "locationAndDelivery": {
+    "providerLocation": {
+     "city": "Tokyo",
+     "addressJa": "〒113-0023 東京都文京区向丘2-2-6 エスト本郷1F",
+     "operatorJa": "医療社団法人 同済会 えみクリニック東大前",
+     "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=13",
+     "checkedAt": "2026-12-28T12:28:00+09:00"
+    },
+    "onlineConsultation": true,
+    "deliveryMethod": "refrigerated_delivery",
+    "deliveryDestination": "Tsushima",
+    "deliveryDestinationIsClinicLocation": false,
+    "refrigeratedShippingYen": 2000,
+    "remoteAreaRefrigeratedShippingYen": 3500,
+    "remoteAreaSurchargeAppliesToTsushima": false,
+    "tsushimaLocalTransportYen": null,
+    "tsushimaLocalTransportStatus": "unverified",
+    "legacyLocalYenIncludedInPreservedTotal": 3500,
+    "legacyLocalYenClassification": "unverified_allowance_not_confirmed_local_transport_or_shipping",
+    "correctionNote": "¥3,500 is the official remote-area refrigerated-shipping fee and Tsushima is explicitly excluded from that surcharge; it must not be recorded as Tsushima local transport. Actual Tsushima local transport is unverified (null). The preserved historical total/formula still includes the legacy ¥3,500 allowance and remains partial."
+   }
   },
   {
    "recordId": "muse-2026-12-28-0930-marugoto_beauty-planB",
@@ -746,9 +822,11 @@
      "note": "carry-forward unverified"
     },
     "arrivalToClinic": {
-     "status": "partial",
+     "status": "unverified",
      "minutes": null,
-     "costYen": 3500
+     "costYen": null,
+     "previousCostYen": 3500,
+     "note": "Tsushima is delivery/pickup destination, not clinic location; actual local transport unverified. Legacy ¥3,500 remains only in preserved historical total."
     },
     "clinicVisit": {
      "status": "conditional",
@@ -791,16 +869,35 @@
     "fareStatus": "candidate_unverified",
     "priceTier": "promo_advertised_carry_forward",
     "finalPaymentStatus": "unconfirmed",
-    "localLeg": "쓰시마 현지교통 3,500엔 반영, 영업소/호텔 수령 미확인. 2027-03-03 씨플라워 휴항, 팬스타/노바호 패턴 운항 가능·당일 시간표 미확정",
-    "linkedClinicCities": [
-     "Tsushima"
-    ]
+    "localLeg": "쓰시마는 병원 소재지가 아닌 배송·수령 후보 목적지. 실제 현지교통비 미확인(null), 영업소/호텔 수령 미확인. 기존 총액의 ¥3,500은 미확인 레거시 허용액으로만 보존. 2027-03-03 씨플라워 휴항, 팬스타/노바호 패턴 운항 가능·당일 시간표 미확정",
+    "linkedClinicCities": [],
+    "deliveryDestination": "Tsushima",
+    "clinicLocationCity": "Tokyo"
    },
    "checkedAt": "2026-12-28T09:29:00+09:00",
    "sourceUrl": "https://marugotoclinic.jp/beauty.html",
    "sourceAgent": "muse",
    "namespace": "muse",
-   "note": "귀국편 시각 미확인이라 feasible 판정 없음. 산술 가능성과 예약 가능성 분리."
+   "note": "귀국편 시각 미확인이라 feasible 판정 없음. 산술 가능성과 예약 가능성 분리.",
+   "locationAndDelivery": {
+    "providerLocation": {
+     "city": "Tokyo (Shinagawa)",
+     "addressJa": "〒142-0041 東京都品川区戸越5丁目4-3 502号室",
+     "operatorJa": "医療法人社団かなた",
+     "sourceUrl": "https://marugotoclinic.jp/beauty.html",
+     "checkedAt": "2026-12-28T12:28:00+09:00"
+    },
+    "onlineConsultation": true,
+    "deliveryMethod": "delivery_unverified_for_tsushima",
+    "deliveryDestination": "Tsushima",
+    "deliveryDestinationIsClinicLocation": false,
+    "tsushimaDeliveryStatus": "unverified",
+    "tsushimaLocalTransportYen": null,
+    "tsushimaLocalTransportStatus": "unverified",
+    "legacyLocalYenIncludedInPreservedTotal": 3500,
+    "legacyLocalYenClassification": "unverified_allowance_not_confirmed_local_transport_or_shipping",
+    "correctionNote": "Tsushima is a candidate delivery/pickup destination, not the clinic/operator location. Tsushima delivery/pickup and actual local transport are unverified (null). The preserved historical total/formula still includes the legacy ¥3,500 allowance and remains partial."
+   }
   },
   {
    "recordId": "muse-2026-12-28-0930-slim_nagoya-planC",
@@ -809,7 +906,7 @@
    "tripType": "day_trip",
    "corridorId": "인천-나고야 당일왕복(2026-12-25 확인값 유지, 미재검증)",
    "comparisonKey": "slim_nagoya|C|day_trip",
-   "verdict": "infeasible",
+   "verdict": "pending",
    "actuallyBookable": "unverified",
    "returnTimeConfirmed": false,
    "segments": {
@@ -879,7 +976,14 @@
    "sourceUrl": "https://kr.slim-clinic.beauty/articles/mounjaro-price-when/",
    "sourceAgent": "muse",
    "namespace": "muse",
-   "note": "귀국편 시각 미확인이라 feasible 판정 없음. 산술 가능성과 예약 가능성 분리."
+   "note": "귀국편 시각·구체 운항 근거 미확인이라 infeasible에서 pending으로 정정. arithmeticFeasible=null, actuallyBookable=unverified, returnTimeConfirmed=false를 분리 유지.",
+   "canonicalProviderId": "slim_clinic",
+   "branchId": "slim_nagoya",
+   "previousVerdict": "infeasible",
+   "arithmeticFeasible": null,
+   "verdictBasis": "Return flight time and concrete timetable evidence are unconfirmed; absence of a confirmed return time does not prove infeasibility. Nagoya ground-time concern is retained as an unresolved condition, not an infeasible verdict.",
+   "verdictSourceUrl": "https://kr.slim-clinic.beauty/articles/mounjaro-price-when/",
+   "verdictCheckedAt": "2026-12-28T12:28:00+09:00"
   },
   {
    "recordId": "muse-2026-12-28-0930-slim_osaka-planC",
@@ -959,7 +1063,9 @@
    "sourceUrl": "https://kr.slim-clinic.beauty/articles/mounjaro-price-when/",
    "sourceAgent": "muse",
    "namespace": "muse",
-   "note": "귀국편 시각 미확인이라 feasible 판정 없음. 산술 가능성과 예약 가능성 분리."
+   "note": "귀국편 시각 미확인이라 feasible 판정 없음. 산술 가능성과 예약 가능성 분리.",
+   "canonicalProviderId": "slim_clinic",
+   "branchId": "slim_osaka"
   },
   {
    "recordId": "muse-2026-12-28-0930-mill_clinic_osaka-planC",
@@ -1064,9 +1170,11 @@
      "note": "carry-forward unverified"
     },
     "arrivalToClinic": {
-     "status": "partial",
+     "status": "unverified",
      "minutes": null,
-     "costYen": 3500
+     "costYen": null,
+     "previousCostYen": 3500,
+     "note": "Tsushima is delivery/pickup destination, not clinic location; actual local transport unverified. Legacy ¥3,500 remains only in preserved historical total."
     },
     "clinicVisit": {
      "status": "conditional",
@@ -1109,16 +1217,37 @@
     "fareStatus": "candidate_unverified",
     "priceTier": "promo_advertised_carry_forward",
     "finalPaymentStatus": "unconfirmed",
-    "localLeg": "쓰시마 현지교통 3,500엔 반영, 영업소/호텔 수령 미확인. 2027-03-03 씨플라워 휴항, 팬스타/노바호 패턴 운항 가능·당일 시간표 미확정",
-    "linkedClinicCities": [
-     "Tsushima"
-    ]
+    "localLeg": "쓰시마는 병원 소재지가 아닌 배송·수령 후보 목적지. 실제 현지교통비 미확인(null), 영업소/호텔 수령 미확인. 기존 총액의 ¥3,500은 미확인 레거시 허용액으로만 보존. 2027-03-03 씨플라워 휴항, 팬스타/노바호 패턴 운항 가능·당일 시간표 미확정",
+    "linkedClinicCities": [],
+    "deliveryDestination": "Tsushima",
+    "clinicLocationCity": "Tokyo"
    },
    "checkedAt": "2026-12-28T09:29:00+09:00",
    "sourceUrl": "http://ckk-onlineclinic.tokyo/?page_id=16",
    "sourceAgent": "muse",
    "namespace": "muse",
-   "note": "귀국편 시각 미확인이라 feasible 판정 없음. 산술 가능성과 예약 가능성 분리."
+   "note": "귀국편 시각 미확인이라 feasible 판정 없음. 산술 가능성과 예약 가능성 분리.",
+   "locationAndDelivery": {
+    "providerLocation": {
+     "city": "Tokyo",
+     "addressJa": "〒113-0023 東京都文京区向丘2-2-6 エスト本郷1F",
+     "operatorJa": "医療社団法人 同済会 えみクリニック東大前",
+     "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=13",
+     "checkedAt": "2026-12-28T12:28:00+09:00"
+    },
+    "onlineConsultation": true,
+    "deliveryMethod": "refrigerated_delivery",
+    "deliveryDestination": "Tsushima",
+    "deliveryDestinationIsClinicLocation": false,
+    "refrigeratedShippingYen": 2000,
+    "remoteAreaRefrigeratedShippingYen": 3500,
+    "remoteAreaSurchargeAppliesToTsushima": false,
+    "tsushimaLocalTransportYen": null,
+    "tsushimaLocalTransportStatus": "unverified",
+    "legacyLocalYenIncludedInPreservedTotal": 3500,
+    "legacyLocalYenClassification": "unverified_allowance_not_confirmed_local_transport_or_shipping",
+    "correctionNote": "¥3,500 is the official remote-area refrigerated-shipping fee and Tsushima is explicitly excluded from that surcharge; it must not be recorded as Tsushima local transport. Actual Tsushima local transport is unverified (null). The preserved historical total/formula still includes the legacy ¥3,500 allowance and remains partial."
+   }
   },
   {
    "recordId": "muse-2026-12-28-0930-marugoto_beauty-planC",
@@ -1143,9 +1272,11 @@
      "note": "carry-forward unverified"
     },
     "arrivalToClinic": {
-     "status": "partial",
+     "status": "unverified",
      "minutes": null,
-     "costYen": 3500
+     "costYen": null,
+     "previousCostYen": 3500,
+     "note": "Tsushima is delivery/pickup destination, not clinic location; actual local transport unverified. Legacy ¥3,500 remains only in preserved historical total."
     },
     "clinicVisit": {
      "status": "conditional",
@@ -1188,16 +1319,35 @@
     "fareStatus": "candidate_unverified",
     "priceTier": "promo_advertised_carry_forward",
     "finalPaymentStatus": "unconfirmed",
-    "localLeg": "쓰시마 현지교통 3,500엔 반영, 영업소/호텔 수령 미확인. 2027-03-03 씨플라워 휴항, 팬스타/노바호 패턴 운항 가능·당일 시간표 미확정",
-    "linkedClinicCities": [
-     "Tsushima"
-    ]
+    "localLeg": "쓰시마는 병원 소재지가 아닌 배송·수령 후보 목적지. 실제 현지교통비 미확인(null), 영업소/호텔 수령 미확인. 기존 총액의 ¥3,500은 미확인 레거시 허용액으로만 보존. 2027-03-03 씨플라워 휴항, 팬스타/노바호 패턴 운항 가능·당일 시간표 미확정",
+    "linkedClinicCities": [],
+    "deliveryDestination": "Tsushima",
+    "clinicLocationCity": "Tokyo"
    },
    "checkedAt": "2026-12-28T09:29:00+09:00",
    "sourceUrl": "https://marugotoclinic.jp/beauty.html",
    "sourceAgent": "muse",
    "namespace": "muse",
-   "note": "귀국편 시각 미확인이라 feasible 판정 없음. 산술 가능성과 예약 가능성 분리."
+   "note": "귀국편 시각 미확인이라 feasible 판정 없음. 산술 가능성과 예약 가능성 분리.",
+   "locationAndDelivery": {
+    "providerLocation": {
+     "city": "Tokyo (Shinagawa)",
+     "addressJa": "〒142-0041 東京都品川区戸越5丁目4-3 502号室",
+     "operatorJa": "医療法人社団かなた",
+     "sourceUrl": "https://marugotoclinic.jp/beauty.html",
+     "checkedAt": "2026-12-28T12:28:00+09:00"
+    },
+    "onlineConsultation": true,
+    "deliveryMethod": "delivery_unverified_for_tsushima",
+    "deliveryDestination": "Tsushima",
+    "deliveryDestinationIsClinicLocation": false,
+    "tsushimaDeliveryStatus": "unverified",
+    "tsushimaLocalTransportYen": null,
+    "tsushimaLocalTransportStatus": "unverified",
+    "legacyLocalYenIncludedInPreservedTotal": 3500,
+    "legacyLocalYenClassification": "unverified_allowance_not_confirmed_local_transport_or_shipping",
+    "correctionNote": "Tsushima is a candidate delivery/pickup destination, not the clinic/operator location. Tsushima delivery/pickup and actual local transport are unverified (null). The preserved historical total/formula still includes the legacy ¥3,500 allowance and remains partial."
+   }
   }
  ]
 }

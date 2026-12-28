@@ -69,7 +69,28 @@
    "sourceUrl": "http://ckk-onlineclinic.tokyo/?page_id=16",
    "checkedAt": "2026-12-28T09:29:00+09:00",
    "sourceAgent": "muse",
-   "namespace": "muse"
+   "namespace": "muse",
+   "locationAndDelivery": {
+    "providerLocation": {
+     "city": "Tokyo",
+     "addressJa": "〒113-0023 東京都文京区向丘2-2-6 エスト本郷1F",
+     "operatorJa": "医療社団法人 同済会 えみクリニック東大前",
+     "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=13",
+     "checkedAt": "2026-12-28T12:28:00+09:00"
+    },
+    "onlineConsultation": true,
+    "deliveryMethod": "refrigerated_delivery",
+    "deliveryDestination": "Tsushima",
+    "deliveryDestinationIsClinicLocation": false,
+    "refrigeratedShippingYen": 2000,
+    "remoteAreaRefrigeratedShippingYen": 3500,
+    "remoteAreaSurchargeAppliesToTsushima": false,
+    "tsushimaLocalTransportYen": null,
+    "tsushimaLocalTransportStatus": "unverified",
+    "legacyLocalYenIncludedInPreservedTotal": 3500,
+    "legacyLocalYenClassification": "unverified_allowance_not_confirmed_local_transport_or_shipping",
+    "correctionNote": "¥3,500 is the official remote-area refrigerated-shipping fee and Tsushima is explicitly excluded from that surcharge; it must not be recorded as Tsushima local transport. Actual Tsushima local transport is unverified (null). The preserved historical total/formula still includes the legacy ¥3,500 allowance and remains partial."
+   }
   },
   {
    "recordId": "muse-2026-12-28-0930-marugoto_beauty-planA",
@@ -85,7 +106,26 @@
    "sourceUrl": "https://marugotoclinic.jp/beauty.html",
    "checkedAt": "2026-12-28T09:29:00+09:00",
    "sourceAgent": "muse",
-   "namespace": "muse"
+   "namespace": "muse",
+   "locationAndDelivery": {
+    "providerLocation": {
+     "city": "Tokyo (Shinagawa)",
+     "addressJa": "〒142-0041 東京都品川区戸越5丁目4-3 502号室",
+     "operatorJa": "医療法人社団かなた",
+     "sourceUrl": "https://marugotoclinic.jp/beauty.html",
+     "checkedAt": "2026-12-28T12:28:00+09:00"
+    },
+    "onlineConsultation": true,
+    "deliveryMethod": "delivery_unverified_for_tsushima",
+    "deliveryDestination": "Tsushima",
+    "deliveryDestinationIsClinicLocation": false,
+    "tsushimaDeliveryStatus": "unverified",
+    "tsushimaLocalTransportYen": null,
+    "tsushimaLocalTransportStatus": "unverified",
+    "legacyLocalYenIncludedInPreservedTotal": 3500,
+    "legacyLocalYenClassification": "unverified_allowance_not_confirmed_local_transport_or_shipping",
+    "correctionNote": "Tsushima is a candidate delivery/pickup destination, not the clinic/operator location. Tsushima delivery/pickup and actual local transport are unverified (null). The preserved historical total/formula still includes the legacy ¥3,500 allowance and remains partial."
+   }
   },
   {
    "recordId": "muse-2026-12-28-0930-lpc_tenjin-planB",
@@ -117,7 +157,9 @@
    "sourceUrl": "https://kr.slim-clinic.beauty/articles/mounjaro-price-when/",
    "checkedAt": "2026-12-28T09:29:00+09:00",
    "sourceAgent": "muse",
-   "namespace": "muse"
+   "namespace": "muse",
+   "canonicalProviderId": "slim_clinic",
+   "branchId": "slim_nagoya"
   },
   {
    "recordId": "muse-2026-12-28-0930-slim_osaka-planB",
@@ -133,7 +175,9 @@
    "sourceUrl": "https://kr.slim-clinic.beauty/articles/mounjaro-price-when/",
    "checkedAt": "2026-12-28T09:29:00+09:00",
    "sourceAgent": "muse",
-   "namespace": "muse"
+   "namespace": "muse",
+   "canonicalProviderId": "slim_clinic",
+   "branchId": "slim_osaka"
   },
   {
    "recordId": "muse-2026-12-28-0930-ckk_online-planB",
@@ -149,7 +193,28 @@
    "sourceUrl": "http://ckk-onlineclinic.tokyo/?page_id=16",
    "checkedAt": "2026-12-28T09:29:00+09:00",
    "sourceAgent": "muse",
-   "namespace": "muse"
+   "namespace": "muse",
+   "locationAndDelivery": {
+    "providerLocation": {
+     "city": "Tokyo",
+     "addressJa": "〒113-0023 東京都文京区向丘2-2-6 エスト本郷1F",
+     "operatorJa": "医療社団法人 同済会 えみクリニック東大前",
+     "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=13",
+     "checkedAt": "2026-12-28T12:28:00+09:00"
+    },
+    "onlineConsultation": true,
+    "deliveryMethod": "refrigerated_delivery",
+    "deliveryDestination": "Tsushima",
+    "deliveryDestinationIsClinicLocation": false,
+    "refrigeratedShippingYen": 2000,
+    "remoteAreaRefrigeratedShippingYen": 3500,
+    "remoteAreaSurchargeAppliesToTsushima": false,
+    "tsushimaLocalTransportYen": null,
+    "tsushimaLocalTransportStatus": "unverified",
+    "legacyLocalYenIncludedInPreservedTotal": 3500,
+    "legacyLocalYenClassification": "unverified_allowance_not_confirmed_local_transport_or_shipping",
+    "correctionNote": "¥3,500 is the official remote-area refrigerated-shipping fee and Tsushima is explicitly excluded from that surcharge; it must not be recorded as Tsushima local transport. Actual Tsushima local transport is unverified (null). The preserved historical total/formula still includes the legacy ¥3,500 allowance and remains partial."
+   }
   },
   {
    "recordId": "muse-2026-12-28-0930-marugoto_beauty-planB",
@@ -165,7 +230,26 @@
    "sourceUrl": "https://marugotoclinic.jp/beauty.html",
    "checkedAt": "2026-12-28T09:29:00+09:00",
    "sourceAgent": "muse",
-   "namespace": "muse"
+   "namespace": "muse",
+   "locationAndDelivery": {
+    "providerLocation": {
+     "city": "Tokyo (Shinagawa)",
+     "addressJa": "〒142-0041 東京都品川区戸越5丁目4-3 502号室",
+     "operatorJa": "医療法人社団かなた",
+     "sourceUrl": "https://marugotoclinic.jp/beauty.html",
+     "checkedAt": "2026-12-28T12:28:00+09:00"
+    },
+    "onlineConsultation": true,
+    "deliveryMethod": "delivery_unverified_for_tsushima",
+    "deliveryDestination": "Tsushima",
+    "deliveryDestinationIsClinicLocation": false,
+    "tsushimaDeliveryStatus": "unverified",
+    "tsushimaLocalTransportYen": null,
+    "tsushimaLocalTransportStatus": "unverified",
+    "legacyLocalYenIncludedInPreservedTotal": 3500,
+    "legacyLocalYenClassification": "unverified_allowance_not_confirmed_local_transport_or_shipping",
+    "correctionNote": "Tsushima is a candidate delivery/pickup destination, not the clinic/operator location. Tsushima delivery/pickup and actual local transport are unverified (null). The preserved historical total/formula still includes the legacy ¥3,500 allowance and remains partial."
+   }
   },
   {
    "recordId": "muse-2026-12-28-0930-slim_nagoya-planC",
@@ -181,7 +265,9 @@
    "sourceUrl": "https://kr.slim-clinic.beauty/articles/mounjaro-price-when/",
    "checkedAt": "2026-12-28T09:29:00+09:00",
    "sourceAgent": "muse",
-   "namespace": "muse"
+   "namespace": "muse",
+   "canonicalProviderId": "slim_clinic",
+   "branchId": "slim_nagoya"
   },
   {
    "recordId": "muse-2026-12-28-0930-slim_osaka-planC",
@@ -197,7 +283,9 @@
    "sourceUrl": "https://kr.slim-clinic.beauty/articles/mounjaro-price-when/",
    "checkedAt": "2026-12-28T09:29:00+09:00",
    "sourceAgent": "muse",
-   "namespace": "muse"
+   "namespace": "muse",
+   "canonicalProviderId": "slim_clinic",
+   "branchId": "slim_osaka"
   },
   {
    "recordId": "muse-2026-12-28-0930-mill_clinic_osaka-planC",
@@ -229,7 +317,28 @@
    "sourceUrl": "http://ckk-onlineclinic.tokyo/?page_id=16",
    "checkedAt": "2026-12-28T09:29:00+09:00",
    "sourceAgent": "muse",
-   "namespace": "muse"
+   "namespace": "muse",
+   "locationAndDelivery": {
+    "providerLocation": {
+     "city": "Tokyo",
+     "addressJa": "〒113-0023 東京都文京区向丘2-2-6 エスト本郷1F",
+     "operatorJa": "医療社団法人 同済会 えみクリニック東大前",
+     "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=13",
+     "checkedAt": "2026-12-28T12:28:00+09:00"
+    },
+    "onlineConsultation": true,
+    "deliveryMethod": "refrigerated_delivery",
+    "deliveryDestination": "Tsushima",
+    "deliveryDestinationIsClinicLocation": false,
+    "refrigeratedShippingYen": 2000,
+    "remoteAreaRefrigeratedShippingYen": 3500,
+    "remoteAreaSurchargeAppliesToTsushima": false,
+    "tsushimaLocalTransportYen": null,
+    "tsushimaLocalTransportStatus": "unverified",
+    "legacyLocalYenIncludedInPreservedTotal": 3500,
+    "legacyLocalYenClassification": "unverified_allowance_not_confirmed_local_transport_or_shipping",
+    "correctionNote": "¥3,500 is the official remote-area refrigerated-shipping fee and Tsushima is explicitly excluded from that surcharge; it must not be recorded as Tsushima local transport. Actual Tsushima local transport is unverified (null). The preserved historical total/formula still includes the legacy ¥3,500 allowance and remains partial."
+   }
   },
   {
    "recordId": "muse-2026-12-28-0930-marugoto_beauty-planC",
@@ -245,7 +354,43 @@
    "sourceUrl": "https://marugotoclinic.jp/beauty.html",
    "checkedAt": "2026-12-28T09:29:00+09:00",
    "sourceAgent": "muse",
-   "namespace": "muse"
+   "namespace": "muse",
+   "locationAndDelivery": {
+    "providerLocation": {
+     "city": "Tokyo (Shinagawa)",
+     "addressJa": "〒142-0041 東京都品川区戸越5丁目4-3 502号室",
+     "operatorJa": "医療法人社団かなた",
+     "sourceUrl": "https://marugotoclinic.jp/beauty.html",
+     "checkedAt": "2026-12-28T12:28:00+09:00"
+    },
+    "onlineConsultation": true,
+    "deliveryMethod": "delivery_unverified_for_tsushima",
+    "deliveryDestination": "Tsushima",
+    "deliveryDestinationIsClinicLocation": false,
+    "tsushimaDeliveryStatus": "unverified",
+    "tsushimaLocalTransportYen": null,
+    "tsushimaLocalTransportStatus": "unverified",
+    "legacyLocalYenIncludedInPreservedTotal": 3500,
+    "legacyLocalYenClassification": "unverified_allowance_not_confirmed_local_transport_or_shipping",
+    "correctionNote": "Tsushima is a candidate delivery/pickup destination, not the clinic/operator location. Tsushima delivery/pickup and actual local transport are unverified (null). The preserved historical total/formula still includes the legacy ¥3,500 allowance and remains partial."
+   },
+   "drugPriceType": "derived_component_sum",
+   "drugPriceComponents": [
+    {
+     "doseMg": 10,
+     "pens": 4,
+     "amountYen": 36000
+    },
+    {
+     "doseMg": 12.5,
+     "pens": 8,
+     "amountYen": 78500
+    }
+   ],
+   "drugPriceCalculation": "36000 + 78500 = 114500",
+   "officialPackage": false,
+   "priceNote": "Not an official single package or official mixed-dose 12-pen set. Official price table revised 2026-08-01; consultation, shipping and tax included. finalPrice remains null.",
+   "priceCheckedAt": "2026-12-28T12:28:00+09:00"
   }
  ]
 }
