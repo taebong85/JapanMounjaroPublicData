@@ -14,7 +14,7 @@
   "recordCounts": {
     "aiObservations": 5,
     "costScenarioRows": 6,
-    "costComponents": 60,
+    "costComponents": 54,
     "feasibilityRows": 6,
     "priceStageRows": 5
   },
@@ -51,9 +51,10 @@
     }
   ],
   "validation": {
-    "jsonParse": "to_be_verified_after_upload",
-    "sha256": "computed_before_upload",
+    "jsonParse": "PASS_after_GitHub_redownload",
+    "sha256": "computed_from_redownloaded_UTF8_payloads",
+    "fileSize": "all_payloads_below_1MiB",
     "ci": "not_checked",
-    "privateData": "none_intentionally_included"
+    "privateData": "no personal/payment identifiers intentionally included"
   }
 }
