@@ -18,7 +18,7 @@
 
 ## F1 — AI result cross-check
 
-14 observations: consistent 4, conflicting 0, single_source 6, unverified 2, not_checked 2. Comparisons use same clinic/branch, dose, pens, duration, consultation and pickup conditions. Different scopes are not conflicts.
+14 observations: consistent 5, conflicting 0, single_source 7, unverified 2, not_checked 0. Comparisons use same clinic/branch, dose, pens, duration, consultation and pickup conditions. Different scopes are not conflicts.
 
 ## F2 — Cost completeness
 
