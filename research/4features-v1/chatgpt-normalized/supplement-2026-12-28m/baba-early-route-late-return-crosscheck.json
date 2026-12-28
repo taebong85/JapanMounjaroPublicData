@@ -1,0 +1,198 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceAgent": "chatgpt",
+  "namespace": "chatgpt",
+  "dataset": "chatgpt-baba-early-route-and-extended-return-flight-crosscheck",
+  "generatedAt": "2026-12-28T13:40:51+09:00",
+  "baseMainSha": "7219734e21d0f8b8f7ac88c0b70a671d478f5066",
+  "directiveBlobSha": "cf0437b4f6a78f62180db77e7bbe8b2884ecdcaf",
+  "gptBranch": "chatgpt/four-feature-crossaudit-v1.1-20261228",
+  "travelDate": "2027-03-03",
+  "searchScope": {
+    "market": "KR",
+    "locale": "ko-KR",
+    "currency": "KRW",
+    "adults": 1,
+    "cabin": "economy",
+    "provider": "Trip.com live flight inventory search",
+    "checkedAt": "2026-12-28T13:40:51+09:00",
+    "itinerary": "ICN-FUK-ICN same carrier Jeju Air 7C"
+  },
+  "findings": [
+    {
+      "id": "baba-kasuga-earliest-yayoi-connection-20270303",
+      "provider": "baba_totalcare",
+      "branch": "Kasuga Hoshimigaoka",
+      "access": {
+        "clinicAccess": "From Nishitetsu Kasugabaru Station take Kasuga City community bus Yayoi to Hoshimigaoka stop; about 1-minute walk",
+        "officialDirectory": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=2400073260&kikanKbn=2&prefCd=40"
+      },
+      "publishedTimetable": {
+        "basisDate": "2025-06-20",
+        "routePageUpdated": "2025-10-24",
+        "route7Page": "https://www.city.kasuga.fukuoka.jp/kurashi/douro/yayoi/1001364/1005211.html",
+        "route4Page": "https://www.city.kasuga.fukuoka.jp/kurashi/douro/yayoi/1001364/1005208.html",
+        "morningInbound": [
+          {
+            "route": 7,
+            "pattern": "Takaramachi loop",
+            "stop": "Nishitetsu Kasugabaru Station",
+            "time": "08:46",
+            "nextStop": "Bus Center",
+            "nextTime": "09:18"
+          },
+          {
+            "route": 4,
+            "pattern": "Tsukaharadai loop",
+            "stop": "Bus Center",
+            "time": "09:29",
+            "nextStop": "Hoshimigaoka 2-chome",
+            "nextTime": "09:42"
+          }
+        ],
+        "morningReturn": [
+          {
+            "route": 4,
+            "pattern": "Noborimachi loop",
+            "stop": "Hoshimigaoka 2-chome",
+            "time": "10:43",
+            "secondPassTime": "10:47",
+            "busCenterTime": "11:08"
+          },
+          {
+            "route": 7,
+            "pattern": "City Hall loop",
+            "stop": "Bus Center",
+            "time": "11:22",
+            "nextStop": "Nishitetsu Kasugabaru Station",
+            "nextTime": "11:49"
+          }
+        ],
+        "laterReturnOption": [
+          {
+            "route": 4,
+            "pattern": "Noborimachi loop",
+            "stop": "Hoshimigaoka 2-chome",
+            "time": "12:33",
+            "secondPassTime": "12:37",
+            "busCenterTime": "12:58"
+          },
+          {
+            "route": 7,
+            "pattern": "City Hall loop",
+            "stop": "Bus Center",
+            "time": "13:12",
+            "nextStop": "Nishitetsu Kasugabaru Station",
+            "nextTime": "13:39"
+          }
+        ]
+      },
+      "timingAssessment": {
+        "flightArrivalAtFUK": "07:55",
+        "firstKasugabaruBusDeparture": "08:46",
+        "arrivalToStationBufferMinutes": 51,
+        "clinicAreaArrival": "09:42",
+        "earliestScheduledStationReturn": "11:49",
+        "visitWindowUntil10_43DepartureMinutes": 61,
+        "longerClinicAreaWindowUntil12_33DepartureMinutes": 171,
+        "arrivalToStationBufferStatus": "very_tight_unverified",
+        "appointmentStatus": "unconfirmed",
+        "visitDuration": "unknown",
+        "dateSpecific2027TimetableConfirmed": false
+      },
+      "jejuAirReturnCutoff": {
+        "13:00DepartureInternationalCheckinDeadline": "12:00",
+        "earliestPublishedKasugabaruStationReturn": "11:49",
+        "minutesBetweenStationReturnAndCheckinDeadline": 11,
+        "assessment": "not_usable_by_cited_public_transport_chain",
+        "note": "This leaves only 11 minutes to travel from Kasugabaru Station to Fukuoka International Terminal and complete check-in/bag drop. Jeju Air's published international check-in deadline is 60 minutes before departure and it recommends arriving 2 hours before. It is not a feasible public-transport schedule."
+      },
+      "laterFlightCompatibleCandidate": {
+        "candidateReturnDepartures": [
+          "17:50",
+          "18:55"
+        ],
+        "assessment": "a later return provides a materially larger appointment/transfer window, but actual route, appointment and live 2027 timetable remain unverified"
+      },
+      "fare": {
+        "adultYayoiRideYen": 100,
+        "transferAtBusCenter": "free only when transferring to immediately departing connecting bus using the transfer card; 11-minute gap on first leg and 14-minute gap on later leg should be confirmed with operator",
+        "roundTripBusOnlyYenRange": [
+          200,
+          400
+        ],
+        "airportRailAndAirportTransferIncluded": false,
+        "completeAirportClinicFareYen": null
+      },
+      "unknowns": [
+        "March 3 2027 Yayoi service timetable",
+        "FUK airport to Kasugabaru Station actual transfer time including immigration",
+        "clinic appointment slot and clinic visit duration",
+        "doctor approval, dose and quantity",
+        "medicine stock",
+        "actual airport return journey",
+        "free-transfer qualification for the exact schedule gap"
+      ],
+      "sources": [
+        "https://www.city.kasuga.fukuoka.jp/kurashi/douro/yayoi/1001364/1005211.html",
+        "https://www.city.kasuga.fukuoka.jp/kurashi/douro/yayoi/1001364/1005208.html",
+        "https://www.city.kasuga.fukuoka.jp/miryoku/yayoi/1002693.html",
+        "https://www.jejuair.net/ko/linkService/fastProcedure/guide.do?index=2&tabIndex=3",
+        "https://www.fukuoka-airport.jp/en/flight/airline/7c.html"
+      ]
+    },
+    {
+      "id": "tripcom-jeju-fuk-late-return-search-20270303",
+      "provider": "Trip.com KR market",
+      "searchCheckedAt": "2026-12-28T13:40:51+09:00",
+      "itineraries": [
+        {
+          "id": "7C1401-7C1404",
+          "outbound": "ICN 06:30-FUK 07:55",
+          "return": "FUK 13:00-ICN 14:30",
+          "priceKrw": 292200,
+          "sameCarrierDirect": true,
+          "checkedBaggageIncluded": true,
+          "checkedBaggageKg": null,
+          "finalPrice": null,
+          "actuallyBookable": "unverified"
+        },
+        {
+          "id": "7C1401-7C1406",
+          "outbound": "ICN 06:30-FUK 07:55",
+          "return": "FUK 17:50-ICN 19:30",
+          "priceKrw": 392900,
+          "sameCarrierDirect": true,
+          "checkedBaggageIncluded": true,
+          "checkedBaggageKg": null,
+          "finalPrice": null,
+          "actuallyBookable": "unverified"
+        },
+        {
+          "id": "7C1401-7C1408",
+          "outbound": "ICN 06:30-FUK 07:55",
+          "return": "FUK 18:55-ICN 20:30",
+          "priceKrw": 392900,
+          "sameCarrierDirect": true,
+          "checkedBaggageIncluded": true,
+          "checkedBaggageKg": null,
+          "finalPrice": null,
+          "actuallyBookable": "unverified"
+        }
+      ],
+      "note": "Trip.com results are live inventory search observations, not final checkout or a confirmed ticket. Baggage status is boolean only; exact allowance in kg was not returned."
+    }
+  ],
+  "globalStatus": {
+    "baba13_00_return": "not_usable_by_cited_public_transport_chain",
+    "baba_later_return": "schedule_candidate_only",
+    "confirmedMarch2027BusTimetable": false,
+    "confirmedClinicAppointment": false,
+    "confirmedPrescriptionOrStock": false,
+    "finalPrice": null,
+    "actuallyBookable": "unverified",
+    "completeTripTotals": 0,
+    "lowestCostRanking": null,
+    "reservationOrPaymentMade": false
+  }
+}
