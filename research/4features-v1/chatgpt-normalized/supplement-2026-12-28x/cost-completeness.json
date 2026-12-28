@@ -1,0 +1,1563 @@
+{
+  "schemaVersion": "1.2.0",
+  "sourceAgent": "chatgpt",
+  "checkedAt": "2026-12-28T14:50:00+09:00",
+  "baseMainSha": "7219734e21d0f8b8f7ac88c0b70a671d478f5066",
+  "feature": "F2_cost_completeness",
+  "recordCount": 90,
+  "scenarioSummary": [
+    {
+      "clinicId": "ckk_online",
+      "A": "partial",
+      "B": "partial",
+      "C": "unpriced"
+    },
+    {
+      "clinicId": "lpc_tenjin",
+      "A": "partial",
+      "B": "partial",
+      "C": "unpriced"
+    },
+    {
+      "clinicId": "baba_totalcare",
+      "A": "partial",
+      "B": "partial",
+      "C": "unpriced"
+    }
+  ],
+  "complete": 0,
+  "partial": 6,
+  "unpriced": 3,
+  "records": [
+    {
+      "recordId": "gpt12x-cost-1",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "ckk_online",
+      "scenarioId": "A",
+      "costType": "medicine",
+      "required": true,
+      "amount": 64500,
+      "currency": "JPY",
+      "status": "verified",
+      "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=16",
+      "priceBasis": "official_published",
+      "notes": [
+        "공식 12펜 게시가"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-2",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "ckk_online",
+      "scenarioId": "A",
+      "costType": "consultation",
+      "required": true,
+      "amount": 0,
+      "currency": "JPY",
+      "status": "verified",
+      "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=16",
+      "priceBasis": "official_published",
+      "notes": [
+        "공식 진찰료 또는 해외거주자 초진료"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-3",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "ckk_online",
+      "scenarioId": "A",
+      "costType": "clinicMandatoryFee",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "추가 필수 수수료 부재 확인 안 됨"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-4",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "ckk_online",
+      "scenarioId": "A",
+      "costType": "internationalTransport",
+      "required": true,
+      "amount": null,
+      "currency": "KRW",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "왕복 예약/결제 화면 미확인"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-5",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "ckk_online",
+      "scenarioId": "A",
+      "costType": "koreaLocalTransport",
+      "required": true,
+      "amount": null,
+      "currency": "KRW",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "서울 자택↔공항/항만 왕복 미산정"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-6",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "ckk_online",
+      "scenarioId": "A",
+      "costType": "japanLocalTransport",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "공항/항만↔병원 및 수령지 구간 미확인"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-7",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "ckk_online",
+      "scenarioId": "A",
+      "costType": "delivery",
+      "required": false,
+      "amount": 2000,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "실제 배송 선택·비용 미확인"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-8",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "ckk_online",
+      "scenarioId": "A",
+      "costType": "lodging",
+      "required": false,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "날짜별 숙박가 미확인"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-9",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "ckk_online",
+      "scenarioId": "A",
+      "costType": "taxAndPaymentFee",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "결제 필수 수수료 적용 여부 미확인"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-10",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "ckk_online",
+      "scenarioId": "A",
+      "costType": "certificate",
+      "required": false,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unknown",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "선택/발급불가/미확인 별도. 기본 최저가에 강제 포함 금지"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-11",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "ckk_online",
+      "scenarioId": "B",
+      "costType": "medicine",
+      "required": true,
+      "amount": 82500,
+      "currency": "JPY",
+      "status": "verified",
+      "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=16",
+      "priceBasis": "official_published",
+      "notes": [
+        "공식 12펜 게시가"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-12",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "ckk_online",
+      "scenarioId": "B",
+      "costType": "consultation",
+      "required": true,
+      "amount": 0,
+      "currency": "JPY",
+      "status": "verified",
+      "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=16",
+      "priceBasis": "official_published",
+      "notes": [
+        "공식 진찰료 또는 해외거주자 초진료"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-13",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "ckk_online",
+      "scenarioId": "B",
+      "costType": "clinicMandatoryFee",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "추가 필수 수수료 부재 확인 안 됨"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-14",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "ckk_online",
+      "scenarioId": "B",
+      "costType": "internationalTransport",
+      "required": true,
+      "amount": null,
+      "currency": "KRW",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "왕복 예약/결제 화면 미확인"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-15",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "ckk_online",
+      "scenarioId": "B",
+      "costType": "koreaLocalTransport",
+      "required": true,
+      "amount": null,
+      "currency": "KRW",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "서울 자택↔공항/항만 왕복 미산정"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-16",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "ckk_online",
+      "scenarioId": "B",
+      "costType": "japanLocalTransport",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "공항/항만↔병원 및 수령지 구간 미확인"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-17",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "ckk_online",
+      "scenarioId": "B",
+      "costType": "delivery",
+      "required": false,
+      "amount": 2000,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "실제 배송 선택·비용 미확인"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-18",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "ckk_online",
+      "scenarioId": "B",
+      "costType": "lodging",
+      "required": false,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "날짜별 숙박가 미확인"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-19",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "ckk_online",
+      "scenarioId": "B",
+      "costType": "taxAndPaymentFee",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "결제 필수 수수료 적용 여부 미확인"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-20",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "ckk_online",
+      "scenarioId": "B",
+      "costType": "certificate",
+      "required": false,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unknown",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "선택/발급불가/미확인 별도. 기본 최저가에 강제 포함 금지"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-21",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "ckk_online",
+      "scenarioId": "C",
+      "costType": "medicine",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unpriced",
+      "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=16",
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "혼합 C 공식가 미게시"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-22",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "ckk_online",
+      "scenarioId": "C",
+      "costType": "consultation",
+      "required": true,
+      "amount": 0,
+      "currency": "JPY",
+      "status": "verified",
+      "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=16",
+      "priceBasis": "official_published",
+      "notes": [
+        "공식 진찰료 또는 해외거주자 초진료"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-23",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "ckk_online",
+      "scenarioId": "C",
+      "costType": "clinicMandatoryFee",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "추가 필수 수수료 부재 확인 안 됨"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-24",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "ckk_online",
+      "scenarioId": "C",
+      "costType": "internationalTransport",
+      "required": true,
+      "amount": null,
+      "currency": "KRW",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "왕복 예약/결제 화면 미확인"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-25",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "ckk_online",
+      "scenarioId": "C",
+      "costType": "koreaLocalTransport",
+      "required": true,
+      "amount": null,
+      "currency": "KRW",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "서울 자택↔공항/항만 왕복 미산정"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-26",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "ckk_online",
+      "scenarioId": "C",
+      "costType": "japanLocalTransport",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "공항/항만↔병원 및 수령지 구간 미확인"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-27",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "ckk_online",
+      "scenarioId": "C",
+      "costType": "delivery",
+      "required": false,
+      "amount": 2000,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "실제 배송 선택·비용 미확인"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-28",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "ckk_online",
+      "scenarioId": "C",
+      "costType": "lodging",
+      "required": false,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "날짜별 숙박가 미확인"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-29",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "ckk_online",
+      "scenarioId": "C",
+      "costType": "taxAndPaymentFee",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "결제 필수 수수료 적용 여부 미확인"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-30",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "ckk_online",
+      "scenarioId": "C",
+      "costType": "certificate",
+      "required": false,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unknown",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "선택/발급불가/미확인 별도. 기본 최저가에 강제 포함 금지"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-31",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "lpc_tenjin",
+      "scenarioId": "A",
+      "costType": "medicine",
+      "required": true,
+      "amount": 81000,
+      "currency": "JPY",
+      "status": "verified",
+      "sourceUrl": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/",
+      "priceBasis": "official_published",
+      "notes": [
+        "공식 12펜 게시가"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-32",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "lpc_tenjin",
+      "scenarioId": "A",
+      "costType": "consultation",
+      "required": true,
+      "amount": 4000,
+      "currency": "JPY",
+      "status": "verified",
+      "sourceUrl": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/",
+      "priceBasis": "official_published",
+      "notes": [
+        "공식 진찰료 또는 해외거주자 초진료"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-33",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "lpc_tenjin",
+      "scenarioId": "A",
+      "costType": "clinicMandatoryFee",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "추가 필수 수수료 부재 확인 안 됨"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-34",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "lpc_tenjin",
+      "scenarioId": "A",
+      "costType": "internationalTransport",
+      "required": true,
+      "amount": null,
+      "currency": "KRW",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "왕복 예약/결제 화면 미확인"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-35",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "lpc_tenjin",
+      "scenarioId": "A",
+      "costType": "koreaLocalTransport",
+      "required": true,
+      "amount": null,
+      "currency": "KRW",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "서울 자택↔공항/항만 왕복 미산정"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-36",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "lpc_tenjin",
+      "scenarioId": "A",
+      "costType": "japanLocalTransport",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "공항/항만↔병원 및 수령지 구간 미확인"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-37",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "lpc_tenjin",
+      "scenarioId": "A",
+      "costType": "delivery",
+      "required": false,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "실제 배송 선택·비용 미확인"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-38",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "lpc_tenjin",
+      "scenarioId": "A",
+      "costType": "lodging",
+      "required": false,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "날짜별 숙박가 미확인"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-39",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "lpc_tenjin",
+      "scenarioId": "A",
+      "costType": "taxAndPaymentFee",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "결제 필수 수수료 적용 여부 미확인"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-40",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "lpc_tenjin",
+      "scenarioId": "A",
+      "costType": "certificate",
+      "required": false,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unknown",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "선택/발급불가/미확인 별도. 기본 최저가에 강제 포함 금지"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-41",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "lpc_tenjin",
+      "scenarioId": "B",
+      "costType": "medicine",
+      "required": true,
+      "amount": 99000,
+      "currency": "JPY",
+      "status": "verified",
+      "sourceUrl": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/",
+      "priceBasis": "official_published",
+      "notes": [
+        "공식 12펜 게시가"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-42",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "lpc_tenjin",
+      "scenarioId": "B",
+      "costType": "consultation",
+      "required": true,
+      "amount": 4000,
+      "currency": "JPY",
+      "status": "verified",
+      "sourceUrl": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/",
+      "priceBasis": "official_published",
+      "notes": [
+        "공식 진찰료 또는 해외거주자 초진료"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-43",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "lpc_tenjin",
+      "scenarioId": "B",
+      "costType": "clinicMandatoryFee",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "추가 필수 수수료 부재 확인 안 됨"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-44",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "lpc_tenjin",
+      "scenarioId": "B",
+      "costType": "internationalTransport",
+      "required": true,
+      "amount": null,
+      "currency": "KRW",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "왕복 예약/결제 화면 미확인"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-45",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "lpc_tenjin",
+      "scenarioId": "B",
+      "costType": "koreaLocalTransport",
+      "required": true,
+      "amount": null,
+      "currency": "KRW",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "서울 자택↔공항/항만 왕복 미산정"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-46",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "lpc_tenjin",
+      "scenarioId": "B",
+      "costType": "japanLocalTransport",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "공항/항만↔병원 및 수령지 구간 미확인"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-47",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "lpc_tenjin",
+      "scenarioId": "B",
+      "costType": "delivery",
+      "required": false,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "실제 배송 선택·비용 미확인"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-48",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "lpc_tenjin",
+      "scenarioId": "B",
+      "costType": "lodging",
+      "required": false,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "날짜별 숙박가 미확인"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-49",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "lpc_tenjin",
+      "scenarioId": "B",
+      "costType": "taxAndPaymentFee",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "결제 필수 수수료 적용 여부 미확인"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-50",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "lpc_tenjin",
+      "scenarioId": "B",
+      "costType": "certificate",
+      "required": false,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unknown",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "선택/발급불가/미확인 별도. 기본 최저가에 강제 포함 금지"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-51",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "lpc_tenjin",
+      "scenarioId": "C",
+      "costType": "medicine",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unpriced",
+      "sourceUrl": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/",
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "혼합 C 공식가 미게시"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-52",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "lpc_tenjin",
+      "scenarioId": "C",
+      "costType": "consultation",
+      "required": true,
+      "amount": 4000,
+      "currency": "JPY",
+      "status": "verified",
+      "sourceUrl": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/",
+      "priceBasis": "official_published",
+      "notes": [
+        "공식 진찰료 또는 해외거주자 초진료"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-53",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "lpc_tenjin",
+      "scenarioId": "C",
+      "costType": "clinicMandatoryFee",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "추가 필수 수수료 부재 확인 안 됨"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-54",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "lpc_tenjin",
+      "scenarioId": "C",
+      "costType": "internationalTransport",
+      "required": true,
+      "amount": null,
+      "currency": "KRW",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "왕복 예약/결제 화면 미확인"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-55",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "lpc_tenjin",
+      "scenarioId": "C",
+      "costType": "koreaLocalTransport",
+      "required": true,
+      "amount": null,
+      "currency": "KRW",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "서울 자택↔공항/항만 왕복 미산정"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-56",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "lpc_tenjin",
+      "scenarioId": "C",
+      "costType": "japanLocalTransport",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "공항/항만↔병원 및 수령지 구간 미확인"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-57",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "lpc_tenjin",
+      "scenarioId": "C",
+      "costType": "delivery",
+      "required": false,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "실제 배송 선택·비용 미확인"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-58",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "lpc_tenjin",
+      "scenarioId": "C",
+      "costType": "lodging",
+      "required": false,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "날짜별 숙박가 미확인"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-59",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "lpc_tenjin",
+      "scenarioId": "C",
+      "costType": "taxAndPaymentFee",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "결제 필수 수수료 적용 여부 미확인"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-60",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "lpc_tenjin",
+      "scenarioId": "C",
+      "costType": "certificate",
+      "required": false,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unknown",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "선택/발급불가/미확인 별도. 기본 최저가에 강제 포함 금지"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-61",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "baba_totalcare",
+      "scenarioId": "A",
+      "costType": "medicine",
+      "required": true,
+      "amount": 72000,
+      "currency": "JPY",
+      "status": "derived",
+      "sourceUrl": "https://baba-totalcareclinic.com/jiyu/",
+      "priceBasis": "derived_arithmetic",
+      "notes": [
+        "2펜가×6 산술환산, 12펜 패키지 아님"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-62",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "baba_totalcare",
+      "scenarioId": "A",
+      "costType": "consultation",
+      "required": true,
+      "amount": 2200,
+      "currency": "JPY",
+      "status": "verified",
+      "sourceUrl": "https://baba-totalcareclinic.com/jiyu/",
+      "priceBasis": "official_published",
+      "notes": [
+        "공식 진찰료 또는 해외거주자 초진료"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-63",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "baba_totalcare",
+      "scenarioId": "A",
+      "costType": "clinicMandatoryFee",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "추가 필수 수수료 부재 확인 안 됨"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-64",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "baba_totalcare",
+      "scenarioId": "A",
+      "costType": "internationalTransport",
+      "required": true,
+      "amount": null,
+      "currency": "KRW",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "왕복 예약/결제 화면 미확인"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-65",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "baba_totalcare",
+      "scenarioId": "A",
+      "costType": "koreaLocalTransport",
+      "required": true,
+      "amount": null,
+      "currency": "KRW",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "서울 자택↔공항/항만 왕복 미산정"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-66",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "baba_totalcare",
+      "scenarioId": "A",
+      "costType": "japanLocalTransport",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "공항/항만↔병원 및 수령지 구간 미확인"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-67",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "baba_totalcare",
+      "scenarioId": "A",
+      "costType": "delivery",
+      "required": false,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "실제 배송 선택·비용 미확인"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-68",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "baba_totalcare",
+      "scenarioId": "A",
+      "costType": "lodging",
+      "required": false,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "날짜별 숙박가 미확인"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-69",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "baba_totalcare",
+      "scenarioId": "A",
+      "costType": "taxAndPaymentFee",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "결제 필수 수수료 적용 여부 미확인"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-70",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "baba_totalcare",
+      "scenarioId": "A",
+      "costType": "certificate",
+      "required": false,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unknown",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "선택/발급불가/미확인 별도. 기본 최저가에 강제 포함 금지"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-71",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "baba_totalcare",
+      "scenarioId": "B",
+      "costType": "medicine",
+      "required": true,
+      "amount": 90000,
+      "currency": "JPY",
+      "status": "derived",
+      "sourceUrl": "https://baba-totalcareclinic.com/jiyu/",
+      "priceBasis": "derived_arithmetic",
+      "notes": [
+        "2펜가×6 산술환산, 12펜 패키지 아님"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-72",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "baba_totalcare",
+      "scenarioId": "B",
+      "costType": "consultation",
+      "required": true,
+      "amount": 2200,
+      "currency": "JPY",
+      "status": "verified",
+      "sourceUrl": "https://baba-totalcareclinic.com/jiyu/",
+      "priceBasis": "official_published",
+      "notes": [
+        "공식 진찰료 또는 해외거주자 초진료"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-73",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "baba_totalcare",
+      "scenarioId": "B",
+      "costType": "clinicMandatoryFee",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "추가 필수 수수료 부재 확인 안 됨"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-74",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "baba_totalcare",
+      "scenarioId": "B",
+      "costType": "internationalTransport",
+      "required": true,
+      "amount": null,
+      "currency": "KRW",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "왕복 예약/결제 화면 미확인"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-75",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "baba_totalcare",
+      "scenarioId": "B",
+      "costType": "koreaLocalTransport",
+      "required": true,
+      "amount": null,
+      "currency": "KRW",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "서울 자택↔공항/항만 왕복 미산정"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-76",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "baba_totalcare",
+      "scenarioId": "B",
+      "costType": "japanLocalTransport",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "공항/항만↔병원 및 수령지 구간 미확인"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-77",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "baba_totalcare",
+      "scenarioId": "B",
+      "costType": "delivery",
+      "required": false,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "실제 배송 선택·비용 미확인"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-78",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "baba_totalcare",
+      "scenarioId": "B",
+      "costType": "lodging",
+      "required": false,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "날짜별 숙박가 미확인"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-79",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "baba_totalcare",
+      "scenarioId": "B",
+      "costType": "taxAndPaymentFee",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "결제 필수 수수료 적용 여부 미확인"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-80",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "baba_totalcare",
+      "scenarioId": "B",
+      "costType": "certificate",
+      "required": false,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unknown",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "선택/발급불가/미확인 별도. 기본 최저가에 강제 포함 금지"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-81",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "baba_totalcare",
+      "scenarioId": "C",
+      "costType": "medicine",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unpriced",
+      "sourceUrl": "https://baba-totalcareclinic.com/jiyu/",
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "혼합 C 공식가 미게시"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-82",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "baba_totalcare",
+      "scenarioId": "C",
+      "costType": "consultation",
+      "required": true,
+      "amount": 2200,
+      "currency": "JPY",
+      "status": "verified",
+      "sourceUrl": "https://baba-totalcareclinic.com/jiyu/",
+      "priceBasis": "official_published",
+      "notes": [
+        "공식 진찰료 또는 해외거주자 초진료"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-83",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "baba_totalcare",
+      "scenarioId": "C",
+      "costType": "clinicMandatoryFee",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "추가 필수 수수료 부재 확인 안 됨"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-84",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "baba_totalcare",
+      "scenarioId": "C",
+      "costType": "internationalTransport",
+      "required": true,
+      "amount": null,
+      "currency": "KRW",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "왕복 예약/결제 화면 미확인"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-85",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "baba_totalcare",
+      "scenarioId": "C",
+      "costType": "koreaLocalTransport",
+      "required": true,
+      "amount": null,
+      "currency": "KRW",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "서울 자택↔공항/항만 왕복 미산정"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-86",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "baba_totalcare",
+      "scenarioId": "C",
+      "costType": "japanLocalTransport",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "공항/항만↔병원 및 수령지 구간 미확인"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-87",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "baba_totalcare",
+      "scenarioId": "C",
+      "costType": "delivery",
+      "required": false,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "실제 배송 선택·비용 미확인"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-88",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "baba_totalcare",
+      "scenarioId": "C",
+      "costType": "lodging",
+      "required": false,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "날짜별 숙박가 미확인"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-89",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "baba_totalcare",
+      "scenarioId": "C",
+      "costType": "taxAndPaymentFee",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "결제 필수 수수료 적용 여부 미확인"
+      ]
+    },
+    {
+      "recordId": "gpt12x-cost-90",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-28T14:50:00+09:00",
+      "clinicId": "baba_totalcare",
+      "scenarioId": "C",
+      "costType": "certificate",
+      "required": false,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unknown",
+      "sourceUrl": null,
+      "priceBasis": "not_confirmed",
+      "notes": [
+        "선택/발급불가/미확인 별도. 기본 최저가에 강제 포함 금지"
+      ]
+    }
+  ]
+}
