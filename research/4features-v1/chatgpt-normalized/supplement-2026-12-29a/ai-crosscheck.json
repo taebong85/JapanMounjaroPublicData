@@ -4,11 +4,11 @@
   "checkedAt": "2026-12-29T00:03:54+09:00",
   "baseMainSha": "efabe063b387450db84eb86bc8620aef868983d5",
   "feature": "F1_ai_crosscheck",
-  "recordCount": 5,
+  "recordCount": 6,
   "summary": {
     "consistent": 0,
     "conflicting": 0,
-    "single_source": 4,
+    "single_source": 5,
     "unverified": 1,
     "not_checked": 0
   },
@@ -153,6 +153,27 @@
       "notes": [
         "Official price table effective 2026-12-04: 10mg 12 weeks/12 pens ¥138,000 tax-included.",
         "Official site warns unstable supply; consultation fee and tourist eligibility not confirmed on the official price page."
+      ]
+    },
+    {
+      "recordId": "gpt1229-006",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T00:03:54+09:00",
+      "comparisonKey": {
+        "clinicId": "landg_shinjuku",
+        "branch": "Shinjuku",
+        "city": "Tokyo",
+        "visitorType": "foreign_tourist",
+        "consultationMode": "in_person"
+      },
+      "fieldName": "visitor.officialTouristEligibility",
+      "value": "not_confirmed_on_official_page_reviewed",
+      "currency": null,
+      "status": "unverified",
+      "sourceUrl": "https://landg.or.jp/price/",
+      "evidenceTier": "unknown",
+      "notes": [
+        "Secondary Korean-language guide reports tourist consultation with passport, but official clinic page reviewed confirms price/supply warning only; direct clinic confirmation required."
       ]
     }
   ]
