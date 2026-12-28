@@ -4992,7 +4992,13 @@
         "perPerson": true,
         "optional": true,
         "description": "HOT promotion says optional round-trip premium-seat upgrade for ₩10,000 per person; not included in ₩24,900 base fare."
-      }
+      },
+      "sourceUrl": "https://miracletourresort.com/ferry-deals",
+      "sourceUrls": [
+        "https://miracletourresort.com/ferry-deals",
+        "https://miracletourresort.com/ferry/5451"
+      ],
+      "sourceAgent": "chatgpt"
     }
   ],
   "lastRecheck": {
