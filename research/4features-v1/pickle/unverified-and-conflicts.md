@@ -9,10 +9,10 @@
 
 | 구분 | 값 |
 |---|---|
-| 기능① 대조 레코드 | 5232건 (218곳 × 24필드) — unverified 3607, single_source 1144, not_checked 480, conflicting 1 |
-| 기능② 비용 항목 | 7194건 (218곳 × 3시나리오 × 11항목), 시나리오 요약 654건 — unpriced 453, partial 201 |
-| 기능③ 실행 가능성 | 코리도어 31 · 병원 시나리오 436건 — pending 314, conditional 98, infeasible 22, feasible 2 |
-| 기능④ 가격 검증 | 414건 (실제 결제가 finalPrice 확인 0건 — 전건 null 유지) — listing_observed 32, historical 9, promo_advertised 7, official_published 5, derived_from_official 131, pickle_recorded 186, official_listed 43, official_listed_conflicting 1 |
+| 기능① 대조 레코드 | 5232건 (218곳 × 24필드) — unverified 3586, single_source 1166, not_checked 479, conflicting 1 ※v1.1 후속 반영 |
+| 기능② 비용 항목 | 7194건 (218곳 × 3시나리오 × 11항목), 시나리오 요약 654건 — unpriced 451, partial 203 |
+| 기능③ 실행 가능성 | 코리도어 31 · 병원 시나리오 436건 — pending 316, conditional 98, infeasible 20, feasible 2 (day_trip 2건만; v1.1에서 1박 feasible 2건 pending 정정) |
+| 기능④ 가격 검증 | 414건 (실제 결제가 finalPrice 확인 0건 — 전건 null 유지) — listing_observed 32, historical 9, promo_advertised 7, official_published 10, derived_from_official 129, pickle_recorded 179, official_listed 47, official_listed_conflicting 1 |
 
 ## 2. 충돌(conflicting) 목록
 
@@ -422,6 +422,7 @@
 
 - 기존 `trip-feasibility` mill_clinic_osaka 2 시나리오 `infeasible`("비거주 여행객 처방 불가·운영 중단 기록: unavailable") → 공식 방문객 페이지 확인 후 `feasible`(산술·외국인 가능)로 정정. `actuallyBookable=unverified` 유지.
 - 두 수령 경로를 완전히 분리: 경로 1 방문 진료·당일 수령 / 경로 2 출국 전 온라인 진료·호텔 냉장 배송. 상세: `supplement-2026-12-28/mil-clinic-paths.json`.
+- **v1.1 후속 정정(2026-12-28 11:02 KST)**: 1박 2건(`mill_clinic_osaka__1_night`·`slim_clinic__1_night`)은 참조 코리도어의 2027-03-03 귀국편 시각 미확인으로 `pending` 정정(arithmeticFeasible=null). 당일치기 2건만 `feasible` 유지 — §10 참조.
 
 ### 9-4. 잔존 미확인·상충 (2026-12-28 기준)
 
@@ -434,5 +435,16 @@
 | kyoto 초진료 ¥50,000 이상 시 무료 표기 | 불명확 | "※¥50,000-以上会計の場合 カウンセリング料 無料 診察料" 원문 해석 확인 필요 |
 | MIL 예약 슬롯·현재 재고·실제 처방 승인 | unverified | 12/22 기준 2/2까지 만석(비공식), 2/15~3/3 예약 가능 여부·재고 미확인 |
 | 병원별 6상태(actuallyBookable 등) | unverified | 218곳 전부 `actuallyBookable=unverified`, `complete` 시나리오 0건 → 최저가 순위 없음 (`supplement-2026-12-28/clinic-availability-status.json`) |
-| shimura 12.5mg 가격 | 미기재 | 공식 페이지 10mg까지 — C 시나리오 약값 미확인 유지 |
+| shimura 12.5mg 가격 | 미기재 | 공식 한국 방문객·일반 일본 가격표 모두 10mg까지 — C 시나리오 약값 미확인 유지(12.5mg 이상 가격·처방 조건 미공개) |
+| shimura 12펜 처방 보장 | unconfirmed | 12펜 가격표는 게시되나 담당 의사 판단에 따라 체류 기간 필요량만 처방될 수 있음 — 보장 아님 |
+| shimura 재고·호텔 배송 | unverified | 공식 페이지에 재고·호텔 배송 언급 없음. 클리닉 당일 수령만 공식 확인 |
 | megacli 12.5mg 1펜 | 미기재 | 공식 30日(4본) ¥45,350만 게시(÷4 비정수) → 1펜 미확인 유지 |
+
+## 10. 2026-12-28 v1.1 후속 보완 결과 (잔여 오류 수정·최종 보완 검증)
+
+- 지시: 「PR #34 잔여 오류 수정·최종 보완 검증 지시 v1.1」 · 확인 시각 2026-12-28 10:57~11:02 KST · 상세 `supplement-2026-12-28-followup/issue-resolution.json`·`followup-summary.md`.
+- **① 1박 feasible 오류 정정**: `clinic|mill_clinic_osaka__1_night`·`clinic|slim_clinic__1_night`의 verdict `feasible`→`pending`, arithmeticFeasible `true`→`null`, blockers `[]`→`["귀국편 출발·도착 시각 미확인"]`. 참조 코리도어 `corr-flight-icn-kix-20270302-0303-1night-jinair1450`의 2027-03-03 귀국편 시각이 null(검색 목록에 결합 귀국편 편명·시각 없음)이라 산술 판정 불가. 436 시나리오·31 코리도어 일관성 검사 → 귀국 시각 없는 `feasible` 0건 PASS. 집계 pending 316·conditional 98·infeasible 20·feasible 2.
+- **② Shimura 외국인 이용 상태 정렬**: `niigata_shimura_skin` — 한국 여행객 진료 신청 가능 `true`(4F1-01715), 비거주자 처방 `eligible`(4F1-01716, 의사 판단 조건), 한국어 지원 `true`(4F1-01717), 12펜 처방 보장 `unconfirmed`(4F1-01719), 12.5mg 이상 가격·처방 조건 미공개(4F1-01711~01714, unverified 유지), 재고 `unverified`(4F1-01720), 클리닉 당일 수령 `true`·`pickupStatus=clinic_pickup`(4F1-01723), 호텔 배송 `unverified`(4F1-01724), 배송비 `送料無料`(4F1-01725, 일반 일본 가격표 공식 표기), `prescriptionStatus=doctor_decides`, 예약 방법 공식 웹 예약 폼(4F1-01721). 공식 근거: shimuraskinclinic.jp/beauty/diet/GLP1KOREA.html · /reservation/ · /price/diet-ladysthinhair.html.
+- **③ MIL 비용 분리**: cost-gaps MIL A/B/C delivery(0엔)는 `pickupPathId: "clinic_pickup"` 전용, 호텔 배송비(6박스 이하 ¥2,200·7박스 이상 ¥3,300·홋카이도/오키나와 +¥1,500 conflicting)는 별도 경로로 미포함. localTransfer도 경로 1 전용(경로 2 병원 왕복 이동비 미적용). 합산·중복 계산 0건 PASS.
+- **④ 미해결 5항목**: kyoto_ginza_biyo(외국인 조건 unconfirmed·¥50,000 문구 불명확), mill_clinic_osaka(슬롯·재고 미확인·의사 판단), ecru_clinic_kyoto(채혈 ¥3,300↔¥5,500 conflicting), baba_totalcare(10mg+ 日↔韓 conflicting), panstar_miracle(도크 종료 3/2↔3/3 conflicting·infeasible) — 새 공식 근거 없어 수정 0건(기존 상태 보존).
+- 기존 30개 핵심 보완 대상(A~E) 재변경 0건 · `complete` 0곳 · `lowestCostRanking` null · `finalPrice` 전건 null 유지.

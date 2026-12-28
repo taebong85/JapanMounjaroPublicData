@@ -13,21 +13,21 @@
 
 | 기능 | 산출물 | 규모 | 핵심 수치 |
 |---|---|---|---|
-| ① AI 조사 결과 대조 센터 | `cross-check-records.json` + `cross-check-records/part-01~02.json` | 218곳 × 24필드 = **5232건** | single_source 1161 · unverified 3590 · not_checked 480 · conflicting 1 ※보완 후 |
+| ① AI 조사 결과 대조 센터 | `cross-check-records.json` + `cross-check-records/part-01~02.json` | 218곳 × 24필드 = **5232건** | single_source 1166 · unverified 3586 · not_checked 479 · conflicting 1 ※보완 후(v1.1) |
 | ② 총비용 미확인 항목 해결 센터 | `cost-gaps.json` + `cost-gaps/part-01~05.json` + `cost-gaps/scenario-summaries.json` | 218곳 × 3시나리오 × 11항목 = **7194건** + 요약 **654건** | unpriced 451 · partial 203 · complete 0 ※보완 후 |
-| ③ 일본 원정 실행 가능성 자동 판정 | `trip-feasibility.json` | 코리도어 **31** · 병원 시나리오 **436** (218×2) | pending 314 · conditional 98 · infeasible 20 · feasible 4 ※보완 후 |
+| ③ 일본 원정 실행 가능성 자동 판정 | `trip-feasibility.json` | 코리도어 **31** · 병원 시나리오 **436** (218×2) | pending 316 · conditional 98 · infeasible 20 · feasible 2 ※보완 후(v1.1) |
 | ④ 공개 가격과 실제 결제 가격 검증 | `price-verification.json` | **414건** (항공 31·선박 7·숙박 15·병원약값 201·진찰/증명서 160) | `finalPrice` 전건 **null** · `official_published` 10·`derived_from_official` 129·`official_listed` 47·`pickle_recorded` 179 ※보완 후 |
 
-함께 제출: `report.md`(이 문서) · `unverified-and-conflicts.md` · `recommended-schemas.json` · `sources.json` · `manifest.json` · `supplement-2026-12-28/`(2026-12-28 보완 재검증 7파일).
+함께 제출: `report.md`(이 문서) · `unverified-and-conflicts.md` · `recommended-schemas.json` · `sources.json` · `manifest.json` · `supplement-2026-12-28/`(2026-12-28 보완 재검증 7파일) · `supplement-2026-12-28-followup/`(2026-12-28 v1.1 후속 보완 2파일: `issue-resolution.json`·`followup-summary.md`).
 
-> ※ 2026-12-28 10:02~10:12 KST **보완 재검증(A~D + 6상태)** 을 반영했다. 위 표는 보완 후 수치다. 1~11절 본문의 세부 표 중 일부는 08:33 최초 제출 시점 값이며, 최신 수치·변경 전후는 **12절**과 `manifest.json`을 기준으로 한다.
+> ※ 2026-12-28 10:02~10:12 KST **보완 재검증(A~D + 6상태)** 을 반영했다. 위 표는 보완 후 수치다. 1~11절 본문의 세부 표 중 일부는 08:33 최초 제출 시점 값이며, 최신 수치·변경 전후는 **12절**과 `manifest.json`을 기준으로 한다. 이어서 2026-12-28 11:02 KST **v1.1 후속 보완**(①1박 feasible 정정 · ②Shimura 외국인 이용 상태 정렬 · ③MIL 직접 수령/호텔 배송 비용 분리 · ④미해결 5항목 점검)을 반영했고, 변경 전후는 **13절**을 함께 본다.
 
 **주요 발견 요약**
 
-1. 218곳의 24개 대조 필드 중 Pickle 근거로 값이 확인된 레코드는 1144건(single_source)이고, 3607건은 공식 근거 미확인(unverified), 480건은 미조사(not_checked), 1건은 근거 충돌(conflicting — 슬림클리닉 처방증명서 필수 여부)이다. Muse·GPT 레코드가 아직 없으므로 `consistent` 판정은 0건이다.
+1. 218곳의 24개 대조 필드 중 Pickle 근거로 값이 확인된 레코드는 1166건(single_source)이고, 3586건은 공식 근거 미확인(unverified), 479건은 미조사(not_checked), 1건은 근거 충돌(conflicting — 슬림클리닉 처방증명서 필수 여부)이다. Muse·GPT 레코드가 아직 없으므로 `consistent` 판정은 0건이다.
 2. 시나리오 약값(12펜 기준)이 확인된 곳은 **A(7.5mg) 97곳·B(10mg) 72곳·C(10mg 4펜+12.5mg 8펜) 32곳**이며, 이 중 공식 12펜 패키지 게시가가 아니라 **4펜 공식가×3 등 산술 환산(derived)이 대부분**이다. 단위(1·4·12펜)를 전부 분리하고 `evidenceType`으로 공식/파생/기록을 구분했다.
-3. 11개 비용 항목을 218곳×3시나리오에 점검한 결과 **완전 총액 산정 가능(`complete`) 시나리오는 0건**이다. `unpriced` 453건(약값 자체 미확인), `partial` 201건이며, 미확인 상위 항목은 필수 진료·처방 수수료(654건 전부)·병원 세부 이동비(639건)·증명서(573건)이다.
-4. 실행 가능성 판정은 대부분 `pending`(314/436)이다 — 3/3 검색 목록가만 있고 귀국편 시각·운항 요일이 없는 항공이 대부분이기 때문이다. 시간표까지 갖춘 **인천↔간사이 3/3 당일치기**는 산술 가능(`arithmeticFeasible=true`)으로 계산됐고, 진료시간·외국인 가능이 확인된 **슬림클리닉만 `feasible`**(단, `actuallyBookable=unverified`)이다. 비거주 여행객 처방 불가·폐원 등 **11곳은 `infeasible`**이다.
+3. 11개 비용 항목을 218곳×3시나리오에 점검한 결과 **완전 총액 산정 가능(`complete`) 시나리오는 0건**이다. `unpriced` 451건(약값 자체 미확인), `partial` 203건이며, 미확인 상위 항목은 필수 진료·처방 수수료(654건 전부)·병원 세부 이동비(639건)·증명서(573건)이다.
+4. 실행 가능성 판정은 대부분 `pending`(316/436)이다 — 3/3 검색 목록가만 있고 귀국편 시각·운항 요일이 없는 항공이 대부분이기 때문이다. 시간표까지 갖춘 **인천↔간사이 3/3 당일치기**는 산술 가능(`arithmeticFeasible=true`)으로 계산됐고, 진료시간·외국인 가능이 확인된 **밀(MIL)클리닉·슬림클리닉 2곳만 `feasible`**(단, `actuallyBookable=unverified`)이다. 1박 항공 2건은 귀국편 시각 미확인으로 v1.1에서 `pending`으로 정정했다. 비거주 여행객 처방 불가·폐원 등 **10곳은 `infeasible`**이다.
 5. 2026-12-28 08:17~08:19 KST에 공식 페이지 24곳을 직접 재확인했다(HTTP 200 23곳, 부관훼리 1곳 접속 실패). 가격·정책 변동은 없었고, **이전 Pickle 기록이 없던 池袋東口まめクリニック(beans_ikebukuro)의 공식 가격(4펜 7.5mg ¥38,000, 진찰료 0원, 증명서 ¥10,000)을 신규 확인**했다. 고려훼리 2월 휴항(2/13·2/20), 팬스타 도크(2/11~3/2, 3/3 재개)도 재확인했다.
 
 ## 1. 조사 방법과 독립성
@@ -128,10 +128,10 @@
 
 | 병원 시나리오 판정 | day_trip(0박) | 1_night(1박) |
 |---|---:|---:|
-| feasible | 1 | 1 |
+| feasible | 2 | 0 |
 | conditional | 3 | 95 |
-| pending | 203 | 111 |
-| infeasible | 11 | 11 |
+| pending | 203 | 113 |
+| infeasible | 10 | 10 |
 
 | 코리도어(31) | 건수 |
 |---|---:|
@@ -145,9 +145,9 @@
 | flight / day_trip / conditional | 1 |
 | flight / day_trip / pending | 9 |
 
-- **당일치기 판정이 가능한 곳은 4곳뿐**: 슬림클리닉 `feasible`(인천 07:30→간사이 09:15, 라피트 40분, 10:50 전후 도착 → 11:50 진료 종료, 귀국 18:00편까지 충분), aichi_east_ekimae_chain·ecru_clinic_kyoto·misel_umeda `conditional`(외국인 가능 여부 미확인 또는 공항→도심 가정).
-- **infeasible 11곳**(0박·1박 모두): goto_clinic·hiroshima_junkanki·korea_minyoung_ginza·levios_shinsaibashi·mbd_clinic·mill_clinic_osaka·mm_clinic·modena_tenjin·muse_hiroshima_junkanki·private_skin_umeda·tokyo_silk (비거주 여행객 처방 불가 공지·폐원 등).
-- **pending 이유**: (a) 검색 목록에 귀국편 출발 시각이 없음(항공 day_trip 대부분), (b) 1박 코리도어가 없는 게이트웨이(NRT·SDJ·HIJ 등), (c) 병원 진료시간 미확인, (d) 공항→도심 소요 미확인.
+- **당일치기 판정이 나온 곳은 5곳**: 밀(MIL)클리닉·슬림클리닉 `feasible`(인천 07:30→간사이 09:15, 라피트 40분, 10:50 전후 도착 → 11:50 진료 종료, 귀국 18:00편까지 충분), aichi_east_ekimae_chain·ecru_clinic_kyoto·misel_umeda `conditional`(외국인 가능 여부 미확인 또는 공항→도심 가정).
+- **infeasible 10곳**(0박·1박 모두): goto_clinic·hiroshima_junkanki·korea_minyoung_ginza·levios_shinsaibashi·mbd_clinic·mm_clinic·modena_tenjin·muse_hiroshima_junkanki·private_skin_umeda·tokyo_silk (비거주 여행객 처방 불가 공지·폐원 등). **1박은 추가로 mill_clinic_osaka·slim_clinic 2곳이 `feasible`에서 `pending`으로 정정**(귀국편 시각 미확인).
+- **pending 이유**: (a) 검색 목록에 귀국편 출발 시각이 없음(항공 day_trip 대부분), (b) 1박 코리도어가 없는 게이트웨이(NRT·SDJ·HIJ 등), (c) 병원 진료시간 미확인, (d) 공항→도심 소요 미확인, (e) 1박 항공의 귀국편 시각 미확인(3/2→3/3 Jin Air 결합 귀국편 등).
 - **선박**: 부산↔하카타 고려훼리(2/16→17, ₩372,510, `conditional`) — 2월 부산 출항 휴항 2/13·2/20, 하카타 출항 2/14·2/21(2026-12-28 공식 확인). 부산↔시모노세키 부관훼리(₩309,812 / 얼리버드 ₩156,000, `conditional`). 부산↔오사카 팬스타는 도크(2/11~3/2, 3/3 재개)로 **infeasible**. 부산↔쓰시마는 왕복 운임 미확인 `pending`(대면 처방 클리닉도 미확인). JR비틀(하카타)은 운항 중단 `infeasible`. 동해↔사카이미나토 2박 `conditional`.
 - **온라인 전용 19곳**: day_trip `pending`(당일 수령 불가·수령 도시 미확인), 1_night `conditional`(배송 소요일 1~6일로 1박 부족 가능).
 - 게이트웨이별 병원 수: KIX 28 · NRT 39 · SDJ 13 · YGJ 11 · OKA 10 · NGO 9 · HIJ 9 · CTS 9 · OKJ 9 · FUK 6 · KOJ 6 · TAK 5 · KMJ 5 · MYJ 4 · KMQ 4 · NGS 4 · KIJ 4 · OIT 4 · FSZ 4 · AOJ 3 · KMI 3 · TKS 3 · HNA 5 · SHIMONOSEKI-PORT 2 · ONLINE 19.
@@ -272,6 +272,7 @@
 ### 12.3 C. MIL 클리닉 (mill_clinic_osaka) 수령 경로 2종 분리 — 공식 방문객 페이지
 
 - 전제 정정: 기존 `trip-feasibility`의 `infeasible`·"비거주 여행객 처방 불가·운영 중단 기록: unavailable"은 pickle-history `latestStatus=unavailable`(예약 가능 여부)을 비거주자 처방 불가로 일반화한 것. 공식 FAQ "일본 비거주 외국인도 처방받을 수 있나요? **네**, 외국인도 의사의 진료 후 처방받으실 수 있습니다." → 2 시나리오 `feasible`(산술 가능·외국인 가능), `actuallyBookable=unverified` 유지.
+- **v1.1 정정(2026-12-28 11:02 KST)**: 위 '2 시나리오 feasible' 중 1박(`clinic|mill_clinic_osaka__1_night`)은 참조 코리도어의 2027-03-03 귀국편 시각이 null(검색 목록에 결합 귀국편 편명·시각 미표시)이라 산술 계산 불가 → `pending`·`arithmeticFeasible=null`·`blockers=['귀국편 출발·도착 시각 미확인']`으로 정정. 당일치기(`clinic|mill_clinic_osaka__day_trip`)만 `feasible` 유지. 같은 사유로 `clinic|slim_clinic__1_night`도 `pending` 정정(13절).
 - **경로 1 — 방문 진료·당일 수령(클리닉 수령 플랜)**: 사전 온라인 진료 불요 · 웹 예약 필요 · 국적 무관 의사 판단 · **신분증·진단서 불요**(한국어 방문객 페이지) · 재고 있으면 당일 수령 · 평일 원칙 매영업일 입고, 10박스 이상/12.5mg 이상은 방문 전 LINE 사전 문의(예약금 10,000~40,000엔, 취소 시 원칙 전액 취소 수수료), 일요일 오후·공휴일 오후 품절 위험 · 배송비 0 · 진찰료 0 · 4박스 이상 처방증명서 무료 · 12펜(6박스) 7.5mg ¥88,000·10mg ¥118,000·12.5mg ¥157,000·15mg ¥196,000.
 - **경로 2 — 출국 전 온라인 진료 후 호텔 배송(호텔 배송 플랜)**: 출국 전 온라인 진료(Google Meet, 日·英) · **진료 시작 시 여권 사진면 제시** · 출국 전 카드 결제(1회 10만엔 한도, 분할 가능, Visa/Mastercard) · 사가와 익스프레스 냉장 배송 · **호텔에 냉장 의약품 배송 사전 연락 필수**, Airbnb·프런트 상시 아님 조건부 · **수취인 이름 = 호텔 예약자 이름** · 결제 후 통상 1~2영업일 발송·약 1~2일, 수령 약 1주 전 완료 권장(당일 배송은 간사이 일부 별도) · 배송비 6박스 이하 ¥2,200·7박스 이상 ¥3,300 · 12펜 실효 합계 7.5mg **¥90,200**·10mg ¥120,200·12.5mg ¥159,200·15mg ¥198,200.
 - 공통: **1박스 = 2펜**, 최대 24박스(48펜), 정기구독은 일본 거주자 전용(여행객 해당 없음), 의사 판단·재고 조건, 현재 용량 연속 처방 가능.
@@ -291,7 +292,7 @@
 - 분포: visitorPolicy eligible_verified 9·eligible_recorded 17·not_eligible 4·unconfirmed 143·not_checked 45 / appointmentStatus 대부분 booking_channel_known_slot_unverified·unverified(slim은 2월 예약 미오픈) / stockStatus 기록 있음 16·미확인 202 / prescriptionStatus doctor_decides(외국인 가능 확인 병원)·미확인 / pickupStatus clinic_pickup 18·hotel_delivery 11·둘 다 2·unverified 187 / **actuallyBookable 전 218곳 unverified**.
 - 완전한 총비용(`complete`) 시나리오 **0건** → **최저가 순위 미작성**(`lowestCostRanking: null`).
 
-### 12.6 보완 후 수치 (변경 전 → 후)
+### 12.6 보완 후 수치 (10:12 KST 보완 직후 — 변경 전 → 후; 이후 v1.1 변경은 13절)
 
 | 항목 | 변경 전 | 변경 후 |
 |---|---:|---:|
@@ -320,3 +321,82 @@
 14. https://minamitama-clinic.com/contents/kyouto-mounjaro/ — 제3자 칼럼(기존 잘못된 398,320 출처 확인용, 공식 근거로 미사용) (200)
 
 `officialSources` 247 → **261건**(14건 추가), `sources.json` 갱신.
+
+## 13. 2026-12-28 v1.1 후속 보완 — 잔여 오류 수정·최종 보완 검증
+
+- 실행: 지시 「PR #34 잔여 오류 수정·최종 보완 검증 지시 v1.1」 · 확인 시각 **2026-12-28 10:57~11:02 KST**
+- 기준: 직전 Pickle 커밋 `dbf7cbf55bfdb0d8adf7c26ec811fad43c920211` → 최신 main `7219734e21d0f8b8f7ac88c0b70a671d478f5066`을 `git merge --no-ff origin/main`으로 충돌 없이 동기화(기존 PR #34 파일·커밋 보존).
+- 신규 산출물: `supplement-2026-12-28-followup/issue-resolution.json`(이슈 29건: 수정 24·무변경 5, 필수 14필드 전부 포함) · `supplement-2026-12-28-followup/followup-summary.md`
+- 원칙: 기존 30개 핵심 보완 대상(A~E) 재조사·재변경 0건 · `supplement-2026-12-28/change-records.json`(40건) 삭제 없음 · `data/`·루트 `manifest.json`·앱·UI·APK 변경 0줄.
+
+### 13.1 ① 1박 일정 feasible 판정 오류 수정
+
+| 시나리오 | 수정 전 | 수정 후 |
+|---|---|---|
+| `clinic\|mill_clinic_osaka__1_night` | verdict `feasible` · arithmeticFeasible `true` · blockers `[]` | verdict **`pending`** · arithmeticFeasible **`null`** · actuallyBookable `unverified` · blockers **`["귀국편 출발·도착 시각 미확인"]`** |
+| `clinic\|slim_clinic__1_night` | 동일 | 동일 |
+
+- 참조 코리도어 `corr-flight-icn-kix-20270302-0303-1night-jinair1450`의 귀국편(2027-03-03) `departureTime`·`arrivalTime`이 null. 진에어 KIX→ICN 3/3 정기편 후보(LJ314·LJ316·LJ330·LJ356·LJ368·LJ384)는 공개 시간표에서 보이나 검색 목록의 '최저 결합 귀국편' 편명이 특정되지 않아 정확한 귀국 시각은 미확인.
+- 자동 일관성 검사: 436개 시나리오·31개 코리도어에서 **귀국 시각이 없는 `feasible` 시나리오 0건 PASS**. 잔여 `feasible` 2건은 3/3 당일치기(`mill_clinic_osaka`·`slim_clinic`, 07:30 출발·18:00 귀국 검색 관측 기록 보존, 실제 좌석·운항 요일 미확인 유지).
+- 집계: pending 314→**316** · conditional 98 · infeasible 20 · feasible 4→**2** (1_night|pending 111→113 · 1_night|feasible 2→0). `judgmentRules.returnTimeRule20261228_followup` 추가.
+
+### 13.2 ② Shimura(`niigata_shimura_skin`) 외국인 이용 상태 정렬
+
+- 공식 근거: https://www.shimuraskinclinic.jp/beauty/diet/GLP1KOREA.html · https://www.shimuraskinclinic.jp/reservation/ · https://www.shimuraskinclinic.jp/price/diet-ladysthinhair.html
+- `clinic-availability-status.json`과 `cross-check-records/part-01.json`을 6개 항목에서 일치(상세 표는 `followup-summary.md` §3·`issue-resolution.json` FUP-20261228-02-01~02-12):
+  1. 한국 여행객 진료 신청 가능: `true` (`4F1-01715` unconfirmed→true, official_page)
+  2. 외국인 방문객 진료·예약 조건: `nonResidentPrescription=eligible` (`4F1-01716` unconfirmed→eligible) · 예약 방법 공식 웹 예약 폼으로 갱신(`4F1-01721`)
+  3. 처방 여부·용량·수량은 의사 판단: `prescriptionStatus=doctor_decides` (`unverified`→`doctor_decides`, 보장 표현 없음)
+  4. 12펜 처방 보장 여부: `twelvePensAvailable=unconfirmed` (`4F1-01719` null/not_checked→unconfirmed) — 12펜 가격표는 게시되나 체류 기간 필요량만 처방될 수 있음
+  5. 12.5mg 이상 가격·처방 조건: 미공개(공식 가격표 10mg까지) — `4F1-01711~01714` unverified 유지 + sourceUrl·checkedAt 갱신
+  6. 재고·수령: 재고 `unverified`, 클리닉 당일 수령 `true`(`pickupStatus=clinic_pickup`), 호텔 배송 `unverified`, 배송비 `送料無料`(일반 일본 가격표 공식 표기)
+- 요약 집계: single_source 1161→**1166** · unverified 3590→**3586** · not_checked 480→**479** · conflicting 1 / official_page 93→**100** · pickle_record 633→**631** · none 4029→**4024** / prescriptionStatus doctor_decides 25→**26** · pickupStatus clinic_pickup 18→**19**.
+- 기존 12펜 약가 수정(Shimura A ¥137,280 · B ¥179,520) 재등록·재계산 없음.
+
+### 13.3 ③ MIL 직접 수령·호텔 배송 비용 분리
+
+- `cost-gaps/part-01.json`의 MIL A/B/C `delivery`(amount 0 · not_applicable)는 `pickupPathId: "clinic_pickup"` · `pathScopeOnly: true` 전용으로 명시. `excludedAlternativePath`에 호텔 배송 경로 비용(6박스 이하 ¥2,200·7박스 이상 ¥3,300·홋카이도/오키나와 +¥1,500 conflicting)을 `includedInThisRecord: false`로 병기.
+- MIL A/B/C `localTransfer`(null·unverified)도 `pickupPathId: "clinic_pickup"` 전용 — 경로 2(호텔 배송)는 병원 방문 없음으로 병원 왕복 이동비 미적용.
+- `mil-clinic-paths.json`에 `pickupPathId`(path1=`clinic_pickup`, path2=`hotel_delivery`)·`costGapRefs20261228`·`costSeparation20261228Followup` 추가(경로 2 조건: 출국 전 온라인 진료·여권 사진면 제시·사전 카드 결제·호텔 사전 연락·수취인=호텔 예약자·사가와 냉장 배송, 12펜=6박스=2펜×6, 실효 합계 경로1 7.5mg ¥88,000~15mg ¥196,000 / 경로2 ¥90,200~¥198,200).
+- 검증: `pathsCombinedInAnyTotal: 0` · `doubleCountedDeliveryFee: 0` · `doubleCountedHospitalTransfer: 0` — 두 경로 합산/중복 계산 0건 PASS. cost-gaps 금액·상태·건수 변화 없음.
+- `recommended-schemas.json`: `feature2CostGapItem.properties.pickupPathId`(optional) · `feature2OptionalPickupPathFields` · `proposedCollections[supplementFollowup]` 추가.
+
+### 13.4 ④ 미해결 5항목 최종 상태 점검 (새 공식 근거 없음 → 수정 0건)
+
+| 항목 | 최종 상태 | 재확인 결과 |
+|---|---|---|
+| `kyoto_ginza_biyo` 외국인 조건·¥50,000 이상 상담료 문구 | `visitorPolicy unconfirmed` · 문구 불명확 유지 | 공식 가격표에 외국인 문구 없음 · `※¥50,000-以上会計の場合 カウンセリング料 無料 診察料` 행 그대로 |
+| `mill_clinic_osaka` 예약 슬롯·용량별 재고·의사 처방 결정 | 슬롯·재고 `unverified` 유지 · 처방 `doctor_decides` | 공식 페이지에 실시간 슬롯·재고 없음 · 의사 판단 문구 확인 |
+| `ecru_clinic_kyoto` 채혈 ¥3,300 vs ¥5,500 | **`conflicting` 유지** | 영문 공식 ¥3,300 ↔ 일본어 공식 ¥5,500 |
+| `baba_totalcare` 10mg+ 재고·LINE 상담 정책 | **`conflicting` 유지** | 일본어 공식 '재고 없음→LINE 상담' ↔ 한국어 공식 '예약 페이지 예약·재고에 따라 준비 시간' |
+| `panstar_miracle` 도크 종료 3/2 vs 3/3 | **`conflicting` 유지** · 코리도어 `infeasible` 유지 | 영문 공지(12/08): 2/11~3/2, 3/3 재개 ↔ 일본어 공식(12/24): 2/11~3/3 |
+
+### 13.5 v1.1 후속 수치 (11:02 KST 기준)
+
+| 항목 | v1.1 전 | v1.1 후 |
+|---|---:|---:|
+| 기능① evidenceStatus: single_source / unverified / not_checked / conflicting | 1161 / 3590 / 480 / 1 | **1166 / 3586 / 479 / 1** |
+| 기능① evidenceType: official_page / pickle_record / none | 93 / 633 / 4029 | **100 / 631 / 4024** |
+| 기능③ 판정: pending / conditional / infeasible / feasible | 314 / 98 / 20 / 4 | **316 / 98 / 20 / 2** |
+| 귀국 시각 없는 feasible 시나리오 | 2 | **0** |
+| availability prescriptionStatus: doctor_decides / unverified | 25 / 193 | **26 / 192** |
+| availability pickupStatus: clinic_pickup / unverified | 18 / 187 | **19 / 186** |
+| `complete` 병원 / `lowestCostRanking` / `finalPrice` null | 0 / null / 414 | **0 / null / 414 (유지)** |
+
+### 13.6 v1.1 후속 확인 출처 (16건, `sources.json` `recheck2026_12_28_1100`)
+
+- Shimura 공식 3페이지(GLP1KOREA.html · reservation/ · price/diet-ladysthinhair.html)
+- 미해결 점검: kyoto-sclinic.com/price-page/ · ecru-clinic.com/mounjaro-en/ · ecru-clinic.com/menu/mounjaro/ · baba-totalcareclinic.com/private-practice/ · fukuoka-medicaldiet.jp/ko/ · panstarcruise.com/support/notice/321 · panstar.jp · milc.info/mnj/inbmnj/inbmnj-ko.html
+- Jin Air 귀국편 확인 시도: jinair.com · 트립닷컴 1박 검색 목록 URL · tto-korea.net/jinair/ · flight.info/LJ314 · flight.mustarddata.com/airlines/jin-air/routes/KIX-ICN/ (공개 시간표 참고, 정확한 귀국편 특정 아님)
+
+### 13.7 최종 검증
+
+| 검증 | 결과 |
+|---|---|
+| 전체 JSON 파싱·중복 ID 0·필수 필드 누락 0 | PASS (25개 파일, `issue-resolution.json` 29건 × 14필드) |
+| 기존 스키마 호환·각 JSON < 1MiB | PASS |
+| 귀국 시각 없는 `feasible` 0건 · 경로별 배송비 합산/중복 0건 | PASS |
+| `complete` 0곳 · `lowestCostRanking` null · `finalPrice` 전건 null | PASS |
+| 개인정보·중국·Gemini·실제 지출·영수증·예약번호 | 0건 |
+| `manifest.json` 파일 목록(23→25)·크기·SHA-256 재생성 · GitHub raw URL 재검증 | PASS |
+| main 직접 수정·병합 | 없음(브랜치에 `origin/main` 병합만 수행) |
