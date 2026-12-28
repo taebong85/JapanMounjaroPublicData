@@ -566,11 +566,11 @@
       "required": true,
       "amount": 4000,
       "currency": "JPY",
-      "status": "verified",
+      "status": "conditional",
       "sourceUrl": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/",
-      "priceBasis": "official_published",
+      "priceBasis": "official_published_conditional_applicability",
       "notes": [
-        "공식 진찰료 또는 해외거주자 초진료"
+        "¥4,000은 해외거주자 초진료 공식 게시가. 단기 방문객에게 같은 분류가 적용되는지는 미확인."
       ]
     },
     {
@@ -736,11 +736,11 @@
       "required": true,
       "amount": 4000,
       "currency": "JPY",
-      "status": "verified",
+      "status": "conditional",
       "sourceUrl": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/",
-      "priceBasis": "official_published",
+      "priceBasis": "official_published_conditional_applicability",
       "notes": [
-        "공식 진찰료 또는 해외거주자 초진료"
+        "¥4,000은 해외거주자 초진료 공식 게시가. 단기 방문객에게 같은 분류가 적용되는지는 미확인."
       ]
     },
     {
@@ -906,11 +906,11 @@
       "required": true,
       "amount": 4000,
       "currency": "JPY",
-      "status": "verified",
+      "status": "conditional",
       "sourceUrl": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/",
-      "priceBasis": "official_published",
+      "priceBasis": "official_published_conditional_applicability",
       "notes": [
-        "공식 진찰료 또는 해외거주자 초진료"
+        "¥4,000은 해외거주자 초진료 공식 게시가. 단기 방문객에게 같은 분류가 적용되는지는 미확인."
       ]
     },
     {
