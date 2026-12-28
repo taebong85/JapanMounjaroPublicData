@@ -4739,13 +4739,13 @@
       "officialSourceUrl": null,
       "bookingPageUrl": "https://miracletourresort.com/ferry/5451",
       "thirdPartyListingUrl": "https://miracletourresort.com/ferry-deals",
-      "dealValidityAndTerms": "성인 1인 왕복 표시 운임 ₩24,900, 2027-02-16 당일 부산→히타카츠 08:40 출발·히타카츠 16:40 출발. TAX 별도이며 예약 시 자동 계산. 예약 후 24시간 내 결제 문구 확인. 좌석 재고·최종 결제금액·수하물·취소조건 미확인.",
+      "dealValidityAndTerms": "성인 1인 왕복 표시 운임 ₩24,900, 2027-02-16 당일 부산→히타카츠 08:40 출발·히타카츠 16:40 출발. TAX 별도이며 예약 시 자동 계산. 왕복 프리미엄석 업그레이드 ₩10,000/인 선택 가능(기본운임에 미포함). 예약 후 24시간 내 결제 문구 확인. 좌석 재고·최종 결제금액·수하물·취소조건 미확인.",
       "linkedClinicCities": [],
       "tripType": "day_trip",
       "seoulTransitCostKrw": null,
       "japanLocalTransitKrw": null,
       "estimatedTotalWithTransitKrw": null,
-      "notes": "제3자 리셀러의 날짜 지정 왕복 운임 관측. 왕복 기본운임은 확인되었지만 세금 포함 결제 총액·좌석 가능 여부는 미확인. 쓰시마 내 마운자로 진료기관/수령 연계는 확인되지 않아 병원 여행 총액 후보에는 미포함.",
+      "notes": "제3자 리셀러의 날짜 지정 왕복 운임 관측. 왕복 기본운임은 확인되었지만 세금 포함 결제 총액·좌석 가능 여부는 미확인. 프리미엄석 업그레이드는 선택 추가요금이며 기본가에 포함하지 않는다. 쓰시마 내 마운자로 진료기관/수령 연계는 확인되지 않아 병원 여행 총액 후보에는 미포함.",
       "bookingStageChecked": "date_specific_reseller_listing_page_only",
       "finalBookingPriceVerified": false,
       "availabilityStatus": "unverified",
@@ -4755,6 +4755,12 @@
         "seat": "unverified",
         "mandatoryFees": "TAX excluded; amount unknown",
         "cancellation": "unverified"
+      },
+      "optionalExtras": {
+        "roundTripPremiumSeatUpgradeKrw": 10000,
+        "perPerson": true,
+        "optional": true,
+        "description": "HOT promotion says optional round-trip premium-seat upgrade for ₩10,000 per person; not included in ₩24,900 base fare."
       }
     }
   ],

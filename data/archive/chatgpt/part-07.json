@@ -274,9 +274,11 @@
           "datasetDisposition": "not added to rankable transportDeals because final checkout total, taxes, fare direction and live seat availability are not verified; preserve as candidate observation only",
           "clinicLink": "none; Tsushima has no verified clinic pickup/clinic connection in this observation",
           "roundTripPricePerPersonKrw": 24900,
-          "dealIndex": "https://miracletourresort.com/ferry-deals"
+          "dealIndex": "https://miracletourresort.com/ferry-deals",
+          "optionalSeatUpgradeKrw": 10000,
+          "optionalSeatUpgradeStatus": "optional_round_trip_premium_seat_upgrade_per_person_not_in_base_fare"
         },
-        "notes": "날짜별 특가 목록이 성인 1인 왕복 ₩24,900임을 명시해 운임 방향을 왕복으로 정정했다. TAX 별도이며 실제 좌석·세금 포함 결제 총액·수하물·취소조건은 미확인. 신규 deal 레코드는 unverified/listing_observed로 transportDeals에 추가하되 complete 총액 순위에는 넣지 않는다."
+        "notes": "날짜별 특가 목록이 성인 1인 왕복 ₩24,900임을 명시해 운임 방향을 왕복으로 확인했다. 예약 상세 페이지에는 왕복 프리미엄석 업그레이드 ₩10,000/인 선택 옵션이 별도로 표시되며 기본 운임에 포함되지 않는다. TAX 별도, 실제 좌석·세금 포함 결제 총액·수하물·취소조건은 미확인. 신규 deal은 unverified/listing_observed로 저장하며 complete 총액 순위에는 넣지 않는다."
       },
       {
         "recordId": "CHATGPT-RH-0039",
@@ -481,12 +483,14 @@
           "2027-02-16 Busan-Hitakatsu same-day listing with 08:40 outbound and 16:40 return departure",
           "deal index explicitly labels adult one-person round-trip fare ₩24,900",
           "taxes and fuel surcharge are separate and calculated during booking",
-          "date-specific booking form/button visible and payment within 24 hours after reservation stated"
+          "date-specific booking form/button visible and payment within 24 hours after reservation stated",
+          "booking page shows optional round-trip premium-seat upgrade at ₩10,000 per person, separate from the base fare"
         ],
         "limitations": [
           "third-party reseller, not carrier official fare page",
           "final tax-included checkout total and live seat availability not verified",
-          "baggage and cancellation/change terms not verified"
+          "baggage and cancellation/change terms not verified",
+          "optional premium-seat upgrade is not mandatory and not included in base fare"
         ],
         "status": "round_trip_base_fare_observed_final_checkout_unverified",
         "alternateUrls": [
