@@ -6,7 +6,7 @@
   "part": 7,
   "totalParts": 7,
   "recordType": "object",
-  "recordCount": 10,
+  "recordCount": 14,
   "records": {
     "clinics": [
       {
@@ -271,6 +271,79 @@
           "clinicLink": "none; Tsushima has no verified clinic pickup/clinic connection in this observation"
         },
         "notes": "기존 transportDeals의 2027-02-16 부산-히타카츠 운항 시간표와 다른 제3자 예약목록 가격 관측이다. 기존 운임을 덮어쓰지 않고 별도 후보로 보존한다. ¥/KRW 환산·세금·항만비·수하물·취소조건은 임의 보정하지 않았다."
+      },
+      {
+        "recordId": "CHATGPT-RH-0039",
+        "entityId": "fx_jpy_krw_kita_20261228",
+        "entityName": "KITA/KB 2026-12-28 JPY/KRW live rate observation",
+        "category": "fx_freshness_observation",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-28T10:56:02+09:00",
+        "sourceUrl": "https://www.kita.net/cmmrcInfo/ehgtGnrlzInfo/rltmEhgt.do?logGb=A9400_20260427",
+        "status": "official_market_aggregator_current_rate_observed_source_time_not_displayed",
+        "verificationLevel": "direct_public_kita_rate_page",
+        "currentValue": {
+          "effectiveDate": "2026-12-28",
+          "currencyPair": "JPY/KRW",
+          "baseAmount": 100,
+          "quoteAmountKrw": 824.85,
+          "rateType": "KB국민은행 매매기준율 55회차",
+          "displayedChangeKrwPer100Jpy": -1.94,
+          "sourceQuoteTime": "not displayed",
+          "validUntil": null,
+          "priorMainBaseline": {
+            "ratePer100Jpy": 826.79,
+            "source": "1KOOK 2026-12-27 20:07:32+09:00"
+          },
+          "comparison": "different source/round basis; retain as separate observation and do not overwrite prior baseline"
+        },
+        "notes": "KITA live page shows 2026-12-28 KB 55th round at 100 JPY=KRW 824.85. Exact quote time is not shown; checkedAt and quote time are not conflated."
+      },
+      {
+        "recordId": "CHATGPT-RH-0040",
+        "entityId": "airfare_monthly_indicative_202702_sel_fuk_kix",
+        "entityName": "Skyscanner February 2027 monthly cheapest-date indicative fares — Seoul to Fukuoka/Osaka",
+        "category": "flight_monthly_indicative_price_observation",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-28T10:56:02+09:00",
+        "sourceUrl": "https://skyscanner.net/g/referrals/v1/flights/home?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app",
+        "sourceUrls": [
+          "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=SEL&destination=FUK&outboundDate=2027-02-09&cabinclass=economy&inboundDate=2027-02-17&locale=ko-KR&currency=KRW&market=KR",
+          "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=SEL&destination=KIX&outboundDate=2027-02-11&cabinclass=economy&inboundDate=2027-02-24&locale=ko-KR&currency=KRW&market=KR"
+        ],
+        "status": "indicative_monthly_quotes_found_but_cheapest_outbound_dates_outside_requested_window",
+        "verificationLevel": "skyscanner_monthly_cheapest_date_indicator_not_checkout",
+        "currentValue": {
+          "market": "KR",
+          "locale": "ko-KR",
+          "month": "2027-02",
+          "currency": "KRW",
+          "isReturn": true,
+          "selFuk": {
+            "lowestReturnedQuoteKrw": 250143,
+            "carrier": "Air Busan",
+            "direct": true,
+            "outboundDate": "2027-02-09",
+            "inboundDate": "2027-02-17",
+            "tripDurationDays": 8,
+            "outboundOutsideRequestedWindow": true
+          },
+          "selKix": {
+            "lowestReturnedQuoteKrw": 259856,
+            "carrier": "Peach",
+            "direct": true,
+            "outboundDate": "2027-02-11",
+            "inboundDate": "2027-02-24",
+            "tripDurationDays": 13,
+            "outboundOutsideRequestedWindow": true
+          },
+          "targetWindow": "2027-02-15 through 2027-03-03",
+          "targetWindowUsableQuoteFound": false,
+          "checkoutPriceVerified": false,
+          "baggageAndMandatoryFeesVerified": false,
+          "datasetDisposition": "do not add to target-window transportDeals or total-cost ranking; monthly cheapest results returned outbound dates before 2027-02-15"
+        },
+        "notes": "Skyscanner monthly cheapest-date search is indicative, not booking checkout. Both cheapest surfaced outbound dates precede the project window; no eligible target-window fare change is inferred."
       }
     ],
     "sourceHistory": [
@@ -406,6 +479,49 @@
           "Fare direction not unambiguously stated as final round-trip total"
         ],
         "status": "listing_observed_not_final_booking_verified"
+      },
+      {
+        "sourceRecordId": "CHATGPT-SRC-0052",
+        "entityId": "fx_jpy_krw_kita_20261228",
+        "entityName": "KITA — 2026-12-28 live JPY/KRW rate, KB 55th round",
+        "sourceType": "kita_live_exchange_aggregate",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-28T10:56:02+09:00",
+        "sourceUrl": "https://www.kita.net/cmmrcInfo/ehgtGnrlzInfo/rltmEhgt.do?logGb=A9400_20260427",
+        "verificationLevel": "direct_public_rate_page",
+        "factsVerified": [
+          "2026-12-28 page shows JPY 100 = KRW 824.85",
+          "KB Kookmin Bank 55th round",
+          "displayed day-over-day change -KRW 1.94 per JPY 100"
+        ],
+        "limitations": [
+          "exact quote timestamp not displayed",
+          "different source from prior 1KOOK baseline; do not overwrite without same-source comparison"
+        ],
+        "status": "accessible_current_observation"
+      },
+      {
+        "sourceRecordId": "CHATGPT-SRC-0053",
+        "entityId": "airfare_monthly_indicative_202702_sel_fuk_kix",
+        "entityName": "Skyscanner — February 2027 monthly cheapest-date fare indicators",
+        "sourceType": "skyscanner_monthly_indicative_price_search",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-28T10:56:02+09:00",
+        "sourceUrl": "https://skyscanner.net/g/referrals/v1/flights/home?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app",
+        "alternateUrls": [
+          "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=SEL&destination=FUK&outboundDate=2027-02-09&cabinclass=economy&inboundDate=2027-02-17&locale=ko-KR&currency=KRW&market=KR",
+          "https://skyscanner.net/g/referrals/v1/flights/day-view?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_mcp_app&origin=SEL&destination=KIX&outboundDate=2027-02-11&cabinclass=economy&inboundDate=2027-02-24&locale=ko-KR&currency=KRW&market=KR"
+        ],
+        "verificationLevel": "partner_monthly_cheapest_date_indicative",
+        "factsVerified": [
+          "SEL-FUK direct Air Busan monthly low quote KRW 250,143 for 2027-02-09 to 2027-02-17",
+          "SEL-KIX direct Peach monthly low quote KRW 259,856 for 2027-02-11 to 2027-02-24"
+        ],
+        "limitations": [
+          "both outbound dates precede 2027-02-15 target start",
+          "not a live checkout total; baggage, tax and mandatory fees not verified"
+        ],
+        "status": "monthly_indicator_not_usable_for_target_window_ranking"
       }
     ]
   }
