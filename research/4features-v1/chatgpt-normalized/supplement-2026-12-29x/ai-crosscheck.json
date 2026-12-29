@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "1.2.0",
+  "sourceAgent": "chatgpt",
+  "checkedAt": "2026-12-29T23:58:24+09:00",
+  "baseMainSha": "48ecd33dda19779dbba22df61922fe5447ae11b1",
+  "feature": "F1_ai_crosscheck",
+  "recordCount": 1,
+  "summary": {
+    "consistent": 0,
+    "conflicting": 0,
+    "single_source": 1,
+    "unverified": 0,
+    "not_checked": 0
+  },
+  "records": [
+    {
+      "recordId": "gpt-v12-20261229-pmda-safety-001",
+      "comparisonKey": {
+        "clinicId": null,
+        "canonicalProviderId": null,
+        "branch": null,
+        "city": null,
+        "feature": "F1",
+        "domain": "drug_safety_label",
+        "fieldName": "tirzepatide_precautions_revision",
+        "dose": null,
+        "pens": null,
+        "prescriptionDuration": null,
+        "consultationMode": null,
+        "pickupMode": null,
+        "travelDate": null,
+        "routeId": null,
+        "currency": null,
+        "priceBasis": null,
+        "checkedAt": "2026-12-29T23:58:24+09:00"
+      },
+      "value": {
+        "revisionDate": "2026-12-23",
+        "importantPrecautions": [
+          "acute kidney injury",
+          "malnutrition",
+          "ketoacidosis",
+          "Mallory-Weiss syndrome",
+          "non-arteritic anterior ischemic optic neuropathy"
+        ],
+        "seriousAdverseReactions": [
+          "severe decreased appetite",
+          "diarrhea",
+          "vomiting"
+        ]
+      },
+      "currency": null,
+      "status": "single_source",
+      "sourceUrl": "https://www.pmda.go.jp/files/000284084.pdf",
+      "evidenceTier": "official_primary",
+      "notes": "PMDA official notice directly opened. It expressly includes tirzepatide among GIP/GLP-1 agents. This is a drug-safety label observation, not a clinic eligibility or prescribing-policy finding. No exact-key Pickle/Muse observation located in this run; therefore not marked consistent or conflicting. PMDA says NAION causality is not clear; do not imply causation."
+    }
+  ]
+}
