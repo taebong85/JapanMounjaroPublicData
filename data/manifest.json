@@ -870,12 +870,12 @@
       "part": 8,
       "totalParts": 8,
       "recordCount": 16,
-      "bytes": 12578,
-      "sha256": "9a7f51727cea48bfd5c12f2775cc5d97dc2acb1b3966b8e565453e470564ab04"
+      "bytes": 17853,
+      "sha256": "0d36585d83236ca95092d776a11412c62bf7aee8a7635a6bdd590a2b2bfbbcaf"
     }
   ],
   "fileCount": 58,
-  "totalBytes": 17595329,
+  "totalBytes": 17600604,
   "maxFileBytes": 1045162,
   "maxFilePath": "data/clinics/part-02.json",
   "museRecheck": {
