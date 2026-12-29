@@ -1,0 +1,4327 @@
+{
+ "schemaVersion": "1.0.0",
+ "roundId": "2026-12-29-4features-data-boost-01",
+ "sourceAgent": "pickle",
+ "namespace": "pickle",
+ "collection": "pickle.dataBoost.scenarioAudit90",
+ "feature": "F2",
+ "baseMainSha": "e3be136f9a78e72d9efa32b39d8593451c89623d",
+ "generatedAt": "2026-12-29T21:20:42+09:00",
+ "clinicCount": 30,
+ "scenarioCount": 90,
+ "recordCount": 90,
+ "records": [
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-slim_clinic-A",
+   "clinicId": "slim_clinic",
+   "clinicNameKo": "슬림클리닉 (AND미용외과·넥타클리닉)",
+   "scenarioCode": "A",
+   "scenarioId": "slim_clinic__A",
+   "dosePlan": "7.5mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 97200,
+    "currency": "JPY",
+    "priceBasis": "derived_month_x3",
+    "verificationStatus": "derived",
+    "statusAfterRecheck": "unverified",
+    "resolution": "partially_resolved",
+    "sourceUrl": "https://kr.slim-clinic.beauty/",
+    "checkedAt": "2026-12-29T21:11:07+09:00",
+    "note": "공식 월 32,400엔(7.5mg 1개월) × 3 = 97,200엔 (공식 12펜 패키지 게시 아님; 월 1개월 가격이 기간과 무관하게 동일)"
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://kr.slim-clinic.beauty/",
+    "checkedAt": "2026-12-29T21:11:07+09:00",
+    "note": "처방 시 진찰료 0엔; 처방 없으면 5,500엔"
+   },
+   "certificate": {
+    "amount": 3300,
+    "policy": "optional",
+    "note": "처방 증명서 3,300엔(희망 시·영문 가능) — 2026-12-29 guide '선택 사항'",
+    "sourceUrl": "https://kr.slim-clinic.beauty/guide/",
+    "checkedAt": "2026-12-29T21:14:29+09:00"
+   },
+   "shipping": {
+    "amount": 0,
+    "verificationStatus": "official",
+    "note": "대면 진료·당일 수령(배송 없음)",
+    "sourceUrl": "https://kr.slim-clinic.beauty/",
+    "checkedAt": "2026-12-29T21:11:07+09:00"
+   },
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "gapIds": [
+    "4F2|slim_clinic__A|medicine",
+    "4F2|slim_clinic__A|consultation",
+    "4F2|slim_clinic__A|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-slim_clinic-B",
+   "clinicId": "slim_clinic",
+   "clinicNameKo": "슬림클리닉 (AND미용외과·넥타클리닉)",
+   "scenarioCode": "B",
+   "scenarioId": "slim_clinic__B",
+   "dosePlan": "10mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 111600,
+    "currency": "JPY",
+    "priceBasis": "derived_month_x3",
+    "verificationStatus": "derived",
+    "statusAfterRecheck": "unverified",
+    "resolution": "partially_resolved",
+    "sourceUrl": "https://kr.slim-clinic.beauty/",
+    "checkedAt": "2026-12-29T21:11:07+09:00",
+    "note": "공식 월 37,200엔(10mg 1개월) × 3 = 111,600엔"
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://kr.slim-clinic.beauty/",
+    "checkedAt": "2026-12-29T21:11:07+09:00",
+    "note": "처방 시 진찰료 0엔; 처방 없으면 5,500엔"
+   },
+   "certificate": {
+    "amount": 3300,
+    "policy": "optional",
+    "note": "처방 증명서 3,300엔(희망 시·영문 가능) — 2026-12-29 guide '선택 사항'",
+    "sourceUrl": "https://kr.slim-clinic.beauty/guide/",
+    "checkedAt": "2026-12-29T21:14:29+09:00"
+   },
+   "shipping": {
+    "amount": 0,
+    "verificationStatus": "official",
+    "note": "대면 진료·당일 수령(배송 없음)",
+    "sourceUrl": "https://kr.slim-clinic.beauty/",
+    "checkedAt": "2026-12-29T21:11:07+09:00"
+   },
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "gapIds": [
+    "4F2|slim_clinic__B|medicine",
+    "4F2|slim_clinic__B|consultation",
+    "4F2|slim_clinic__B|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-slim_clinic-C",
+   "clinicId": "slim_clinic",
+   "clinicNameKo": "슬림클리닉 (AND미용외과·넥타클리닉)",
+   "scenarioCode": "C",
+   "scenarioId": "slim_clinic__C",
+   "dosePlan": "mixedC",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 140600,
+    "currency": "JPY",
+    "priceBasis": "derived_component_sum",
+    "verificationStatus": "derived",
+    "statusAfterRecheck": "unverified",
+    "resolution": "partially_resolved",
+    "sourceUrl": "https://kr.slim-clinic.beauty/",
+    "checkedAt": "2026-12-29T21:11:07+09:00",
+    "note": "10mg 1개월 37,200 + 12.5mg 1개월 51,700×2 = 140,600엔 (혼합 공식 세트 아님)"
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://kr.slim-clinic.beauty/",
+    "checkedAt": "2026-12-29T21:11:07+09:00",
+    "note": "처방 시 진찰료 0엔; 처방 없으면 5,500엔"
+   },
+   "certificate": {
+    "amount": 3300,
+    "policy": "optional",
+    "note": "처방 증명서 3,300엔(희망 시·영문 가능) — 2026-12-29 guide '선택 사항'",
+    "sourceUrl": "https://kr.slim-clinic.beauty/guide/",
+    "checkedAt": "2026-12-29T21:14:29+09:00"
+   },
+   "shipping": {
+    "amount": 0,
+    "verificationStatus": "official",
+    "note": "대면 진료·당일 수령(배송 없음)",
+    "sourceUrl": "https://kr.slim-clinic.beauty/",
+    "checkedAt": "2026-12-29T21:11:07+09:00"
+   },
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "gapIds": [
+    "4F2|slim_clinic__C|medicine",
+    "4F2|slim_clinic__C|consultation",
+    "4F2|slim_clinic__C|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-baba_totalcare-A",
+   "clinicId": "baba_totalcare",
+   "clinicNameKo": "바바 토털케어 클리닉",
+   "scenarioCode": "A",
+   "scenarioId": "baba_totalcare__A",
+   "dosePlan": "7.5mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 72000,
+    "currency": "JPY",
+    "priceBasis": "derived_2pen_box_x6",
+    "verificationStatus": "derived",
+    "statusAfterRecheck": "unverified",
+    "resolution": "partially_resolved",
+    "sourceUrl": "https://baba-totalcareclinic.com/private-practice/",
+    "checkedAt": "2026-12-29T21:11:07+09:00",
+    "note": "공식 7.5mg 1박스(2본) 12,000엔 × 6 = 72,000엔(12펜)"
+   },
+   "consultation": {
+    "amount": 2200,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://baba-totalcareclinic.com/private-practice/",
+    "checkedAt": "2026-12-29T21:11:07+09:00",
+    "note": "초진 2,200엔 / 재진 1,100엔 (세금 포함)"
+   },
+   "certificate": null,
+   "shipping": null,
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "gapIds": [
+    "4F2|baba_totalcare__A|medicine",
+    "4F2|baba_totalcare__A|consultation",
+    "4F2|baba_totalcare__A|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-baba_totalcare-B",
+   "clinicId": "baba_totalcare",
+   "clinicNameKo": "바바 토털케어 클리닉",
+   "scenarioCode": "B",
+   "scenarioId": "baba_totalcare__B",
+   "dosePlan": "10mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 90000,
+    "currency": "JPY",
+    "priceBasis": "derived_2pen_box_x6",
+    "verificationStatus": "derived",
+    "statusAfterRecheck": "unverified",
+    "resolution": "partially_resolved",
+    "sourceUrl": "https://baba-totalcareclinic.com/private-practice/",
+    "checkedAt": "2026-12-29T21:11:07+09:00",
+    "note": "공식 10mg 1박스(2본) 15,000엔 × 6 = 90,000엔"
+   },
+   "consultation": {
+    "amount": 2200,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://baba-totalcareclinic.com/private-practice/",
+    "checkedAt": "2026-12-29T21:11:07+09:00",
+    "note": "초진 2,200엔 / 재진 1,100엔 (세금 포함)"
+   },
+   "certificate": null,
+   "shipping": null,
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "gapIds": [
+    "4F2|baba_totalcare__B|medicine",
+    "4F2|baba_totalcare__B|consultation",
+    "4F2|baba_totalcare__B|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-baba_totalcare-C",
+   "clinicId": "baba_totalcare",
+   "clinicNameKo": "바바 토털케어 클리닉",
+   "scenarioCode": "C",
+   "scenarioId": "baba_totalcare__C",
+   "dosePlan": "mixedC",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 102000,
+    "currency": "JPY",
+    "priceBasis": "derived_component_sum",
+    "verificationStatus": "derived",
+    "statusAfterRecheck": "unverified",
+    "resolution": "partially_resolved",
+    "sourceUrl": "https://baba-totalcareclinic.com/private-practice/",
+    "checkedAt": "2026-12-29T21:11:07+09:00",
+    "note": "10mg 2박스 30,000 + 12.5mg 4박스 72,000 = 102,000엔 (공식 혼합 세트 아님)"
+   },
+   "consultation": {
+    "amount": 2200,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://baba-totalcareclinic.com/private-practice/",
+    "checkedAt": "2026-12-29T21:11:07+09:00",
+    "note": "초진 2,200엔 / 재진 1,100엔 (세금 포함)"
+   },
+   "certificate": null,
+   "shipping": null,
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "gapIds": [
+    "4F2|baba_totalcare__C|medicine",
+    "4F2|baba_totalcare__C|consultation",
+    "4F2|baba_totalcare__C|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-ckk_online-A",
+   "clinicId": "ckk_online",
+   "clinicNameKo": "CKK 온라인 클리닉",
+   "scenarioCode": "A",
+   "scenarioId": "ckk_online__A",
+   "dosePlan": "7.5mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 64500,
+    "currency": "JPY",
+    "priceBasis": "official_12pen",
+    "verificationStatus": "official",
+    "statusAfterRecheck": "verified",
+    "resolution": "resolved",
+    "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=16",
+    "checkedAt": "2026-12-29T21:11:10+09:00",
+    "note": "공식 3개월분(12본) 64,500엔 (세금 포함, 약값만)"
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=16",
+    "checkedAt": "2026-12-29T21:11:10+09:00",
+    "note": "진찰료·진찰비 무료 (공식)"
+   },
+   "certificate": {
+    "amount": null,
+    "policy": "unavailable",
+    "note": "공식 FAQ: 영수증 PDF만 발급, 처방 증명서·진료 명세서는 발급하지 않음",
+    "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=26",
+    "checkedAt": "2026-12-29T21:11:11+09:00"
+   },
+   "shipping": {
+    "amount": 2000,
+    "verificationStatus": "official",
+    "note": "마운자로 냉장배송 2,000엔(4개월분 이상 4,000엔); 홋카이도·오키나와·섬(쓰시마 제외) 3,500엔; 스피드배송 +2,000엔",
+    "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=16",
+    "checkedAt": "2026-12-29T21:11:10+09:00"
+   },
+   "serviceType": "online",
+   "pickupPath": "cold_delivery",
+   "gapIds": [
+    "4F2|ckk_online__A|medicine",
+    "4F2|ckk_online__A|consultation",
+    "4F2|ckk_online__A|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-ckk_online-B",
+   "clinicId": "ckk_online",
+   "clinicNameKo": "CKK 온라인 클리닉",
+   "scenarioCode": "B",
+   "scenarioId": "ckk_online__B",
+   "dosePlan": "10mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 82500,
+    "currency": "JPY",
+    "priceBasis": "official_12pen",
+    "verificationStatus": "official",
+    "statusAfterRecheck": "verified",
+    "resolution": "resolved",
+    "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=16",
+    "checkedAt": "2026-12-29T21:11:10+09:00",
+    "note": "공식 3개월분(12본) 82,500엔"
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=16",
+    "checkedAt": "2026-12-29T21:11:10+09:00",
+    "note": "진찰료·진찰비 무료 (공식)"
+   },
+   "certificate": {
+    "amount": null,
+    "policy": "unavailable",
+    "note": "공식 FAQ: 영수증 PDF만 발급, 처방 증명서·진료 명세서는 발급하지 않음",
+    "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=26",
+    "checkedAt": "2026-12-29T21:11:11+09:00"
+   },
+   "shipping": {
+    "amount": 2000,
+    "verificationStatus": "official",
+    "note": "마운자로 냉장배송 2,000엔(4개월분 이상 4,000엔); 홋카이도·오키나와·섬(쓰시마 제외) 3,500엔; 스피드배송 +2,000엔",
+    "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=16",
+    "checkedAt": "2026-12-29T21:11:10+09:00"
+   },
+   "serviceType": "online",
+   "pickupPath": "cold_delivery",
+   "gapIds": [
+    "4F2|ckk_online__B|medicine",
+    "4F2|ckk_online__B|consultation",
+    "4F2|ckk_online__B|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-ckk_online-C",
+   "clinicId": "ckk_online",
+   "clinicNameKo": "CKK 온라인 클리닉",
+   "scenarioCode": "C",
+   "scenarioId": "ckk_online__C",
+   "dosePlan": "mixedC",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 93500,
+    "currency": "JPY",
+    "priceBasis": "derived_component_sum",
+    "verificationStatus": "derived",
+    "statusAfterRecheck": "unverified",
+    "resolution": "partially_resolved",
+    "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=16",
+    "checkedAt": "2026-12-29T21:11:10+09:00",
+    "note": "10mg 1개월(4본) 27,500 + 12.5mg 2개월(8본) 66,000 = 93,500엔 (공식 혼합 세트 아님)"
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=16",
+    "checkedAt": "2026-12-29T21:11:10+09:00",
+    "note": "진찰료·진찰비 무료 (공식)"
+   },
+   "certificate": {
+    "amount": null,
+    "policy": "unavailable",
+    "note": "공식 FAQ: 영수증 PDF만 발급, 처방 증명서·진료 명세서는 발급하지 않음",
+    "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=26",
+    "checkedAt": "2026-12-29T21:11:11+09:00"
+   },
+   "shipping": {
+    "amount": 2000,
+    "verificationStatus": "official",
+    "note": "마운자로 냉장배송 2,000엔(4개월분 이상 4,000엔); 홋카이도·오키나와·섬(쓰시마 제외) 3,500엔; 스피드배송 +2,000엔",
+    "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=16",
+    "checkedAt": "2026-12-29T21:11:10+09:00"
+   },
+   "serviceType": "online",
+   "pickupPath": "cold_delivery",
+   "gapIds": [
+    "4F2|ckk_online__C|medicine",
+    "4F2|ckk_online__C|consultation",
+    "4F2|ckk_online__C|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-marugoto_beauty-A",
+   "clinicId": "marugoto_beauty",
+   "clinicNameKo": "마루고토 뷰티",
+   "scenarioCode": "A",
+   "scenarioId": "marugoto_beauty__A",
+   "dosePlan": "7.5mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 70500,
+    "currency": "JPY",
+    "priceBasis": "official_12pen",
+    "verificationStatus": "official",
+    "statusAfterRecheck": "verified",
+    "resolution": "resolved",
+    "sourceUrl": "https://marugotoclinic.jp/beauty.html",
+    "checkedAt": "2026-12-29T21:11:12+09:00",
+    "note": "공식 3개월(12본) 70,500엔 (진찰료·배송·세금 포함)"
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://marugotoclinic.jp/beauty.html",
+    "checkedAt": "2026-12-29T21:11:12+09:00",
+    "note": "진찰료·배송·세금 포함 (별도 청구 없음)"
+   },
+   "certificate": null,
+   "shipping": {
+    "amount": 0,
+    "verificationStatus": "official",
+    "note": "배송비 포함(쿨배송) — 별도 없음",
+    "sourceUrl": "https://marugotoclinic.jp/beauty.html",
+    "checkedAt": "2026-12-29T21:11:12+09:00"
+   },
+   "serviceType": "online_or_clinic",
+   "pickupPath": "delivery",
+   "gapIds": [
+    "4F2|marugoto_beauty__A|medicine",
+    "4F2|marugoto_beauty__A|consultation",
+    "4F2|marugoto_beauty__A|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-marugoto_beauty-B",
+   "clinicId": "marugoto_beauty",
+   "clinicNameKo": "마루고토 뷰티",
+   "scenarioCode": "B",
+   "scenarioId": "marugoto_beauty__B",
+   "dosePlan": "10mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 92500,
+    "currency": "JPY",
+    "priceBasis": "official_12pen",
+    "verificationStatus": "official",
+    "statusAfterRecheck": "verified",
+    "resolution": "resolved",
+    "sourceUrl": "https://marugotoclinic.jp/beauty.html",
+    "checkedAt": "2026-12-29T21:11:12+09:00",
+    "note": "공식 3개월(12본) 92,500엔"
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://marugotoclinic.jp/beauty.html",
+    "checkedAt": "2026-12-29T21:11:12+09:00",
+    "note": "진찰료·배송·세금 포함 (별도 청구 없음)"
+   },
+   "certificate": null,
+   "shipping": {
+    "amount": 0,
+    "verificationStatus": "official",
+    "note": "배송비 포함(쿨배송) — 별도 없음",
+    "sourceUrl": "https://marugotoclinic.jp/beauty.html",
+    "checkedAt": "2026-12-29T21:11:12+09:00"
+   },
+   "serviceType": "online_or_clinic",
+   "pickupPath": "delivery",
+   "gapIds": [
+    "4F2|marugoto_beauty__B|medicine",
+    "4F2|marugoto_beauty__B|consultation",
+    "4F2|marugoto_beauty__B|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-marugoto_beauty-C",
+   "clinicId": "marugoto_beauty",
+   "clinicNameKo": "마루고토 뷰티",
+   "scenarioCode": "C",
+   "scenarioId": "marugoto_beauty__C",
+   "dosePlan": "mixedC",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 114500,
+    "currency": "JPY",
+    "priceBasis": "derived_component_sum",
+    "verificationStatus": "derived",
+    "statusAfterRecheck": "unverified",
+    "resolution": "partially_resolved",
+    "sourceUrl": "https://marugotoclinic.jp/beauty.html",
+    "checkedAt": "2026-12-29T21:11:12+09:00",
+    "note": "공식 10mg 4본 36,000 + 공식 12.5mg 8본 78,500 = 114,500엔 (공식 혼합 세트 아님)"
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://marugotoclinic.jp/beauty.html",
+    "checkedAt": "2026-12-29T21:11:12+09:00",
+    "note": "진찰료·배송·세금 포함 (별도 청구 없음)"
+   },
+   "certificate": null,
+   "shipping": {
+    "amount": 0,
+    "verificationStatus": "official",
+    "note": "배송비 포함(쿨배송) — 별도 없음",
+    "sourceUrl": "https://marugotoclinic.jp/beauty.html",
+    "checkedAt": "2026-12-29T21:11:12+09:00"
+   },
+   "serviceType": "online_or_clinic",
+   "pickupPath": "delivery",
+   "gapIds": [
+    "4F2|marugoto_beauty__C|medicine",
+    "4F2|marugoto_beauty__C|consultation",
+    "4F2|marugoto_beauty__C|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-mill_clinic_osaka-A",
+   "clinicId": "mill_clinic_osaka",
+   "clinicNameKo": "밀 클리닉 오사카",
+   "scenarioCode": "A",
+   "scenarioId": "mill_clinic_osaka__A",
+   "dosePlan": "7.5mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 88000,
+    "currency": "JPY",
+    "priceBasis": "official_12pen",
+    "verificationStatus": "official",
+    "statusAfterRecheck": "verified",
+    "resolution": "resolved",
+    "sourceUrl": "https://milc.info/mnj/inbmnj/inbmnj-ko.html",
+    "checkedAt": "2026-12-29T21:11:14+09:00",
+    "note": "공식 6박스 세트(12본) 88,000엔 (세금 포함)"
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://milc.info/mnj/inbmnj/inbmnj-ko.html",
+    "checkedAt": "2026-12-29T21:11:14+09:00",
+    "note": "진찰료 0엔 (공식 방문객 페이지)"
+   },
+   "certificate": {
+    "amount": 0,
+    "policy": "included_4box_plus",
+    "note": "총 4박스 이상 처방 시 처방증명서 무료(이메일 발송); 미만 조건은 본문 미기재",
+    "sourceUrl": "https://milc.info/mnj/inbmnj/inbmnj-ko.html",
+    "checkedAt": "2026-12-29T21:11:14+09:00"
+   },
+   "shipping": {
+    "amount": 0,
+    "verificationStatus": "official",
+    "note": "클리닉 수령 시 배송비 0엔; 호텔 냉장배송 6박스 이하 2,200엔·7박스 이상 3,300엔(홋카이도·오키나와 +1,500엔)",
+    "sourceUrl": "https://milc.info/mnj/inbmnj/inbmnj-ko.html",
+    "checkedAt": "2026-12-29T21:11:14+09:00"
+   },
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "gapIds": [
+    "4F2|mill_clinic_osaka__A|medicine",
+    "4F2|mill_clinic_osaka__A|consultation",
+    "4F2|mill_clinic_osaka__A|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-mill_clinic_osaka-B",
+   "clinicId": "mill_clinic_osaka",
+   "clinicNameKo": "밀 클리닉 오사카",
+   "scenarioCode": "B",
+   "scenarioId": "mill_clinic_osaka__B",
+   "dosePlan": "10mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 118000,
+    "currency": "JPY",
+    "priceBasis": "official_12pen",
+    "verificationStatus": "official",
+    "statusAfterRecheck": "verified",
+    "resolution": "resolved",
+    "sourceUrl": "https://milc.info/mnj/inbmnj/inbmnj-ko.html",
+    "checkedAt": "2026-12-29T21:11:14+09:00",
+    "note": "공식 6박스 세트(12본) 118,000엔"
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://milc.info/mnj/inbmnj/inbmnj-ko.html",
+    "checkedAt": "2026-12-29T21:11:14+09:00",
+    "note": "진찰료 0엔 (공식 방문객 페이지)"
+   },
+   "certificate": {
+    "amount": 0,
+    "policy": "included_4box_plus",
+    "note": "총 4박스 이상 처방 시 처방증명서 무료(이메일 발송); 미만 조건은 본문 미기재",
+    "sourceUrl": "https://milc.info/mnj/inbmnj/inbmnj-ko.html",
+    "checkedAt": "2026-12-29T21:11:14+09:00"
+   },
+   "shipping": {
+    "amount": 0,
+    "verificationStatus": "official",
+    "note": "클리닉 수령 시 배송비 0엔; 호텔 냉장배송 6박스 이하 2,200엔·7박스 이상 3,300엔(홋카이도·오키나와 +1,500엔)",
+    "sourceUrl": "https://milc.info/mnj/inbmnj/inbmnj-ko.html",
+    "checkedAt": "2026-12-29T21:11:14+09:00"
+   },
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "gapIds": [
+    "4F2|mill_clinic_osaka__B|medicine",
+    "4F2|mill_clinic_osaka__B|consultation",
+    "4F2|mill_clinic_osaka__B|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-mill_clinic_osaka-C",
+   "clinicId": "mill_clinic_osaka",
+   "clinicNameKo": "밀 클리닉 오사카",
+   "scenarioCode": "C",
+   "scenarioId": "mill_clinic_osaka__C",
+   "dosePlan": "mixedC",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 146000,
+    "currency": "JPY",
+    "priceBasis": "derived_component_sum",
+    "verificationStatus": "derived",
+    "statusAfterRecheck": "unverified",
+    "resolution": "partially_resolved",
+    "sourceUrl": "https://milc.info/mnj/inbmnj/inbmnj-ko.html",
+    "checkedAt": "2026-12-29T21:11:14+09:00",
+    "note": "10mg 1박스(2본) 20,000×2 + 12.5mg 1박스 26,500×4 = 40,000 + 106,000 = 146,000엔"
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://milc.info/mnj/inbmnj/inbmnj-ko.html",
+    "checkedAt": "2026-12-29T21:11:14+09:00",
+    "note": "진찰료 0엔 (공식 방문객 페이지)"
+   },
+   "certificate": {
+    "amount": 0,
+    "policy": "included_4box_plus",
+    "note": "총 4박스 이상 처방 시 처방증명서 무료(이메일 발송); 미만 조건은 본문 미기재",
+    "sourceUrl": "https://milc.info/mnj/inbmnj/inbmnj-ko.html",
+    "checkedAt": "2026-12-29T21:11:14+09:00"
+   },
+   "shipping": {
+    "amount": 0,
+    "verificationStatus": "official",
+    "note": "클리닉 수령 시 배송비 0엔; 호텔 냉장배송 6박스 이하 2,200엔·7박스 이상 3,300엔(홋카이도·오키나와 +1,500엔)",
+    "sourceUrl": "https://milc.info/mnj/inbmnj/inbmnj-ko.html",
+    "checkedAt": "2026-12-29T21:11:14+09:00"
+   },
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "gapIds": [
+    "4F2|mill_clinic_osaka__C|medicine",
+    "4F2|mill_clinic_osaka__C|consultation",
+    "4F2|mill_clinic_osaka__C|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-lpc_tenjin-A",
+   "clinicId": "lpc_tenjin",
+   "clinicNameKo": "LPC 라피스 텐진",
+   "scenarioCode": "A",
+   "scenarioId": "lpc_tenjin__A",
+   "dosePlan": "7.5mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 81000,
+    "currency": "JPY",
+    "priceBasis": "derived_4pen_x3",
+    "verificationStatus": "derived",
+    "statusAfterRecheck": "unverified",
+    "resolution": "partially_resolved",
+    "sourceUrl": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/",
+    "checkedAt": "2026-12-29T21:11:16+09:00",
+    "note": "공식 7.5mg 4본 27,000엔 × 3 = 81,000엔 (공식 12본 패키지 게시 없음; 처방은 4본부터)"
+   },
+   "consultation": {
+    "amount": 4000,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/",
+    "checkedAt": "2026-12-29T21:11:16+09:00",
+    "note": "해외 거주자 초진 4,000엔(국내 거주 2,000엔), 재진료 무료"
+   },
+   "certificate": {
+    "amount": 3000,
+    "policy": "optional",
+    "note": "의료 증명서 3,000엔",
+    "sourceUrl": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/",
+    "checkedAt": "2026-12-29T21:11:16+09:00"
+   },
+   "shipping": null,
+   "serviceType": "clinic",
+   "pickupPath": "unknown",
+   "gapIds": [
+    "4F2|lpc_tenjin__A|medicine",
+    "4F2|lpc_tenjin__A|consultation",
+    "4F2|lpc_tenjin__A|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-lpc_tenjin-B",
+   "clinicId": "lpc_tenjin",
+   "clinicNameKo": "LPC 라피스 텐진",
+   "scenarioCode": "B",
+   "scenarioId": "lpc_tenjin__B",
+   "dosePlan": "10mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 99000,
+    "currency": "JPY",
+    "priceBasis": "derived_4pen_x3",
+    "verificationStatus": "derived",
+    "statusAfterRecheck": "unverified",
+    "resolution": "partially_resolved",
+    "sourceUrl": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/",
+    "checkedAt": "2026-12-29T21:11:16+09:00",
+    "note": "공식 10mg 4본 33,000엔 × 3 = 99,000엔"
+   },
+   "consultation": {
+    "amount": 4000,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/",
+    "checkedAt": "2026-12-29T21:11:16+09:00",
+    "note": "해외 거주자 초진 4,000엔(국내 거주 2,000엔), 재진료 무료"
+   },
+   "certificate": {
+    "amount": 3000,
+    "policy": "optional",
+    "note": "의료 증명서 3,000엔",
+    "sourceUrl": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/",
+    "checkedAt": "2026-12-29T21:11:16+09:00"
+   },
+   "shipping": null,
+   "serviceType": "clinic",
+   "pickupPath": "unknown",
+   "gapIds": [
+    "4F2|lpc_tenjin__B|medicine",
+    "4F2|lpc_tenjin__B|consultation",
+    "4F2|lpc_tenjin__B|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-lpc_tenjin-C",
+   "clinicId": "lpc_tenjin",
+   "clinicNameKo": "LPC 라피스 텐진",
+   "scenarioCode": "C",
+   "scenarioId": "lpc_tenjin__C",
+   "dosePlan": "mixedC",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": null,
+    "currency": "JPY",
+    "priceBasis": "none",
+    "verificationStatus": "unverified",
+    "statusAfterRecheck": "unverified",
+    "resolution": "unverified",
+    "sourceUrl": null,
+    "checkedAt": null,
+    "note": "12.5mg 가격 미게시(공식 페이지 4본 가격 2.5/5/7.5/10mg만)"
+   },
+   "consultation": {
+    "amount": 4000,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/",
+    "checkedAt": "2026-12-29T21:11:16+09:00",
+    "note": "해외 거주자 초진 4,000엔(국내 거주 2,000엔), 재진료 무료"
+   },
+   "certificate": {
+    "amount": 3000,
+    "policy": "optional",
+    "note": "의료 증명서 3,000엔",
+    "sourceUrl": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/",
+    "checkedAt": "2026-12-29T21:11:16+09:00"
+   },
+   "shipping": null,
+   "serviceType": "clinic",
+   "pickupPath": "unknown",
+   "gapIds": [
+    "4F2|lpc_tenjin__C|medicine",
+    "4F2|lpc_tenjin__C|consultation",
+    "4F2|lpc_tenjin__C|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-online_kabukuri-A",
+   "clinicId": "online_kabukuri",
+   "clinicNameKo": "카부쿠리 (KABUKURI) 온라인",
+   "scenarioCode": "A",
+   "scenarioId": "online_kabukuri__A",
+   "dosePlan": "7.5mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 89880,
+    "currency": "JPY",
+    "priceBasis": "official_12pen",
+    "verificationStatus": "official",
+    "statusAfterRecheck": "verified",
+    "resolution": "resolved",
+    "sourceUrl": "https://kabukuri.jp/pricing",
+    "checkedAt": "2026-12-29T21:14:26+09:00",
+    "note": "공식 12본 89,880엔 (진찰료·약값·쿨배송 포함, 세금 포함)"
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://kabukuri.jp/pricing",
+    "checkedAt": "2026-12-29T21:14:26+09:00",
+    "note": "진찰료·약값·배송 모두 포함(별도 진찰료 없음)"
+   },
+   "certificate": null,
+   "shipping": {
+    "amount": 0,
+    "verificationStatus": "official",
+    "note": "쿨배송비 포함(별도 없음)",
+    "sourceUrl": "https://kabukuri.jp/pricing",
+    "checkedAt": "2026-12-29T21:14:26+09:00"
+   },
+   "serviceType": "online",
+   "pickupPath": "delivery",
+   "gapIds": [
+    "4F2|online_kabukuri__A|medicine",
+    "4F2|online_kabukuri__A|consultation",
+    "4F2|online_kabukuri__A|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-online_kabukuri-B",
+   "clinicId": "online_kabukuri",
+   "clinicNameKo": "카부쿠리 (KABUKURI) 온라인",
+   "scenarioCode": "B",
+   "scenarioId": "online_kabukuri__B",
+   "dosePlan": "10mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 105980,
+    "currency": "JPY",
+    "priceBasis": "official_12pen",
+    "verificationStatus": "official",
+    "statusAfterRecheck": "verified",
+    "resolution": "resolved",
+    "sourceUrl": "https://kabukuri.jp/pricing",
+    "checkedAt": "2026-12-29T21:14:26+09:00",
+    "note": "공식 12본 105,980엔"
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://kabukuri.jp/pricing",
+    "checkedAt": "2026-12-29T21:14:26+09:00",
+    "note": "진찰료·약값·배송 모두 포함(별도 진찰료 없음)"
+   },
+   "certificate": null,
+   "shipping": {
+    "amount": 0,
+    "verificationStatus": "official",
+    "note": "쿨배송비 포함(별도 없음)",
+    "sourceUrl": "https://kabukuri.jp/pricing",
+    "checkedAt": "2026-12-29T21:14:26+09:00"
+   },
+   "serviceType": "online",
+   "pickupPath": "delivery",
+   "gapIds": [
+    "4F2|online_kabukuri__B|medicine",
+    "4F2|online_kabukuri__B|consultation",
+    "4F2|online_kabukuri__B|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-online_kabukuri-C",
+   "clinicId": "online_kabukuri",
+   "clinicNameKo": "카부쿠리 (KABUKURI) 온라인",
+   "scenarioCode": "C",
+   "scenarioId": "online_kabukuri__C",
+   "dosePlan": "mixedC",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 133960,
+    "currency": "JPY",
+    "priceBasis": "derived_component_sum",
+    "verificationStatus": "derived",
+    "statusAfterRecheck": "unverified",
+    "resolution": "partially_resolved",
+    "sourceUrl": "https://kabukuri.jp/pricing",
+    "checkedAt": "2026-12-29T21:14:26+09:00",
+    "note": "공식 10mg 4본 42,280 + 공식 12.5mg 8본 91,680 = 133,960엔 (이전 기록 141,840=12.5mg 4본×2 계산과 차이)"
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://kabukuri.jp/pricing",
+    "checkedAt": "2026-12-29T21:14:26+09:00",
+    "note": "진찰료·약값·배송 모두 포함(별도 진찰료 없음)"
+   },
+   "certificate": null,
+   "shipping": {
+    "amount": 0,
+    "verificationStatus": "official",
+    "note": "쿨배송비 포함(별도 없음)",
+    "sourceUrl": "https://kabukuri.jp/pricing",
+    "checkedAt": "2026-12-29T21:14:26+09:00"
+   },
+   "serviceType": "online",
+   "pickupPath": "delivery",
+   "gapIds": [
+    "4F2|online_kabukuri__C|medicine",
+    "4F2|online_kabukuri__C|consultation",
+    "4F2|online_kabukuri__C|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-auravita-A",
+   "clinicId": "auravita",
+   "clinicNameKo": "Auravita (온라인)",
+   "scenarioCode": "A",
+   "scenarioId": "auravita__A",
+   "dosePlan": "7.5mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 82500,
+    "currency": "JPY",
+    "priceBasis": "official_3month",
+    "verificationStatus": "official",
+    "statusAfterRecheck": "verified",
+    "resolution": "resolved",
+    "sourceUrl": "https://auravita.tokyo/pages/mou-seedlp",
+    "checkedAt": "2026-12-29T21:11:19+09:00",
+    "note": "공식 3개월 정기(12본) 총액 82,500엔 (세금 포함)"
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://auravita.tokyo/pages/mou-seedlp",
+    "checkedAt": "2026-12-29T21:11:19+09:00",
+    "note": "진찰료 0엔"
+   },
+   "certificate": null,
+   "shipping": {
+    "amount": 0,
+    "verificationStatus": "official",
+    "note": "배송비 0엔",
+    "sourceUrl": "https://auravita.tokyo/pages/mou-seedlp",
+    "checkedAt": "2026-12-29T21:11:19+09:00"
+   },
+   "serviceType": "online",
+   "pickupPath": "delivery",
+   "gapIds": [
+    "4F2|auravita__A|medicine",
+    "4F2|auravita__A|consultation",
+    "4F2|auravita__A|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-auravita-B",
+   "clinicId": "auravita",
+   "clinicNameKo": "Auravita (온라인)",
+   "scenarioCode": "B",
+   "scenarioId": "auravita__B",
+   "dosePlan": "10mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 108000,
+    "currency": "JPY",
+    "priceBasis": "official_3month",
+    "verificationStatus": "official",
+    "statusAfterRecheck": "verified",
+    "resolution": "resolved",
+    "sourceUrl": "https://auravita.tokyo/pages/mou-seedlp",
+    "checkedAt": "2026-12-29T21:11:19+09:00",
+    "note": "공식 3개월 정기(12본) 108,000엔"
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://auravita.tokyo/pages/mou-seedlp",
+    "checkedAt": "2026-12-29T21:11:19+09:00",
+    "note": "진찰료 0엔"
+   },
+   "certificate": null,
+   "shipping": {
+    "amount": 0,
+    "verificationStatus": "official",
+    "note": "배송비 0엔",
+    "sourceUrl": "https://auravita.tokyo/pages/mou-seedlp",
+    "checkedAt": "2026-12-29T21:11:19+09:00"
+   },
+   "serviceType": "online",
+   "pickupPath": "delivery",
+   "gapIds": [
+    "4F2|auravita__B|medicine",
+    "4F2|auravita__B|consultation",
+    "4F2|auravita__B|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-auravita-C",
+   "clinicId": "auravita",
+   "clinicNameKo": "Auravita (온라인)",
+   "scenarioCode": "C",
+   "scenarioId": "auravita__C",
+   "dosePlan": "mixedC",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 140000,
+    "currency": "JPY",
+    "priceBasis": "derived_component_sum",
+    "verificationStatus": "derived",
+    "statusAfterRecheck": "unverified",
+    "resolution": "partially_resolved",
+    "sourceUrl": "https://auravita.tokyo/pages/mou-seedlp",
+    "checkedAt": "2026-12-29T21:11:19+09:00",
+    "note": "10mg 1개월 정기 40,000 + 12.5mg 1개월 정기 50,000×2 = 140,000엔 (혼합 공식 세트 아님)"
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://auravita.tokyo/pages/mou-seedlp",
+    "checkedAt": "2026-12-29T21:11:19+09:00",
+    "note": "진찰료 0엔"
+   },
+   "certificate": null,
+   "shipping": {
+    "amount": 0,
+    "verificationStatus": "official",
+    "note": "배송비 0엔",
+    "sourceUrl": "https://auravita.tokyo/pages/mou-seedlp",
+    "checkedAt": "2026-12-29T21:11:19+09:00"
+   },
+   "serviceType": "online",
+   "pickupPath": "delivery",
+   "gapIds": [
+    "4F2|auravita__C|medicine",
+    "4F2|auravita__C|consultation",
+    "4F2|auravita__C|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-kireipas_online-A",
+   "clinicId": "kireipas_online",
+   "clinicNameKo": "키레이패스 온라인",
+   "scenarioCode": "A",
+   "scenarioId": "kireipas_online__A",
+   "dosePlan": "7.5mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 138470,
+    "currency": "JPY",
+    "priceBasis": "official_12pen",
+    "verificationStatus": "official",
+    "statusAfterRecheck": "verified",
+    "resolution": "resolved",
+    "sourceUrl": "https://online.kireipass.jp/diet/prod02-mounjaro/",
+    "checkedAt": "2026-12-29T21:11:19+09:00",
+    "note": "공식 12본(単発) 138,470엔; 정기 12본 120,410엔 (이전 기록 91,400과 불일치)"
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://online.kireipass.jp/diet/prod02-mounjaro/",
+    "checkedAt": "2026-12-29T21:11:19+09:00",
+    "note": "진찰료 0엔"
+   },
+   "certificate": null,
+   "shipping": {
+    "amount": 550,
+    "verificationStatus": "official",
+    "note": "배송비 550엔 별도",
+    "sourceUrl": "https://online.kireipass.jp/diet/prod02-mounjaro/",
+    "checkedAt": "2026-12-29T21:11:19+09:00"
+   },
+   "serviceType": "online",
+   "pickupPath": "delivery",
+   "gapIds": [
+    "4F2|kireipas_online__A|medicine",
+    "4F2|kireipas_online__A|consultation",
+    "4F2|kireipas_online__A|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-kireipas_online-B",
+   "clinicId": "kireipas_online",
+   "clinicNameKo": "키레이패스 온라인",
+   "scenarioCode": "B",
+   "scenarioId": "kireipas_online__B",
+   "dosePlan": "10mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 163310,
+    "currency": "JPY",
+    "priceBasis": "official_12pen",
+    "verificationStatus": "official",
+    "statusAfterRecheck": "verified",
+    "resolution": "resolved",
+    "sourceUrl": "https://online.kireipass.jp/diet/prod02-mounjaro/",
+    "checkedAt": "2026-12-29T21:11:19+09:00",
+    "note": "공식 12본(単発) 163,310엔; 정기 12본 142,010엔"
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://online.kireipass.jp/diet/prod02-mounjaro/",
+    "checkedAt": "2026-12-29T21:11:19+09:00",
+    "note": "진찰료 0엔"
+   },
+   "certificate": null,
+   "shipping": {
+    "amount": 550,
+    "verificationStatus": "official",
+    "note": "배송비 550엔 별도",
+    "sourceUrl": "https://online.kireipass.jp/diet/prod02-mounjaro/",
+    "checkedAt": "2026-12-29T21:11:19+09:00"
+   },
+   "serviceType": "online",
+   "pickupPath": "delivery",
+   "gapIds": [
+    "4F2|kireipas_online__B|medicine",
+    "4F2|kireipas_online__B|consultation",
+    "4F2|kireipas_online__B|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-kireipas_online-C",
+   "clinicId": "kireipas_online",
+   "clinicNameKo": "키레이패스 온라인",
+   "scenarioCode": "C",
+   "scenarioId": "kireipas_online__C",
+   "dosePlan": "mixedC",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": null,
+    "currency": "JPY",
+    "priceBasis": "none",
+    "verificationStatus": "unverified",
+    "statusAfterRecheck": "unverified",
+    "resolution": "unverified",
+    "sourceUrl": null,
+    "checkedAt": null,
+    "note": "공식 8본 가격 없음 → 혼합 C 미확인(4본 単발 60,170 + 12.5mg 4본 71,670×2 = 203,510 산술 가능하나 공식 혼합 세트 아님)"
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://online.kireipass.jp/diet/prod02-mounjaro/",
+    "checkedAt": "2026-12-29T21:11:19+09:00",
+    "note": "진찰료 0엔"
+   },
+   "certificate": null,
+   "shipping": {
+    "amount": 550,
+    "verificationStatus": "official",
+    "note": "배송비 550엔 별도",
+    "sourceUrl": "https://online.kireipass.jp/diet/prod02-mounjaro/",
+    "checkedAt": "2026-12-29T21:11:19+09:00"
+   },
+   "serviceType": "online",
+   "pickupPath": "delivery",
+   "gapIds": [
+    "4F2|kireipas_online__C|medicine",
+    "4F2|kireipas_online__C|consultation",
+    "4F2|kireipas_online__C|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-koyomi_clinic-A",
+   "clinicId": "koyomi_clinic",
+   "clinicNameKo": "코요미 클리닉",
+   "scenarioCode": "A",
+   "scenarioId": "koyomi_clinic__A",
+   "dosePlan": "7.5mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 79500,
+    "currency": "JPY",
+    "priceBasis": "official_3month",
+    "verificationStatus": "official",
+    "statusAfterRecheck": "verified",
+    "resolution": "resolved",
+    "sourceUrl": "https://koyomi-clinic.com/products/%E3%83%9E%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%AD-3%E3%83%B6%E6%9C%88%E5%88%86-75mg",
+    "checkedAt": "2026-12-29T21:11:07+09:00",
+    "note": "공식 Shopify 상품 'マンジャロ 3ヶ月分 【7.5mg】' 79,500엔 (이전 81,500에서 인하)"
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://koyomi-clinic.com/",
+    "checkedAt": "2026-12-29T21:11:19+09:00",
+    "note": "진찰료 0엔 (공식 홈)"
+   },
+   "certificate": null,
+   "shipping": null,
+   "serviceType": "online",
+   "pickupPath": "delivery",
+   "gapIds": [
+    "4F2|koyomi_clinic__A|medicine",
+    "4F2|koyomi_clinic__A|consultation",
+    "4F2|koyomi_clinic__A|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "visitorEligibilityStatus": "ineligible",
+   "visitorPolicy": {
+    "status": "ineligible",
+    "visitorMaxMonths": 1,
+    "visitorMaxPens": 4,
+    "exceptions": [
+     "정기 통원이 가능한 자",
+     "일본에 장기간 체재 중인 자",
+     "일본 국내에 거주하는 자"
+    ],
+    "exceptionApplicabilityAssumed": false,
+    "note": "2026-12-25 공지: 해외에서 도항해 진료받는 환자의 처방은 일률 최대 1개월분(4펜)까지. 정기 통원이 가능한 자·일본에 장기간 체재 중인 자·일본 국내에 거주하는 자는 예외이나 해당 여부는 확인되지 않아 가정하지 않음. 따라서 단기 해외 방문객의 3개월·12펜 시나리오 A에는 게시 3개월 가격 79,500엔을 실제 처방 가능 가격으로 적용하지 않음(가격 관찰값으로만 보존).",
+    "sourceUrl": "https://koyomi-clinic.com/blogs/news/overseas-patients-prescription-period-202612",
+    "checkedAt": "2026-12-29T21:11:20+09:00"
+   },
+   "note": "원정 전체 총비용 기준(v1.1): 필수 비용(국제교통·현지이동·숙박 등) 미확인 → scenarioStatus=partial, 완전 총액 아님. 게시 가격 79,500엔은 가격 관찰값으로 보존하나, 해외 단기 방문객 처방은 최대 1개월(4펜) 제한 → 3개월·12펜 시나리오 적용 불가(visitorEligibilityStatus=ineligible)."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-koyomi_clinic-B",
+   "clinicId": "koyomi_clinic",
+   "clinicNameKo": "코요미 클리닉",
+   "scenarioCode": "B",
+   "scenarioId": "koyomi_clinic__B",
+   "dosePlan": "10mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 121500,
+    "currency": "JPY",
+    "priceBasis": "official_3month",
+    "verificationStatus": "official",
+    "statusAfterRecheck": "verified",
+    "resolution": "resolved",
+    "sourceUrl": "https://koyomi-clinic.com/products/%E3%83%9E%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%AD3%E3%83%B6%E6%9C%88%E5%88%86-10-0mg",
+    "checkedAt": "2026-12-29T21:11:07+09:00",
+    "note": "공식 Shopify 'マンジャロ3ヶ月分【10.0mg】' 121,500엔 (이전 123,500)"
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://koyomi-clinic.com/",
+    "checkedAt": "2026-12-29T21:11:19+09:00",
+    "note": "진찰료 0엔 (공식 홈)"
+   },
+   "certificate": null,
+   "shipping": null,
+   "serviceType": "online",
+   "pickupPath": "delivery",
+   "gapIds": [
+    "4F2|koyomi_clinic__B|medicine",
+    "4F2|koyomi_clinic__B|consultation",
+    "4F2|koyomi_clinic__B|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "visitorEligibilityStatus": "ineligible",
+   "visitorPolicy": {
+    "status": "ineligible",
+    "visitorMaxMonths": 1,
+    "visitorMaxPens": 4,
+    "exceptions": [
+     "정기 통원이 가능한 자",
+     "일본에 장기간 체재 중인 자",
+     "일본 국내에 거주하는 자"
+    ],
+    "exceptionApplicabilityAssumed": false,
+    "note": "2026-12-25 공지: 해외에서 도항해 진료받는 환자의 처방은 일률 최대 1개월분(4펜)까지. 정기 통원이 가능한 자·일본에 장기간 체재 중인 자·일본 국내에 거주하는 자는 예외이나 해당 여부는 확인되지 않아 가정하지 않음. 따라서 단기 해외 방문객의 3개월·12펜 시나리오 B에는 게시 3개월 가격 121,500엔을 실제 처방 가능 가격으로 적용하지 않음(가격 관찰값으로만 보존).",
+    "sourceUrl": "https://koyomi-clinic.com/blogs/news/overseas-patients-prescription-period-202612",
+    "checkedAt": "2026-12-29T21:11:20+09:00"
+   },
+   "note": "원정 전체 총비용 기준(v1.1): 필수 비용(국제교통·현지이동·숙박 등) 미확인 → scenarioStatus=partial, 완전 총액 아님. 게시 가격 121,500엔은 가격 관찰값으로 보존하나, 해외 단기 방문객 처방은 최대 1개월(4펜) 제한 → 3개월·12펜 시나리오 적용 불가(visitorEligibilityStatus=ineligible)."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-koyomi_clinic-C",
+   "clinicId": "koyomi_clinic",
+   "clinicNameKo": "코요미 클리닉",
+   "scenarioCode": "C",
+   "scenarioId": "koyomi_clinic__C",
+   "dosePlan": "mixedC",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 143000,
+    "currency": "JPY",
+    "priceBasis": "derived_component_sum",
+    "verificationStatus": "derived",
+    "statusAfterRecheck": "unverified",
+    "resolution": "partially_resolved",
+    "sourceUrl": "https://koyomi-clinic.com/",
+    "checkedAt": "2026-12-29T21:11:19+09:00",
+    "note": "10mg 1개월 41,000 + 12.5mg 1개월 51,000×2 = 143,000엔 (이전 145,000)"
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://koyomi-clinic.com/",
+    "checkedAt": "2026-12-29T21:11:19+09:00",
+    "note": "진찰료 0엔 (공식 홈)"
+   },
+   "certificate": null,
+   "shipping": null,
+   "serviceType": "online",
+   "pickupPath": "delivery",
+   "gapIds": [
+    "4F2|koyomi_clinic__C|medicine",
+    "4F2|koyomi_clinic__C|consultation",
+    "4F2|koyomi_clinic__C|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "visitorEligibilityStatus": "ineligible",
+   "visitorPolicy": {
+    "status": "ineligible",
+    "visitorMaxMonths": 1,
+    "visitorMaxPens": 4,
+    "exceptions": [
+     "정기 통원이 가능한 자",
+     "일본에 장기간 체재 중인 자",
+     "일본 국내에 거주하는 자"
+    ],
+    "exceptionApplicabilityAssumed": false,
+    "note": "2026-12-25 공지: 해외에서 도항해 진료받는 환자의 처방은 일률 최대 1개월분(4펜)까지(예외: 정기 통원 가능·일본 장기 체재·일본 국내 거주 — 해당 여부 미확인, 가정하지 않음). 해외 단기 방문객의 3개월·12펜 혼합 C 시나리오에도 동일 적용(ineligible). 산술 계산값 ¥143,000(10mg 1개월 4펜 41,000 + 12.5mg 1개월 4펜 51,000×2)은 공식 혼합 패키지 가격이 아니며, 적격성 확인 전까지 완전한 여행객 총비용 후보로 취급하지 않음. 공식 12.5mg 단일 용량 3개월 게시가 ¥151,500은 별도.",
+    "sourceUrl": "https://koyomi-clinic.com/blogs/news/overseas-patients-prescription-period-202612",
+    "checkedAt": "2026-12-29T21:11:20+09:00"
+   },
+   "note": "원정 전체 총비용 기준(v1.1): 필수 비용(국제교통·현지이동·숙박 등) 미확인 → scenarioStatus=partial, 완전 총액 아님. ¥143,000은 공식 혼합 패키지 게시가가 아닌 산술 계산값(10mg 1개월 4펜 41,000 + 12.5mg 2개월 8펜 = 4펜 51,000×2 → 102,000, derived_component_sum)이며, 공식 12.5mg 단일 용량 3개월 게시가는 151,500엔(별도). 해외 단기 방문객 최대 1개월(4펜) 제한이 C에도 적용 → 3개월·12펜 시나리오 적용 불가(visitorEligibilityStatus=ineligible). 적격성 확인 전까지 완전한 여행객 총비용 후보로 취급하지 않음."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-ub_clinic_online-A",
+   "clinicId": "ub_clinic_online",
+   "clinicNameKo": "UB클리닉 온라인",
+   "scenarioCode": "A",
+   "scenarioId": "ub_clinic_online__A",
+   "dosePlan": "7.5mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 90000,
+    "currency": "JPY",
+    "priceBasis": "official_12pen",
+    "verificationStatus": "official",
+    "statusAfterRecheck": "verified",
+    "resolution": "resolved",
+    "sourceUrl": "https://ubclinic-online.netlify.app/assets/pdf/price_list_ja.pdf",
+    "checkedAt": "2026-12-29T21:11:20+09:00",
+    "note": "공식 3개월(12본) 약제비 90,000엔 (별도: 사무수수료·착불 배송)"
+   },
+   "consultation": {
+    "amount": null,
+    "currency": "JPY",
+    "verificationStatus": "unverified",
+    "resolution": "unverified",
+    "sourceUrl": "https://ubclinic-online.netlify.app/assets/pdf/price_list_ja.pdf",
+    "checkedAt": "2026-12-29T21:11:20+09:00",
+    "note": "PDF에 진찰료 항목 없음 — 사무수수료 3,300엔(일본 거주)/5,500엔(해외 거주, 2026-12-07 0시 이후 결제분) 별도"
+   },
+   "certificate": null,
+   "shipping": {
+    "amount": 1215,
+    "verificationStatus": "official",
+    "note": "쿨택배 60 사이즈 착불 1,215엔",
+    "sourceUrl": "https://ubclinic-online.netlify.app/assets/pdf/price_list_ja.pdf",
+    "checkedAt": "2026-12-29T21:11:20+09:00"
+   },
+   "serviceType": "online",
+   "pickupPath": "delivery",
+   "gapIds": [
+    "4F2|ub_clinic_online__A|medicine",
+    "4F2|ub_clinic_online__A|consultation",
+    "4F2|ub_clinic_online__A|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-ub_clinic_online-B",
+   "clinicId": "ub_clinic_online",
+   "clinicNameKo": "UB클리닉 온라인",
+   "scenarioCode": "B",
+   "scenarioId": "ub_clinic_online__B",
+   "dosePlan": "10mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 120000,
+    "currency": "JPY",
+    "priceBasis": "official_12pen",
+    "verificationStatus": "official",
+    "statusAfterRecheck": "verified",
+    "resolution": "resolved",
+    "sourceUrl": "https://ubclinic-online.netlify.app/assets/pdf/price_list_ja.pdf",
+    "checkedAt": "2026-12-29T21:11:20+09:00",
+    "note": "공식 3개월(12본) 약제비 120,000엔"
+   },
+   "consultation": {
+    "amount": null,
+    "currency": "JPY",
+    "verificationStatus": "unverified",
+    "resolution": "unverified",
+    "sourceUrl": "https://ubclinic-online.netlify.app/assets/pdf/price_list_ja.pdf",
+    "checkedAt": "2026-12-29T21:11:20+09:00",
+    "note": "PDF에 진찰료 항목 없음 — 사무수수료 3,300엔(일본 거주)/5,500엔(해외 거주, 2026-12-07 0시 이후 결제분) 별도"
+   },
+   "certificate": null,
+   "shipping": {
+    "amount": 1215,
+    "verificationStatus": "official",
+    "note": "쿨택배 60 사이즈 착불 1,215엔",
+    "sourceUrl": "https://ubclinic-online.netlify.app/assets/pdf/price_list_ja.pdf",
+    "checkedAt": "2026-12-29T21:11:20+09:00"
+   },
+   "serviceType": "online",
+   "pickupPath": "delivery",
+   "gapIds": [
+    "4F2|ub_clinic_online__B|medicine",
+    "4F2|ub_clinic_online__B|consultation",
+    "4F2|ub_clinic_online__B|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-ub_clinic_online-C",
+   "clinicId": "ub_clinic_online",
+   "clinicNameKo": "UB클리닉 온라인",
+   "scenarioCode": "C",
+   "scenarioId": "ub_clinic_online__C",
+   "dosePlan": "mixedC",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 140000,
+    "currency": "JPY",
+    "priceBasis": "derived_component_sum",
+    "verificationStatus": "derived",
+    "statusAfterRecheck": "unverified",
+    "resolution": "partially_resolved",
+    "sourceUrl": "https://ubclinic-online.netlify.app/assets/pdf/price_list_ja.pdf",
+    "checkedAt": "2026-12-29T21:11:20+09:00",
+    "note": "10mg 1개월(4본) 40,000 + 12.5mg 2개월(8본) 100,000 = 140,000엔"
+   },
+   "consultation": {
+    "amount": null,
+    "currency": "JPY",
+    "verificationStatus": "unverified",
+    "resolution": "unverified",
+    "sourceUrl": "https://ubclinic-online.netlify.app/assets/pdf/price_list_ja.pdf",
+    "checkedAt": "2026-12-29T21:11:20+09:00",
+    "note": "PDF에 진찰료 항목 없음 — 사무수수료 3,300엔(일본 거주)/5,500엔(해외 거주, 2026-12-07 0시 이후 결제분) 별도"
+   },
+   "certificate": null,
+   "shipping": {
+    "amount": 1215,
+    "verificationStatus": "official",
+    "note": "쿨택배 60 사이즈 착불 1,215엔",
+    "sourceUrl": "https://ubclinic-online.netlify.app/assets/pdf/price_list_ja.pdf",
+    "checkedAt": "2026-12-29T21:11:20+09:00"
+   },
+   "serviceType": "online",
+   "pickupPath": "delivery",
+   "gapIds": [
+    "4F2|ub_clinic_online__C|medicine",
+    "4F2|ub_clinic_online__C|consultation",
+    "4F2|ub_clinic_online__C|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-kyoto_ginza_biyo-A",
+   "clinicId": "kyoto_ginza_biyo",
+   "clinicNameKo": "긴자 미용클리닉 교토원",
+   "scenarioCode": "A",
+   "scenarioId": "kyoto_ginza_biyo__A",
+   "dosePlan": "7.5mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 149400,
+    "currency": "JPY",
+    "priceBasis": "derived_4pen_x3",
+    "verificationStatus": "derived",
+    "statusAfterRecheck": "unverified",
+    "resolution": "partially_resolved",
+    "sourceUrl": "https://kyoto-sclinic.com/price-page/",
+    "checkedAt": "2026-12-29T21:11:20+09:00",
+    "note": "공식 7.5mg 4본 세트 49,800엔 × 3 = 149,400엔 (공식 12본 패키지 게시 없음)"
+   },
+   "consultation": {
+    "amount": 3300,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://kyoto-sclinic.com/price-page/",
+    "checkedAt": "2026-12-29T21:11:20+09:00",
+    "note": "기본 진찰료 初診 3,300엔 / 再診 2,200엔 (연간 정기 시 진찰료 무료)"
+   },
+   "certificate": null,
+   "shipping": {
+    "amount": 1500,
+    "verificationStatus": "official",
+    "note": "쿨배송 별도 1,500엔",
+    "sourceUrl": "https://kyoto-sclinic.com/price-page/",
+    "checkedAt": "2026-12-29T21:11:20+09:00"
+   },
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "gapIds": [
+    "4F2|kyoto_ginza_biyo__A|medicine",
+    "4F2|kyoto_ginza_biyo__A|consultation",
+    "4F2|kyoto_ginza_biyo__A|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-kyoto_ginza_biyo-B",
+   "clinicId": "kyoto_ginza_biyo",
+   "clinicNameKo": "긴자 미용클리닉 교토원",
+   "scenarioCode": "B",
+   "scenarioId": "kyoto_ginza_biyo__B",
+   "dosePlan": "10mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 179400,
+    "currency": "JPY",
+    "priceBasis": "derived_4pen_x3",
+    "verificationStatus": "derived",
+    "statusAfterRecheck": "unverified",
+    "resolution": "partially_resolved",
+    "sourceUrl": "https://kyoto-sclinic.com/price-page/",
+    "checkedAt": "2026-12-29T21:11:20+09:00",
+    "note": "공식 10mg 4본 59,800엔 × 3 = 179,400엔"
+   },
+   "consultation": {
+    "amount": 3300,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://kyoto-sclinic.com/price-page/",
+    "checkedAt": "2026-12-29T21:11:20+09:00",
+    "note": "기본 진찰료 初診 3,300엔 / 再診 2,200엔 (연간 정기 시 진찰료 무료)"
+   },
+   "certificate": null,
+   "shipping": {
+    "amount": 1500,
+    "verificationStatus": "official",
+    "note": "쿨배송 별도 1,500엔",
+    "sourceUrl": "https://kyoto-sclinic.com/price-page/",
+    "checkedAt": "2026-12-29T21:11:20+09:00"
+   },
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "gapIds": [
+    "4F2|kyoto_ginza_biyo__B|medicine",
+    "4F2|kyoto_ginza_biyo__B|consultation",
+    "4F2|kyoto_ginza_biyo__B|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-kyoto_ginza_biyo-C",
+   "clinicId": "kyoto_ginza_biyo",
+   "clinicNameKo": "긴자 미용클리닉 교토원",
+   "scenarioCode": "C",
+   "scenarioId": "kyoto_ginza_biyo__C",
+   "dosePlan": "mixedC",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 209400,
+    "currency": "JPY",
+    "priceBasis": "derived_component_sum",
+    "verificationStatus": "derived",
+    "statusAfterRecheck": "unverified",
+    "resolution": "partially_resolved",
+    "sourceUrl": "https://kyoto-sclinic.com/price-page/",
+    "checkedAt": "2026-12-29T21:11:20+09:00",
+    "note": "10mg 4본 59,800 + 12.5mg 4본 74,800×2 = 209,400엔"
+   },
+   "consultation": {
+    "amount": 3300,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://kyoto-sclinic.com/price-page/",
+    "checkedAt": "2026-12-29T21:11:20+09:00",
+    "note": "기본 진찰료 初診 3,300엔 / 再診 2,200엔 (연간 정기 시 진찰료 무료)"
+   },
+   "certificate": null,
+   "shipping": {
+    "amount": 1500,
+    "verificationStatus": "official",
+    "note": "쿨배송 별도 1,500엔",
+    "sourceUrl": "https://kyoto-sclinic.com/price-page/",
+    "checkedAt": "2026-12-29T21:11:20+09:00"
+   },
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "gapIds": [
+    "4F2|kyoto_ginza_biyo__C|medicine",
+    "4F2|kyoto_ginza_biyo__C|consultation",
+    "4F2|kyoto_ginza_biyo__C|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-iwate_kitakami_ekimae-A",
+   "clinicId": "iwate_kitakami_ekimae",
+   "clinicNameKo": "기타카미 역앞 내과 클리닉",
+   "scenarioCode": "A",
+   "scenarioId": "iwate_kitakami_ekimae__A",
+   "dosePlan": "7.5mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 109800,
+    "currency": "JPY",
+    "priceBasis": "official_3month",
+    "verificationStatus": "official",
+    "statusAfterRecheck": "verified",
+    "resolution": "resolved",
+    "sourceUrl": "https://kitakami-naika.com/medical-diet/",
+    "checkedAt": "2026-12-29T21:11:22+09:00",
+    "note": "공식 3개월 109,800엔 (세금 포함)"
+   },
+   "consultation": {
+    "amount": 2000,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://kitakami-naika.com/medical-diet/",
+    "checkedAt": "2026-12-29T21:11:22+09:00",
+    "note": "진찰료 2,000엔(월 1회)"
+   },
+   "certificate": null,
+   "shipping": {
+    "amount": 550,
+    "verificationStatus": "official",
+    "note": "배송비 550엔 (20,000엔 이상 무료)",
+    "sourceUrl": "https://kitakami-naika.com/medical-diet/",
+    "checkedAt": "2026-12-29T21:11:22+09:00"
+   },
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "gapIds": [
+    "4F2|iwate_kitakami_ekimae__A|medicine",
+    "4F2|iwate_kitakami_ekimae__A|consultation",
+    "4F2|iwate_kitakami_ekimae__A|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-iwate_kitakami_ekimae-B",
+   "clinicId": "iwate_kitakami_ekimae",
+   "clinicNameKo": "기타카미 역앞 내과 클리닉",
+   "scenarioCode": "B",
+   "scenarioId": "iwate_kitakami_ekimae__B",
+   "dosePlan": "10mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 139800,
+    "currency": "JPY",
+    "priceBasis": "official_3month",
+    "verificationStatus": "official",
+    "statusAfterRecheck": "verified",
+    "resolution": "resolved",
+    "sourceUrl": "https://kitakami-naika.com/medical-diet/",
+    "checkedAt": "2026-12-29T21:11:22+09:00",
+    "note": "공식 3개월 139,800엔"
+   },
+   "consultation": {
+    "amount": 2000,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://kitakami-naika.com/medical-diet/",
+    "checkedAt": "2026-12-29T21:11:22+09:00",
+    "note": "진찰료 2,000엔(월 1회)"
+   },
+   "certificate": null,
+   "shipping": {
+    "amount": 550,
+    "verificationStatus": "official",
+    "note": "배송비 550엔 (20,000엔 이상 무료)",
+    "sourceUrl": "https://kitakami-naika.com/medical-diet/",
+    "checkedAt": "2026-12-29T21:11:22+09:00"
+   },
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "gapIds": [
+    "4F2|iwate_kitakami_ekimae__B|medicine",
+    "4F2|iwate_kitakami_ekimae__B|consultation",
+    "4F2|iwate_kitakami_ekimae__B|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-iwate_kitakami_ekimae-C",
+   "clinicId": "iwate_kitakami_ekimae",
+   "clinicNameKo": "기타카미 역앞 내과 클리닉",
+   "scenarioCode": "C",
+   "scenarioId": "iwate_kitakami_ekimae__C",
+   "dosePlan": "mixedC",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 167400,
+    "currency": "JPY",
+    "priceBasis": "derived_component_sum",
+    "verificationStatus": "derived",
+    "statusAfterRecheck": "unverified",
+    "resolution": "partially_resolved",
+    "sourceUrl": "https://kitakami-naika.com/medical-diet/",
+    "checkedAt": "2026-12-29T21:11:22+09:00",
+    "note": "10mg 1개월 49,800 + 12.5mg 2개월(8본) 117,600 = 167,400엔 (이전 기록 169,400과 차이)"
+   },
+   "consultation": {
+    "amount": 2000,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://kitakami-naika.com/medical-diet/",
+    "checkedAt": "2026-12-29T21:11:22+09:00",
+    "note": "진찰료 2,000엔(월 1회)"
+   },
+   "certificate": null,
+   "shipping": {
+    "amount": 550,
+    "verificationStatus": "official",
+    "note": "배송비 550엔 (20,000엔 이상 무료)",
+    "sourceUrl": "https://kitakami-naika.com/medical-diet/",
+    "checkedAt": "2026-12-29T21:11:22+09:00"
+   },
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "gapIds": [
+    "4F2|iwate_kitakami_ekimae__C|medicine",
+    "4F2|iwate_kitakami_ekimae__C|consultation",
+    "4F2|iwate_kitakami_ekimae__C|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-muse_velvaere_nagoya-A",
+   "clinicId": "muse_velvaere_nagoya",
+   "clinicNameKo": "베르베레 혼진 나고야 (온라인)",
+   "scenarioCode": "A",
+   "scenarioId": "muse_velvaere_nagoya__A",
+   "dosePlan": "7.5mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 89700,
+    "currency": "JPY",
+    "priceBasis": "derived_4pen_x3",
+    "verificationStatus": "derived",
+    "statusAfterRecheck": "unverified",
+    "resolution": "partially_resolved",
+    "sourceUrl": "https://velvaere-clinic.com/menu/%E3%83%9E%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%AD%EF%BC%88%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E8%A8%BA%E7%99%82%E5%AF%BE%E5%BF%9C%EF%BC%89/",
+    "checkedAt": "2026-12-29T21:14:24+09:00",
+    "note": "공식 7.5mg 4본 세트 29,900엔 × 3 = 89,700엔 (공식 12본 세트 없음)"
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://velvaere-clinic.com/menu/%E3%83%9E%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%AD%EF%BC%88%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E8%A8%BA%E7%99%82%E5%AF%BE%E5%BF%9C%EF%BC%89/",
+    "checkedAt": "2026-12-29T21:14:24+09:00",
+    "note": "진찰료 포함(세금·진찰료 포함, 배송만 별도). 처방하지 않으면 진찰료 없음"
+   },
+   "certificate": null,
+   "shipping": null,
+   "serviceType": "online",
+   "pickupPath": "delivery",
+   "gapIds": [
+    "4F2|muse_velvaere_nagoya__A|medicine",
+    "4F2|muse_velvaere_nagoya__A|consultation",
+    "4F2|muse_velvaere_nagoya__A|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-muse_velvaere_nagoya-B",
+   "clinicId": "muse_velvaere_nagoya",
+   "clinicNameKo": "베르베레 혼진 나고야 (온라인)",
+   "scenarioCode": "B",
+   "scenarioId": "muse_velvaere_nagoya__B",
+   "dosePlan": "10mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 119700,
+    "currency": "JPY",
+    "priceBasis": "derived_4pen_x3",
+    "verificationStatus": "derived",
+    "statusAfterRecheck": "unverified",
+    "resolution": "partially_resolved",
+    "sourceUrl": "https://velvaere-clinic.com/menu/%E3%83%9E%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%AD%EF%BC%88%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E8%A8%BA%E7%99%82%E5%AF%BE%E5%BF%9C%EF%BC%89/",
+    "checkedAt": "2026-12-29T21:14:24+09:00",
+    "note": "공식 10mg 4본 39,900엔 × 3 = 119,700엔"
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://velvaere-clinic.com/menu/%E3%83%9E%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%AD%EF%BC%88%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E8%A8%BA%E7%99%82%E5%AF%BE%E5%BF%9C%EF%BC%89/",
+    "checkedAt": "2026-12-29T21:14:24+09:00",
+    "note": "진찰료 포함(세금·진찰료 포함, 배송만 별도). 처방하지 않으면 진찰료 없음"
+   },
+   "certificate": null,
+   "shipping": null,
+   "serviceType": "online",
+   "pickupPath": "delivery",
+   "gapIds": [
+    "4F2|muse_velvaere_nagoya__B|medicine",
+    "4F2|muse_velvaere_nagoya__B|consultation",
+    "4F2|muse_velvaere_nagoya__B|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-muse_velvaere_nagoya-C",
+   "clinicId": "muse_velvaere_nagoya",
+   "clinicNameKo": "베르베레 혼진 나고야 (온라인)",
+   "scenarioCode": "C",
+   "scenarioId": "muse_velvaere_nagoya__C",
+   "dosePlan": "mixedC",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 139700,
+    "currency": "JPY",
+    "priceBasis": "derived_component_sum",
+    "verificationStatus": "derived",
+    "statusAfterRecheck": "unverified",
+    "resolution": "partially_resolved",
+    "sourceUrl": "https://velvaere-clinic.com/menu/%E3%83%9E%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%AD%EF%BC%88%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E8%A8%BA%E7%99%82%E5%AF%BE%E5%BF%9C%EF%BC%89/",
+    "checkedAt": "2026-12-29T21:14:24+09:00",
+    "note": "10mg 4본 39,900 + 12.5mg 4본 49,900×2 = 139,700엔"
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://velvaere-clinic.com/menu/%E3%83%9E%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%AD%EF%BC%88%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E8%A8%BA%E7%99%82%E5%AF%BE%E5%BF%9C%EF%BC%89/",
+    "checkedAt": "2026-12-29T21:14:24+09:00",
+    "note": "진찰료 포함(세금·진찰료 포함, 배송만 별도). 처방하지 않으면 진찰료 없음"
+   },
+   "certificate": null,
+   "shipping": null,
+   "serviceType": "online",
+   "pickupPath": "delivery",
+   "gapIds": [
+    "4F2|muse_velvaere_nagoya__C|medicine",
+    "4F2|muse_velvaere_nagoya__C|consultation",
+    "4F2|muse_velvaere_nagoya__C|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-muse_takimot_kyoto-A",
+   "clinicId": "muse_takimot_kyoto",
+   "clinicNameKo": "다키모토내과 교토",
+   "scenarioCode": "A",
+   "scenarioId": "muse_takimot_kyoto__A",
+   "dosePlan": "7.5mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 96000,
+    "currency": "JPY",
+    "priceBasis": "derived_1pen_x12",
+    "verificationStatus": "derived",
+    "statusAfterRecheck": "unverified",
+    "resolution": "partially_resolved",
+    "sourceUrl": "https://takimoto-cl.com/menu/%E7%BE%8E%E5%AE%B9%E5%86%85%E7%A7%91/",
+    "checkedAt": "2026-12-29T21:11:23+09:00",
+    "note": "공식 7.5mg 1본 8,000엔 × 12 = 96,000엔 (2본 16,000엔; 공식 12본 패키지 없음)"
+   },
+   "consultation": {
+    "amount": null,
+    "currency": "JPY",
+    "verificationStatus": "unverified",
+    "resolution": "unverified",
+    "sourceUrl": "https://takimoto-cl.com/menu/%E7%BE%8E%E5%AE%B9%E5%86%85%E7%A7%91/",
+    "checkedAt": "2026-12-29T21:11:23+09:00",
+    "note": "마운자로 '진찰대금·소비세 포함' 표기만 있고 진찰료 단독 금액 미게시(초회 설명료 1,000엔은 플라센타 관련)"
+   },
+   "certificate": null,
+   "shipping": null,
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "gapIds": [
+    "4F2|muse_takimot_kyoto__A|medicine",
+    "4F2|muse_takimot_kyoto__A|consultation",
+    "4F2|muse_takimot_kyoto__A|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-muse_takimot_kyoto-B",
+   "clinicId": "muse_takimot_kyoto",
+   "clinicNameKo": "다키모토내과 교토",
+   "scenarioCode": "B",
+   "scenarioId": "muse_takimot_kyoto__B",
+   "dosePlan": "10mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 114000,
+    "currency": "JPY",
+    "priceBasis": "derived_1pen_x12",
+    "verificationStatus": "derived",
+    "statusAfterRecheck": "unverified",
+    "resolution": "partially_resolved",
+    "sourceUrl": "https://takimoto-cl.com/menu/%E7%BE%8E%E5%AE%B9%E5%86%85%E7%A7%91/",
+    "checkedAt": "2026-12-29T21:11:23+09:00",
+    "note": "공식 10mg 1본 9,500엔 × 12 = 114,000엔"
+   },
+   "consultation": {
+    "amount": null,
+    "currency": "JPY",
+    "verificationStatus": "unverified",
+    "resolution": "unverified",
+    "sourceUrl": "https://takimoto-cl.com/menu/%E7%BE%8E%E5%AE%B9%E5%86%85%E7%A7%91/",
+    "checkedAt": "2026-12-29T21:11:23+09:00",
+    "note": "마운자로 '진찰대금·소비세 포함' 표기만 있고 진찰료 단독 금액 미게시(초회 설명료 1,000엔은 플라센타 관련)"
+   },
+   "certificate": null,
+   "shipping": null,
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "gapIds": [
+    "4F2|muse_takimot_kyoto__B|medicine",
+    "4F2|muse_takimot_kyoto__B|consultation",
+    "4F2|muse_takimot_kyoto__B|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-muse_takimot_kyoto-C",
+   "clinicId": "muse_takimot_kyoto",
+   "clinicNameKo": "다키모토내과 교토",
+   "scenarioCode": "C",
+   "scenarioId": "muse_takimot_kyoto__C",
+   "dosePlan": "mixedC",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 126000,
+    "currency": "JPY",
+    "priceBasis": "derived_component_sum",
+    "verificationStatus": "derived",
+    "statusAfterRecheck": "unverified",
+    "resolution": "partially_resolved",
+    "sourceUrl": "https://takimoto-cl.com/menu/%E7%BE%8E%E5%AE%B9%E5%86%85%E7%A7%91/",
+    "checkedAt": "2026-12-29T21:11:23+09:00",
+    "note": "10mg 1본 9,500×4 + 12.5mg 1본 11,000×8 = 38,000 + 88,000 = 126,000엔"
+   },
+   "consultation": {
+    "amount": null,
+    "currency": "JPY",
+    "verificationStatus": "unverified",
+    "resolution": "unverified",
+    "sourceUrl": "https://takimoto-cl.com/menu/%E7%BE%8E%E5%AE%B9%E5%86%85%E7%A7%91/",
+    "checkedAt": "2026-12-29T21:11:23+09:00",
+    "note": "마운자로 '진찰대금·소비세 포함' 표기만 있고 진찰료 단독 금액 미게시(초회 설명료 1,000엔은 플라센타 관련)"
+   },
+   "certificate": null,
+   "shipping": null,
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "gapIds": [
+    "4F2|muse_takimot_kyoto__C|medicine",
+    "4F2|muse_takimot_kyoto__C|consultation",
+    "4F2|muse_takimot_kyoto__C|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-muse_terase_nagoya-A",
+   "clinicId": "muse_terase_nagoya",
+   "clinicNameKo": "테라세 나야바시 (나고야)",
+   "scenarioCode": "A",
+   "scenarioId": "muse_terase_nagoya__A",
+   "dosePlan": "7.5mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 120000,
+    "currency": "JPY",
+    "priceBasis": "derived_4pen_x3",
+    "verificationStatus": "derived",
+    "statusAfterRecheck": "unverified",
+    "resolution": "partially_resolved",
+    "sourceUrl": "https://tnf-clinic.com/diet-glp/",
+    "checkedAt": "2026-12-29T21:11:25+09:00",
+    "note": "공식 7.5mg 4본(1개월) 40,000엔 × 3 = 120,000엔 (진찰료·처방료 포함)"
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://tnf-clinic.com/diet-glp/",
+    "checkedAt": "2026-12-29T21:11:25+09:00",
+    "note": "표시 가격에 처방 시 진찰료·처방료 포함"
+   },
+   "certificate": null,
+   "shipping": null,
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "gapIds": [
+    "4F2|muse_terase_nagoya__A|medicine",
+    "4F2|muse_terase_nagoya__A|consultation",
+    "4F2|muse_terase_nagoya__A|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-muse_terase_nagoya-B",
+   "clinicId": "muse_terase_nagoya",
+   "clinicNameKo": "테라세 나야바시 (나고야)",
+   "scenarioCode": "B",
+   "scenarioId": "muse_terase_nagoya__B",
+   "dosePlan": "10mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 150000,
+    "currency": "JPY",
+    "priceBasis": "derived_4pen_x3",
+    "verificationStatus": "derived",
+    "statusAfterRecheck": "unverified",
+    "resolution": "partially_resolved",
+    "sourceUrl": "https://tnf-clinic.com/diet-glp/",
+    "checkedAt": "2026-12-29T21:11:25+09:00",
+    "note": "공식 10mg 4본 50,000엔 × 3 = 150,000엔"
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://tnf-clinic.com/diet-glp/",
+    "checkedAt": "2026-12-29T21:11:25+09:00",
+    "note": "표시 가격에 처방 시 진찰료·처방료 포함"
+   },
+   "certificate": null,
+   "shipping": null,
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "gapIds": [
+    "4F2|muse_terase_nagoya__B|medicine",
+    "4F2|muse_terase_nagoya__B|consultation",
+    "4F2|muse_terase_nagoya__B|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-muse_terase_nagoya-C",
+   "clinicId": "muse_terase_nagoya",
+   "clinicNameKo": "테라세 나야바시 (나고야)",
+   "scenarioCode": "C",
+   "scenarioId": "muse_terase_nagoya__C",
+   "dosePlan": "mixedC",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 170000,
+    "currency": "JPY",
+    "priceBasis": "derived_component_sum",
+    "verificationStatus": "derived",
+    "statusAfterRecheck": "unverified",
+    "resolution": "partially_resolved",
+    "sourceUrl": "https://tnf-clinic.com/diet-glp/",
+    "checkedAt": "2026-12-29T21:11:25+09:00",
+    "note": "10mg 4본 50,000 + 12.5mg 4본 60,000×2 = 170,000엔"
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://tnf-clinic.com/diet-glp/",
+    "checkedAt": "2026-12-29T21:11:25+09:00",
+    "note": "표시 가격에 처방 시 진찰료·처방료 포함"
+   },
+   "certificate": null,
+   "shipping": null,
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "gapIds": [
+    "4F2|muse_terase_nagoya__C|medicine",
+    "4F2|muse_terase_nagoya__C|consultation",
+    "4F2|muse_terase_nagoya__C|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-muse_tokyofit-A",
+   "clinicId": "muse_tokyofit",
+   "clinicNameKo": "도쿄핏/스킨랩 고탄다",
+   "scenarioCode": "A",
+   "scenarioId": "muse_tokyofit__A",
+   "dosePlan": "7.5mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 110400,
+    "currency": "JPY",
+    "priceBasis": "official_3month",
+    "verificationStatus": "official",
+    "statusAfterRecheck": "verified",
+    "resolution": "resolved",
+    "sourceUrl": "https://tokyofitclinic.com/",
+    "checkedAt": "2026-12-29T21:11:25+09:00",
+    "note": "공식 3개월분(12펜) 110,400엔 (진료비·처방료·세금 포함)"
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://tokyofitclinic.com/",
+    "checkedAt": "2026-12-29T21:11:25+09:00",
+    "note": "진료비·처방료 없음(표시가격에 포함)"
+   },
+   "certificate": {
+    "amount": 4000,
+    "policy": "optional",
+    "note": "처방 증명서(의약품 휴대 증명서·한국어/영어) 원할 때만 유료 4,000엔",
+    "sourceUrl": "https://tokyofitclinic.com/",
+    "checkedAt": "2026-12-29T21:11:25+09:00"
+   },
+   "shipping": {
+    "amount": 0,
+    "verificationStatus": "official",
+    "note": "병원 수령 무료; 호텔 상온 +2,000엔·냉장 +2,500엔; 사가와 영업소 +2,000엔",
+    "sourceUrl": "https://tokyofitclinic.com/",
+    "checkedAt": "2026-12-29T21:11:25+09:00"
+   },
+   "serviceType": "online",
+   "pickupPath": "delivery",
+   "gapIds": [
+    "4F2|muse_tokyofit__A|medicine",
+    "4F2|muse_tokyofit__A|consultation",
+    "4F2|muse_tokyofit__A|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-muse_tokyofit-B",
+   "clinicId": "muse_tokyofit",
+   "clinicNameKo": "도쿄핏/스킨랩 고탄다",
+   "scenarioCode": "B",
+   "scenarioId": "muse_tokyofit__B",
+   "dosePlan": "10mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 128400,
+    "currency": "JPY",
+    "priceBasis": "official_3month",
+    "verificationStatus": "official",
+    "statusAfterRecheck": "verified",
+    "resolution": "resolved",
+    "sourceUrl": "https://tokyofitclinic.com/",
+    "checkedAt": "2026-12-29T21:11:25+09:00",
+    "note": "공식 3개월분(12펜) 128,400엔"
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://tokyofitclinic.com/",
+    "checkedAt": "2026-12-29T21:11:25+09:00",
+    "note": "진료비·처방료 없음(표시가격에 포함)"
+   },
+   "certificate": {
+    "amount": 4000,
+    "policy": "optional",
+    "note": "처방 증명서(의약품 휴대 증명서·한국어/영어) 원할 때만 유료 4,000엔",
+    "sourceUrl": "https://tokyofitclinic.com/",
+    "checkedAt": "2026-12-29T21:11:25+09:00"
+   },
+   "shipping": {
+    "amount": 0,
+    "verificationStatus": "official",
+    "note": "병원 수령 무료; 호텔 상온 +2,000엔·냉장 +2,500엔; 사가와 영업소 +2,000엔",
+    "sourceUrl": "https://tokyofitclinic.com/",
+    "checkedAt": "2026-12-29T21:11:25+09:00"
+   },
+   "serviceType": "online",
+   "pickupPath": "delivery",
+   "gapIds": [
+    "4F2|muse_tokyofit__B|medicine",
+    "4F2|muse_tokyofit__B|consultation",
+    "4F2|muse_tokyofit__B|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-muse_tokyofit-C",
+   "clinicId": "muse_tokyofit",
+   "clinicNameKo": "도쿄핏/스킨랩 고탄다",
+   "scenarioCode": "C",
+   "scenarioId": "muse_tokyofit__C",
+   "dosePlan": "mixedC",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 138400,
+    "currency": "JPY",
+    "priceBasis": "derived_component_sum",
+    "verificationStatus": "derived",
+    "statusAfterRecheck": "unverified",
+    "resolution": "partially_resolved",
+    "sourceUrl": "https://tokyofitclinic.com/",
+    "checkedAt": "2026-12-29T21:11:25+09:00",
+    "note": "10mg 1개월(4펜) 42,800 + 12.5mg 1개월 47,800×2 = 138,400엔 (이전 기록 143,400=12.5mg 3개월 가격과 차이)"
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://tokyofitclinic.com/",
+    "checkedAt": "2026-12-29T21:11:25+09:00",
+    "note": "진료비·처방료 없음(표시가격에 포함)"
+   },
+   "certificate": {
+    "amount": 4000,
+    "policy": "optional",
+    "note": "처방 증명서(의약품 휴대 증명서·한국어/영어) 원할 때만 유료 4,000엔",
+    "sourceUrl": "https://tokyofitclinic.com/",
+    "checkedAt": "2026-12-29T21:11:25+09:00"
+   },
+   "shipping": {
+    "amount": 0,
+    "verificationStatus": "official",
+    "note": "병원 수령 무료; 호텔 상온 +2,000엔·냉장 +2,500엔; 사가와 영업소 +2,000엔",
+    "sourceUrl": "https://tokyofitclinic.com/",
+    "checkedAt": "2026-12-29T21:11:25+09:00"
+   },
+   "serviceType": "online",
+   "pickupPath": "delivery",
+   "gapIds": [
+    "4F2|muse_tokyofit__C|medicine",
+    "4F2|muse_tokyofit__C|consultation",
+    "4F2|muse_tokyofit__C|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-muse_kajiyama_kyoto-A",
+   "clinicId": "muse_kajiyama_kyoto",
+   "clinicNameKo": "가지야마내과 교토",
+   "scenarioCode": "A",
+   "scenarioId": "muse_kajiyama_kyoto__A",
+   "dosePlan": "7.5mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 105000,
+    "currency": "JPY",
+    "priceBasis": "derived_box_x6",
+    "verificationStatus": "derived",
+    "statusAfterRecheck": "unverified",
+    "resolution": "partially_resolved",
+    "sourceUrl": "https://www.kajiyama-clinic.com/news/1043",
+    "checkedAt": "2026-12-29T21:11:26+09:00",
+    "note": "공식 1박스(2본) 단가: 6박스 이상 17,500엔 × 6박스(12본) = 105,000엔"
+   },
+   "consultation": {
+    "amount": 2200,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://www.kajiyama-clinic.com/news/1043",
+    "checkedAt": "2026-12-29T21:11:26+09:00",
+    "note": "초진 2,200엔 / 재진 1,100엔(마운자로 처방 시 무료). 온라인 진료는 쿨배송 1,500엔 별도"
+   },
+   "certificate": null,
+   "shipping": {
+    "amount": 1500,
+    "verificationStatus": "official",
+    "note": "온라인 진료 시 쿨배송 1,500엔(대면은 불명)",
+    "sourceUrl": "https://www.kajiyama-clinic.com/news/1043",
+    "checkedAt": "2026-12-29T21:11:26+09:00"
+   },
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "gapIds": [
+    "4F2|muse_kajiyama_kyoto__A|medicine",
+    "4F2|muse_kajiyama_kyoto__A|consultation",
+    "4F2|muse_kajiyama_kyoto__A|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-muse_kajiyama_kyoto-B",
+   "clinicId": "muse_kajiyama_kyoto",
+   "clinicNameKo": "가지야마내과 교토",
+   "scenarioCode": "B",
+   "scenarioId": "muse_kajiyama_kyoto__B",
+   "dosePlan": "10mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 126000,
+    "currency": "JPY",
+    "priceBasis": "derived_box_x6",
+    "verificationStatus": "derived",
+    "statusAfterRecheck": "unverified",
+    "resolution": "partially_resolved",
+    "sourceUrl": "https://www.kajiyama-clinic.com/news/1043",
+    "checkedAt": "2026-12-29T21:11:26+09:00",
+    "note": "6박스 이상 10mg 1박스 21,000엔 × 6 = 126,000엔"
+   },
+   "consultation": {
+    "amount": 2200,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://www.kajiyama-clinic.com/news/1043",
+    "checkedAt": "2026-12-29T21:11:26+09:00",
+    "note": "초진 2,200엔 / 재진 1,100엔(마운자로 처방 시 무료). 온라인 진료는 쿨배송 1,500엔 별도"
+   },
+   "certificate": null,
+   "shipping": {
+    "amount": 1500,
+    "verificationStatus": "official",
+    "note": "온라인 진료 시 쿨배송 1,500엔(대면은 불명)",
+    "sourceUrl": "https://www.kajiyama-clinic.com/news/1043",
+    "checkedAt": "2026-12-29T21:11:26+09:00"
+   },
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "gapIds": [
+    "4F2|muse_kajiyama_kyoto__B|medicine",
+    "4F2|muse_kajiyama_kyoto__B|consultation",
+    "4F2|muse_kajiyama_kyoto__B|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-muse_kajiyama_kyoto-C",
+   "clinicId": "muse_kajiyama_kyoto",
+   "clinicNameKo": "가지야마내과 교토",
+   "scenarioCode": "C",
+   "scenarioId": "muse_kajiyama_kyoto__C",
+   "dosePlan": "mixedC",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": null,
+    "currency": "JPY",
+    "priceBasis": "none",
+    "verificationStatus": "unverified",
+    "statusAfterRecheck": "unverified",
+    "resolution": "unverified",
+    "sourceUrl": null,
+    "checkedAt": null,
+    "note": "혼합(10mg 2박스 + 12.5mg 4박스)은 주문 전체 박스 수 기준 단가라 공식 조합 게시 없음 → 미확인"
+   },
+   "consultation": {
+    "amount": 2200,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://www.kajiyama-clinic.com/news/1043",
+    "checkedAt": "2026-12-29T21:11:26+09:00",
+    "note": "초진 2,200엔 / 재진 1,100엔(마운자로 처방 시 무료). 온라인 진료는 쿨배송 1,500엔 별도"
+   },
+   "certificate": null,
+   "shipping": {
+    "amount": 1500,
+    "verificationStatus": "official",
+    "note": "온라인 진료 시 쿨배송 1,500엔(대면은 불명)",
+    "sourceUrl": "https://www.kajiyama-clinic.com/news/1043",
+    "checkedAt": "2026-12-29T21:11:26+09:00"
+   },
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "gapIds": [
+    "4F2|muse_kajiyama_kyoto__C|medicine",
+    "4F2|muse_kajiyama_kyoto__C|consultation",
+    "4F2|muse_kajiyama_kyoto__C|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-muse_clara_sapporo-A",
+   "clinicId": "muse_clara_sapporo",
+   "clinicNameKo": "클라라뷰티 삿포로",
+   "scenarioCode": "A",
+   "scenarioId": "muse_clara_sapporo__A",
+   "dosePlan": "7.5mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 94578,
+    "currency": "JPY",
+    "priceBasis": "official_12pen",
+    "verificationStatus": "official",
+    "statusAfterRecheck": "verified",
+    "resolution": "resolved",
+    "sourceUrl": "https://clarabeautyclinic.jp/sapporo/menu/medicine/manjaro/",
+    "checkedAt": "2026-12-29T21:11:27+09:00",
+    "note": "공식 12본 세금 포함 94,578엔"
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://clarabeautyclinic.jp/sapporo/menu/medicine/manjaro/",
+    "checkedAt": "2026-12-29T21:11:27+09:00",
+    "note": "진찰료·처방료 무료"
+   },
+   "certificate": null,
+   "shipping": {
+    "amount": 0,
+    "verificationStatus": "official",
+    "note": "원내 수령 → 배송비 없음",
+    "sourceUrl": "https://clarabeautyclinic.jp/sapporo/menu/medicine/manjaro/",
+    "checkedAt": "2026-12-29T21:11:27+09:00"
+   },
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "gapIds": [
+    "4F2|muse_clara_sapporo__A|medicine",
+    "4F2|muse_clara_sapporo__A|consultation",
+    "4F2|muse_clara_sapporo__A|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-muse_clara_sapporo-B",
+   "clinicId": "muse_clara_sapporo",
+   "clinicNameKo": "클라라뷰티 삿포로",
+   "scenarioCode": "B",
+   "scenarioId": "muse_clara_sapporo__B",
+   "dosePlan": "10mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 124278,
+    "currency": "JPY",
+    "priceBasis": "official_12pen",
+    "verificationStatus": "official",
+    "statusAfterRecheck": "verified",
+    "resolution": "resolved",
+    "sourceUrl": "https://clarabeautyclinic.jp/sapporo/menu/medicine/manjaro/",
+    "checkedAt": "2026-12-29T21:11:27+09:00",
+    "note": "공식 12본 세금 포함 124,278엔"
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://clarabeautyclinic.jp/sapporo/menu/medicine/manjaro/",
+    "checkedAt": "2026-12-29T21:11:27+09:00",
+    "note": "진찰료·처방료 무료"
+   },
+   "certificate": null,
+   "shipping": {
+    "amount": 0,
+    "verificationStatus": "official",
+    "note": "원내 수령 → 배송비 없음",
+    "sourceUrl": "https://clarabeautyclinic.jp/sapporo/menu/medicine/manjaro/",
+    "checkedAt": "2026-12-29T21:11:27+09:00"
+   },
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "gapIds": [
+    "4F2|muse_clara_sapporo__B|medicine",
+    "4F2|muse_clara_sapporo__B|consultation",
+    "4F2|muse_clara_sapporo__B|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-muse_clara_sapporo-C",
+   "clinicId": "muse_clara_sapporo",
+   "clinicNameKo": "클라라뷰티 삿포로",
+   "scenarioCode": "C",
+   "scenarioId": "muse_clara_sapporo__C",
+   "dosePlan": "mixedC",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 159900,
+    "currency": "JPY",
+    "priceBasis": "derived_component_sum",
+    "verificationStatus": "derived",
+    "statusAfterRecheck": "unverified",
+    "resolution": "partially_resolved",
+    "sourceUrl": "https://clarabeautyclinic.jp/sapporo/menu/medicine/manjaro/",
+    "checkedAt": "2026-12-29T21:11:27+09:00",
+    "note": "10mg 4본 45,980 + 12.5mg 4본 56,980×2 = 159,900엔 (세금 포함)"
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://clarabeautyclinic.jp/sapporo/menu/medicine/manjaro/",
+    "checkedAt": "2026-12-29T21:11:27+09:00",
+    "note": "진찰료·처방료 무료"
+   },
+   "certificate": null,
+   "shipping": {
+    "amount": 0,
+    "verificationStatus": "official",
+    "note": "원내 수령 → 배송비 없음",
+    "sourceUrl": "https://clarabeautyclinic.jp/sapporo/menu/medicine/manjaro/",
+    "checkedAt": "2026-12-29T21:11:27+09:00"
+   },
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "gapIds": [
+    "4F2|muse_clara_sapporo__C|medicine",
+    "4F2|muse_clara_sapporo__C|consultation",
+    "4F2|muse_clara_sapporo__C|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-muse_okinawa_skincare-A",
+   "clinicId": "muse_okinawa_skincare",
+   "clinicNameKo": "오키나와 스킨케어 나하",
+   "scenarioCode": "A",
+   "scenarioId": "muse_okinawa_skincare__A",
+   "dosePlan": "7.5mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 132000,
+    "currency": "JPY",
+    "priceBasis": "derived_4pen_x3",
+    "verificationStatus": "derived",
+    "statusAfterRecheck": "unverified",
+    "resolution": "partially_resolved",
+    "sourceUrl": "https://okinawa-skincare.com/price/",
+    "checkedAt": "2026-12-29T21:11:28+09:00",
+    "note": "공식 7.5mg 4본 44,000엔 × 3 = 132,000엔 (12본 패키지 게시 없음)"
+   },
+   "consultation": {
+    "amount": 1100,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://okinawa-skincare.com/price/",
+    "checkedAt": "2026-12-29T21:11:28+09:00",
+    "note": "초진 1,100엔 / 재진 550엔; 외국인 초진 2,200엔·재진 1,100엔(번역 시간)"
+   },
+   "certificate": null,
+   "shipping": null,
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "gapIds": [
+    "4F2|muse_okinawa_skincare__A|medicine",
+    "4F2|muse_okinawa_skincare__A|consultation",
+    "4F2|muse_okinawa_skincare__A|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-muse_okinawa_skincare-B",
+   "clinicId": "muse_okinawa_skincare",
+   "clinicNameKo": "오키나와 스킨케어 나하",
+   "scenarioCode": "B",
+   "scenarioId": "muse_okinawa_skincare__B",
+   "dosePlan": "10mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 158400,
+    "currency": "JPY",
+    "priceBasis": "derived_4pen_x3",
+    "verificationStatus": "derived",
+    "statusAfterRecheck": "unverified",
+    "resolution": "partially_resolved",
+    "sourceUrl": "https://okinawa-skincare.com/price/",
+    "checkedAt": "2026-12-29T21:11:28+09:00",
+    "note": "공식 10mg 4본 52,800엔 × 3 = 158,400엔"
+   },
+   "consultation": {
+    "amount": 1100,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://okinawa-skincare.com/price/",
+    "checkedAt": "2026-12-29T21:11:28+09:00",
+    "note": "초진 1,100엔 / 재진 550엔; 외국인 초진 2,200엔·재진 1,100엔(번역 시간)"
+   },
+   "certificate": null,
+   "shipping": null,
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "gapIds": [
+    "4F2|muse_okinawa_skincare__B|medicine",
+    "4F2|muse_okinawa_skincare__B|consultation",
+    "4F2|muse_okinawa_skincare__B|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-muse_okinawa_skincare-C",
+   "clinicId": "muse_okinawa_skincare",
+   "clinicNameKo": "오키나와 스킨케어 나하",
+   "scenarioCode": "C",
+   "scenarioId": "muse_okinawa_skincare__C",
+   "dosePlan": "mixedC",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 176000,
+    "currency": "JPY",
+    "priceBasis": "derived_component_sum",
+    "verificationStatus": "derived",
+    "statusAfterRecheck": "unverified",
+    "resolution": "partially_resolved",
+    "sourceUrl": "https://okinawa-skincare.com/price/",
+    "checkedAt": "2026-12-29T21:11:28+09:00",
+    "note": "10mg 4본 52,800 + 12.5mg 4본 61,600×2 = 176,000엔"
+   },
+   "consultation": {
+    "amount": 1100,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://okinawa-skincare.com/price/",
+    "checkedAt": "2026-12-29T21:11:28+09:00",
+    "note": "초진 1,100엔 / 재진 550엔; 외국인 초진 2,200엔·재진 1,100엔(번역 시간)"
+   },
+   "certificate": null,
+   "shipping": null,
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "gapIds": [
+    "4F2|muse_okinawa_skincare__C|medicine",
+    "4F2|muse_okinawa_skincare__C|consultation",
+    "4F2|muse_okinawa_skincare__C|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-muse_mulbell-A",
+   "clinicId": "muse_mulbell",
+   "clinicNameKo": "멀벨 온라인 도쿄",
+   "scenarioCode": "A",
+   "scenarioId": "muse_mulbell__A",
+   "dosePlan": "7.5mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 113520,
+    "currency": "JPY",
+    "priceBasis": "official_12pen",
+    "verificationStatus": "official",
+    "statusAfterRecheck": "verified",
+    "resolution": "resolved",
+    "sourceUrl": "https://mulbell.online/campaigns/mounjaro-new-price/",
+    "checkedAt": "2026-12-29T21:11:29+09:00",
+    "note": "공식 12본 세금 포함 113,520엔"
+   },
+   "consultation": {
+    "amount": null,
+    "currency": "JPY",
+    "verificationStatus": "unverified",
+    "resolution": "unverified",
+    "sourceUrl": "https://mulbell.online/campaigns/mounjaro-new-price/",
+    "checkedAt": "2026-12-29T21:11:29+09:00",
+    "note": "처방 없이 진료만 받으면 별도 진찰료 — 금액 미게시"
+   },
+   "certificate": null,
+   "shipping": null,
+   "serviceType": "online",
+   "pickupPath": "delivery",
+   "gapIds": [
+    "4F2|muse_mulbell__A|medicine",
+    "4F2|muse_mulbell__A|consultation",
+    "4F2|muse_mulbell__A|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-muse_mulbell-B",
+   "clinicId": "muse_mulbell",
+   "clinicNameKo": "멀벨 온라인 도쿄",
+   "scenarioCode": "B",
+   "scenarioId": "muse_mulbell__B",
+   "dosePlan": "10mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 143880,
+    "currency": "JPY",
+    "priceBasis": "official_12pen",
+    "verificationStatus": "official",
+    "statusAfterRecheck": "verified",
+    "resolution": "resolved",
+    "sourceUrl": "https://mulbell.online/campaigns/mounjaro-new-price/",
+    "checkedAt": "2026-12-29T21:11:29+09:00",
+    "note": "공식 12본 세금 포함 143,880엔"
+   },
+   "consultation": {
+    "amount": null,
+    "currency": "JPY",
+    "verificationStatus": "unverified",
+    "resolution": "unverified",
+    "sourceUrl": "https://mulbell.online/campaigns/mounjaro-new-price/",
+    "checkedAt": "2026-12-29T21:11:29+09:00",
+    "note": "처방 없이 진료만 받으면 별도 진찰료 — 금액 미게시"
+   },
+   "certificate": null,
+   "shipping": null,
+   "serviceType": "online",
+   "pickupPath": "delivery",
+   "gapIds": [
+    "4F2|muse_mulbell__B|medicine",
+    "4F2|muse_mulbell__B|consultation",
+    "4F2|muse_mulbell__B|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-muse_mulbell-C",
+   "clinicId": "muse_mulbell",
+   "clinicNameKo": "멀벨 온라인 도쿄",
+   "scenarioCode": "C",
+   "scenarioId": "muse_mulbell__C",
+   "dosePlan": "mixedC",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 194480,
+    "currency": "JPY",
+    "priceBasis": "derived_component_sum",
+    "verificationStatus": "derived",
+    "statusAfterRecheck": "unverified",
+    "resolution": "partially_resolved",
+    "sourceUrl": "https://mulbell.online/campaigns/mounjaro-new-price/",
+    "checkedAt": "2026-12-29T21:11:29+09:00",
+    "note": "10mg 4본 51,920 + 12.5mg 8본 142,560 = 194,480엔 (이전 기록 208,560=12.5mg 12본 가격과 차이)"
+   },
+   "consultation": {
+    "amount": null,
+    "currency": "JPY",
+    "verificationStatus": "unverified",
+    "resolution": "unverified",
+    "sourceUrl": "https://mulbell.online/campaigns/mounjaro-new-price/",
+    "checkedAt": "2026-12-29T21:11:29+09:00",
+    "note": "처방 없이 진료만 받으면 별도 진찰료 — 금액 미게시"
+   },
+   "certificate": null,
+   "shipping": null,
+   "serviceType": "online",
+   "pickupPath": "delivery",
+   "gapIds": [
+    "4F2|muse_mulbell__C|medicine",
+    "4F2|muse_mulbell__C|consultation",
+    "4F2|muse_mulbell__C|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-ecru_clinic_kyoto-A",
+   "clinicId": "ecru_clinic_kyoto",
+   "clinicNameKo": "에크루 클리닉 교토",
+   "scenarioCode": "A",
+   "scenarioId": "ecru_clinic_kyoto__A",
+   "dosePlan": "7.5mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 100800,
+    "currency": "JPY",
+    "priceBasis": "official_12pen",
+    "verificationStatus": "official",
+    "statusAfterRecheck": "verified",
+    "resolution": "resolved",
+    "sourceUrl": "https://ecru-clinic.com/mounjaro-en/",
+    "checkedAt": "2026-12-29T21:11:30+09:00",
+    "note": "공식 12본 100,800엔 (세금 포함)"
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://ecru-clinic.com/mounjaro-en/",
+    "checkedAt": "2026-12-29T21:11:30+09:00",
+    "note": "진찰료 무료 (Consultation fee: free)"
+   },
+   "certificate": {
+    "amount": 3300,
+    "policy": "optional",
+    "note": "영문 의료 증명서 3,300엔 (여권 지참, 당일 발급)",
+    "sourceUrl": "https://ecru-clinic.com/mounjaro-en/",
+    "checkedAt": "2026-12-29T21:11:30+09:00"
+   },
+   "shipping": null,
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "gapIds": [
+    "4F2|ecru_clinic_kyoto__A|medicine",
+    "4F2|ecru_clinic_kyoto__A|consultation",
+    "4F2|ecru_clinic_kyoto__A|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-ecru_clinic_kyoto-B",
+   "clinicId": "ecru_clinic_kyoto",
+   "clinicNameKo": "에크루 클리닉 교토",
+   "scenarioCode": "B",
+   "scenarioId": "ecru_clinic_kyoto__B",
+   "dosePlan": "10mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 115800,
+    "currency": "JPY",
+    "priceBasis": "official_12pen",
+    "verificationStatus": "official",
+    "statusAfterRecheck": "verified",
+    "resolution": "resolved",
+    "sourceUrl": "https://ecru-clinic.com/mounjaro-en/",
+    "checkedAt": "2026-12-29T21:11:30+09:00",
+    "note": "공식 12본 115,800엔"
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://ecru-clinic.com/mounjaro-en/",
+    "checkedAt": "2026-12-29T21:11:30+09:00",
+    "note": "진찰료 무료 (Consultation fee: free)"
+   },
+   "certificate": {
+    "amount": 3300,
+    "policy": "optional",
+    "note": "영문 의료 증명서 3,300엔 (여권 지참, 당일 발급)",
+    "sourceUrl": "https://ecru-clinic.com/mounjaro-en/",
+    "checkedAt": "2026-12-29T21:11:30+09:00"
+   },
+   "shipping": null,
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "gapIds": [
+    "4F2|ecru_clinic_kyoto__B|medicine",
+    "4F2|ecru_clinic_kyoto__B|consultation",
+    "4F2|ecru_clinic_kyoto__B|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-ecru_clinic_kyoto-C",
+   "clinicId": "ecru_clinic_kyoto",
+   "clinicNameKo": "에크루 클리닉 교토",
+   "scenarioCode": "C",
+   "scenarioId": "ecru_clinic_kyoto__C",
+   "dosePlan": "mixedC",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": null,
+    "currency": "JPY",
+    "priceBasis": "none",
+    "verificationStatus": "unverified",
+    "statusAfterRecheck": "unverified",
+    "resolution": "unverified",
+    "sourceUrl": null,
+    "checkedAt": null,
+    "note": "12.5mg 가격 게시 없음 → 혼합 C 미확인"
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://ecru-clinic.com/mounjaro-en/",
+    "checkedAt": "2026-12-29T21:11:30+09:00",
+    "note": "진찰료 무료 (Consultation fee: free)"
+   },
+   "certificate": {
+    "amount": 3300,
+    "policy": "optional",
+    "note": "영문 의료 증명서 3,300엔 (여권 지참, 당일 발급)",
+    "sourceUrl": "https://ecru-clinic.com/mounjaro-en/",
+    "checkedAt": "2026-12-29T21:11:30+09:00"
+   },
+   "shipping": null,
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "gapIds": [
+    "4F2|ecru_clinic_kyoto__C|medicine",
+    "4F2|ecru_clinic_kyoto__C|consultation",
+    "4F2|ecru_clinic_kyoto__C|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-geunal_clinic-A",
+   "clinicId": "geunal_clinic",
+   "clinicNameKo": "그날 클리닉 (그나르 미용클리닉)",
+   "scenarioCode": "A",
+   "scenarioId": "geunal_clinic__A",
+   "dosePlan": "7.5mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": null,
+    "currency": "JPY",
+    "priceBasis": "none",
+    "verificationStatus": "unverified",
+    "statusAfterRecheck": "unverified",
+    "resolution": "unverified",
+    "sourceUrl": null,
+    "checkedAt": null,
+    "note": "공개 페이지(홈·/price/)에서 마운자로 가격표 미노출(동적 로딩/별도 페이지 추정) → 이번 회차 미확인"
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://geunal.jp/price/",
+    "checkedAt": "2026-12-29T21:14:27+09:00",
+    "note": "공식 홈 상단 '初診料・カウンセリング無料' 표기(마운자로 한정 여부 미확인)"
+   },
+   "certificate": null,
+   "shipping": null,
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "gapIds": [
+    "4F2|geunal_clinic__A|medicine",
+    "4F2|geunal_clinic__A|consultation",
+    "4F2|geunal_clinic__A|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-geunal_clinic-B",
+   "clinicId": "geunal_clinic",
+   "clinicNameKo": "그날 클리닉 (그나르 미용클리닉)",
+   "scenarioCode": "B",
+   "scenarioId": "geunal_clinic__B",
+   "dosePlan": "10mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": null,
+    "currency": "JPY",
+    "priceBasis": "none",
+    "verificationStatus": "unverified",
+    "statusAfterRecheck": "unverified",
+    "resolution": "unverified",
+    "sourceUrl": null,
+    "checkedAt": null,
+    "note": "동일 사유로 미확인"
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://geunal.jp/price/",
+    "checkedAt": "2026-12-29T21:14:27+09:00",
+    "note": "공식 홈 상단 '初診料・カウンセリング無料' 표기(마운자로 한정 여부 미확인)"
+   },
+   "certificate": null,
+   "shipping": null,
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "gapIds": [
+    "4F2|geunal_clinic__B|medicine",
+    "4F2|geunal_clinic__B|consultation",
+    "4F2|geunal_clinic__B|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-geunal_clinic-C",
+   "clinicId": "geunal_clinic",
+   "clinicNameKo": "그날 클리닉 (그나르 미용클리닉)",
+   "scenarioCode": "C",
+   "scenarioId": "geunal_clinic__C",
+   "dosePlan": "mixedC",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": null,
+    "currency": "JPY",
+    "priceBasis": "none",
+    "verificationStatus": "unverified",
+    "statusAfterRecheck": "unverified",
+    "resolution": "unverified",
+    "sourceUrl": null,
+    "checkedAt": null,
+    "note": "동일 사유로 미확인"
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://geunal.jp/price/",
+    "checkedAt": "2026-12-29T21:14:27+09:00",
+    "note": "공식 홈 상단 '初診料・カウンセリング無料' 표기(마운자로 한정 여부 미확인)"
+   },
+   "certificate": null,
+   "shipping": null,
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "gapIds": [
+    "4F2|geunal_clinic__C|medicine",
+    "4F2|geunal_clinic__C|consultation",
+    "4F2|geunal_clinic__C|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-dmm_online-A",
+   "clinicId": "dmm_online",
+   "clinicNameKo": "DMM 온라인 클리닉",
+   "scenarioCode": "A",
+   "scenarioId": "dmm_online__A",
+   "dosePlan": "7.5mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 89400,
+    "currency": "JPY",
+    "priceBasis": "derived_4pen_x3",
+    "verificationStatus": "derived",
+    "statusAfterRecheck": "unverified",
+    "resolution": "partially_resolved",
+    "sourceUrl": "https://www.m-onlineclinic.com/pricing",
+    "checkedAt": "2026-12-29T21:14:28+09:00",
+    "note": "공식 7.5mg 単回 4본 29,800엔 × 3 = 89,400엔 — 산술 참고값(derived_4pen_x3)이며 공식 12펜 패키지·실제 신규 구매 가능 가격 아님. 공식 문구: 마운자로 신규 신청은 단회 4본만 접수(정기·まとめ買い 신규 접수 중지). 이전 기록 91,450과 차이."
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://www.m-onlineclinic.com/pricing",
+    "checkedAt": "2026-12-29T21:14:28+09:00",
+    "note": "진찰료 0엔(초진·재진 무료)"
+   },
+   "certificate": null,
+   "shipping": {
+    "amount": 0,
+    "verificationStatus": "official",
+    "note": "전 용량 쿨배송 무료(이용도서·이도 가산 없음)",
+    "sourceUrl": "https://www.m-onlineclinic.com/pricing",
+    "checkedAt": "2026-12-29T21:14:28+09:00"
+   },
+   "serviceType": "online",
+   "pickupPath": "cold_delivery",
+   "gapIds": [
+    "4F2|dmm_online__A|medicine",
+    "4F2|dmm_online__A|consultation",
+    "4F2|dmm_online__A|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "visitorEligibilityStatus": "unconfirmed",
+   "visitorPolicy": {
+    "status": "unconfirmed",
+    "note": "비거주 해외 방문객의 마운자로 처방 적격성(호텔 수령 포함)은 이번 공식 페이지에서 확인되지 않음 → unconfirmed. 일본 국내 체류 요건과 일본 거주 요건은 별개 사안이며 이번 페이지에서 확인되지 않음 — 비거주 해외 방문객 처방 적격성과 혼동하지 않음.",
+    "sourceUrl": "https://www.m-onlineclinic.com/pricing",
+    "checkedAt": "2026-12-29T21:14:28+09:00"
+   },
+   "twelvePenAvailabilityStatus": "unconfirmed",
+   "purchaseConstraint": {
+    "newApplicationScope": "single_4pen_only",
+    "officialWording": "マンジャロの新規お申し込みは単回（4本）のみでの受付となります（定期便・まとめ買いの新規受付は現在行っておりません）",
+    "note": "신규 신청은 단회 4펜만 접수(정기·3개월 등 묶음 구매 신규 접수 중지). 4펜 단회 구매가 3회(또는 복수 회) 가능하다고 가정하지 않음. 12펜·3개월 패키지의 실제 제공 가능성은 unconfirmed.",
+    "sourceUrl": "https://www.m-onlineclinic.com/pricing",
+    "checkedAt": "2026-12-29T21:14:28+09:00"
+   },
+   "note": "원정 전체 총비용 기준(v1.1): 필수 비용(국제교통·현지이동·숙박 등) 미확인 → scenarioStatus=partial, 완전 총액 아님. ¥89,400은 공식 4펜 단회 29,800엔 × 3의 산술 참고값(derived_4pen_x3)이며 공식 12펜 패키지·실제 신규 구매 가능 가격 아님. 신규 신청은 단회 4펜만 접수(정기·묶음 구매 신규 접수 중지) → 12펜·3개월 처방 실제 제공 가능성 unconfirmed, 비거주 해외 방문객 처방 적격성 unconfirmed."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-dmm_online-B",
+   "clinicId": "dmm_online",
+   "clinicNameKo": "DMM 온라인 클리닉",
+   "scenarioCode": "B",
+   "scenarioId": "dmm_online__B",
+   "dosePlan": "10mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 115500,
+    "currency": "JPY",
+    "priceBasis": "derived_4pen_x3",
+    "verificationStatus": "derived",
+    "statusAfterRecheck": "unverified",
+    "resolution": "partially_resolved",
+    "sourceUrl": "https://www.m-onlineclinic.com/pricing",
+    "checkedAt": "2026-12-29T21:14:28+09:00",
+    "note": "공식 10mg 単回 4본 38,500엔 × 3 = 115,500엔 — 산술 참고값(derived_4pen_x3)이며 공식 12펜 패키지·실제 신규 구매 가능 가격 아님. 신규 신청은 단회 4본만 접수(정기·まとめ買い 신규 접수 중지). 이전 기록 116,050과 차이."
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://www.m-onlineclinic.com/pricing",
+    "checkedAt": "2026-12-29T21:14:28+09:00",
+    "note": "진찰료 0엔(초진·재진 무료)"
+   },
+   "certificate": null,
+   "shipping": {
+    "amount": 0,
+    "verificationStatus": "official",
+    "note": "전 용량 쿨배송 무료(이용도서·이도 가산 없음)",
+    "sourceUrl": "https://www.m-onlineclinic.com/pricing",
+    "checkedAt": "2026-12-29T21:14:28+09:00"
+   },
+   "serviceType": "online",
+   "pickupPath": "cold_delivery",
+   "gapIds": [
+    "4F2|dmm_online__B|medicine",
+    "4F2|dmm_online__B|consultation",
+    "4F2|dmm_online__B|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "visitorEligibilityStatus": "unconfirmed",
+   "visitorPolicy": {
+    "status": "unconfirmed",
+    "note": "비거주 해외 방문객의 마운자로 처방 적격성(호텔 수령 포함)은 이번 공식 페이지에서 확인되지 않음 → unconfirmed. 일본 국내 체류 요건과 일본 거주 요건은 별개 사안이며 이번 페이지에서 확인되지 않음 — 비거주 해외 방문객 처방 적격성과 혼동하지 않음.",
+    "sourceUrl": "https://www.m-onlineclinic.com/pricing",
+    "checkedAt": "2026-12-29T21:14:28+09:00"
+   },
+   "twelvePenAvailabilityStatus": "unconfirmed",
+   "purchaseConstraint": {
+    "newApplicationScope": "single_4pen_only",
+    "officialWording": "マンジャロの新規お申し込みは単回（4本）のみでの受付となります（定期便・まとめ買いの新規受付は現在行っておりません）",
+    "note": "신규 신청은 단회 4펜만 접수(정기·3개월 등 묶음 구매 신규 접수 중지). 4펜 단회 구매가 3회(또는 복수 회) 가능하다고 가정하지 않음. 12펜·3개월 패키지의 실제 제공 가능성은 unconfirmed.",
+    "sourceUrl": "https://www.m-onlineclinic.com/pricing",
+    "checkedAt": "2026-12-29T21:14:28+09:00"
+   },
+   "note": "원정 전체 총비용 기준(v1.1): 필수 비용(국제교통·현지이동·숙박 등) 미확인 → scenarioStatus=partial, 완전 총액 아님. ¥115,500은 공식 4펜 단회 38,500엔 × 3의 산술 참고값(derived_4pen_x3)이며 공식 12펜 패키지·실제 신규 구매 가능 가격 아님. 신규 신청은 단회 4펜만 접수(정기·묶음 구매 신규 접수 중지) → 12펜·3개월 처방 실제 제공 가능성 unconfirmed, 비거주 해외 방문객 처방 적격성 unconfirmed."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-dmm_online-C",
+   "clinicId": "dmm_online",
+   "clinicNameKo": "DMM 온라인 클리닉",
+   "scenarioCode": "C",
+   "scenarioId": "dmm_online__C",
+   "dosePlan": "mixedC",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": null,
+    "currency": "JPY",
+    "priceBasis": "none",
+    "verificationStatus": "unverified",
+    "statusAfterRecheck": "unverified",
+    "resolution": "unverified",
+    "sourceUrl": null,
+    "checkedAt": null,
+    "note": "혼합 12펜 구성(10mg 4펜 + 12.5mg 8펜)의 공식 게시가·신규 구매 근거 없음 — 공식 페이지는 단회 4펜 가격만 게시(7.5mg 29,800 / 10mg 38,500 / 12.5mg 46,800엔)하고 신규 신청은 단회 4펜만 접수. 산술 참고값 132,100엔(10mg 4본 38,500 + 12.5mg 4본 46,800×2)은 적용 가격으로 사용하지 않음 → 미확인",
+    "arithmeticReference": {
+     "amount": 132100,
+     "formula": "10mg 4본 38,500 + 12.5mg 4본 46,800 × 2",
+     "priceBasis": "derived_component_sum",
+     "applicable": false,
+     "note": "실제 구성별 공식 가격·신규 구매 근거 없음(신규 신청 단회 4펜만) → 적용 가격 아님"
+    }
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://www.m-onlineclinic.com/pricing",
+    "checkedAt": "2026-12-29T21:14:28+09:00",
+    "note": "진찰료 0엔(초진·재진 무료)"
+   },
+   "certificate": null,
+   "shipping": {
+    "amount": 0,
+    "verificationStatus": "official",
+    "note": "전 용량 쿨배송 무료(이용도서·이도 가산 없음)",
+    "sourceUrl": "https://www.m-onlineclinic.com/pricing",
+    "checkedAt": "2026-12-29T21:14:28+09:00"
+   },
+   "serviceType": "online",
+   "pickupPath": "cold_delivery",
+   "gapIds": [
+    "4F2|dmm_online__C|medicine",
+    "4F2|dmm_online__C|consultation",
+    "4F2|dmm_online__C|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "visitorEligibilityStatus": "unconfirmed",
+   "visitorPolicy": {
+    "status": "unconfirmed",
+    "note": "비거주 해외 방문객의 마운자로 처방 적격성(호텔 수령 포함)은 이번 공식 페이지에서 확인되지 않음 → unconfirmed. 일본 국내 체류 요건과 일본 거주 요건은 별개 사안이며 이번 페이지에서 확인되지 않음 — 비거주 해외 방문객 처방 적격성과 혼동하지 않음.",
+    "sourceUrl": "https://www.m-onlineclinic.com/pricing",
+    "checkedAt": "2026-12-29T21:14:28+09:00"
+   },
+   "twelvePenAvailabilityStatus": "unconfirmed",
+   "purchaseConstraint": {
+    "newApplicationScope": "single_4pen_only",
+    "officialWording": "マンジャロの新規お申し込みは単回（4本）のみでの受付となります（定期便・まとめ買いの新規受付は現在行っておりません）",
+    "note": "신규 신청은 단회 4펜만 접수(정기·3개월 등 묶음 구매 신규 접수 중지). 4펜 단회 구매가 3회(또는 복수 회) 가능하다고 가정하지 않음. 12펜·3개월 패키지의 실제 제공 가능성은 unconfirmed.",
+    "sourceUrl": "https://www.m-onlineclinic.com/pricing",
+    "checkedAt": "2026-12-29T21:14:28+09:00"
+   },
+   "note": "원정 전체 총비용 기준(v1.1): 필수 비용(국제교통·현지이동·숙박 등) 미확인 → scenarioStatus=partial, 완전 총액 아님. 혼합 12펜 구성(10mg 4펜 + 12.5mg 8펜)의 공식 게시가·신규 구매 근거 없음(신규 신청은 단회 4펜만 접수) → 약값 미확인(null). 4펜 가격 기준 산술 참고값 132,100엔(10mg 4본 38,500 + 12.5mg 4본 46,800×2)은 적용 가격 아님. 12펜·3개월 처방 실제 제공 가능성 unconfirmed, 비거주 해외 방문객 처방 적격성 unconfirmed."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-mirai_medical_hakata-A",
+   "clinicId": "mirai_medical_hakata",
+   "clinicNameKo": "미라이 메디컬 클리닉 (하카타)",
+   "scenarioCode": "A",
+   "scenarioId": "mirai_medical_hakata__A",
+   "dosePlan": "7.5mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 90000,
+    "currency": "JPY",
+    "priceBasis": "derived_1pen_x12",
+    "verificationStatus": "derived",
+    "statusAfterRecheck": "unverified",
+    "resolution": "partially_resolved",
+    "sourceUrl": "https://miraimedical.com/price_list",
+    "checkedAt": "2026-12-29T21:14:28+09:00",
+    "note": "공식 1본 7,500엔 × 12 = 90,000엔 (원내처방 가격; 이전 기록 94,950과 차이)"
+   },
+   "consultation": {
+    "amount": null,
+    "currency": "JPY",
+    "verificationStatus": "unverified",
+    "resolution": "unverified",
+    "sourceUrl": null,
+    "checkedAt": null,
+    "note": null
+   },
+   "certificate": null,
+   "shipping": null,
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "gapIds": [
+    "4F2|mirai_medical_hakata__A|medicine",
+    "4F2|mirai_medical_hakata__A|consultation",
+    "4F2|mirai_medical_hakata__A|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-mirai_medical_hakata-B",
+   "clinicId": "mirai_medical_hakata",
+   "clinicNameKo": "미라이 메디컬 클리닉 (하카타)",
+   "scenarioCode": "B",
+   "scenarioId": "mirai_medical_hakata__B",
+   "dosePlan": "10mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 114000,
+    "currency": "JPY",
+    "priceBasis": "derived_1pen_x12",
+    "verificationStatus": "derived",
+    "statusAfterRecheck": "unverified",
+    "resolution": "partially_resolved",
+    "sourceUrl": "https://miraimedical.com/price_list",
+    "checkedAt": "2026-12-29T21:14:28+09:00",
+    "note": "공식 1본 9,500엔 × 12 = 114,000엔"
+   },
+   "consultation": {
+    "amount": null,
+    "currency": "JPY",
+    "verificationStatus": "unverified",
+    "resolution": "unverified",
+    "sourceUrl": null,
+    "checkedAt": null,
+    "note": null
+   },
+   "certificate": null,
+   "shipping": null,
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "gapIds": [
+    "4F2|mirai_medical_hakata__B|medicine",
+    "4F2|mirai_medical_hakata__B|consultation",
+    "4F2|mirai_medical_hakata__B|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-mirai_medical_hakata-C",
+   "clinicId": "mirai_medical_hakata",
+   "clinicNameKo": "미라이 메디컬 클리닉 (하카타)",
+   "scenarioCode": "C",
+   "scenarioId": "mirai_medical_hakata__C",
+   "dosePlan": "mixedC",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 130000,
+    "currency": "JPY",
+    "priceBasis": "derived_component_sum",
+    "verificationStatus": "derived",
+    "statusAfterRecheck": "unverified",
+    "resolution": "partially_resolved",
+    "sourceUrl": "https://miraimedical.com/price_list",
+    "checkedAt": "2026-12-29T21:14:28+09:00",
+    "note": "10mg 1본 9,500×4 + 12.5mg 1본 11,500×8 = 38,000 + 92,000 = 130,000엔"
+   },
+   "consultation": {
+    "amount": null,
+    "currency": "JPY",
+    "verificationStatus": "unverified",
+    "resolution": "unverified",
+    "sourceUrl": null,
+    "checkedAt": null,
+    "note": null
+   },
+   "certificate": null,
+   "shipping": null,
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "gapIds": [
+    "4F2|mirai_medical_hakata__C|medicine",
+    "4F2|mirai_medical_hakata__C|consultation",
+    "4F2|mirai_medical_hakata__C|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-niigata_shimura_skin-A",
+   "clinicId": "niigata_shimura_skin",
+   "clinicNameKo": "시무라 피부과 클리닉 (니가타)",
+   "scenarioCode": "A",
+   "scenarioId": "niigata_shimura_skin__A",
+   "dosePlan": "7.5mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 137280,
+    "currency": "JPY",
+    "priceBasis": "official_12pen",
+    "verificationStatus": "official",
+    "statusAfterRecheck": "verified",
+    "resolution": "resolved",
+    "sourceUrl": "https://www.shimuraskinclinic.jp/beauty/diet/GLP1KOREA.html",
+    "checkedAt": "2026-12-29T21:11:34+09:00",
+    "note": "공식 한국 방문객 가격 12펜 137,280엔(20% 할인 표기)"
+   },
+   "consultation": {
+    "amount": null,
+    "currency": "JPY",
+    "verificationStatus": "unverified",
+    "resolution": "unverified",
+    "sourceUrl": null,
+    "checkedAt": null,
+    "note": null
+   },
+   "certificate": null,
+   "shipping": null,
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "gapIds": [
+    "4F2|niigata_shimura_skin__A|medicine",
+    "4F2|niigata_shimura_skin__A|consultation",
+    "4F2|niigata_shimura_skin__A|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-niigata_shimura_skin-B",
+   "clinicId": "niigata_shimura_skin",
+   "clinicNameKo": "시무라 피부과 클리닉 (니가타)",
+   "scenarioCode": "B",
+   "scenarioId": "niigata_shimura_skin__B",
+   "dosePlan": "10mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 179520,
+    "currency": "JPY",
+    "priceBasis": "official_12pen",
+    "verificationStatus": "official",
+    "statusAfterRecheck": "verified",
+    "resolution": "resolved",
+    "sourceUrl": "https://www.shimuraskinclinic.jp/beauty/diet/GLP1KOREA.html",
+    "checkedAt": "2026-12-29T21:11:34+09:00",
+    "note": "공식 12펜 179,520엔 (20% 할인)"
+   },
+   "consultation": {
+    "amount": null,
+    "currency": "JPY",
+    "verificationStatus": "unverified",
+    "resolution": "unverified",
+    "sourceUrl": null,
+    "checkedAt": null,
+    "note": null
+   },
+   "certificate": null,
+   "shipping": null,
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "gapIds": [
+    "4F2|niigata_shimura_skin__B|medicine",
+    "4F2|niigata_shimura_skin__B|consultation",
+    "4F2|niigata_shimura_skin__B|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-niigata_shimura_skin-C",
+   "clinicId": "niigata_shimura_skin",
+   "clinicNameKo": "시무라 피부과 클리닉 (니가타)",
+   "scenarioCode": "C",
+   "scenarioId": "niigata_shimura_skin__C",
+   "dosePlan": "mixedC",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": null,
+    "currency": "JPY",
+    "priceBasis": "none",
+    "verificationStatus": "unverified",
+    "statusAfterRecheck": "unverified",
+    "resolution": "unverified",
+    "sourceUrl": null,
+    "checkedAt": null,
+    "note": "12.5mg 가격 게시 없음 → 혼합 C 미확인"
+   },
+   "consultation": {
+    "amount": null,
+    "currency": "JPY",
+    "verificationStatus": "unverified",
+    "resolution": "unverified",
+    "sourceUrl": null,
+    "checkedAt": null,
+    "note": null
+   },
+   "certificate": null,
+   "shipping": null,
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "gapIds": [
+    "4F2|niigata_shimura_skin__C|medicine",
+    "4F2|niigata_shimura_skin__C|consultation",
+    "4F2|niigata_shimura_skin__C|internationalTransport"
+   ],
+   "scenarioStatus": "unpriced",
+   "clinicPriceStatus": "unpriced",
+   "note": "원정 전체 총비용 기준(v1.1): 약값·진찰료가 모두 미확인 → scenarioStatus=unpriced. 국제교통·현지이동·숙박 등 필수 비용도 미확인(완전 총액 아님)."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-hyogo_oomikai_kobe-A",
+   "clinicId": "hyogo_oomikai_kobe",
+   "clinicNameKo": "大美会クリニック 神戸院",
+   "scenarioCode": "A",
+   "scenarioId": "hyogo_oomikai_kobe__A",
+   "dosePlan": "7.5mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 153000,
+    "currency": "JPY",
+    "priceBasis": "official_12pen",
+    "verificationStatus": "official",
+    "statusAfterRecheck": "verified",
+    "resolution": "resolved",
+    "sourceUrl": "https://osaka-bc.com/price/1941/",
+    "checkedAt": "2026-12-29T21:15:18+09:00",
+    "note": "공식 온라인 3개월분(12본) 153,000엔"
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://osaka-bc.com/menu/mounjaro/",
+    "checkedAt": "2026-12-29T21:11:35+09:00",
+    "note": "초진료·재진료·배송비 불요(공식 메뉴 페이지)"
+   },
+   "certificate": null,
+   "shipping": {
+    "amount": 0,
+    "verificationStatus": "official",
+    "note": "배송비 불요(공식)",
+    "sourceUrl": "https://osaka-bc.com/menu/mounjaro/",
+    "checkedAt": "2026-12-29T21:11:35+09:00"
+   },
+   "serviceType": "online",
+   "pickupPath": "delivery",
+   "gapIds": [
+    "4F2|hyogo_oomikai_kobe__A|medicine",
+    "4F2|hyogo_oomikai_kobe__A|consultation",
+    "4F2|hyogo_oomikai_kobe__A|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-hyogo_oomikai_kobe-B",
+   "clinicId": "hyogo_oomikai_kobe",
+   "clinicNameKo": "大美会クリニック 神戸院",
+   "scenarioCode": "B",
+   "scenarioId": "hyogo_oomikai_kobe__B",
+   "dosePlan": "10mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 188000,
+    "currency": "JPY",
+    "priceBasis": "official_12pen",
+    "verificationStatus": "official",
+    "statusAfterRecheck": "verified",
+    "resolution": "resolved",
+    "sourceUrl": "https://osaka-bc.com/price/1941/",
+    "checkedAt": "2026-12-29T21:15:18+09:00",
+    "note": "공식 온라인 3개월분(12본) 188,000엔"
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://osaka-bc.com/menu/mounjaro/",
+    "checkedAt": "2026-12-29T21:11:35+09:00",
+    "note": "초진료·재진료·배송비 불요(공식 메뉴 페이지)"
+   },
+   "certificate": null,
+   "shipping": {
+    "amount": 0,
+    "verificationStatus": "official",
+    "note": "배송비 불요(공식)",
+    "sourceUrl": "https://osaka-bc.com/menu/mounjaro/",
+    "checkedAt": "2026-12-29T21:11:35+09:00"
+   },
+   "serviceType": "online",
+   "pickupPath": "delivery",
+   "gapIds": [
+    "4F2|hyogo_oomikai_kobe__B|medicine",
+    "4F2|hyogo_oomikai_kobe__B|consultation",
+    "4F2|hyogo_oomikai_kobe__B|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-hyogo_oomikai_kobe-C",
+   "clinicId": "hyogo_oomikai_kobe",
+   "clinicNameKo": "大美会クリニック 神戸院",
+   "scenarioCode": "C",
+   "scenarioId": "hyogo_oomikai_kobe__C",
+   "dosePlan": "mixedC",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": null,
+    "currency": "JPY",
+    "priceBasis": "none",
+    "verificationStatus": "unverified",
+    "statusAfterRecheck": "unverified",
+    "resolution": "unverified",
+    "sourceUrl": null,
+    "checkedAt": null,
+    "note": "12.5mg 가격 게시 없음 → 혼합 C 미확인"
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://osaka-bc.com/menu/mounjaro/",
+    "checkedAt": "2026-12-29T21:11:35+09:00",
+    "note": "초진료·재진료·배송비 불요(공식 메뉴 페이지)"
+   },
+   "certificate": null,
+   "shipping": {
+    "amount": 0,
+    "verificationStatus": "official",
+    "note": "배송비 불요(공식)",
+    "sourceUrl": "https://osaka-bc.com/menu/mounjaro/",
+    "checkedAt": "2026-12-29T21:11:35+09:00"
+   },
+   "serviceType": "online",
+   "pickupPath": "delivery",
+   "gapIds": [
+    "4F2|hyogo_oomikai_kobe__C|medicine",
+    "4F2|hyogo_oomikai_kobe__C|consultation",
+    "4F2|hyogo_oomikai_kobe__C|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-kyoto_oomikai-A",
+   "clinicId": "kyoto_oomikai",
+   "clinicNameKo": "大美会クリニック 京都烏丸院",
+   "scenarioCode": "A",
+   "scenarioId": "kyoto_oomikai__A",
+   "dosePlan": "7.5mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 153000,
+    "currency": "JPY",
+    "priceBasis": "official_12pen",
+    "verificationStatus": "official",
+    "statusAfterRecheck": "verified",
+    "resolution": "resolved",
+    "sourceUrl": "https://osaka-bc.com/price/1941/",
+    "checkedAt": "2026-12-29T21:15:18+09:00",
+    "note": "공식 온라인 3개월분(12본) 153,000엔"
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://osaka-bc.com/menu/mounjaro/",
+    "checkedAt": "2026-12-29T21:11:35+09:00",
+    "note": "초진료·재진료·배송비 불요(공식 메뉴 페이지)"
+   },
+   "certificate": null,
+   "shipping": {
+    "amount": 0,
+    "verificationStatus": "official",
+    "note": "배송비 불요(공식)",
+    "sourceUrl": "https://osaka-bc.com/menu/mounjaro/",
+    "checkedAt": "2026-12-29T21:11:35+09:00"
+   },
+   "serviceType": "online",
+   "pickupPath": "delivery",
+   "gapIds": [
+    "4F2|kyoto_oomikai__A|medicine",
+    "4F2|kyoto_oomikai__A|consultation",
+    "4F2|kyoto_oomikai__A|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-kyoto_oomikai-B",
+   "clinicId": "kyoto_oomikai",
+   "clinicNameKo": "大美会クリニック 京都烏丸院",
+   "scenarioCode": "B",
+   "scenarioId": "kyoto_oomikai__B",
+   "dosePlan": "10mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 188000,
+    "currency": "JPY",
+    "priceBasis": "official_12pen",
+    "verificationStatus": "official",
+    "statusAfterRecheck": "verified",
+    "resolution": "resolved",
+    "sourceUrl": "https://osaka-bc.com/price/1941/",
+    "checkedAt": "2026-12-29T21:15:18+09:00",
+    "note": "공식 온라인 3개월분(12본) 188,000엔"
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://osaka-bc.com/menu/mounjaro/",
+    "checkedAt": "2026-12-29T21:11:35+09:00",
+    "note": "초진료·재진료·배송비 불요(공식 메뉴 페이지)"
+   },
+   "certificate": null,
+   "shipping": {
+    "amount": 0,
+    "verificationStatus": "official",
+    "note": "배송비 불요(공식)",
+    "sourceUrl": "https://osaka-bc.com/menu/mounjaro/",
+    "checkedAt": "2026-12-29T21:11:35+09:00"
+   },
+   "serviceType": "online",
+   "pickupPath": "delivery",
+   "gapIds": [
+    "4F2|kyoto_oomikai__B|medicine",
+    "4F2|kyoto_oomikai__B|consultation",
+    "4F2|kyoto_oomikai__B|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-kyoto_oomikai-C",
+   "clinicId": "kyoto_oomikai",
+   "clinicNameKo": "大美会クリニック 京都烏丸院",
+   "scenarioCode": "C",
+   "scenarioId": "kyoto_oomikai__C",
+   "dosePlan": "mixedC",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": null,
+    "currency": "JPY",
+    "priceBasis": "none",
+    "verificationStatus": "unverified",
+    "statusAfterRecheck": "unverified",
+    "resolution": "unverified",
+    "sourceUrl": null,
+    "checkedAt": null,
+    "note": "12.5mg 가격 게시 없음 → 혼합 C 미확인"
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://osaka-bc.com/menu/mounjaro/",
+    "checkedAt": "2026-12-29T21:11:35+09:00",
+    "note": "초진료·재진료·배송비 불요(공식 메뉴 페이지)"
+   },
+   "certificate": null,
+   "shipping": {
+    "amount": 0,
+    "verificationStatus": "official",
+    "note": "배송비 불요(공식)",
+    "sourceUrl": "https://osaka-bc.com/menu/mounjaro/",
+    "checkedAt": "2026-12-29T21:11:35+09:00"
+   },
+   "serviceType": "online",
+   "pickupPath": "delivery",
+   "gapIds": [
+    "4F2|kyoto_oomikai__C|medicine",
+    "4F2|kyoto_oomikai__C|consultation",
+    "4F2|kyoto_oomikai__C|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-okayama_oomikai-A",
+   "clinicId": "okayama_oomikai",
+   "clinicNameKo": "大美会クリニック 岡山院",
+   "scenarioCode": "A",
+   "scenarioId": "okayama_oomikai__A",
+   "dosePlan": "7.5mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 153000,
+    "currency": "JPY",
+    "priceBasis": "official_12pen",
+    "verificationStatus": "official",
+    "statusAfterRecheck": "verified",
+    "resolution": "resolved",
+    "sourceUrl": "https://osaka-bc.com/price/1941/",
+    "checkedAt": "2026-12-29T21:15:18+09:00",
+    "note": "공식 온라인 3개월분(12본) 153,000엔"
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://osaka-bc.com/menu/mounjaro/",
+    "checkedAt": "2026-12-29T21:11:35+09:00",
+    "note": "초진료·재진료·배송비 불요(공식 메뉴 페이지)"
+   },
+   "certificate": null,
+   "shipping": {
+    "amount": 0,
+    "verificationStatus": "official",
+    "note": "배송비 불요(공식)",
+    "sourceUrl": "https://osaka-bc.com/menu/mounjaro/",
+    "checkedAt": "2026-12-29T21:11:35+09:00"
+   },
+   "serviceType": "online",
+   "pickupPath": "delivery",
+   "gapIds": [
+    "4F2|okayama_oomikai__A|medicine",
+    "4F2|okayama_oomikai__A|consultation",
+    "4F2|okayama_oomikai__A|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-okayama_oomikai-B",
+   "clinicId": "okayama_oomikai",
+   "clinicNameKo": "大美会クリニック 岡山院",
+   "scenarioCode": "B",
+   "scenarioId": "okayama_oomikai__B",
+   "dosePlan": "10mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 188000,
+    "currency": "JPY",
+    "priceBasis": "official_12pen",
+    "verificationStatus": "official",
+    "statusAfterRecheck": "verified",
+    "resolution": "resolved",
+    "sourceUrl": "https://osaka-bc.com/price/1941/",
+    "checkedAt": "2026-12-29T21:15:18+09:00",
+    "note": "공식 온라인 3개월분(12본) 188,000엔"
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://osaka-bc.com/menu/mounjaro/",
+    "checkedAt": "2026-12-29T21:11:35+09:00",
+    "note": "초진료·재진료·배송비 불요(공식 메뉴 페이지)"
+   },
+   "certificate": null,
+   "shipping": {
+    "amount": 0,
+    "verificationStatus": "official",
+    "note": "배송비 불요(공식)",
+    "sourceUrl": "https://osaka-bc.com/menu/mounjaro/",
+    "checkedAt": "2026-12-29T21:11:35+09:00"
+   },
+   "serviceType": "online",
+   "pickupPath": "delivery",
+   "gapIds": [
+    "4F2|okayama_oomikai__B|medicine",
+    "4F2|okayama_oomikai__B|consultation",
+    "4F2|okayama_oomikai__B|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-okayama_oomikai-C",
+   "clinicId": "okayama_oomikai",
+   "clinicNameKo": "大美会クリニック 岡山院",
+   "scenarioCode": "C",
+   "scenarioId": "okayama_oomikai__C",
+   "dosePlan": "mixedC",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": null,
+    "currency": "JPY",
+    "priceBasis": "none",
+    "verificationStatus": "unverified",
+    "statusAfterRecheck": "unverified",
+    "resolution": "unverified",
+    "sourceUrl": null,
+    "checkedAt": null,
+    "note": "12.5mg 가격 게시 없음 → 혼합 C 미확인"
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://osaka-bc.com/menu/mounjaro/",
+    "checkedAt": "2026-12-29T21:11:35+09:00",
+    "note": "초진료·재진료·배송비 불요(공식 메뉴 페이지)"
+   },
+   "certificate": null,
+   "shipping": {
+    "amount": 0,
+    "verificationStatus": "official",
+    "note": "배송비 불요(공식)",
+    "sourceUrl": "https://osaka-bc.com/menu/mounjaro/",
+    "checkedAt": "2026-12-29T21:11:35+09:00"
+   },
+   "serviceType": "online",
+   "pickupPath": "delivery",
+   "gapIds": [
+    "4F2|okayama_oomikai__C|medicine",
+    "4F2|okayama_oomikai__C|consultation",
+    "4F2|okayama_oomikai__C|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-no_name_beauty-A",
+   "clinicId": "no_name_beauty",
+   "clinicNameKo": "No Name Beauty (온라인)",
+   "scenarioCode": "A",
+   "scenarioId": "no_name_beauty__A",
+   "dosePlan": "7.5mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 78500,
+    "currency": "JPY",
+    "priceBasis": "official_3month",
+    "verificationStatus": "official",
+    "statusAfterRecheck": "verified",
+    "resolution": "resolved",
+    "sourceUrl": "https://noname-beauty.jp/",
+    "checkedAt": "2026-12-29T21:11:39+09:00",
+    "note": "공식 3개월분(12본) 78,500엔 (진찰료·배송 포함)"
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://noname-beauty.jp/",
+    "checkedAt": "2026-12-29T21:11:39+09:00",
+    "note": "진찰료 0엔(진찰·재진·배송 포함)"
+   },
+   "certificate": null,
+   "shipping": {
+    "amount": 0,
+    "verificationStatus": "official",
+    "note": "쿨배송료 0엔(무료)",
+    "sourceUrl": "https://noname-beauty.jp/",
+    "checkedAt": "2026-12-29T21:11:39+09:00"
+   },
+   "serviceType": "online",
+   "pickupPath": "delivery",
+   "gapIds": [
+    "4F2|no_name_beauty__A|medicine",
+    "4F2|no_name_beauty__A|consultation",
+    "4F2|no_name_beauty__A|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-no_name_beauty-B",
+   "clinicId": "no_name_beauty",
+   "clinicNameKo": "No Name Beauty (온라인)",
+   "scenarioCode": "B",
+   "scenarioId": "no_name_beauty__B",
+   "dosePlan": "10mg",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": 100000,
+    "currency": "JPY",
+    "priceBasis": "official_3month",
+    "verificationStatus": "official",
+    "statusAfterRecheck": "verified",
+    "resolution": "resolved",
+    "sourceUrl": "https://noname-beauty.jp/",
+    "checkedAt": "2026-12-29T21:11:39+09:00",
+    "note": "공식 3개월분(12본) 100,000엔"
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://noname-beauty.jp/",
+    "checkedAt": "2026-12-29T21:11:39+09:00",
+    "note": "진찰료 0엔(진찰·재진·배송 포함)"
+   },
+   "certificate": null,
+   "shipping": {
+    "amount": 0,
+    "verificationStatus": "official",
+    "note": "쿨배송료 0엔(무료)",
+    "sourceUrl": "https://noname-beauty.jp/",
+    "checkedAt": "2026-12-29T21:11:39+09:00"
+   },
+   "serviceType": "online",
+   "pickupPath": "delivery",
+   "gapIds": [
+    "4F2|no_name_beauty__B|medicine",
+    "4F2|no_name_beauty__B|consultation",
+    "4F2|no_name_beauty__B|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  },
+  {
+   "auditId": "BST-2026-12-29-4features-data-boost-01-no_name_beauty-C",
+   "clinicId": "no_name_beauty",
+   "clinicNameKo": "No Name Beauty (온라인)",
+   "scenarioCode": "C",
+   "scenarioId": "no_name_beauty__C",
+   "dosePlan": "mixedC",
+   "pens": 12,
+   "durationMonths": 3,
+   "medicine": {
+    "amount": null,
+    "currency": "JPY",
+    "priceBasis": "none",
+    "verificationStatus": "unverified",
+    "statusAfterRecheck": "unverified",
+    "resolution": "unverified",
+    "sourceUrl": null,
+    "checkedAt": null,
+    "note": "12.5mg 가격 게시 없음(7.5/10mg만 게시) → 혼합 C 미확인"
+   },
+   "consultation": {
+    "amount": 0,
+    "currency": "JPY",
+    "verificationStatus": "official",
+    "resolution": "resolved",
+    "sourceUrl": "https://noname-beauty.jp/",
+    "checkedAt": "2026-12-29T21:11:39+09:00",
+    "note": "진찰료 0엔(진찰·재진·배송 포함)"
+   },
+   "certificate": null,
+   "shipping": {
+    "amount": 0,
+    "verificationStatus": "official",
+    "note": "쿨배송료 0엔(무료)",
+    "sourceUrl": "https://noname-beauty.jp/",
+    "checkedAt": "2026-12-29T21:11:39+09:00"
+   },
+   "serviceType": "online",
+   "pickupPath": "delivery",
+   "gapIds": [
+    "4F2|no_name_beauty__C|medicine",
+    "4F2|no_name_beauty__C|consultation",
+    "4F2|no_name_beauty__C|internationalTransport"
+   ],
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
+  }
+ ],
+ "revisedAt": "2026-12-29T21:45:31+09:00",
+ "revision": "v1.1",
+ "revisionNote": "PR #57 최종 보완조사: scenarioStatus를 원정 전체 총비용 완성도 기준으로 재평가(complete 0)하고, 병원 내부 약값·진찰료 확인도는 clinicPriceStatus로 분리. 코요미 A/B/C visitorEligibilityStatus=ineligible, DMM A/B/C visitorEligibilityStatus=unconfirmed·twelvePenAvailabilityStatus=unconfirmed(혼합 C 약값 미확인)."
+}
