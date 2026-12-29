@@ -1717,7 +1717,25 @@
     "sha256TestVectorPassed": true,
     "duplicatePriceStageRowsAdded": 0,
     "privacyNoPersonalBookingPaymentMedicalData": true,
-    "CI": "not run"
+    "CI": "not run",
+    "integrationReconciliation": {
+      "integratedAt": "2026-12-29T22:04:38.651+09:00",
+      "baseMainSha": "2f363a963b338fa906800a9c41734e2ae84885d8",
+      "fileCount": 58,
+      "totalBytes": 17964661,
+      "chatgptHistory": {
+        "researchHistory": 41,
+        "sourceHistory": 68
+      },
+      "museHistory": {
+        "researchHistory": 402,
+        "priceHistory": 398,
+        "sourceHistory": 30,
+        "changeEvents": 34
+      },
+      "archiveChatgptParts": 8,
+      "note": "integrity.manifestFileCount/manifestTotalBytes는 최초 제출 스냅샷 값을 보존한다. 본 항목은 최신 main 통합 시 재생성한 manifest의 값이다."
+    }
   },
   "restrictions": {
     "pickleNamespaceModified": false,
