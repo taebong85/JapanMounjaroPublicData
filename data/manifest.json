@@ -4,7 +4,7 @@
   "dataset": "JapanMounjaroPublicData",
   "repository": "taebong85/JapanMounjaroPublicData",
   "branch": "main",
-  "generatedAt": "2026-12-29T18:15:15.833+09:00",
+  "generatedAt": "2026-12-29T18:17:20+09:00",
   "chunkRule": {
     "maxBytes": 1048576,
     "strictLessThanMaxBytes": true,
@@ -1474,7 +1474,7 @@
     },
     "latestCandidateCheckedAt": "2026-12-28T10:56:02+09:00"
   },
-  "reportedGeneratedAt": "2026-12-29T18:15:15.833+09:00",
+  "reportedGeneratedAt": "2026-12-29T18:17:20+09:00",
   "generatedAtPrecision": "second",
   "timestampPolicy": "When an exported clock time is later than the system-verified current time, preserve the originally reported value in reported* and retain only the verified calendar date. Exact times are asserted only when independently checked during this review.",
   "lastCorrection": {
@@ -1787,7 +1787,7 @@
   },
   "teamSubmissions": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-29T18:15:15.833+09:00",
+    "updatedAt": "2026-12-29T18:17:20+09:00",
     "description": "조사팀별 실제 확인 시각(checkedAt), 제출 시각(submittedAt), main 반영 시각(integratedAt)과 원본 누적 이력 건수. submissionCounts는 회차 보고 건수로 원본 이력과 중복 합산하지 않는다.",
     "agents": {
       "pickle": {
@@ -1795,12 +1795,12 @@
         "surveyId": "2026-12-29-0800",
         "checkedAt": "2026-12-29T08:21:40+09:00",
         "submittedAt": "2026-12-29T08:28:50+09:00",
-        "status": "submitted",
-        "integrationStatus": "총괄 통합 PR 검토 대기",
+        "status": "integrated",
+        "integrationStatus": "main 반영",
         "submissionBranch": "pickle/scheduled-2026-12-29-0800",
         "submissionCommit": "65f59c4c7f77810b115c41cc92b5c3c00c07aad8",
         "submissionPr": 49,
-        "submissionPrStatus": "open",
+        "submissionPrStatus": "closed_superseded",
         "historyCounts": {
           "researchHistory": 423,
           "priceHistory": 156,
@@ -1815,7 +1815,10 @@
           "hotelCandidates": 12,
           "travelScenarios": 43
         },
-        "note": "공식 병원 11곳 재확인, 가격 변동 0. 슬림 처방증명서 표기는 공식 페이지 간 conflicting 유지. 원본 PR #49는 Muse 09:30 및 GPT 11:55 반영 전 base이므로 최신 main 위에 재적용."
+        "note": "원본 PR #49는 stale manifest로 직접 병합하지 않았고, 총괄 PR #52에서 최신 Muse 09:30·GPT 11:55 이력을 보존한 채 11개 Pickle 데이터 파일과 manifest를 main에 통합.",
+        "integrationPr": 52,
+        "integratedAt": "2026-12-29T18:17:20+09:00",
+        "integrationCommit": "3c86112a498492ca74d7842bf9bc257210ea7548"
       },
       "muse": {
         "label": "Muse · 뮤즈",
