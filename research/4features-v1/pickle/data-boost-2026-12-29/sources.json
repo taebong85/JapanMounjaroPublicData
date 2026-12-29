@@ -1,0 +1,757 @@
+{
+ "schemaVersion": "1.0.0",
+ "roundId": "2026-12-29-4features-data-boost-01",
+ "sourceAgent": "pickle",
+ "namespace": "pickle",
+ "baseMainSha": "e3be136f9a78e72d9efa32b39d8593451c89623d",
+ "generatedAt": "2026-12-29T21:20:42+09:00",
+ "description": "2026-12-29 21:11~21:18 KST에 직접 내려받은 공식 페이지/공식 상품 JSON 출처 목록",
+ "count": 54,
+ "httpStatusCounts": {
+  "200": 54
+ },
+ "records": [
+  {
+   "sourceId": "PBL-BST-20261229-SRC-001",
+   "pageKey": "slim_top",
+   "url": "https://kr.slim-clinic.beauty/",
+   "httpStatus": "200",
+   "bytes": 312473,
+   "contentType": "text/html; charset=utf-8",
+   "sha256": "aaaa1793eace9e72f868a56c424ba012da12767bdb45bf5b519bc4a204f1f09d",
+   "fetchedAt": "2026-12-29T21:11:07+09:00",
+   "evidenceClass": "official_primary",
+   "usedForClinicIds": [
+    "slim_clinic"
+   ]
+  },
+  {
+   "sourceId": "PBL-BST-20261229-SRC-002",
+   "pageKey": "slim_guide",
+   "url": "https://kr.slim-clinic.beauty/guide/",
+   "httpStatus": "200",
+   "bytes": 129893,
+   "contentType": "text/html; charset=utf-8",
+   "sha256": "6a7a68c30350e85f78240ae16bf42c6f4f50cb16c7ef0f972aa0da27a2def287",
+   "fetchedAt": "2026-12-29T21:11:07+09:00",
+   "evidenceClass": "official_primary",
+   "usedForClinicIds": [
+    "slim_clinic"
+   ]
+  },
+  {
+   "sourceId": "PBL-BST-20261229-SRC-003",
+   "pageKey": "baba_ja",
+   "url": "https://baba-totalcareclinic.com/private-practice/",
+   "httpStatus": "200",
+   "bytes": 32395,
+   "contentType": "text/html; charset=utf-8",
+   "sha256": "8c52cf63b6fd140e983c75318bd49d1c05f1bfc507e9d768c7af09f9af1b85f1",
+   "fetchedAt": "2026-12-29T21:11:07+09:00",
+   "evidenceClass": "official_primary",
+   "usedForClinicIds": [
+    "baba_totalcare"
+   ]
+  },
+  {
+   "sourceId": "PBL-BST-20261229-SRC-004",
+   "pageKey": "baba_ko",
+   "url": "https://fukuoka-medicaldiet.jp/ko/",
+   "httpStatus": "200",
+   "bytes": 31248,
+   "contentType": "text/html; charset=utf-8",
+   "sha256": "7ebd429ca12db2867fe4e262750e20b117c6b0f1c0ea3e3a180cd671dc420ade",
+   "fetchedAt": "2026-12-29T21:11:08+09:00",
+   "evidenceClass": "official_primary",
+   "usedForClinicIds": [
+    "baba_totalcare"
+   ]
+  },
+  {
+   "sourceId": "PBL-BST-20261229-SRC-005",
+   "pageKey": "ckk_home",
+   "url": "https://ckk-onlineclinic.tokyo/",
+   "httpStatus": "200",
+   "bytes": 300678,
+   "contentType": "text/html; charset=utf-8",
+   "sha256": "168c34d9783e68922d7449feb5142f8a756fe153069fb6404a9c57c7adfed26e",
+   "fetchedAt": "2026-12-29T21:11:08+09:00",
+   "evidenceClass": "official_primary",
+   "usedForClinicIds": [
+    "ckk_online"
+   ]
+  },
+  {
+   "sourceId": "PBL-BST-20261229-SRC-006",
+   "pageKey": "ckk_16",
+   "url": "https://ckk-onlineclinic.tokyo/?page_id=16",
+   "httpStatus": "200",
+   "bytes": 330683,
+   "contentType": "text/html; charset=utf-8",
+   "sha256": "166ffe38fcb038d4eb021ae211e8215a7ca44f03f52ff056f22423298baa5cc5",
+   "fetchedAt": "2026-12-29T21:11:10+09:00",
+   "evidenceClass": "official_primary",
+   "usedForClinicIds": [
+    "ckk_online"
+   ]
+  },
+  {
+   "sourceId": "PBL-BST-20261229-SRC-007",
+   "pageKey": "ckk_26",
+   "url": "https://ckk-onlineclinic.tokyo/?page_id=26",
+   "httpStatus": "200",
+   "bytes": 319918,
+   "contentType": "text/html; charset=utf-8",
+   "sha256": "65b7f6378dc211bdc6b80702a225ff307c90086e1e72082fd9706d079b10a76f",
+   "fetchedAt": "2026-12-29T21:11:11+09:00",
+   "evidenceClass": "official_primary",
+   "usedForClinicIds": [
+    "ckk_online"
+   ]
+  },
+  {
+   "sourceId": "PBL-BST-20261229-SRC-008",
+   "pageKey": "marugoto",
+   "url": "https://marugotoclinic.jp/beauty.html",
+   "httpStatus": "200",
+   "bytes": 32659,
+   "contentType": "text/html; charset=utf-8",
+   "sha256": "a490a8021859d933c7e32f405e3f750e7d21dfe6adaf6d6fd8c87181ac0eddf0",
+   "fetchedAt": "2026-12-29T21:11:12+09:00",
+   "evidenceClass": "official_primary",
+   "usedForClinicIds": [
+    "marugoto_beauty"
+   ]
+  },
+  {
+   "sourceId": "PBL-BST-20261229-SRC-009",
+   "pageKey": "mill_lp",
+   "url": "https://mil-clinic.com/lp/mounjaro/",
+   "httpStatus": "200",
+   "bytes": 289783,
+   "contentType": "text/html; charset=utf-8",
+   "sha256": "cd93c8442c560b927563c46a8c529ea6f582d1f4b120ec4774980ff0e31d9cb1",
+   "fetchedAt": "2026-12-29T21:11:13+09:00",
+   "evidenceClass": "official_primary",
+   "usedForClinicIds": [
+    "mill_clinic_osaka"
+   ]
+  },
+  {
+   "sourceId": "PBL-BST-20261229-SRC-010",
+   "pageKey": "mill_ko",
+   "url": "https://milc.info/mnj/inbmnj/inbmnj-ko.html",
+   "httpStatus": "200",
+   "bytes": 35718,
+   "contentType": "text/html; charset=utf-8",
+   "sha256": "fdfb7e47ce354ceab7c1626487423a1ae28a42f62e95379295038cb530161eb3",
+   "fetchedAt": "2026-12-29T21:11:14+09:00",
+   "evidenceClass": "official_primary",
+   "usedForClinicIds": [
+    "mill_clinic_osaka"
+   ]
+  },
+  {
+   "sourceId": "PBL-BST-20261229-SRC-011",
+   "pageKey": "mill_ja",
+   "url": "https://milc.info/mnj/inbmnj/inbmnj-ja.html",
+   "httpStatus": "200",
+   "bytes": 34762,
+   "contentType": "text/html; charset=utf-8",
+   "sha256": "48ac65b3301560211a3dcf98ceee7e1eb26587349d88687fa6309d8922e3c488",
+   "fetchedAt": "2026-12-29T21:11:14+09:00",
+   "evidenceClass": "official_primary",
+   "usedForClinicIds": [
+    "mill_clinic_osaka"
+   ]
+  },
+  {
+   "sourceId": "PBL-BST-20261229-SRC-012",
+   "pageKey": "mill_en",
+   "url": "https://mil-clinic.com/lp/mounjaro-en/",
+   "httpStatus": "200",
+   "bytes": 288966,
+   "contentType": "text/html; charset=utf-8",
+   "sha256": "d00db5a5de7fc068bc55e7c3d239591babd25ae86a32849ab66215c7c46a7c9d",
+   "fetchedAt": "2026-12-29T21:11:15+09:00",
+   "evidenceClass": "official_primary",
+   "usedForClinicIds": [
+    "mill_clinic_osaka"
+   ]
+  },
+  {
+   "sourceId": "PBL-BST-20261229-SRC-013",
+   "pageKey": "lpc_top",
+   "url": "https://tenjin.lapis-clinic.com/",
+   "httpStatus": "200",
+   "bytes": 378396,
+   "contentType": "text/html; charset=utf-8",
+   "sha256": "f4a66b43ecdb273452b889568bd62db58c1cf0b0633bcf341f605f8203168a29",
+   "fetchedAt": "2026-12-29T21:11:16+09:00",
+   "evidenceClass": "official_primary",
+   "usedForClinicIds": [
+    "lpc_tenjin"
+   ]
+  },
+  {
+   "sourceId": "PBL-BST-20261229-SRC-014",
+   "pageKey": "lpc_price",
+   "url": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/",
+   "httpStatus": "200",
+   "bytes": 347751,
+   "contentType": "text/html; charset=utf-8",
+   "sha256": "28c7c0e3acd608dec53f05a1c4db80087673e334df3600bea2856fe6a3ee3d88",
+   "fetchedAt": "2026-12-29T21:11:16+09:00",
+   "evidenceClass": "official_primary",
+   "usedForClinicIds": [
+    "lpc_tenjin"
+   ]
+  },
+  {
+   "sourceId": "PBL-BST-20261229-SRC-015",
+   "pageKey": "kabukuri",
+   "url": "https://sayaka-biyou-clinic.com/mounjaro/hiroshima/",
+   "httpStatus": "200",
+   "bytes": 175886,
+   "contentType": "text/html; charset=utf-8",
+   "sha256": "b75dfc36ebbecfad0f7e6990c20a7fe4252bf788e0a0b5e7488e157b4b19bb8e",
+   "fetchedAt": "2026-12-29T21:11:16+09:00",
+   "evidenceClass": "official_primary",
+   "usedForClinicIds": [
+    "online_kabukuri"
+   ]
+  },
+  {
+   "sourceId": "PBL-BST-20261229-SRC-016",
+   "pageKey": "auravita",
+   "url": "https://auravita.tokyo/pages/mou-seedlp",
+   "httpStatus": "200",
+   "bytes": 539782,
+   "contentType": "text/html; charset=utf-8",
+   "sha256": "9fff08719e3aa59d6575bf0d0efbfe372aa92caad5be94182513c837beaadd95",
+   "fetchedAt": "2026-12-29T21:11:19+09:00",
+   "evidenceClass": "official_primary",
+   "usedForClinicIds": [
+    "auravita"
+   ]
+  },
+  {
+   "sourceId": "PBL-BST-20261229-SRC-017",
+   "pageKey": "kireipas",
+   "url": "https://online.kireipass.jp/diet/prod02-mounjaro/",
+   "httpStatus": "200",
+   "bytes": 43299,
+   "contentType": "text/html; charset=utf-8",
+   "sha256": "f7fd7b2f8b4b8c9c55e39dd9fb5603aa611605c00168a72f746e5612ccca128b",
+   "fetchedAt": "2026-12-29T21:11:19+09:00",
+   "evidenceClass": "official_primary",
+   "usedForClinicIds": [
+    "kireipas_online"
+   ]
+  },
+  {
+   "sourceId": "PBL-BST-20261229-SRC-018",
+   "pageKey": "koyomi",
+   "url": "https://koyomi-clinic.com/",
+   "httpStatus": "200",
+   "bytes": 218695,
+   "contentType": "text/html; charset=utf-8",
+   "sha256": "fa0cc5519bfa6def91df5c374264c94a38d8087d09f14d8ac5d179fed08a7fbf",
+   "fetchedAt": "2026-12-29T21:11:19+09:00",
+   "evidenceClass": "official_primary",
+   "usedForClinicIds": [
+    "koyomi_clinic"
+   ]
+  },
+  {
+   "sourceId": "PBL-BST-20261229-SRC-019",
+   "pageKey": "koyomi_overseas",
+   "url": "https://koyomi-clinic.com/blogs/news/overseas-patients-prescription-period-202612",
+   "httpStatus": "200",
+   "bytes": 102001,
+   "contentType": "text/html; charset=utf-8",
+   "sha256": "3aa5dba68fd5ec7537b8901b717ad84c51c1d8770368c2f112ea8dae6528a14e",
+   "fetchedAt": "2026-12-29T21:11:20+09:00",
+   "evidenceClass": "official_primary",
+   "usedForClinicIds": [
+    "koyomi_clinic"
+   ]
+  },
+  {
+   "sourceId": "PBL-BST-20261229-SRC-020",
+   "pageKey": "koyomi_mnj",
+   "url": "https://koyomi-clinic.com/blogs/news/mounjaro-order-resume-202612",
+   "httpStatus": "200",
+   "bytes": 102196,
+   "contentType": "text/html; charset=utf-8",
+   "sha256": "e46768ee6d99ce175da07ab1406386b4f295a00e9d355ca103cb7d09227bcea1",
+   "fetchedAt": "2026-12-29T21:11:20+09:00",
+   "evidenceClass": "official_primary",
+   "usedForClinicIds": [
+    "koyomi_clinic"
+   ]
+  },
+  {
+   "sourceId": "PBL-BST-20261229-SRC-021",
+   "pageKey": "ub_price",
+   "url": "https://ubclinic-online.netlify.app/assets/pdf/price_list_ja.pdf",
+   "httpStatus": "200",
+   "bytes": 860405,
+   "contentType": "application/pdf",
+   "sha256": "8af31b6e4f1348156ba0d60cabfc55ab6bd72a44d00d1c633a9b83f62d15e323",
+   "fetchedAt": "2026-12-29T21:11:20+09:00",
+   "evidenceClass": "official_primary",
+   "usedForClinicIds": [
+    "ub_clinic_online"
+   ]
+  },
+  {
+   "sourceId": "PBL-BST-20261229-SRC-022",
+   "pageKey": "kyoto_ginza",
+   "url": "https://kyoto-sclinic.com/price-page/",
+   "httpStatus": "200",
+   "bytes": 528504,
+   "contentType": "text/html; charset=utf-8",
+   "sha256": "ee1995afacbbd2f69e7e8816b53544aef4c21b419415be119e3944cbf1f63ed8",
+   "fetchedAt": "2026-12-29T21:11:20+09:00",
+   "evidenceClass": "official_primary",
+   "usedForClinicIds": [
+    "kyoto_ginza_biyo"
+   ]
+  },
+  {
+   "sourceId": "PBL-BST-20261229-SRC-023",
+   "pageKey": "kitakami",
+   "url": "https://kitakami-naika.com/medical-diet/",
+   "httpStatus": "200",
+   "bytes": 47623,
+   "contentType": "text/html; charset=utf-8",
+   "sha256": "7a5ca2b32d3dd4df34cf4b46d5f2217570e349088b569133bfd8a2be1612c559",
+   "fetchedAt": "2026-12-29T21:11:22+09:00",
+   "evidenceClass": "official_primary",
+   "usedForClinicIds": [
+    "iwate_kitakami_ekimae"
+   ]
+  },
+  {
+   "sourceId": "PBL-BST-20261229-SRC-024",
+   "pageKey": "velvaere",
+   "url": "https://velvaere-clinic.com/",
+   "httpStatus": "200",
+   "bytes": 40603,
+   "contentType": "text/html; charset=utf-8",
+   "sha256": "800badae7d408919a6a3abaeb3e086d5967875486891fbed2cc6499523f20748",
+   "fetchedAt": "2026-12-29T21:11:23+09:00",
+   "evidenceClass": "official_primary",
+   "usedForClinicIds": []
+  },
+  {
+   "sourceId": "PBL-BST-20261229-SRC-025",
+   "pageKey": "takimoto",
+   "url": "https://takimoto-cl.com/menu/%E7%BE%8E%E5%AE%B9%E5%86%85%E7%A7%91/",
+   "httpStatus": "200",
+   "bytes": 82357,
+   "contentType": "text/html; charset=utf-8",
+   "sha256": "580cf30ece70433b83a64662c5f818c30f4458c6d7bedbdfa4b9fe48e1c11447",
+   "fetchedAt": "2026-12-29T21:11:23+09:00",
+   "evidenceClass": "official_primary",
+   "usedForClinicIds": [
+    "muse_takimot_kyoto"
+   ]
+  },
+  {
+   "sourceId": "PBL-BST-20261229-SRC-026",
+   "pageKey": "terase",
+   "url": "https://tnf-clinic.com/diet-glp/",
+   "httpStatus": "200",
+   "bytes": 89816,
+   "contentType": "text/html; charset=utf-8",
+   "sha256": "9f7e4c358f5bfe7cebca9b02d70d7c143765475ceafee544fb09c1a87dcd1158",
+   "fetchedAt": "2026-12-29T21:11:25+09:00",
+   "evidenceClass": "official_primary",
+   "usedForClinicIds": [
+    "muse_terase_nagoya"
+   ]
+  },
+  {
+   "sourceId": "PBL-BST-20261229-SRC-027",
+   "pageKey": "tokyofit",
+   "url": "https://tokyofitclinic.com/",
+   "httpStatus": "200",
+   "bytes": 337509,
+   "contentType": "text/html; charset=utf-8",
+   "sha256": "8da38228d4c04eb1cc8827b6082ada8c6bdd25490798848bb068887539607d14",
+   "fetchedAt": "2026-12-29T21:11:25+09:00",
+   "evidenceClass": "official_primary",
+   "usedForClinicIds": [
+    "muse_tokyofit"
+   ]
+  },
+  {
+   "sourceId": "PBL-BST-20261229-SRC-028",
+   "pageKey": "kajiyama",
+   "url": "https://www.kajiyama-clinic.com/news/1043",
+   "httpStatus": "200",
+   "bytes": 52631,
+   "contentType": "text/html; charset=utf-8",
+   "sha256": "48cd1af95ef4e9b94c7ee7b38af78fb59a5aa173700009f2b919857cb469ff28",
+   "fetchedAt": "2026-12-29T21:11:26+09:00",
+   "evidenceClass": "official_primary",
+   "usedForClinicIds": [
+    "muse_kajiyama_kyoto"
+   ]
+  },
+  {
+   "sourceId": "PBL-BST-20261229-SRC-029",
+   "pageKey": "clara",
+   "url": "https://clarabeautyclinic.jp/sapporo/menu/medicine/manjaro/",
+   "httpStatus": "200",
+   "bytes": 102125,
+   "contentType": "text/html; charset=utf-8",
+   "sha256": "7b224943f79f778b4db48af188d43744d290f9d30a66f917d4ea2af51dc41320",
+   "fetchedAt": "2026-12-29T21:11:27+09:00",
+   "evidenceClass": "official_primary",
+   "usedForClinicIds": [
+    "muse_clara_sapporo"
+   ]
+  },
+  {
+   "sourceId": "PBL-BST-20261229-SRC-030",
+   "pageKey": "okinawa_skincare",
+   "url": "https://okinawa-skincare.com/price/",
+   "httpStatus": "200",
+   "bytes": 172557,
+   "contentType": "text/html; charset=utf-8",
+   "sha256": "5614737fc0d35ad553a8fdd6bcebe898005feaf028a4013cc66fce13dc901ae7",
+   "fetchedAt": "2026-12-29T21:11:28+09:00",
+   "evidenceClass": "official_primary",
+   "usedForClinicIds": [
+    "muse_okinawa_skincare"
+   ]
+  },
+  {
+   "sourceId": "PBL-BST-20261229-SRC-031",
+   "pageKey": "mulbell",
+   "url": "https://mulbell.online/campaigns/mounjaro-new-price/",
+   "httpStatus": "200",
+   "bytes": 95932,
+   "contentType": "text/html; charset=utf-8",
+   "sha256": "d0390a0a2292d6495349619bd1b6723035e68bb04e34651c3514592815ab0cf8",
+   "fetchedAt": "2026-12-29T21:11:29+09:00",
+   "evidenceClass": "official_primary",
+   "usedForClinicIds": [
+    "muse_mulbell"
+   ]
+  },
+  {
+   "sourceId": "PBL-BST-20261229-SRC-032",
+   "pageKey": "ecru_en",
+   "url": "https://ecru-clinic.com/mounjaro-en/",
+   "httpStatus": "200",
+   "bytes": 66536,
+   "contentType": "text/html; charset=utf-8",
+   "sha256": "b4508f7c221abc89d497ba041f2ca009fd13aa23000c504d17ca2398fb3ff159",
+   "fetchedAt": "2026-12-29T21:11:30+09:00",
+   "evidenceClass": "official_primary",
+   "usedForClinicIds": [
+    "ecru_clinic_kyoto"
+   ]
+  },
+  {
+   "sourceId": "PBL-BST-20261229-SRC-033",
+   "pageKey": "ecru_ja",
+   "url": "https://ecru-clinic.com/menu/mounjaro/",
+   "httpStatus": "200",
+   "bytes": 68233,
+   "contentType": "text/html; charset=utf-8",
+   "sha256": "6652edb50643aa0ecef98455683789c7be667cff1c6790ada427338ab170499c",
+   "fetchedAt": "2026-12-29T21:11:31+09:00",
+   "evidenceClass": "official_primary",
+   "usedForClinicIds": [
+    "ecru_clinic_kyoto"
+   ]
+  },
+  {
+   "sourceId": "PBL-BST-20261229-SRC-034",
+   "pageKey": "ecru_ko",
+   "url": "https://ecru-clinic.com/mounjaro-ko/",
+   "httpStatus": "200",
+   "bytes": 67778,
+   "contentType": "text/html; charset=utf-8",
+   "sha256": "e62120e1a8a698ef16af5778371bea7b24d0752ad82040715b2687395e1dd079",
+   "fetchedAt": "2026-12-29T21:11:32+09:00",
+   "evidenceClass": "official_primary",
+   "usedForClinicIds": [
+    "ecru_clinic_kyoto"
+   ]
+  },
+  {
+   "sourceId": "PBL-BST-20261229-SRC-035",
+   "pageKey": "geunal",
+   "url": "https://geunal.jp/",
+   "httpStatus": "200",
+   "bytes": 67678,
+   "contentType": "text/html; charset=utf-8",
+   "sha256": "dc1686c0a20f135580516e1a62e5b55e6760db76a1f4aed65eca73e099362778",
+   "fetchedAt": "2026-12-29T21:11:33+09:00",
+   "evidenceClass": "official_primary",
+   "usedForClinicIds": [
+    "geunal_clinic"
+   ]
+  },
+  {
+   "sourceId": "PBL-BST-20261229-SRC-036",
+   "pageKey": "dmm",
+   "url": "https://www.m-onlineclinic.com/",
+   "httpStatus": "200",
+   "bytes": 97094,
+   "contentType": "text/html; charset=utf-8",
+   "sha256": "b8f3d211d12d3dbd63d9e34f6e92bbdb13d7d43142d839769028d46bcfbdeeda",
+   "fetchedAt": "2026-12-29T21:11:34+09:00",
+   "evidenceClass": "official_primary",
+   "usedForClinicIds": [
+    "dmm_online"
+   ]
+  },
+  {
+   "sourceId": "PBL-BST-20261229-SRC-037",
+   "pageKey": "mirai",
+   "url": "https://miraimedical.com/",
+   "httpStatus": "200",
+   "bytes": 368556,
+   "contentType": "text/html; charset=utf-8",
+   "sha256": "30a40a57a43c249a19d70f569fa7d03e0e41efc31bcb0eff676839d30d614981",
+   "fetchedAt": "2026-12-29T21:11:34+09:00",
+   "evidenceClass": "official_primary",
+   "usedForClinicIds": [
+    "mirai_medical_hakata"
+   ]
+  },
+  {
+   "sourceId": "PBL-BST-20261229-SRC-038",
+   "pageKey": "shimura",
+   "url": "https://www.shimuraskinclinic.jp/beauty/diet/GLP1KOREA.html",
+   "httpStatus": "200",
+   "bytes": 43088,
+   "contentType": "text/html; charset=utf-8",
+   "sha256": "ed6b74ecc324452e4a04b2f529d5670d2023b8b44f4530480d5858c56589495d",
+   "fetchedAt": "2026-12-29T21:11:34+09:00",
+   "evidenceClass": "official_primary",
+   "usedForClinicIds": [
+    "niigata_shimura_skin"
+   ]
+  },
+  {
+   "sourceId": "PBL-BST-20261229-SRC-039",
+   "pageKey": "oomikai",
+   "url": "https://osaka-bc.com/menu/mounjaro/",
+   "httpStatus": "200",
+   "bytes": 593586,
+   "contentType": "text/html; charset=utf-8",
+   "sha256": "38ee20333182811651fb0b63d19a915c83ff0b9de935245e1386632f74878d2d",
+   "fetchedAt": "2026-12-29T21:11:35+09:00",
+   "evidenceClass": "official_primary",
+   "usedForClinicIds": [
+    "hyogo_oomikai_kobe",
+    "kyoto_oomikai",
+    "okayama_oomikai"
+   ]
+  },
+  {
+   "sourceId": "PBL-BST-20261229-SRC-040",
+   "pageKey": "noname",
+   "url": "https://noname-beauty.jp/",
+   "httpStatus": "200",
+   "bytes": 37805,
+   "contentType": "text/html; charset=utf-8",
+   "sha256": "436b53659c77ada9c89e1016f1b89597786f75565f1cb65ef74f64a518d76ac5",
+   "fetchedAt": "2026-12-29T21:11:39+09:00",
+   "evidenceClass": "official_primary",
+   "usedForClinicIds": [
+    "no_name_beauty"
+   ]
+  },
+  {
+   "sourceId": "PBL-BST-20261229-SRC-041",
+   "pageKey": "velvaere_menu",
+   "url": "https://velvaere-clinic.com/menu/%E3%83%9E%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%AD%EF%BC%88%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E8%A8%BA%E7%99%82%E5%AF%BE%E5%BF%9C%EF%BC%89/",
+   "httpStatus": "200",
+   "bytes": 75196,
+   "contentType": "text/html; charset=utf-8",
+   "sha256": "c7c270d5517ff19364984596704701183e6a9a2126ffa5343ea3ba69ff81241f",
+   "fetchedAt": "2026-12-29T21:14:24+09:00",
+   "evidenceClass": "official_primary",
+   "usedForClinicIds": [
+    "muse_velvaere_nagoya"
+   ]
+  },
+  {
+   "sourceId": "PBL-BST-20261229-SRC-042",
+   "pageKey": "kabukuri_pricing",
+   "url": "https://kabukuri.jp/pricing",
+   "httpStatus": "200",
+   "bytes": 650899,
+   "contentType": "text/html; charset=utf-8",
+   "sha256": "811f350450632e2e425a8f32e5a0b283fb04125a7350a240ec7caed18be91477",
+   "fetchedAt": "2026-12-29T21:14:26+09:00",
+   "evidenceClass": "official_primary",
+   "usedForClinicIds": [
+    "online_kabukuri"
+   ]
+  },
+  {
+   "sourceId": "PBL-BST-20261229-SRC-043",
+   "pageKey": "geunal_price",
+   "url": "https://geunal.jp/price/",
+   "httpStatus": "200",
+   "bytes": 99451,
+   "contentType": "text/html; charset=utf-8",
+   "sha256": "95bb95e8f2ef307d018919999dd3adbd4c73ff669c703642bed0b08765de4a9d",
+   "fetchedAt": "2026-12-29T21:14:27+09:00",
+   "evidenceClass": "official_primary",
+   "usedForClinicIds": [
+    "geunal_clinic"
+   ]
+  },
+  {
+   "sourceId": "PBL-BST-20261229-SRC-044",
+   "pageKey": "dmm_pricing",
+   "url": "https://www.m-onlineclinic.com/pricing",
+   "httpStatus": "200",
+   "bytes": 379898,
+   "contentType": "text/html; charset=utf-8",
+   "sha256": "71fd1f57ea47820fae35b2f20ad0ee7d168065000980f5f974a42c2c197633d8",
+   "fetchedAt": "2026-12-29T21:14:28+09:00",
+   "evidenceClass": "official_primary",
+   "usedForClinicIds": [
+    "dmm_online"
+   ]
+  },
+  {
+   "sourceId": "PBL-BST-20261229-SRC-045",
+   "pageKey": "mirai_price",
+   "url": "https://miraimedical.com/price_list",
+   "httpStatus": "200",
+   "bytes": 244686,
+   "contentType": "text/html; charset=utf-8",
+   "sha256": "67ef5c7d76a67580f6f331cb2c441d6e8d797b1db8e63acf9b149ca83391a648",
+   "fetchedAt": "2026-12-29T21:14:28+09:00",
+   "evidenceClass": "official_primary",
+   "usedForClinicIds": [
+    "mirai_medical_hakata"
+   ]
+  },
+  {
+   "sourceId": "PBL-BST-20261229-SRC-046",
+   "pageKey": "tokyofit_price",
+   "url": "https://tokyofitclinic.com/#d-price",
+   "httpStatus": "200",
+   "bytes": 337509,
+   "contentType": "text/html; charset=utf-8",
+   "sha256": "8da38228d4c04eb1cc8827b6082ada8c6bdd25490798848bb068887539607d14",
+   "fetchedAt": "2026-12-29T21:14:28+09:00",
+   "evidenceClass": "official_primary",
+   "usedForClinicIds": []
+  },
+  {
+   "sourceId": "PBL-BST-20261229-SRC-047",
+   "pageKey": "slim_guide2",
+   "url": "https://kr.slim-clinic.beauty/guide/",
+   "httpStatus": "200",
+   "bytes": 129893,
+   "contentType": "text/html; charset=utf-8",
+   "sha256": "6a7a68c30350e85f78240ae16bf42c6f4f50cb16c7ef0f972aa0da27a2def287",
+   "fetchedAt": "2026-12-29T21:14:29+09:00",
+   "evidenceClass": "official_primary",
+   "usedForClinicIds": []
+  },
+  {
+   "sourceId": "PBL-BST-20261229-SRC-048",
+   "pageKey": "oomikai_price",
+   "url": "https://osaka-bc.com/price/1941/",
+   "httpStatus": "200",
+   "bytes": 524694,
+   "contentType": "text/html; charset=utf-8",
+   "sha256": "7a767708fdba7ef1069556a0292e359984eb77c1300ae0a7e526eade6baf470f",
+   "fetchedAt": "2026-12-29T21:15:18+09:00",
+   "evidenceClass": "official_primary",
+   "usedForClinicIds": [
+    "hyogo_oomikai_kobe",
+    "kyoto_oomikai",
+    "okayama_oomikai"
+   ]
+  },
+  {
+   "sourceId": "PBL-BST-20261229-SRC-049",
+   "pageKey": "koyomi_prod_3mo_75",
+   "url": "https://koyomi-clinic.com/products/%E3%83%9E%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%AD-3%E3%83%B6%E6%9C%88%E5%88%86-75mg.js",
+   "httpStatus": "200",
+   "bytes": 2612,
+   "contentType": "text/html; charset=utf-8",
+   "sha256": "ce3331db9d3d9171465bd4f7afbec336e3be7a2a34b44d515ebdff642eea60b2",
+   "fetchedAt": "2026-12-29T21:17:50+09:00",
+   "evidenceClass": "official_primary",
+   "usedForClinicIds": []
+  },
+  {
+   "sourceId": "PBL-BST-20261229-SRC-050",
+   "pageKey": "koyomi_prod_3mo_100",
+   "url": "https://koyomi-clinic.com/products/%E3%83%9E%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%AD3%E3%83%B6%E6%9C%88%E5%88%86-10-0mg.js",
+   "httpStatus": "200",
+   "bytes": 2607,
+   "contentType": "text/html; charset=utf-8",
+   "sha256": "6b39fd26c5d1d805cfda14b09d3d2e7a65e3ead22c65990b4accf42e5daaf4f6",
+   "fetchedAt": "2026-12-29T21:17:50+09:00",
+   "evidenceClass": "official_primary",
+   "usedForClinicIds": []
+  },
+  {
+   "sourceId": "PBL-BST-20261229-SRC-051",
+   "pageKey": "koyomi_prod_3mo_125",
+   "url": "https://koyomi-clinic.com/products/%E3%83%9E%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%AD-3%E3%83%B6%E6%9C%88%E5%88%86-12-5mg.js",
+   "httpStatus": "200",
+   "bytes": 2613,
+   "contentType": "text/html; charset=utf-8",
+   "sha256": "1d6e3598bb55a21193cb34c1c1f09db3d583e2fc9588a35c86c8ffef53fa6a52",
+   "fetchedAt": "2026-12-29T21:17:50+09:00",
+   "evidenceClass": "official_primary",
+   "usedForClinicIds": []
+  },
+  {
+   "sourceId": "PBL-BST-20261229-SRC-052",
+   "pageKey": "koyomi_prod_1mo_75",
+   "url": "https://koyomi-clinic.com/products/%E3%83%9E%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%AD-75mg.js",
+   "httpStatus": "200",
+   "bytes": 2543,
+   "contentType": "text/html; charset=utf-8",
+   "sha256": "8ddcf1452331fa2aba58299772ea0fe701c946c7411001e3ba2d756a23c68435",
+   "fetchedAt": "2026-12-29T21:17:50+09:00",
+   "evidenceClass": "official_primary",
+   "usedForClinicIds": []
+  },
+  {
+   "sourceId": "PBL-BST-20261229-SRC-053",
+   "pageKey": "koyomi_prod_1mo_100",
+   "url": "https://koyomi-clinic.com/products/%E3%83%9E%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%AD-100mg.js",
+   "httpStatus": "200",
+   "bytes": 2545,
+   "contentType": "text/html; charset=utf-8",
+   "sha256": "3fe6eff9c01c3c86d2e20141dc6f68b0de2c4b71f40f41e4a7b16f75b6085e51",
+   "fetchedAt": "2026-12-29T21:17:50+09:00",
+   "evidenceClass": "official_primary",
+   "usedForClinicIds": []
+  },
+  {
+   "sourceId": "PBL-BST-20261229-SRC-054",
+   "pageKey": "koyomi_prod_1mo_125",
+   "url": "https://koyomi-clinic.com/products/%E3%83%9E%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%AD-125mg.js",
+   "httpStatus": "200",
+   "bytes": 2547,
+   "contentType": "text/html; charset=utf-8",
+   "sha256": "b6d5964b6db68bc86488aac8aa5a136decdf2e92380db436eee23badb835141c",
+   "fetchedAt": "2026-12-29T21:17:51+09:00",
+   "evidenceClass": "official_primary",
+   "usedForClinicIds": []
+  }
+ ]
+}

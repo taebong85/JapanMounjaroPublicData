@@ -1,0 +1,104 @@
+{
+ "roundId": "2026-12-29-4features-data-boost-01",
+ "team": "pickle",
+ "teamName": "Pickle 조사팀",
+ "namespace": "pickle",
+ "profile": "F1·F2·F4 병원 가격·필수 비용 (Pickle 역할)",
+ "baseMainSha": "e3be136f9a78e72d9efa32b39d8593451c89623d",
+ "branch": "pickle/4features-data-boost-2026-12-29",
+ "researchPeriod": {
+  "start": "2027-02-15",
+  "end": "2027-03-03"
+ },
+ "generatedAt": "2026-12-29T21:20:42+09:00",
+ "researchWindowKst": [
+  "2026-12-29T21:11:00+09:00",
+  "2026-12-29T21:18:00+09:00"
+ ],
+ "f2PriorityList": {
+  "total": 1918,
+  "claimedInBrief": 1918,
+  "matchesClaim": true,
+  "byCostType": {
+   "medicine": 643,
+   "consultation": 621,
+   "internationalTransport": 654
+  },
+  "byScenarioCode": {
+   "A": 637,
+   "B": 638,
+   "C": 643
+  }
+ },
+ "f2Audit": {
+  "candidateClinics": 30,
+  "scenarios": 90,
+  "records": 90,
+  "medicineStatus": {
+   "derived": 42,
+   "official": 36,
+   "unverified": 12
+  },
+  "consultationStatus": {
+   "official": 75,
+   "unverified": 15
+  }
+ },
+ "f2CostRecheck": {
+  "records": 180,
+  "targetMinimum": 60,
+  "resolutionCounts": {
+   "partially_resolved": 42,
+   "resolved": 111,
+   "unverified": 27
+  },
+  "medicineResolution": {
+   "partially_resolved": 42,
+   "resolved": 36,
+   "unverified": 12
+  },
+  "consultationResolution": {
+   "resolved": 75,
+   "unverified": 15
+  },
+  "gapsReconfirmedResolvedOrPartial": 153
+ },
+ "f1": {
+  "newObservations": 239,
+  "withSourceUrl": 227,
+  "withCheckedAt": 224,
+  "valueNonNull": 220,
+  "overlap15": {
+   "total": 15,
+   "priceUnchanged": 15,
+   "priceChanged": 0,
+   "numericMatchWithMuse": 15,
+   "exactKeyMatch": 0,
+   "exactKeyBlockedByCounterpartNullServicePickup": 15
+  },
+  "newExactCrossPairs": 18,
+  "newExactCrossPairsByCounterpart": {
+   "gpt": 11,
+   "muse": 7
+  }
+ },
+ "f4": {
+  "total": 20,
+  "clinic_medicine": 10,
+  "clinic_fee": 10,
+  "advertisedPricePresent": 20,
+  "checkoutPricePresent": 0,
+  "finalPricePresent": 0,
+  "actualExpensePresent": 0,
+  "rankingEligibleTrue": 0
+ },
+ "sources": 54,
+ "unresolvedConflicts": 20,
+ "resolvedPartialUnverifiedConflicting": {
+  "resolved": 111,
+  "partially_resolved": 42,
+  "unverified": 27,
+  "conflicting": 11
+ },
+ "disclaimer": "complete 승격·canonical main 반영·앱/APK 변경 없음. checkoutPrice/finalPrice/actualExpense 미생성."
+}

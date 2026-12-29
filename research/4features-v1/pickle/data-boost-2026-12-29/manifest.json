@@ -1,0 +1,106 @@
+{
+ "schemaVersion": "1.0.0",
+ "roundId": "2026-12-29-4features-data-boost-01",
+ "team": "pickle",
+ "namespace": "pickle",
+ "baseMainSha": "e3be136f9a78e72d9efa32b39d8593451c89623d",
+ "branch": "pickle/4features-data-boost-2026-12-29",
+ "generatedAt": "2026-12-29T21:20:42+09:00",
+ "datasetDir": "research/4features-v1/pickle/data-boost-2026-12-29",
+ "fileCount": 15,
+ "totalBytes": 1548916,
+ "maxFileBytes": 863652,
+ "allFilesUnder1MiB": true,
+ "files": [
+  {
+   "path": "candidate-clinics-30.json",
+   "bytes": 27327,
+   "sha256": "d0b918bb304f934f1a7a51e7a0b337341b0f4e71a585a0933c97da45b71abe73",
+   "recordCount": 30
+  },
+  {
+   "path": "f1-cross-pairs.json",
+   "bytes": 21520,
+   "sha256": "e41e461032fb0e1603578564493444dca13789bd1de2a8debb7bc5f0c6344a48",
+   "recordCount": 18
+  },
+  {
+   "path": "f1-observations-new.json",
+   "bytes": 163971,
+   "sha256": "1599bfbfdc078412c3f52cf2fc95238df3a778e28d062f2e088f7f22820d91ba",
+   "recordCount": 239
+  },
+  {
+   "path": "f1-overlap-15-recheck.json",
+   "bytes": 20790,
+   "sha256": "a6826bc2650ece2a7b35646c3353344295db9702d0139815c2d4c6b09e1d4f68",
+   "recordCount": 15
+  },
+  {
+   "path": "f2-cost-recheck.json",
+   "bytes": 141973,
+   "sha256": "4217ef7bc677ecdff49700c7b82cdb8258e151eb21209419f494d9e0c427fd97",
+   "recordCount": 180
+  },
+  {
+   "path": "f2-priority-list-part-01.json",
+   "bytes": 863652,
+   "sha256": "f6692511d29e91cfa06f3bdc083b897e9cde90ca3ee96e0d082f0e35e0e0b37a",
+   "recordCount": 1787
+  },
+  {
+   "path": "f2-priority-list-part-02.json",
+   "bytes": 60314,
+   "sha256": "4c6e052c9e1e7acd3bce591d04ce9417ad2244a18732706ee1d1b0918e18360d",
+   "recordCount": 131
+  },
+  {
+   "path": "f2-priority-list.json",
+   "bytes": 1272,
+   "sha256": "429df76c1e6efc76e2b928806256d900b37467c1a7ab501b91ec1a66f9b78e00",
+   "recordCount": 1918
+  },
+  {
+   "path": "f4-price-steps-20.json",
+   "bytes": 27243,
+   "sha256": "b11b29698075fdee37ef279fc5ac2ab25dbff43c1f372a8617d46d4a3c483e71",
+   "recordCount": 20
+  },
+  {
+   "path": "scenario-audit-90.json",
+   "bytes": 148415,
+   "sha256": "6a48f9eb3078eaf50b23907d1fcfa738dd1d2cb65716c1c2e31689a5e1652569",
+   "recordCount": 90
+  },
+  {
+   "path": "sources.json",
+   "bytes": 24608,
+   "sha256": "54a8c3439de37403a3def696ea1207886b51945b227da74c79abf116512353d1",
+   "recordCount": 54
+  },
+  {
+   "path": "summary.json",
+   "bytes": 2312,
+   "sha256": "be60eb13f9431bcd2acf471e22fa976a9f2b2b03d882797f59ae874a558257ac",
+   "recordCount": null
+  },
+  {
+   "path": "summary.md",
+   "bytes": 21503,
+   "sha256": "a0ba54ef069260fc3f5ab416b3aa190debb0058038d447ffc17510dfe3367fc5",
+   "recordCount": null
+  },
+  {
+   "path": "unresolved-conflicts.json",
+   "bytes": 12917,
+   "sha256": "cbee5727aeb7a9fce6d2e4b40b22dbb28ee53728682fad3580f5064614eceec3",
+   "recordCount": 20
+  },
+  {
+   "path": "unresolved-conflicts.md",
+   "bytes": 11099,
+   "sha256": "76f7a5e05f6eb8545e92acae2efccd8b302653f7baed2ba59c39ad5c548f5a78",
+   "recordCount": null
+  }
+ ]
+}

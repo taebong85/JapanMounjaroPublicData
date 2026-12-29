@@ -1,0 +1,853 @@
+{
+ "schemaVersion": "1.0.0",
+ "roundId": "2026-12-29-4features-data-boost-01",
+ "sourceAgent": "pickle",
+ "namespace": "pickle",
+ "collection": "pickle.dataBoost.candidateClinics30",
+ "feature": "F2",
+ "baseMainSha": "e3be136f9a78e72d9efa32b39d8593451c89623d",
+ "generatedAt": "2026-12-29T21:20:42+09:00",
+ "selectionMethod": {
+  "criteria": [
+   "공식 약가 게시 여부",
+   "A/B/C 용량 범위",
+   "지점별 취급 여부",
+   "방문객 정책",
+   "원정 후보 도시 연계"
+  ],
+  "scoring": {
+   "abcCoverage3": 3,
+   "abcCoverage2": 2,
+   "abcCoverage1": 1,
+   "officialPricePage": 2,
+   "visitorPolicyKnown": 1,
+   "corridorCity": 1,
+   "multiBranch": 0.5,
+   "f1OverlapClinic": 2,
+   "pickleAuthored": 0.5
+  },
+  "pool": "data/clinics/part-01~03.json 116곳(가격 보유) — 공식 가격 URL·A/B/C 커버리지 기준 상위",
+  "result": "상위 30곳: F1 공통 15개 시나리오의 6개 canonical provider 전부 포함 + A/B/C 3개 커버리지 20곳 + 후보 도시·온라인 상위 10곳"
+ },
+ "recordCount": 30,
+ "records": [
+  {
+   "rank": 1,
+   "clinicId": "slim_clinic",
+   "nameKo": "슬림클리닉 (AND미용외과·넥타클리닉)",
+   "nameJa": "スリムクリニック (AND美容外科)",
+   "city": "오사카(신사이바시)·후쿠오카(덴진)·도쿄 등 전국",
+   "prefecture": null,
+   "mainSourceAgent": "pickle",
+   "isF1OverlapClinic": true,
+   "mainScenarioCoverageABC": 3,
+   "boostScenarioCoverageVerifiedOrDerived": 3,
+   "officialPricePagesChecked": [
+    {
+     "url": "https://kr.slim-clinic.beauty/",
+     "checkedAt": "2026-12-29T21:11:07+09:00"
+    },
+    {
+     "url": "https://kr.slim-clinic.beauty/guide/",
+     "checkedAt": "2026-12-29T21:14:29+09:00"
+    }
+   ],
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "selectionReasons": [
+    "F1 공통 15개 시나리오 병원 재확인 대상",
+    "공식 가격 페이지에서 A/B/C 중 3개 시나리오 가격 확인",
+    "원정 후보 도시 연계: 오사카(신사이바시)·후쿠오카(덴진)·도쿄 등 전국",
+    "방문객/수령 정책 공식 문구 확인"
+   ]
+  },
+  {
+   "rank": 2,
+   "clinicId": "baba_totalcare",
+   "nameKo": "바바 토털케어 클리닉",
+   "nameJa": "ババ トータルケア クリニック",
+   "city": "후쿠오카 가스가시 (대면 전용)",
+   "prefecture": "후쿠오카현",
+   "mainSourceAgent": "pickle",
+   "isF1OverlapClinic": true,
+   "mainScenarioCoverageABC": 3,
+   "boostScenarioCoverageVerifiedOrDerived": 3,
+   "officialPricePagesChecked": [
+    {
+     "url": "https://baba-totalcareclinic.com/private-practice/",
+     "checkedAt": "2026-12-29T21:11:07+09:00"
+    },
+    {
+     "url": "https://fukuoka-medicaldiet.jp/ko/",
+     "checkedAt": "2026-12-29T21:11:08+09:00"
+    }
+   ],
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "selectionReasons": [
+    "F1 공통 15개 시나리오 병원 재확인 대상",
+    "공식 가격 페이지에서 A/B/C 중 3개 시나리오 가격 확인",
+    "원정 후보 도시 연계: 후쿠오카 가스가시 (대면 전용)",
+    "방문객/수령 정책 공식 문구 확인"
+   ]
+  },
+  {
+   "rank": 3,
+   "clinicId": "ckk_online",
+   "nameKo": "CKK 온라인 클리닉",
+   "nameJa": "CKKオンラインクリニック",
+   "city": "도쿄 (100% 온라인 진료 → 일본 국내 냉장배송)",
+   "prefecture": null,
+   "mainSourceAgent": "pickle",
+   "isF1OverlapClinic": true,
+   "mainScenarioCoverageABC": 3,
+   "boostScenarioCoverageVerifiedOrDerived": 3,
+   "officialPricePagesChecked": [
+    {
+     "url": "https://ckk-onlineclinic.tokyo/?page_id=16",
+     "checkedAt": "2026-12-29T21:11:10+09:00"
+    },
+    {
+     "url": "https://ckk-onlineclinic.tokyo/?page_id=26",
+     "checkedAt": "2026-12-29T21:11:11+09:00"
+    },
+    {
+     "url": "https://ckk-onlineclinic.tokyo/",
+     "checkedAt": "2026-12-29T21:11:08+09:00"
+    }
+   ],
+   "serviceType": "online",
+   "pickupPath": "cold_delivery",
+   "selectionReasons": [
+    "F1 공통 15개 시나리오 병원 재확인 대상",
+    "공식 가격 페이지에서 A/B/C 중 3개 시나리오 가격 확인",
+    "원정 후보 도시 연계: 도쿄 (100% 온라인 진료 → 일본 국내 냉장배송)",
+    "방문객/수령 정책 공식 문구 확인"
+   ]
+  },
+  {
+   "rank": 4,
+   "clinicId": "marugoto_beauty",
+   "nameKo": "마루고토 뷰티",
+   "nameJa": "まるごとビューティー (医療法人カナタ)",
+   "city": "도쿄 시나가와 — 온라인 진료 후 일본 국내 냉장택배",
+   "prefecture": null,
+   "mainSourceAgent": "pickle",
+   "isF1OverlapClinic": true,
+   "mainScenarioCoverageABC": 3,
+   "boostScenarioCoverageVerifiedOrDerived": 3,
+   "officialPricePagesChecked": [
+    {
+     "url": "https://marugotoclinic.jp/beauty.html",
+     "checkedAt": "2026-12-29T21:11:12+09:00"
+    }
+   ],
+   "serviceType": "online_or_clinic",
+   "pickupPath": "delivery",
+   "selectionReasons": [
+    "F1 공통 15개 시나리오 병원 재확인 대상",
+    "공식 가격 페이지에서 A/B/C 중 3개 시나리오 가격 확인",
+    "원정 후보 도시 연계: 도쿄 시나가와 — 온라인 진료 후 일본 국내 냉장택배",
+    "방문객/수령 정책 공식 문구 확인"
+   ]
+  },
+  {
+   "rank": 5,
+   "clinicId": "mill_clinic_osaka",
+   "nameKo": "밀 클리닉 오사카",
+   "nameJa": "MIL CLINIC OSAKA",
+   "city": "오사카 주오구 니시신사이바시",
+   "prefecture": "오사카부",
+   "mainSourceAgent": "pickle",
+   "isF1OverlapClinic": true,
+   "mainScenarioCoverageABC": 3,
+   "boostScenarioCoverageVerifiedOrDerived": 3,
+   "officialPricePagesChecked": [
+    {
+     "url": "https://mil-clinic.com/lp/mounjaro/",
+     "checkedAt": "2026-12-29T21:11:13+09:00"
+    },
+    {
+     "url": "https://milc.info/mnj/inbmnj/inbmnj-ko.html",
+     "checkedAt": "2026-12-29T21:11:14+09:00"
+    },
+    {
+     "url": "https://milc.info/mnj/inbmnj/inbmnj-ja.html",
+     "checkedAt": "2026-12-29T21:11:14+09:00"
+    },
+    {
+     "url": "https://mil-clinic.com/lp/mounjaro-en/",
+     "checkedAt": "2026-12-29T21:11:15+09:00"
+    }
+   ],
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "selectionReasons": [
+    "F1 공통 15개 시나리오 병원 재확인 대상",
+    "공식 가격 페이지에서 A/B/C 중 3개 시나리오 가격 확인",
+    "원정 후보 도시 연계: 오사카 주오구 니시신사이바시",
+    "방문객/수령 정책 공식 문구 확인"
+   ]
+  },
+  {
+   "rank": 6,
+   "clinicId": "lpc_tenjin",
+   "nameKo": "LPC 라피스 텐진",
+   "nameJa": "ラピスクリニック天神 (LPC)",
+   "city": "후쿠오카 텐진",
+   "prefecture": "후쿠오카현",
+   "mainSourceAgent": "pickle",
+   "isF1OverlapClinic": true,
+   "mainScenarioCoverageABC": 2,
+   "boostScenarioCoverageVerifiedOrDerived": 2,
+   "officialPricePagesChecked": [
+    {
+     "url": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/",
+     "checkedAt": "2026-12-29T21:11:16+09:00"
+    },
+    {
+     "url": "https://tenjin.lapis-clinic.com/",
+     "checkedAt": "2026-12-29T21:11:16+09:00"
+    }
+   ],
+   "serviceType": "clinic",
+   "pickupPath": "unknown",
+   "selectionReasons": [
+    "F1 공통 15개 시나리오 병원 재확인 대상",
+    "공식 가격 페이지에서 A/B/C 중 2개 시나리오 가격 확인",
+    "원정 후보 도시 연계: 후쿠오카 텐진",
+    "방문객/수령 정책 공식 문구 확인"
+   ]
+  },
+  {
+   "rank": 7,
+   "clinicId": "online_kabukuri",
+   "nameKo": "카부쿠리 (KABUKURI) 온라인",
+   "nameJa": "カブクリ (KABUKURI)",
+   "city": "온라인 전국",
+   "prefecture": null,
+   "mainSourceAgent": "pickle",
+   "isF1OverlapClinic": false,
+   "mainScenarioCoverageABC": 3,
+   "boostScenarioCoverageVerifiedOrDerived": 3,
+   "officialPricePagesChecked": [
+    {
+     "url": "https://kabukuri.jp/pricing",
+     "checkedAt": "2026-12-29T21:14:26+09:00"
+    },
+    {
+     "url": "https://sayaka-biyou-clinic.com/mounjaro/hiroshima/",
+     "checkedAt": "2026-12-29T21:11:16+09:00"
+    }
+   ],
+   "serviceType": "online",
+   "pickupPath": "delivery",
+   "selectionReasons": [
+    "공식 가격 페이지에서 A/B/C 중 3개 시나리오 가격 확인",
+    "원정 후보 도시 연계: 온라인 전국",
+    "방문객/수령 정책 공식 문구 확인"
+   ]
+  },
+  {
+   "rank": 8,
+   "clinicId": "auravita",
+   "nameKo": "Auravita (온라인)",
+   "nameJa": "Auravita (あしたのクリニック 제휴)",
+   "city": "온라인",
+   "prefecture": null,
+   "mainSourceAgent": "pickle",
+   "isF1OverlapClinic": false,
+   "mainScenarioCoverageABC": 3,
+   "boostScenarioCoverageVerifiedOrDerived": 3,
+   "officialPricePagesChecked": [
+    {
+     "url": "https://auravita.tokyo/pages/mou-seedlp",
+     "checkedAt": "2026-12-29T21:11:19+09:00"
+    }
+   ],
+   "serviceType": "online",
+   "pickupPath": "delivery",
+   "selectionReasons": [
+    "공식 가격 페이지에서 A/B/C 중 3개 시나리오 가격 확인",
+    "원정 후보 도시 연계: 온라인"
+   ]
+  },
+  {
+   "rank": 9,
+   "clinicId": "kireipas_online",
+   "nameKo": "키레이패스 온라인",
+   "nameJa": "キレイパスオンラインクリニック",
+   "city": "온라인",
+   "prefecture": null,
+   "mainSourceAgent": "pickle",
+   "isF1OverlapClinic": false,
+   "mainScenarioCoverageABC": 3,
+   "boostScenarioCoverageVerifiedOrDerived": 2,
+   "officialPricePagesChecked": [
+    {
+     "url": "https://online.kireipass.jp/diet/prod02-mounjaro/",
+     "checkedAt": "2026-12-29T21:11:19+09:00"
+    }
+   ],
+   "serviceType": "online",
+   "pickupPath": "delivery",
+   "selectionReasons": [
+    "공식 가격 페이지에서 A/B/C 중 2개 시나리오 가격 확인",
+    "원정 후보 도시 연계: 온라인"
+   ]
+  },
+  {
+   "rank": 10,
+   "clinicId": "koyomi_clinic",
+   "nameKo": "코요미 클리닉",
+   "nameJa": "こよみクリニック",
+   "city": "시나가와/요코하마 제휴 — 온라인",
+   "prefecture": null,
+   "mainSourceAgent": "pickle",
+   "isF1OverlapClinic": false,
+   "mainScenarioCoverageABC": 3,
+   "boostScenarioCoverageVerifiedOrDerived": 3,
+   "officialPricePagesChecked": [
+    {
+     "url": "https://koyomi-clinic.com/",
+     "checkedAt": "2026-12-29T21:11:19+09:00"
+    },
+    {
+     "url": "https://koyomi-clinic.com/blogs/news/overseas-patients-prescription-period-202612",
+     "checkedAt": "2026-12-29T21:11:20+09:00"
+    },
+    {
+     "url": "https://koyomi-clinic.com/blogs/news/mounjaro-order-resume-202612",
+     "checkedAt": "2026-12-29T21:11:20+09:00"
+    }
+   ],
+   "serviceType": "online",
+   "pickupPath": "delivery",
+   "selectionReasons": [
+    "공식 가격 페이지에서 A/B/C 중 3개 시나리오 가격 확인",
+    "원정 후보 도시 연계: 시나가와/요코하마 제휴 — 온라인",
+    "방문객/수령 정책 공식 문구 확인"
+   ]
+  },
+  {
+   "rank": 11,
+   "clinicId": "ub_clinic_online",
+   "nameKo": "UB클리닉 온라인",
+   "nameJa": "UBクリニックオンライン",
+   "city": "온라인(일본)",
+   "prefecture": null,
+   "mainSourceAgent": "pickle",
+   "isF1OverlapClinic": false,
+   "mainScenarioCoverageABC": 3,
+   "boostScenarioCoverageVerifiedOrDerived": 3,
+   "officialPricePagesChecked": [
+    {
+     "url": "https://ubclinic-online.netlify.app/assets/pdf/price_list_ja.pdf",
+     "checkedAt": "2026-12-29T21:11:20+09:00"
+    }
+   ],
+   "serviceType": "online",
+   "pickupPath": "delivery",
+   "selectionReasons": [
+    "공식 가격 페이지에서 A/B/C 중 3개 시나리오 가격 확인",
+    "원정 후보 도시 연계: 온라인(일본)",
+    "방문객/수령 정책 공식 문구 확인"
+   ]
+  },
+  {
+   "rank": 12,
+   "clinicId": "kyoto_ginza_biyo",
+   "nameKo": "긴자 미용클리닉 교토원",
+   "nameJa": "銀座美容クリニック 京都院",
+   "city": "교토시",
+   "prefecture": "교토부",
+   "mainSourceAgent": "pickle",
+   "isF1OverlapClinic": false,
+   "mainScenarioCoverageABC": 3,
+   "boostScenarioCoverageVerifiedOrDerived": 3,
+   "officialPricePagesChecked": [
+    {
+     "url": "https://kyoto-sclinic.com/price-page/",
+     "checkedAt": "2026-12-29T21:11:20+09:00"
+    }
+   ],
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "selectionReasons": [
+    "공식 가격 페이지에서 A/B/C 중 3개 시나리오 가격 확인",
+    "원정 후보 도시 연계: 교토시"
+   ]
+  },
+  {
+   "rank": 13,
+   "clinicId": "iwate_kitakami_ekimae",
+   "nameKo": "기타카미 역앞 내과 클리닉",
+   "nameJa": "きたかみ駅前内科クリニック",
+   "city": "기타카미시",
+   "prefecture": "이와테현",
+   "mainSourceAgent": "pickle",
+   "isF1OverlapClinic": false,
+   "mainScenarioCoverageABC": 3,
+   "boostScenarioCoverageVerifiedOrDerived": 3,
+   "officialPricePagesChecked": [
+    {
+     "url": "https://kitakami-naika.com/medical-diet/",
+     "checkedAt": "2026-12-29T21:11:22+09:00"
+    }
+   ],
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "selectionReasons": [
+    "공식 가격 페이지에서 A/B/C 중 3개 시나리오 가격 확인",
+    "원정 후보 도시 연계: 기타카미시"
+   ]
+  },
+  {
+   "rank": 14,
+   "clinicId": "muse_velvaere_nagoya",
+   "nameKo": "베르베레 혼진 나고야 (온라인)",
+   "nameJa": "ヴェルヴァーレ本陣クリニック",
+   "city": "나고야시 나카무라구",
+   "prefecture": "아이치현",
+   "mainSourceAgent": "muse",
+   "isF1OverlapClinic": false,
+   "mainScenarioCoverageABC": 3,
+   "boostScenarioCoverageVerifiedOrDerived": 3,
+   "officialPricePagesChecked": [
+    {
+     "url": "https://velvaere-clinic.com/menu/%E3%83%9E%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%AD%EF%BC%88%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E8%A8%BA%E7%99%82%E5%AF%BE%E5%BF%9C%EF%BC%89/",
+     "checkedAt": "2026-12-29T21:14:24+09:00"
+    }
+   ],
+   "serviceType": "online",
+   "pickupPath": "delivery",
+   "selectionReasons": [
+    "공식 가격 페이지에서 A/B/C 중 3개 시나리오 가격 확인",
+    "원정 후보 도시 연계: 나고야시 나카무라구"
+   ]
+  },
+  {
+   "rank": 15,
+   "clinicId": "muse_takimot_kyoto",
+   "nameKo": "다키모토내과 교토",
+   "nameJa": "たきもと内科・美容内科クリニック",
+   "city": "교토시",
+   "prefecture": "교토부",
+   "mainSourceAgent": "muse",
+   "isF1OverlapClinic": false,
+   "mainScenarioCoverageABC": 3,
+   "boostScenarioCoverageVerifiedOrDerived": 3,
+   "officialPricePagesChecked": [
+    {
+     "url": "https://takimoto-cl.com/menu/%E7%BE%8E%E5%AE%B9%E5%86%85%E7%A7%91/",
+     "checkedAt": "2026-12-29T21:11:23+09:00"
+    }
+   ],
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "selectionReasons": [
+    "공식 가격 페이지에서 A/B/C 중 3개 시나리오 가격 확인",
+    "원정 후보 도시 연계: 교토시"
+   ]
+  },
+  {
+   "rank": 16,
+   "clinicId": "muse_terase_nagoya",
+   "nameKo": "테라세 나야바시 (나고야)",
+   "nameJa": "テラッセ納屋橋ファミリークリニック",
+   "city": "나고야시 나카구",
+   "prefecture": "아이치현",
+   "mainSourceAgent": "muse",
+   "isF1OverlapClinic": false,
+   "mainScenarioCoverageABC": 3,
+   "boostScenarioCoverageVerifiedOrDerived": 3,
+   "officialPricePagesChecked": [
+    {
+     "url": "https://tnf-clinic.com/diet-glp/",
+     "checkedAt": "2026-12-29T21:11:25+09:00"
+    }
+   ],
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "selectionReasons": [
+    "공식 가격 페이지에서 A/B/C 중 3개 시나리오 가격 확인",
+    "원정 후보 도시 연계: 나고야시 나카구",
+    "방문객/수령 정책 공식 문구 확인"
+   ]
+  },
+  {
+   "rank": 17,
+   "clinicId": "muse_tokyofit",
+   "nameKo": "도쿄핏/스킨랩 고탄다",
+   "nameJa": "东京fit/スキンラブ 高田马场 (TOKYOFIT)",
+   "city": "도쿄 고탄다",
+   "prefecture": "도쿄도",
+   "mainSourceAgent": "muse",
+   "isF1OverlapClinic": false,
+   "mainScenarioCoverageABC": 3,
+   "boostScenarioCoverageVerifiedOrDerived": 3,
+   "officialPricePagesChecked": [
+    {
+     "url": "https://tokyofitclinic.com/",
+     "checkedAt": "2026-12-29T21:11:25+09:00"
+    }
+   ],
+   "serviceType": "online",
+   "pickupPath": "delivery",
+   "selectionReasons": [
+    "공식 가격 페이지에서 A/B/C 중 3개 시나리오 가격 확인",
+    "원정 후보 도시 연계: 도쿄 고탄다",
+    "방문객/수령 정책 공식 문구 확인"
+   ]
+  },
+  {
+   "rank": 18,
+   "clinicId": "muse_kajiyama_kyoto",
+   "nameKo": "가지야마내과 교토",
+   "nameJa": "かじやま内科クリニック (梶山内科)",
+   "city": "교토시",
+   "prefecture": "교토부",
+   "mainSourceAgent": "muse",
+   "isF1OverlapClinic": false,
+   "mainScenarioCoverageABC": 3,
+   "boostScenarioCoverageVerifiedOrDerived": 2,
+   "officialPricePagesChecked": [
+    {
+     "url": "https://www.kajiyama-clinic.com/news/1043",
+     "checkedAt": "2026-12-29T21:11:26+09:00"
+    }
+   ],
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "selectionReasons": [
+    "공식 가격 페이지에서 A/B/C 중 2개 시나리오 가격 확인",
+    "원정 후보 도시 연계: 교토시"
+   ]
+  },
+  {
+   "rank": 19,
+   "clinicId": "muse_clara_sapporo",
+   "nameKo": "클라라뷰티 삿포로",
+   "nameJa": "クララビューティクリニック 札幌院",
+   "city": "삿포로시",
+   "prefecture": "홋카이도",
+   "mainSourceAgent": "muse",
+   "isF1OverlapClinic": false,
+   "mainScenarioCoverageABC": 3,
+   "boostScenarioCoverageVerifiedOrDerived": 3,
+   "officialPricePagesChecked": [
+    {
+     "url": "https://clarabeautyclinic.jp/sapporo/menu/medicine/manjaro/",
+     "checkedAt": "2026-12-29T21:11:27+09:00"
+    }
+   ],
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "selectionReasons": [
+    "공식 가격 페이지에서 A/B/C 중 3개 시나리오 가격 확인",
+    "원정 후보 도시 연계: 삿포로시",
+    "방문객/수령 정책 공식 문구 확인"
+   ]
+  },
+  {
+   "rank": 20,
+   "clinicId": "muse_okinawa_skincare",
+   "nameKo": "오키나와 스킨케어 나하",
+   "nameJa": "おきなわスキンケアクリニック",
+   "city": "나하시",
+   "prefecture": "오키나와현",
+   "mainSourceAgent": "muse",
+   "isF1OverlapClinic": false,
+   "mainScenarioCoverageABC": 3,
+   "boostScenarioCoverageVerifiedOrDerived": 3,
+   "officialPricePagesChecked": [
+    {
+     "url": "https://okinawa-skincare.com/price/",
+     "checkedAt": "2026-12-29T21:11:28+09:00"
+    }
+   ],
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "selectionReasons": [
+    "공식 가격 페이지에서 A/B/C 중 3개 시나리오 가격 확인",
+    "원정 후보 도시 연계: 나하시",
+    "방문객/수령 정책 공식 문구 확인"
+   ]
+  },
+  {
+   "rank": 21,
+   "clinicId": "muse_mulbell",
+   "nameKo": "멀벨 온라인 도쿄",
+   "nameJa": "マルベルクリニック東京 (Mulbell)",
+   "city": "도쿄 (온라인)",
+   "prefecture": null,
+   "mainSourceAgent": "muse",
+   "isF1OverlapClinic": false,
+   "mainScenarioCoverageABC": 3,
+   "boostScenarioCoverageVerifiedOrDerived": 3,
+   "officialPricePagesChecked": [
+    {
+     "url": "https://mulbell.online/campaigns/mounjaro-new-price/",
+     "checkedAt": "2026-12-29T21:11:29+09:00"
+    }
+   ],
+   "serviceType": "online",
+   "pickupPath": "delivery",
+   "selectionReasons": [
+    "공식 가격 페이지에서 A/B/C 중 3개 시나리오 가격 확인",
+    "원정 후보 도시 연계: 도쿄 (온라인)"
+   ]
+  },
+  {
+   "rank": 22,
+   "clinicId": "ecru_clinic_kyoto",
+   "nameKo": "에크루 클리닉 교토",
+   "nameJa": "エクリュクリニック (Ecru Clinic Kyoto)",
+   "city": "교토시 나카교구",
+   "prefecture": "교토부",
+   "mainSourceAgent": "chatgpt",
+   "isF1OverlapClinic": false,
+   "mainScenarioCoverageABC": 2,
+   "boostScenarioCoverageVerifiedOrDerived": 2,
+   "officialPricePagesChecked": [
+    {
+     "url": "https://ecru-clinic.com/mounjaro-en/",
+     "checkedAt": "2026-12-29T21:11:30+09:00"
+    },
+    {
+     "url": "https://ecru-clinic.com/menu/mounjaro/",
+     "checkedAt": "2026-12-29T21:11:31+09:00"
+    },
+    {
+     "url": "https://ecru-clinic.com/mounjaro-ko/",
+     "checkedAt": "2026-12-29T21:11:32+09:00"
+    }
+   ],
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "selectionReasons": [
+    "공식 가격 페이지에서 A/B/C 중 2개 시나리오 가격 확인",
+    "원정 후보 도시 연계: 교토시 나카교구",
+    "방문객/수령 정책 공식 문구 확인"
+   ]
+  },
+  {
+   "rank": 23,
+   "clinicId": "geunal_clinic",
+   "nameKo": "그날 클리닉 (그나르 미용클리닉)",
+   "nameJa": "Geunal美容外科 (グナル)",
+   "city": "오사카 우메다·신사이바시",
+   "prefecture": "오사카부",
+   "mainSourceAgent": "pickle",
+   "isF1OverlapClinic": false,
+   "mainScenarioCoverageABC": 2,
+   "boostScenarioCoverageVerifiedOrDerived": 0,
+   "officialPricePagesChecked": [
+    {
+     "url": "https://geunal.jp/",
+     "checkedAt": "2026-12-29T21:11:33+09:00"
+    },
+    {
+     "url": "https://geunal.jp/price/",
+     "checkedAt": "2026-12-29T21:14:27+09:00"
+    }
+   ],
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "selectionReasons": [
+    "공식 가격 페이지에서 A/B/C 중 0개 시나리오 가격 확인",
+    "원정 후보 도시 연계: 오사카 우메다·신사이바시"
+   ]
+  },
+  {
+   "rank": 24,
+   "clinicId": "dmm_online",
+   "nameKo": "DMM 온라인 클리닉",
+   "nameJa": "Mオンラインクリニック (DMMオンラインクリニック)",
+   "city": "온라인 전용(일본)",
+   "prefecture": null,
+   "mainSourceAgent": "pickle",
+   "isF1OverlapClinic": false,
+   "mainScenarioCoverageABC": 2,
+   "boostScenarioCoverageVerifiedOrDerived": 3,
+   "officialPricePagesChecked": [
+    {
+     "url": "https://www.m-onlineclinic.com/pricing",
+     "checkedAt": "2026-12-29T21:14:28+09:00"
+    },
+    {
+     "url": "https://www.m-onlineclinic.com/",
+     "checkedAt": "2026-12-29T21:11:34+09:00"
+    }
+   ],
+   "serviceType": "online",
+   "pickupPath": "cold_delivery",
+   "selectionReasons": [
+    "공식 가격 페이지에서 A/B/C 중 3개 시나리오 가격 확인",
+    "원정 후보 도시 연계: 온라인 전용(일본)",
+    "방문객/수령 정책 공식 문구 확인"
+   ]
+  },
+  {
+   "rank": 25,
+   "clinicId": "mirai_medical_hakata",
+   "nameKo": "미라이 메디컬 클리닉 (하카타)",
+   "nameJa": "ミライメディカルクリニック博多",
+   "city": "후쿠오카 하카타",
+   "prefecture": "후쿠오카현",
+   "mainSourceAgent": "pickle",
+   "isF1OverlapClinic": false,
+   "mainScenarioCoverageABC": 2,
+   "boostScenarioCoverageVerifiedOrDerived": 3,
+   "officialPricePagesChecked": [
+    {
+     "url": "https://miraimedical.com/price_list",
+     "checkedAt": "2026-12-29T21:14:28+09:00"
+    },
+    {
+     "url": "https://miraimedical.com/",
+     "checkedAt": "2026-12-29T21:11:34+09:00"
+    }
+   ],
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "selectionReasons": [
+    "공식 가격 페이지에서 A/B/C 중 3개 시나리오 가격 확인",
+    "원정 후보 도시 연계: 후쿠오카 하카타"
+   ]
+  },
+  {
+   "rank": 26,
+   "clinicId": "niigata_shimura_skin",
+   "nameKo": "시무라 피부과 클리닉 (니가타)",
+   "nameJa": "しむら皮膚科クリニック",
+   "city": "니가타시 주오구",
+   "prefecture": "니가타현",
+   "mainSourceAgent": "pickle",
+   "isF1OverlapClinic": false,
+   "mainScenarioCoverageABC": 2,
+   "boostScenarioCoverageVerifiedOrDerived": 2,
+   "officialPricePagesChecked": [
+    {
+     "url": "https://www.shimuraskinclinic.jp/beauty/diet/GLP1KOREA.html",
+     "checkedAt": "2026-12-29T21:11:34+09:00"
+    }
+   ],
+   "serviceType": "in_person",
+   "pickupPath": "clinic_pickup",
+   "selectionReasons": [
+    "공식 가격 페이지에서 A/B/C 중 2개 시나리오 가격 확인",
+    "원정 후보 도시 연계: 니가타시 주오구",
+    "방문객/수령 정책 공식 문구 확인"
+   ]
+  },
+  {
+   "rank": 27,
+   "clinicId": "hyogo_oomikai_kobe",
+   "nameKo": "大美会クリニック 神戸院",
+   "nameJa": "大美会クリニック 神戸院",
+   "city": "고베시 주오구",
+   "prefecture": "효고현",
+   "mainSourceAgent": "pickle",
+   "isF1OverlapClinic": false,
+   "mainScenarioCoverageABC": 2,
+   "boostScenarioCoverageVerifiedOrDerived": 2,
+   "officialPricePagesChecked": [
+    {
+     "url": "https://osaka-bc.com/price/1941/",
+     "checkedAt": "2026-12-29T21:15:18+09:00"
+    },
+    {
+     "url": "https://osaka-bc.com/menu/mounjaro/",
+     "checkedAt": "2026-12-29T21:11:35+09:00"
+    }
+   ],
+   "serviceType": "online",
+   "pickupPath": "delivery",
+   "selectionReasons": [
+    "공식 가격 페이지에서 A/B/C 중 2개 시나리오 가격 확인",
+    "원정 후보 도시 연계: 고베시 주오구"
+   ]
+  },
+  {
+   "rank": 28,
+   "clinicId": "kyoto_oomikai",
+   "nameKo": "大美会クリニック 京都烏丸院",
+   "nameJa": "大美会クリニック 京都烏丸院",
+   "city": "교토시",
+   "prefecture": "교토부",
+   "mainSourceAgent": "pickle",
+   "isF1OverlapClinic": false,
+   "mainScenarioCoverageABC": 2,
+   "boostScenarioCoverageVerifiedOrDerived": 2,
+   "officialPricePagesChecked": [
+    {
+     "url": "https://osaka-bc.com/price/1941/",
+     "checkedAt": "2026-12-29T21:15:18+09:00"
+    },
+    {
+     "url": "https://osaka-bc.com/menu/mounjaro/",
+     "checkedAt": "2026-12-29T21:11:35+09:00"
+    }
+   ],
+   "serviceType": "online",
+   "pickupPath": "delivery",
+   "selectionReasons": [
+    "공식 가격 페이지에서 A/B/C 중 2개 시나리오 가격 확인",
+    "원정 후보 도시 연계: 교토시"
+   ]
+  },
+  {
+   "rank": 29,
+   "clinicId": "okayama_oomikai",
+   "nameKo": "大美会クリニック 岡山院",
+   "nameJa": "大美会クリニック 岡山院",
+   "city": "오카야마시 기타구",
+   "prefecture": "오카야마현",
+   "mainSourceAgent": "pickle",
+   "isF1OverlapClinic": false,
+   "mainScenarioCoverageABC": 2,
+   "boostScenarioCoverageVerifiedOrDerived": 2,
+   "officialPricePagesChecked": [
+    {
+     "url": "https://osaka-bc.com/price/1941/",
+     "checkedAt": "2026-12-29T21:15:18+09:00"
+    },
+    {
+     "url": "https://osaka-bc.com/menu/mounjaro/",
+     "checkedAt": "2026-12-29T21:11:35+09:00"
+    }
+   ],
+   "serviceType": "online",
+   "pickupPath": "delivery",
+   "selectionReasons": [
+    "공식 가격 페이지에서 A/B/C 중 2개 시나리오 가격 확인",
+    "원정 후보 도시 연계: 오카야마시 기타구"
+   ]
+  },
+  {
+   "rank": 30,
+   "clinicId": "no_name_beauty",
+   "nameKo": "No Name Beauty (온라인)",
+   "nameJa": "No Name Beauty (のなめ)",
+   "city": "온라인",
+   "prefecture": null,
+   "mainSourceAgent": "pickle",
+   "isF1OverlapClinic": false,
+   "mainScenarioCoverageABC": 2,
+   "boostScenarioCoverageVerifiedOrDerived": 2,
+   "officialPricePagesChecked": [
+    {
+     "url": "https://noname-beauty.jp/",
+     "checkedAt": "2026-12-29T21:11:39+09:00"
+    }
+   ],
+   "serviceType": "online",
+   "pickupPath": "delivery",
+   "selectionReasons": [
+    "공식 가격 페이지에서 A/B/C 중 2개 시나리오 가격 확인",
+    "원정 후보 도시 연계: 온라인"
+   ]
+  }
+ ]
+}

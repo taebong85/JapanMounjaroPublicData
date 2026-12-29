@@ -1,0 +1,42 @@
+{
+ "schemaVersion": "1.0.0",
+ "roundId": "2026-12-29-4features-data-boost-01",
+ "sourceAgent": "pickle",
+ "namespace": "pickle",
+ "collection": "pickle.dataBoost.f2PriorityList",
+ "feature": "F2",
+ "description": "최신 main F2 costComponents에서 priority=high, required=true, status=unverified인 항목 목록",
+ "baseMainSha": "e3be136f9a78e72d9efa32b39d8593451c89623d",
+ "generatedAt": "2026-12-29T21:20:42+09:00",
+ "filter": {
+  "priority": "high",
+  "required": true,
+  "status": "unverified"
+ },
+ "totalCount": 1918,
+ "countByCostType": {
+  "medicine": 643,
+  "consultation": 621,
+  "internationalTransport": 654
+ },
+ "countByScenarioCode": {
+  "A": 637,
+  "B": 638,
+  "C": 643
+ },
+ "note": "재확인 대상은 Pickle 역할(약값·진료/필수 수수료·배송/수령) 중심. internationalTransport는 Muse F3/F4 영역으로 이번 회차에서는 우선순위 목록에만 보존.",
+ "partFiles": [
+  {
+   "path": "f2-priority-list-part-01.json",
+   "bytes": 863652,
+   "sha256": "f6692511d29e91cfa06f3bdc083b897e9cde90ca3ee96e0d082f0e35e0e0b37a",
+   "recordCount": 1787
+  },
+  {
+   "path": "f2-priority-list-part-02.json",
+   "bytes": 60314,
+   "sha256": "4c6e052c9e1e7acd3bce591d04ce9417ad2244a18732706ee1d1b0918e18360d",
+   "recordCount": 131
+  }
+ ]
+}
