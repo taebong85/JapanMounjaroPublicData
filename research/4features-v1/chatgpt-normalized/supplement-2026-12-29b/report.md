@@ -13,9 +13,9 @@ Base main: 3996ba99bc364c45c36a39dd6445a7ee84579646. Latest directive read from 
 - PMDA leaflet (2026-09 revision) says store 2–8°C.
 
 ## F1–F4
-F1: 17 observations, single_source 16, unverified 1, consistent/conflicting/not_checked 0. Cross-team independent matching comparisons not asserted without aligned observation payloads.
-F2: 10 clinic-scenario cases, all partial; required transport/local travel/booking costs unresolved. No complete totals.
+F1: 18 observations, single_source 17, unverified 1, consistent/conflicting/not_checked 0. Cross-team independent matching comparisons not asserted without aligned observation payloads.
+F2: 8 distinct clinic-scenario cases (64 cost components), all partial; required transport/local travel/booking costs unresolved. No complete totals.
 F3: 12 cases pending; no actual itinerary tied to clinic slots, stock, prescription and return booking.
-F4: 8 advertised price observations; checkout/final/actualExpense 0. finalPrice null throughout.
+F4: 10 advertised price observations; checkout/final/actualExpense 0. finalPrice null throughout.
 
 No user personal expense, receipt, reservation number or private medical data. No merge to main and no app/APK changes.
