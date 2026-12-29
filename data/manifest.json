@@ -4,7 +4,7 @@
   "dataset": "JapanMounjaroPublicData",
   "repository": "taebong85/JapanMounjaroPublicData",
   "branch": "main",
-  "generatedAt": "2026-12-29T22:04:38.651+09:00",
+  "generatedAt": "2026-12-29T22:23:33.051+09:00",
   "chunkRule": {
     "maxBytes": 1048576,
     "strictLessThanMaxBytes": true,
@@ -775,8 +775,8 @@
       "recordCount": 1076,
       "part": 1,
       "totalParts": 7,
-      "bytes": 699884,
-      "sha256": "6fdb338900ae271e73fdbeae8785d52e0d7e5e8b9aae4773e56956e0b475fbc2"
+      "bytes": 702854,
+      "sha256": "9222d418b46e5610618097ab1af68ffe2f0593e5638cdbf6b254bc1e5b9f8d25"
     },
     {
       "path": "data/four-features/cost-components/part-02.json",
@@ -784,8 +784,8 @@
       "recordCount": 1100,
       "part": 2,
       "totalParts": 7,
-      "bytes": 699567,
-      "sha256": "26ec9d7d99ff323ba22ca556b3de8e0f3560b20e5376bb4eabfc5fee75a2fc45"
+      "bytes": 708623,
+      "sha256": "3a26cb3bec08b6b7485fa178fbf2fb9160ed9cf45f8caf9693c8b5e37b13ed0d"
     },
     {
       "path": "data/four-features/cost-components/part-03.json",
@@ -793,8 +793,8 @@
       "recordCount": 1110,
       "part": 3,
       "totalParts": 7,
-      "bytes": 699888,
-      "sha256": "c93b224592b8e8e7b09d62e78ec6eba617229e77e5859319d1267c2893ac01e3"
+      "bytes": 702150,
+      "sha256": "9b736945568dbbd09d2e0e084680023ac52d9217f4676a3207f23d76ad9a08f3"
     },
     {
       "path": "data/four-features/cost-components/part-04.json",
@@ -802,8 +802,8 @@
       "recordCount": 1133,
       "part": 4,
       "totalParts": 7,
-      "bytes": 699519,
-      "sha256": "7a312fd92143f7f714fa70eead7555a12a66cd5d1353d04c1d3a35060442aa8e"
+      "bytes": 700896,
+      "sha256": "e794d39ae9f9fb217f362a5cca6083b31b89718b84291a564a870211a7de0b34"
     },
     {
       "path": "data/four-features/cost-components/part-05.json",
@@ -875,7 +875,7 @@
     }
   ],
   "fileCount": 58,
-  "totalBytes": 17964661,
+  "totalBytes": 17980326,
   "maxFileBytes": 1045162,
   "maxFilePath": "data/clinics/part-02.json",
   "museRecheck": {
@@ -1429,7 +1429,41 @@
         "gptClinicVerificationsAppended": 4,
         "gptClinicVerificationsTotal": 62
       },
-      "note": "기존 합계와 이력은 삭제하지 않았고, 전체비용 완료 표기는 결제 전 검색운임·일정 불일치·미확인 이동/처방 조건으로 모두 부분 비용으로 낮췄다. 운임·가격·병원 조건은 비교 후보 소계로 유지."
+      "note": "기존 합계와 이력은 삭제하지 않았고, 전체비용 완료 표기는 결제 전 검색운임·일정 불일치·미확인 이동/처방 조건으로 모두 부분 비용으로 낮췄다. 운임·가격·병원 조건은 비교 후보 소계로 유지.",
+      "latestF2CanonicalEvidenceAdoption": {
+        "checkedAt": "2026-12-29T22:23:33.051+09:00",
+        "source": "Pickle PR #57 v1.1",
+        "sourceHead": "af2fd246ac37a43390439bad6498ff573ea4bf19",
+        "sourceMerge": "2f363a963b338fa906800a9c41734e2ae84885d8",
+        "baseMainSha": "090c526fc7605275a9e7beb9548232de67209cd9",
+        "recordsUpdated": 77,
+        "byCostType": {
+          "medicine": 26,
+          "consultation": 51
+        },
+        "zeroFeeRecords": 48,
+        "foreignVisitorFeeAdjustment": {
+          "clinicId": "muse_okinawa_skincare",
+          "scenarioCount": 3,
+          "previousAmount": 1100,
+          "adoptedAmount": 2200,
+          "reason": "official foreign initial consultation fee with translation; repeat fee 1100",
+          "sourceUrl": "https://okinawa-skincare.com/price/"
+        },
+        "exclusions": {
+          "koyomi_clinic": 5,
+          "dmm_online": 3,
+          "geunal_clinic": 3,
+          "muse_kajiyama_kyoto": 3
+        },
+        "f1RawObservationsRetainedOnly": 239,
+        "f3RouteCandidatesNotAdopted": 18,
+        "f4PriceStagesNotAdopted": 20,
+        "noExistingVerifiedOverwrite": true,
+        "totalCostClinicsComplete": 0,
+        "appOrApkChanged": false,
+        "note": "Only existing F2 components with exact IDs, official HTTPS source and checkedAt were updated. This verifies posted clinic price components only, not visitor eligibility, travel feasibility, checkout, final price or actual expense. All 678 clinic-scenario-sourceAgent groups remain partial."
+      }
     },
     "chatgptHistoryCounts": {
       "clinicVerifications": 63,
@@ -1751,10 +1785,11 @@
         "gpt": 90
       },
       "evidenceCounts": {
-        "verified": 942,
-        "verifiedZero": 0,
-        "explicitZeroMarked": 114,
-        "unknown": 6507
+        "verified": 1019,
+        "verifiedZero": 48,
+        "explicitZeroMarked": 159,
+        "unknown": 6430,
+        "conflicting": 0
       },
       "files": [
         "data/four-features/cost-components/part-01.json",
