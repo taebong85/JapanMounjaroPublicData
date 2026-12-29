@@ -1,0 +1,515 @@
+{
+  "schemaVersion": "1.0",
+  "auditId": "2026-12-29-4features-data-boost-01",
+  "sourceAgent": "chatgpt",
+  "checkedAt": "2026-12-29T21:23:43+09:00",
+  "period": {
+    "start": "2027-02-15",
+    "end": "2027-03-03"
+  },
+  "baseline": {
+    "repository": "taebong85/JapanMounjaroPublicData",
+    "branch": "main",
+    "mainSha": "e3be136f9a78e72d9efa32b39d8593451c89623d",
+    "manifestGeneratedAt": "2026-12-29T18:17:20+09:00",
+    "clinics": 218,
+    "routes": 73
+  },
+  "F1": {
+    "counts": {
+      "normalizedPairs": 15,
+      "numericMatches": 15,
+      "exactKeyIncludingCheckedAt": 0,
+      "sameConditionConflicts": 0,
+      "semanticConsistent": 0
+    },
+    "observations": [
+      {
+        "clinicId": "baba_totalcare",
+        "scenario": "A",
+        "dosePens": "7.5mg/12pens",
+        "pickleAmountYen": 72000,
+        "museAmountYen": 72000,
+        "picklePriceBasis": "derived_2pen_box_x6",
+        "musePriceBasis": "derived_total_from_official_and_listing",
+        "comparisonStatus": "numeric_match_only_basis_mismatch",
+        "exactKeyIncludingCheckedAt": false
+      },
+      {
+        "clinicId": "ckk_online",
+        "scenario": "A",
+        "dosePens": "7.5mg/12pens",
+        "pickleAmountYen": 64500,
+        "museAmountYen": 64500,
+        "picklePriceBasis": "official_12pen_package",
+        "musePriceBasis": "derived_total_from_official_and_listing",
+        "comparisonStatus": "numeric_match_only_basis_mismatch",
+        "exactKeyIncludingCheckedAt": false
+      },
+      {
+        "clinicId": "ckk_online",
+        "scenario": "B",
+        "dosePens": "10mg/12pens",
+        "pickleAmountYen": 82500,
+        "museAmountYen": 82500,
+        "picklePriceBasis": "official_12pen_package",
+        "musePriceBasis": "derived_total_from_official_and_listing",
+        "comparisonStatus": "numeric_match_only_basis_mismatch",
+        "exactKeyIncludingCheckedAt": false
+      },
+      {
+        "clinicId": "ckk_online",
+        "scenario": "C",
+        "dosePens": "10mg4+12.5mg8",
+        "pickleAmountYen": 93500,
+        "museAmountYen": 93500,
+        "picklePriceBasis": "derived_mixed_components",
+        "musePriceBasis": "derived_total_from_official_and_listing",
+        "comparisonStatus": "numeric_match_only_basis_mismatch",
+        "exactKeyIncludingCheckedAt": false
+      },
+      {
+        "clinicId": "lpc_tenjin",
+        "scenario": "A",
+        "dosePens": "7.5mg/12pens",
+        "pickleAmountYen": 81000,
+        "museAmountYen": 81000,
+        "picklePriceBasis": "derived_4pen_x3",
+        "musePriceBasis": "derived_total_from_official_and_listing",
+        "comparisonStatus": "numeric_match_only_basis_mismatch",
+        "exactKeyIncludingCheckedAt": false
+      },
+      {
+        "clinicId": "lpc_tenjin",
+        "scenario": "B",
+        "dosePens": "10mg/12pens",
+        "pickleAmountYen": 99000,
+        "museAmountYen": 99000,
+        "picklePriceBasis": "derived_4pen_x3",
+        "musePriceBasis": "derived_total_from_official_and_listing",
+        "comparisonStatus": "numeric_match_only_basis_mismatch",
+        "exactKeyIncludingCheckedAt": false
+      },
+      {
+        "clinicId": "marugoto_beauty",
+        "scenario": "A",
+        "dosePens": "7.5mg/12pens",
+        "pickleAmountYen": 70500,
+        "museAmountYen": 70500,
+        "picklePriceBasis": "official_12pen_price",
+        "musePriceBasis": "derived_total_from_official_and_listing",
+        "comparisonStatus": "numeric_match_only_basis_mismatch",
+        "exactKeyIncludingCheckedAt": false
+      },
+      {
+        "clinicId": "marugoto_beauty",
+        "scenario": "B",
+        "dosePens": "10mg/12pens",
+        "pickleAmountYen": 92500,
+        "museAmountYen": 92500,
+        "picklePriceBasis": "official_12pen_price",
+        "musePriceBasis": "derived_total_from_official_and_listing",
+        "comparisonStatus": "numeric_match_only_basis_mismatch",
+        "exactKeyIncludingCheckedAt": false
+      },
+      {
+        "clinicId": "marugoto_beauty",
+        "scenario": "C",
+        "dosePens": "10mg4+12.5mg8",
+        "pickleAmountYen": 114500,
+        "museAmountYen": 114500,
+        "picklePriceBasis": "derived_component_sum",
+        "musePriceBasis": "derived_component_sum",
+        "comparisonStatus": "numeric_match_only_basis_mismatch",
+        "exactKeyIncludingCheckedAt": false
+      },
+      {
+        "clinicId": "mill_clinic_osaka",
+        "scenario": "A",
+        "dosePens": "7.5mg/12pens",
+        "pickleAmountYen": 88000,
+        "museAmountYen": 88000,
+        "picklePriceBasis": "official_6box_12pen_visitor_price",
+        "musePriceBasis": "derived_total_from_official_and_listing",
+        "comparisonStatus": "numeric_match_only_basis_mismatch",
+        "exactKeyIncludingCheckedAt": false
+      },
+      {
+        "clinicId": "mill_clinic_osaka",
+        "scenario": "C",
+        "dosePens": "10mg4+12.5mg8",
+        "pickleAmountYen": 146000,
+        "museAmountYen": 146000,
+        "picklePriceBasis": "derived_mixed_visitor_box_prices",
+        "musePriceBasis": "derived_total_from_official_and_listing",
+        "comparisonStatus": "numeric_match_only_basis_mismatch",
+        "exactKeyIncludingCheckedAt": false
+      },
+      {
+        "clinicId": "slim_clinic@slim_nagoya",
+        "scenario": "B",
+        "dosePens": "10mg/12pens",
+        "pickleAmountYen": 111600,
+        "museAmountYen": 111600,
+        "picklePriceBasis": "derived_4pen_x3",
+        "musePriceBasis": "derived_total_from_official_and_listing",
+        "comparisonStatus": "numeric_match_only_basis_mismatch",
+        "exactKeyIncludingCheckedAt": false
+      },
+      {
+        "clinicId": "slim_clinic@slim_nagoya",
+        "scenario": "C",
+        "dosePens": "10mg4+12.5mg8",
+        "pickleAmountYen": 140600,
+        "museAmountYen": 140600,
+        "picklePriceBasis": "derived_mixed_components",
+        "musePriceBasis": "derived_total_from_official_and_listing",
+        "comparisonStatus": "numeric_match_only_basis_mismatch",
+        "exactKeyIncludingCheckedAt": false
+      },
+      {
+        "clinicId": "slim_clinic@slim_osaka",
+        "scenario": "B",
+        "dosePens": "10mg/12pens",
+        "pickleAmountYen": 111600,
+        "museAmountYen": 111600,
+        "picklePriceBasis": "derived_4pen_x3",
+        "musePriceBasis": "derived_total_from_official_and_listing",
+        "comparisonStatus": "numeric_match_only_basis_mismatch",
+        "exactKeyIncludingCheckedAt": false
+      },
+      {
+        "clinicId": "slim_clinic@slim_osaka",
+        "scenario": "C",
+        "dosePens": "10mg4+12.5mg8",
+        "pickleAmountYen": 140600,
+        "museAmountYen": 140600,
+        "picklePriceBasis": "derived_mixed_components",
+        "musePriceBasis": "derived_total_from_official_and_listing",
+        "comparisonStatus": "numeric_match_only_basis_mismatch",
+        "exactKeyIncludingCheckedAt": false
+      }
+    ]
+  },
+  "F2": {
+    "counts": {
+      "crosswalkRows": 171,
+      "differentAmountOrScope": 20,
+      "notComparable": 38,
+      "bothUnpriced": 57,
+      "sameNumeric": 50,
+      "quarantined": 6,
+      "priority20Audited": 20
+    },
+    "differenceCauses": [
+      {
+        "type": "internationalTransport",
+        "count": 9,
+        "rootCause": "route/date/airport/flight number/return-time or search snapshot mismatch; Fukuoka case also has a Gimpo-Osaka source URL while note claims Fukuoka"
+      },
+      {
+        "type": "koreaLocalTransport",
+        "count": 9,
+        "rootCause": "Seoul downtown/Seoul Station origin and home-to-airport boundary differ; not a same-leg cost"
+      },
+      {
+        "type": "japanLocalTransport",
+        "count": 2,
+        "rootCause": "KIX-Nankai/Namba Osaka leg mapped onto Slim Nagoya branch; branch/city mismatch"
+      }
+    ],
+    "notComparableCauses": [
+      {
+        "type": "certificate",
+        "count": 6
+      },
+      {
+        "type": "delivery",
+        "count": 8
+      },
+      {
+        "type": "localTransfer",
+        "count": 3
+      },
+      {
+        "type": "lodging",
+        "count": 9
+      },
+      {
+        "type": "internationalTransport",
+        "count": 6
+      },
+      {
+        "type": "koreaLocalTransport",
+        "count": 6
+      }
+    ],
+    "bothUnpricedCauses": [
+      {
+        "type": "clinicMandatoryFee",
+        "count": 15
+      },
+      {
+        "type": "taxAndPaymentFee",
+        "count": 15
+      },
+      {
+        "type": "japanLocalTransport",
+        "count": 6
+      },
+      {
+        "type": "localTransfer",
+        "count": 12
+      },
+      {
+        "type": "lodging",
+        "count": 6
+      },
+      {
+        "type": "certificate",
+        "count": 3
+      }
+    ],
+    "gptCostRows": {
+      "total": 90,
+      "required": 63,
+      "requiredVerified": 5,
+      "requiredUnverified": 58,
+      "optional": 27,
+      "statusCounts": {
+        "verified": 5,
+        "unverified": 85
+      }
+    }
+  },
+  "F3": {
+    "counts": {
+      "normalizedPairs": 15,
+      "legacyVsDated": 3,
+      "deliveryDestinationUnverified": 6,
+      "differentItinerary": 4,
+      "branchLocationMismatch": 2
+    },
+    "comparisonGroups": [
+      {
+        "type": "same_city_legacy_vs_dated_listing",
+        "count": 3,
+        "meaning": "Muse carried-forward route vs Pickle dated listing; missing return time"
+      },
+      {
+        "type": "delivery_destination_unverified",
+        "count": 6,
+        "meaning": "Tokyo clinic location is not proof of Tsushima destination/cold-chain pickup"
+      },
+      {
+        "type": "same_city_different_itinerary",
+        "count": 4,
+        "meaning": "KIX same city does not mean same flight; 18:00 vs Peach MM709 18:10"
+      },
+      {
+        "type": "branch_location_mismatch",
+        "count": 2,
+        "meaning": "Osaka KIX/Nankai route must not be applied to Nagoya branch"
+      }
+    ],
+    "corridorChecks": [
+      {
+        "route": "ICN-KIX 2027-03-03",
+        "outbound": "Peach MM712 07:30-09:15",
+        "return": "Peach MM709 18:10-20:15",
+        "status": "published_schedule_only"
+      },
+      {
+        "route": "GMP-KIX",
+        "outbound": "MM736 11:20-13:05 / MM738 13:10-14:55",
+        "return": "MM735 08:30-10:30 / MM737 10:20-12:20 / MM739 14:10-16:10 / MM743 16:00-18:00",
+        "status": "timetable_only_days_unverified"
+      },
+      {
+        "route": "ICN-NRT",
+        "outbound": "MM642 12:40-15:15",
+        "return": "MM641 08:30-11:50",
+        "status": "same_day_roundtrip_not_possible"
+      },
+      {
+        "route": "ICN-HND",
+        "outbound": "MM808 22:50-00:55(+1)",
+        "return": "MM809 02:10-04:40",
+        "status": "timetable_only_days_unverified"
+      },
+      {
+        "route": "GMP-NGO",
+        "outbound": "MM764 11:10-13:00 / MM768 17:15-19:05",
+        "return": "MM763 08:05-10:20 / MM767 14:10-16:25",
+        "status": "timetable_only_days_unverified"
+      },
+      {
+        "route": "ICN-FUK 2027-03-03",
+        "outbound": "06:30-07:55 or 06:55-08:15 listing",
+        "return": "not confirmed",
+        "status": "pending"
+      },
+      {
+        "route": "Busan-Hakata Camellia 2027-02-16/17",
+        "outbound": "22:30-07:30(+1)",
+        "return": "12:30-18:30",
+        "status": "official_search_result_only_seats_unverified"
+      },
+      {
+        "route": "Busan-Shimonoseki Pukwan 2027-02-17/18",
+        "outbound": "21:00-08:00(+1)",
+        "return": "19:45-08:00(+1)",
+        "status": "pending_2027_feb_surcharge_and_booking"
+      },
+      {
+        "route": "Busan-Tsushima 2027-02-16",
+        "outbound": "existing record 08:40-10:00",
+        "return": "existing record 16:40-18:00",
+        "status": "date_direction_and_roundtrip_fare_pending"
+      },
+      {
+        "route": "Busan-Osaka PanStar",
+        "outbound": "not confirmed",
+        "return": "not confirmed",
+        "status": "previous drydock/resumption not revalidated"
+      },
+      {
+        "route": "Donghae-Sakaiminato 2027-02-18/20",
+        "outbound": "Thu 17:30",
+        "return": "Sat 18:00(+1)",
+        "status": "official timetable and KRW322620 fare; seats/checkout unverified"
+      }
+    ],
+    "routeCounts": {
+      "corridorsReviewed": 11,
+      "publicTimetableData": 7,
+      "datePatternsAligned": 2,
+      "actualSeatsOrCheckout": 0,
+      "endToEndFeasible": 0
+    }
+  },
+  "F4": {
+    "gptStageRows": {
+      "total": 8,
+      "advertisedOnly": 4,
+      "derivedNotOfficialPackage": 2,
+      "unpriced": 2,
+      "checkout": 0,
+      "final": 0,
+      "actualExpense": 0
+    },
+    "selectedExistingStageAudit": [
+      {
+        "id": "muse-2026-12-28-0930-ckk_online-planA",
+        "advertisedPrice": 768915,
+        "currency": "KRW",
+        "auditStatus": "unverified_total",
+        "finding": "CKK official 12pen medicine ¥64,500 + refrigerated shipping ¥2,000; KRW total/route components not reproduced."
+      },
+      {
+        "id": "muse-2026-12-28-0930-ckk_online-planB",
+        "advertisedPrice": 917316,
+        "currency": "KRW",
+        "auditStatus": "unverified_total",
+        "finding": "CKK official 12pen medicine ¥82,500 + refrigerated shipping ¥2,000; KRW total not reproduced."
+      },
+      {
+        "id": "muse-2026-12-28-0930-lpc_tenjin-planA",
+        "advertisedPrice": 1007158,
+        "currency": "KRW",
+        "auditStatus": "not_comparable",
+        "finding": "4 pens×3 arithmetic plus nonresident initial consultation ¥4,000; not official 12pen pack."
+      },
+      {
+        "id": "muse-2026-12-28-0930-mill_clinic_osaka-planA",
+        "advertisedPrice": 1056410,
+        "currency": "KRW",
+        "auditStatus": "unverified_total",
+        "finding": "MIL official foreign visitor 12pen 7.5mg price ¥88,000; total not reproduced."
+      },
+      {
+        "id": "muse-2026-12-28-0930-marugoto_beauty-planC",
+        "advertisedPrice": 1164651,
+        "currency": "KRW",
+        "auditStatus": "not_comparable",
+        "finding": "components sum ¥114,500; exact C 10mg4+12.5mg8 three-month pack not published."
+      },
+      {
+        "id": "4F4-0031",
+        "advertisedPrice": 372510,
+        "currency": "KRW",
+        "auditStatus": "schedule_only_booking_unverified",
+        "finding": "Camellia official search-result timetable only; direct page/seat/checkout not confirmed."
+      },
+      {
+        "id": "4F4-0032",
+        "advertisedPrice": 309812,
+        "currency": "KRW",
+        "auditStatus": "unverified_current_fare",
+        "finding": "Pukwan 2027 February mandatory fees and seats not confirmed."
+      },
+      {
+        "id": "4F4-0033",
+        "advertisedPrice": 156000,
+        "currency": "KRW",
+        "auditStatus": "promo_unverified",
+        "finding": "Promotional fare; live seats/mandatory fees/checkout not verified."
+      },
+      {
+        "id": "4F4-0035",
+        "advertisedPrice": null,
+        "currency": "KRW",
+        "auditStatus": "pending_roundtrip",
+        "finding": "Tsushima one-way price only; dated return fare and booking unresolved."
+      },
+      {
+        "id": "4F4-0036",
+        "advertisedPrice": 322620,
+        "currency": "KRW",
+        "auditStatus": "official_fare_published_checkout_unverified",
+        "finding": "Duwon official fare/schedule published; no checkout/seat evidence."
+      }
+    ]
+  },
+  "gptDataRevalidation": {
+    "F1Observations": 14,
+    "F2CostComponents": 90,
+    "F3Scenarios": 12,
+    "F3Verdicts": {
+      "pending": 9,
+      "infeasible": 3
+    },
+    "F3MissingSourceUrl": 12,
+    "F3MissingCheckedAt": 12,
+    "F3BookabilityUnverified": 12,
+    "F4PriceStages": 8
+  },
+  "officialSourceReview": {
+    "attemptedOfficialUrls": 15,
+    "fullOfficialPagesRead": 12,
+    "officialSearchResultOnly": 1,
+    "openedButTargetScheduleAbsent": 1,
+    "directAccessFailed": 1
+  },
+  "integrity": {
+    "archivePart08Appended": true,
+    "manifestUpdated": true,
+    "manifestFileCount": 58,
+    "manifestTotalBytes": 17595329,
+    "archiveSha256": "9a7f51727cea48bfd5c12f2775cc5d97dc2acb1b3966b8e565453e470564ab04",
+    "archiveBytes": 12578,
+    "sha256TestVectorPassed": true,
+    "duplicatePriceStageRowsAdded": 0,
+    "privacyNoPersonalBookingPaymentMedicalData": true,
+    "CI": "not run"
+  },
+  "restrictions": {
+    "pickleNamespaceModified": false,
+    "museNamespaceModified": false,
+    "canonicalDataModified": false,
+    "mainMerged": false,
+    "appOrLoaderModified": false,
+    "apkBuilt": false,
+    "finalAdoptionPendingCoordinator": true
+  }
+}
