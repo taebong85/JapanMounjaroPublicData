@@ -1,0 +1,367 @@
+{
+  "schemaVersion": "1.2.0",
+  "sourceAgent": "chatgpt",
+  "checkedAt": "2026-12-29T11:55:14+09:00",
+  "baseMainSha": "3996ba99bc364c45c36a39dd6445a7ee84579646",
+  "recordCount": 18,
+  "summary": {
+    "consistent": 0,
+    "conflicting": 0,
+    "single_source": 16,
+    "unverified": 1,
+    "not_checked": 0
+  },
+  "records": [
+    {
+      "id": "hiro-01",
+      "clinicId": "hiro_clinic",
+      "fieldName": "price.7.5mg.12pens",
+      "value": 105600,
+      "currency": "JPY",
+      "priceBasis": "derived_arithmetic",
+      "status": "single_source",
+      "sourceUrl": "https://www.hiro-clinic.or.jp/diet/en/price/",
+      "notes": [
+        "공식 1펜 ¥8,800 × 12 산술 환산. 공식 패키지 할인 아님.",
+        "세금·진찰료 포함. 국내 냉장배송 ¥1,650, Hokkaido/Okinawa ¥2,200."
+      ],
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "comparisonKey": {
+        "clinicId": "hiro_clinic",
+        "fieldName": "price.7.5mg.12pens"
+      },
+      "evidenceTier": "official"
+    },
+    {
+      "id": "hiro-02",
+      "clinicId": "hiro_clinic",
+      "fieldName": "price.10mg.12pens",
+      "value": 130800,
+      "currency": "JPY",
+      "priceBasis": "derived_arithmetic",
+      "status": "single_source",
+      "sourceUrl": "https://www.hiro-clinic.or.jp/diet/en/price/",
+      "notes": [
+        "공식 1펜 ¥10,900 × 12 산술 환산. 공식 패키지 할인 아님."
+      ],
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "comparisonKey": {
+        "clinicId": "hiro_clinic",
+        "fieldName": "price.10mg.12pens"
+      },
+      "evidenceTier": "official"
+    },
+    {
+      "id": "hiro-03",
+      "clinicId": "hiro_clinic",
+      "fieldName": "prescription.maxPens",
+      "value": 12,
+      "currency": null,
+      "priceBasis": null,
+      "status": "single_source",
+      "sourceUrl": "https://www.hiro-clinic.or.jp/diet/en/mounjaro/",
+      "notes": [
+        "최대 12펜까지 처방 가능 안내. 최종 용량·수량은 의사 판단, 초진은 12펜 미만일 수 있음."
+      ],
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "comparisonKey": {
+        "clinicId": "hiro_clinic",
+        "fieldName": "prescription.maxPens"
+      },
+      "evidenceTier": "official"
+    },
+    {
+      "id": "hiro-04",
+      "clinicId": "hiro_clinic",
+      "fieldName": "pickup.clinicLocations",
+      "value": 10,
+      "currency": null,
+      "status": "single_source",
+      "sourceUrl": "https://www.hiro-clinic.or.jp/diet/en/price/",
+      "notes": [
+        "10개 클리닉 픽업 안내. 해외 비거주자의 일본 내 온라인 진료 장소·수령자격은 별도 미확인. 해외배송 불가."
+      ],
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "comparisonKey": {
+        "clinicId": "hiro_clinic",
+        "fieldName": "pickup.clinicLocations"
+      },
+      "evidenceTier": "official"
+    },
+    {
+      "id": "okachi-01",
+      "clinicId": "okachi_clinic",
+      "fieldName": "price.7.5mg.12pens",
+      "value": 109700,
+      "currency": "JPY",
+      "priceBasis": "official_published_bundle",
+      "status": "single_source",
+      "sourceUrl": "https://okachi-clinic.jp/en/medical-diet/",
+      "notes": [
+        "세금 포함 공식 12펜 가격."
+      ],
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "comparisonKey": {
+        "clinicId": "okachi_clinic",
+        "fieldName": "price.7.5mg.12pens"
+      },
+      "evidenceTier": "official"
+    },
+    {
+      "id": "okachi-02",
+      "clinicId": "okachi_clinic",
+      "fieldName": "price.10mg.12pens",
+      "value": 142700,
+      "currency": "JPY",
+      "priceBasis": "official_published_bundle",
+      "status": "single_source",
+      "sourceUrl": "https://okachi-clinic.jp/en/medical-diet/",
+      "notes": [
+        "세금 포함 공식 12펜 가격. 10mg·12.5mg 예약자격 제한 공지가 있으나 조건 원문 세부 확인 필요."
+      ],
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "comparisonKey": {
+        "clinicId": "okachi_clinic",
+        "fieldName": "price.10mg.12pens"
+      },
+      "evidenceTier": "official"
+    },
+    {
+      "id": "okachi-03",
+      "clinicId": "okachi_clinic",
+      "fieldName": "certificate.english",
+      "value": 3300,
+      "currency": "JPY",
+      "status": "single_source",
+      "sourceUrl": "https://okachi-clinic.jp/en/medical-diet/",
+      "notes": [
+        "영문 처방 요약·투약 증명서. 선택 유료 서비스로 기본 최저가 제외. 여권 지참."
+      ],
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "comparisonKey": {
+        "clinicId": "okachi_clinic",
+        "fieldName": "certificate.english"
+      },
+      "evidenceTier": "official"
+    },
+    {
+      "id": "mil-01",
+      "clinicId": "mil_clinic_osaka",
+      "fieldName": "price.7.5mg.12pens",
+      "value": 88000,
+      "currency": "JPY",
+      "priceBasis": "official_bulk_6box_12pens",
+      "status": "single_source",
+      "sourceUrl": "https://mil-clinic.com/lp/mounjaro-en/",
+      "notes": [
+        "1박스=2펜, 6박스=12펜. 세금 포함. 사전 예약·예약금 조건."
+      ],
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "comparisonKey": {
+        "clinicId": "mil_clinic_osaka",
+        "fieldName": "price.7.5mg.12pens"
+      },
+      "evidenceTier": "official"
+    },
+    {
+      "id": "mil-02",
+      "clinicId": "mil_clinic_osaka",
+      "fieldName": "price.10mg.12pens",
+      "value": 118000,
+      "currency": "JPY",
+      "priceBasis": "official_bulk_6box_12pens",
+      "status": "single_source",
+      "sourceUrl": "https://mil-clinic.com/lp/mounjaro-en/",
+      "notes": [
+        "1박스=2펜, 6박스=12펜. 세금 포함. 사전 예약·예약금 조건."
+      ],
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "comparisonKey": {
+        "clinicId": "mil_clinic_osaka",
+        "fieldName": "price.10mg.12pens"
+      },
+      "evidenceTier": "official"
+    },
+    {
+      "id": "mil-03",
+      "clinicId": "mil_clinic_osaka",
+      "fieldName": "visitor.nonResident",
+      "value": true,
+      "status": "single_source",
+      "sourceUrl": "https://mil-clinic.com/lp/mounjaro-en/",
+      "notes": [
+        "외국 국적 여권 확인 후 비거주자 처방 가능 안내. 의사 진료·승인 필요. 정기구독은 일본 거주자 전용."
+      ],
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "comparisonKey": {
+        "clinicId": "mil_clinic_osaka",
+        "fieldName": "visitor.nonResident"
+      },
+      "evidenceTier": "official"
+    },
+    {
+      "id": "mil-04",
+      "clinicId": "mil_clinic_osaka",
+      "fieldName": "pickup.hotelDelivery",
+      "value": "conditional",
+      "status": "single_source",
+      "sourceUrl": "https://mil-clinic.com/lp/mounjaro-en/",
+      "notes": [
+        "결제 확인 후 통상 1~2영업일 발송, 배송 1~2일. 호텔 사전 연락 필요. 냉장배송. 날짜별 도착·예약 확정은 미확인."
+      ],
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "comparisonKey": {
+        "clinicId": "mil_clinic_osaka",
+        "fieldName": "pickup.hotelDelivery"
+      },
+      "evidenceTier": "official"
+    },
+    {
+      "id": "share-01",
+      "clinicId": "sharecli_online",
+      "fieldName": "price.7.5mg.12pens",
+      "value": 72000,
+      "currency": "JPY",
+      "priceBasis": "official_12pen_bundle",
+      "status": "single_source",
+      "sourceUrl": "https://sharecli.co.jp/treatment-menu/mounjaro/",
+      "notes": [
+        "세금 포함, 3개월 12펜. 냉장배송 ¥1,800 별도."
+      ],
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "comparisonKey": {
+        "clinicId": "sharecli_online",
+        "fieldName": "price.7.5mg.12pens"
+      },
+      "evidenceTier": "official"
+    },
+    {
+      "id": "share-02",
+      "clinicId": "sharecli_online",
+      "fieldName": "price.10mg.12pens",
+      "value": null,
+      "currency": "JPY",
+      "priceBasis": "not_published",
+      "status": "unverified",
+      "sourceUrl": "https://sharecli.co.jp/treatment-menu/mounjaro/",
+      "notes": [
+        "10mg 4펜 ¥48,000만 게시, 12펜 가격 없음. 3배 산술환산을 공식가로 만들지 않음."
+      ],
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "comparisonKey": {
+        "clinicId": "sharecli_online",
+        "fieldName": "price.10mg.12pens"
+      },
+      "evidenceTier": "official"
+    },
+    {
+      "id": "ike-01",
+      "clinicId": "ikegawa_clinic",
+      "fieldName": "price.7.5mg.4pens",
+      "value": 37500,
+      "currency": "JPY",
+      "priceBasis": "official_4pen",
+      "status": "single_source",
+      "sourceUrl": "https://ikegawa-clinic.com/en/price/",
+      "notes": [
+        "최소 주문 2펜, 세금 포함. 12펜 가격 미게시."
+      ],
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "comparisonKey": {
+        "clinicId": "ikegawa_clinic",
+        "fieldName": "price.7.5mg.4pens"
+      },
+      "evidenceTier": "official"
+    },
+    {
+      "id": "ike-02",
+      "clinicId": "ikegawa_clinic",
+      "fieldName": "price.10mg.4pens",
+      "value": 42000,
+      "currency": "JPY",
+      "priceBasis": "official_4pen",
+      "status": "single_source",
+      "sourceUrl": "https://ikegawa-clinic.com/en/price/",
+      "notes": [
+        "최소 주문 2펜, 세금 포함. 12펜 가격 미게시."
+      ],
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "comparisonKey": {
+        "clinicId": "ikegawa_clinic",
+        "fieldName": "price.10mg.4pens"
+      },
+      "evidenceTier": "official"
+    },
+    {
+      "id": "revios-01",
+      "clinicId": "revios_umeda",
+      "fieldName": "price.7.5mg.12pens",
+      "value": 106480,
+      "currency": "JPY",
+      "priceBasis": "official_3month",
+      "status": "single_source",
+      "sourceUrl": "https://revios.jp/en/mounjaro/mj-19/",
+      "notes": [
+        "세금 포함 공식 3개월 패키지. Umeda only. Shinsaibashi branch 7.5mg not listed."
+      ],
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "comparisonKey": {
+        "clinicId": "revios_umeda",
+        "fieldName": "price.7.5mg.12pens"
+      },
+      "evidenceTier": "official"
+    },
+    {
+      "id": "pan-01",
+      "clinicId": null,
+      "fieldName": "route.PUS-KIX.schedule",
+      "value": "PUS→KIX Sun/Tue/Thu; KIX→PUS Mon/Wed/Fri; overnight",
+      "status": "single_source",
+      "sourceUrl": "https://www.panstarcruise.com/product/osaka/info",
+      "notes": [
+        "공식 시간표. 2027-03-03 수요일 부산→오사카 출발 없음. 날짜별 좌석·운임 미확인."
+      ],
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "comparisonKey": {
+        "clinicId": null,
+        "fieldName": "route.PUS-KIX.schedule"
+      },
+      "evidenceTier": "official"
+    },
+    {
+      "id": "pmda-01",
+      "clinicId": null,
+      "fieldName": "storage.coldChain",
+      "value": "2-8°C",
+      "status": "single_source",
+      "sourceUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_11",
+      "notes": [
+        "PMDA 2026-09 개정 첨부문서. 냉장보관 조건."
+      ],
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "comparisonKey": {
+        "clinicId": null,
+        "fieldName": "storage.coldChain"
+      },
+      "evidenceTier": "official"
+    }
+  ]
+}
