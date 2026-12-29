@@ -11,9 +11,9 @@
  "targetMinimum": 60,
  "recordCount": 180,
  "resolutionCounts": {
-  "partially_resolved": 42,
+  "partially_resolved": 41,
   "resolved": 111,
-  "unverified": 27
+  "unverified": 28
  },
  "records": [
   {
@@ -1279,7 +1279,9 @@
    "sourceUrl": "https://koyomi-clinic.com/products/%E3%83%9E%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%AD-3%E3%83%B6%E6%9C%88%E5%88%86-75mg",
    "originalSourceUrl": "https://koyomi-clinic.com/products/%E3%83%9E%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%AD-3%E3%83%B6%E6%9C%88%E5%88%86-75mg",
    "checkedAt": "2026-12-29T21:11:07+09:00",
-   "note": "공식 Shopify 상품 'マンジャロ 3ヶ月分 【7.5mg】' 79,500엔 (이전 81,500에서 인하)"
+   "note": "공식 Shopify 상품 'マンジャロ 3ヶ月分 【7.5mg】' 79,500엔 (이전 81,500에서 인하)",
+   "visitorEligibilityStatus": "ineligible",
+   "visitorEligibilityNote": "게시 가격 확인 결과(resolution)는 가격 관찰값 기준이며 방문객 적격성과 별개. 해외 단기 방문객 최대 1개월(4펜) 제한(2026-12-25 공지) → 3개월·12펜 시나리오 적용 불가(visitorEligibilityStatus=ineligible). 예외 해당 여부는 가정하지 않음."
   },
   {
    "id": "PBL-BST-20261229-F2-0056",
@@ -1302,7 +1304,9 @@
    "sourceUrl": "https://koyomi-clinic.com/",
    "originalSourceUrl": "https://koyomi-clinic.com/",
    "checkedAt": "2026-12-29T21:11:19+09:00",
-   "note": "진찰료 0엔 (공식 홈)"
+   "note": "진찰료 0엔 (공식 홈)",
+   "visitorEligibilityStatus": "ineligible",
+   "visitorEligibilityNote": "게시 가격 확인 결과(resolution)는 가격 관찰값 기준이며 방문객 적격성과 별개. 해외 단기 방문객 최대 1개월(4펜) 제한(2026-12-25 공지) → 3개월·12펜 시나리오 적용 불가(visitorEligibilityStatus=ineligible). 예외 해당 여부는 가정하지 않음."
   },
   {
    "id": "PBL-BST-20261229-F2-0057",
@@ -1325,7 +1329,9 @@
    "sourceUrl": "https://koyomi-clinic.com/products/%E3%83%9E%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%AD3%E3%83%B6%E6%9C%88%E5%88%86-10-0mg",
    "originalSourceUrl": "https://koyomi-clinic.com/products/%E3%83%9E%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%AD3%E3%83%B6%E6%9C%88%E5%88%86-10-0mg",
    "checkedAt": "2026-12-29T21:11:07+09:00",
-   "note": "공식 Shopify 'マンジャロ3ヶ月分【10.0mg】' 121,500엔 (이전 123,500)"
+   "note": "공식 Shopify 'マンジャロ3ヶ月分【10.0mg】' 121,500엔 (이전 123,500)",
+   "visitorEligibilityStatus": "ineligible",
+   "visitorEligibilityNote": "게시 가격 확인 결과(resolution)는 가격 관찰값 기준이며 방문객 적격성과 별개. 해외 단기 방문객 최대 1개월(4펜) 제한(2026-12-25 공지) → 3개월·12펜 시나리오 적용 불가(visitorEligibilityStatus=ineligible). 예외 해당 여부는 가정하지 않음."
   },
   {
    "id": "PBL-BST-20261229-F2-0058",
@@ -1348,7 +1354,9 @@
    "sourceUrl": "https://koyomi-clinic.com/",
    "originalSourceUrl": "https://koyomi-clinic.com/",
    "checkedAt": "2026-12-29T21:11:19+09:00",
-   "note": "진찰료 0엔 (공식 홈)"
+   "note": "진찰료 0엔 (공식 홈)",
+   "visitorEligibilityStatus": "ineligible",
+   "visitorEligibilityNote": "게시 가격 확인 결과(resolution)는 가격 관찰값 기준이며 방문객 적격성과 별개. 해외 단기 방문객 최대 1개월(4펜) 제한(2026-12-25 공지) → 3개월·12펜 시나리오 적용 불가(visitorEligibilityStatus=ineligible). 예외 해당 여부는 가정하지 않음."
   },
   {
    "id": "PBL-BST-20261229-F2-0059",
@@ -1371,7 +1379,9 @@
    "sourceUrl": "https://koyomi-clinic.com/",
    "originalSourceUrl": "https://koyomi-clinic.com/",
    "checkedAt": "2026-12-29T21:11:19+09:00",
-   "note": "10mg 1개월 41,000 + 12.5mg 1개월 51,000×2 = 143,000엔 (이전 145,000)"
+   "note": "10mg 1개월 41,000 + 12.5mg 1개월 51,000×2 = 143,000엔 (이전 145,000)",
+   "visitorEligibilityStatus": "ineligible",
+   "visitorEligibilityNote": "게시 가격 확인 결과(resolution)는 가격 관찰값 기준이며 방문객 적격성과 별개. 해외 단기 방문객 최대 1개월(4펜) 제한(2026-12-25 공지) → 3개월·12펜 시나리오 적용 불가(visitorEligibilityStatus=ineligible). 예외 해당 여부는 가정하지 않음."
   },
   {
    "id": "PBL-BST-20261229-F2-0060",
@@ -1394,7 +1404,9 @@
    "sourceUrl": "https://koyomi-clinic.com/",
    "originalSourceUrl": "https://koyomi-clinic.com/",
    "checkedAt": "2026-12-29T21:11:19+09:00",
-   "note": "진찰료 0엔 (공식 홈)"
+   "note": "진찰료 0엔 (공식 홈)",
+   "visitorEligibilityStatus": "ineligible",
+   "visitorEligibilityNote": "게시 가격 확인 결과(resolution)는 가격 관찰값 기준이며 방문객 적격성과 별개. 해외 단기 방문객 최대 1개월(4펜) 제한(2026-12-25 공지) → 3개월·12펜 시나리오 적용 불가(visitorEligibilityStatus=ineligible). 예외 해당 여부는 가정하지 않음."
   },
   {
    "id": "PBL-BST-20261229-F2-0061",
@@ -3211,7 +3223,10 @@
    "sourceUrl": "https://www.m-onlineclinic.com/pricing",
    "originalSourceUrl": "https://www.m-onlineclinic.com/pricing",
    "checkedAt": "2026-12-29T21:14:28+09:00",
-   "note": "공식 7.5mg 1개월(4본) 29,800엔 × 3 = 89,400엔 (신규는 단회 4본만 접수; 이전 기록 91,450과 차이)"
+   "note": "공식 7.5mg 単回 4본 29,800엔 × 3 = 89,400엔 — 산술 참고값(derived_4pen_x3)이며 공식 12펜 패키지·실제 신규 구매 가능 가격 아님. 신규 신청은 단회 4본만 접수(정기·まとめ買い 신규 접수 중지). 이전 기록 91,450과 차이.",
+   "visitorEligibilityStatus": "unconfirmed",
+   "twelvePenAvailabilityStatus": "unconfirmed",
+   "visitorEligibilityNote": "비거주 해외 방문객 처방 적격성 미확인(일본 국내 체류·거주 요건과 별개). 신규 신청은 단회 4펜만 접수 → 12펜·3개월 처방 실제 제공 가능성 unconfirmed."
   },
   {
    "id": "PBL-BST-20261229-F2-0140",
@@ -3234,7 +3249,10 @@
    "sourceUrl": "https://www.m-onlineclinic.com/pricing",
    "originalSourceUrl": "https://www.m-onlineclinic.com/pricing",
    "checkedAt": "2026-12-29T21:14:28+09:00",
-   "note": "진찰료 0엔(초진·재진 무료)"
+   "note": "진찰료 0엔(초진·재진 무료)",
+   "visitorEligibilityStatus": "unconfirmed",
+   "twelvePenAvailabilityStatus": "unconfirmed",
+   "visitorEligibilityNote": "비거주 해외 방문객 처방 적격성 미확인(일본 국내 체류·거주 요건과 별개). 신규 신청은 단회 4펜만 접수 → 12펜·3개월 처방 실제 제공 가능성 unconfirmed."
   },
   {
    "id": "PBL-BST-20261229-F2-0141",
@@ -3257,7 +3275,10 @@
    "sourceUrl": "https://www.m-onlineclinic.com/pricing",
    "originalSourceUrl": "https://www.m-onlineclinic.com/pricing",
    "checkedAt": "2026-12-29T21:14:28+09:00",
-   "note": "공식 10mg 4본 38,500엔 × 3 = 115,500엔"
+   "note": "공식 10mg 単回 4본 38,500엔 × 3 = 115,500엔 — 산술 참고값(derived_4pen_x3)이며 공식 12펜 패키지·실제 신규 구매 가능 가격 아님. 신규 신청은 단회 4본만 접수(정기·まとめ買い 신규 접수 중지). 이전 기록 116,050과 차이.",
+   "visitorEligibilityStatus": "unconfirmed",
+   "twelvePenAvailabilityStatus": "unconfirmed",
+   "visitorEligibilityNote": "비거주 해외 방문객 처방 적격성 미확인(일본 국내 체류·거주 요건과 별개). 신규 신청은 단회 4펜만 접수 → 12펜·3개월 처방 실제 제공 가능성 unconfirmed."
   },
   {
    "id": "PBL-BST-20261229-F2-0142",
@@ -3280,7 +3301,10 @@
    "sourceUrl": "https://www.m-onlineclinic.com/pricing",
    "originalSourceUrl": "https://www.m-onlineclinic.com/pricing",
    "checkedAt": "2026-12-29T21:14:28+09:00",
-   "note": "진찰료 0엔(초진·재진 무료)"
+   "note": "진찰료 0엔(초진·재진 무료)",
+   "visitorEligibilityStatus": "unconfirmed",
+   "twelvePenAvailabilityStatus": "unconfirmed",
+   "visitorEligibilityNote": "비거주 해외 방문객 처방 적격성 미확인(일본 국내 체류·거주 요건과 별개). 신규 신청은 단회 4펜만 접수 → 12펜·3개월 처방 실제 제공 가능성 unconfirmed."
   },
   {
    "id": "PBL-BST-20261229-F2-0143",
@@ -3292,18 +3316,28 @@
    "gapId": "4F2|dmm_online__C|medicine",
    "costType": "medicine",
    "originalCostType": "medicine",
-   "amount": 132100,
+   "amount": null,
    "currency": "JPY",
    "required": true,
    "priority": "high",
    "status": "unverified",
-   "verificationStatus": "derived",
-   "resolution": "partially_resolved",
-   "evidenceBasis": "derived_component_sum",
-   "sourceUrl": "https://www.m-onlineclinic.com/pricing",
-   "originalSourceUrl": "https://www.m-onlineclinic.com/pricing",
-   "checkedAt": "2026-12-29T21:14:28+09:00",
-   "note": "10mg 4본 38,500 + 12.5mg 4본 46,800×2 = 132,100엔"
+   "verificationStatus": "unverified",
+   "resolution": "unverified",
+   "evidenceBasis": "none",
+   "sourceUrl": null,
+   "originalSourceUrl": null,
+   "checkedAt": null,
+   "note": "혼합 12펜 구성(10mg 4펜 + 12.5mg 8펜)의 공식 게시가·신규 구매 근거 없음 — 공식 페이지는 단회 4펜 가격(10mg 38,500 / 12.5mg 46,800엔)만 게시하고 신규 신청은 단회 4펜만 접수. 산술 참고값 132,100엔(10mg 4본 38,500 + 12.5mg 4본 46,800×2)은 적용 가격 아님 → 미확인",
+   "visitorEligibilityStatus": "unconfirmed",
+   "twelvePenAvailabilityStatus": "unconfirmed",
+   "visitorEligibilityNote": "비거주 해외 방문객 처방 적격성 미확인(일본 국내 체류·거주 요건과 별개). 신규 신청은 단회 4펜만 접수 → 12펜·3개월 처방 실제 제공 가능성 unconfirmed.",
+   "arithmeticReference": {
+    "amount": 132100,
+    "formula": "10mg 4본 38,500 + 12.5mg 4본 46,800 × 2",
+    "priceBasis": "derived_component_sum",
+    "applicable": false,
+    "note": "실제 구성별 공식 가격·신규 구매 근거 없음(신규 신청 단회 4펜만) → 적용 가격 아님"
+   }
   },
   {
    "id": "PBL-BST-20261229-F2-0144",
@@ -3326,7 +3360,10 @@
    "sourceUrl": "https://www.m-onlineclinic.com/pricing",
    "originalSourceUrl": "https://www.m-onlineclinic.com/pricing",
    "checkedAt": "2026-12-29T21:14:28+09:00",
-   "note": "진찰료 0엔(초진·재진 무료)"
+   "note": "진찰료 0엔(초진·재진 무료)",
+   "visitorEligibilityStatus": "unconfirmed",
+   "twelvePenAvailabilityStatus": "unconfirmed",
+   "visitorEligibilityNote": "비거주 해외 방문객 처방 적격성 미확인(일본 국내 체류·거주 요건과 별개). 신규 신청은 단회 4펜만 접수 → 12펜·3개월 처방 실제 제공 가능성 unconfirmed."
   },
   {
    "id": "PBL-BST-20261229-F2-0145",
@@ -4156,5 +4193,7 @@
    "checkedAt": "2026-12-29T21:11:39+09:00",
    "note": "진찰료 0엔(진찰·재진·배송 포함)"
   }
- ]
+ ],
+ "revisedAt": "2026-12-29T21:45:31+09:00",
+ "revision": "v1.1"
 }

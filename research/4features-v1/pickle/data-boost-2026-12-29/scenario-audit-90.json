@@ -62,7 +62,8 @@
     "4F2|slim_clinic__A|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-slim_clinic-B",
@@ -115,7 +116,8 @@
     "4F2|slim_clinic__B|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-slim_clinic-C",
@@ -168,7 +170,8 @@
     "4F2|slim_clinic__C|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-baba_totalcare-A",
@@ -209,7 +212,8 @@
     "4F2|baba_totalcare__A|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-baba_totalcare-B",
@@ -250,7 +254,8 @@
     "4F2|baba_totalcare__B|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-baba_totalcare-C",
@@ -291,7 +296,8 @@
     "4F2|baba_totalcare__C|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-ckk_online-A",
@@ -343,8 +349,9 @@
     "4F2|ckk_online__A|consultation",
     "4F2|ckk_online__A|internationalTransport"
    ],
-   "scenarioStatus": "complete",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-ckk_online-B",
@@ -396,8 +403,9 @@
     "4F2|ckk_online__B|consultation",
     "4F2|ckk_online__B|internationalTransport"
    ],
-   "scenarioStatus": "complete",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-ckk_online-C",
@@ -450,7 +458,8 @@
     "4F2|ckk_online__C|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-marugoto_beauty-A",
@@ -496,8 +505,9 @@
     "4F2|marugoto_beauty__A|consultation",
     "4F2|marugoto_beauty__A|internationalTransport"
    ],
-   "scenarioStatus": "complete",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-marugoto_beauty-B",
@@ -543,8 +553,9 @@
     "4F2|marugoto_beauty__B|consultation",
     "4F2|marugoto_beauty__B|internationalTransport"
    ],
-   "scenarioStatus": "complete",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-marugoto_beauty-C",
@@ -591,7 +602,8 @@
     "4F2|marugoto_beauty__C|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-mill_clinic_osaka-A",
@@ -643,8 +655,9 @@
     "4F2|mill_clinic_osaka__A|consultation",
     "4F2|mill_clinic_osaka__A|internationalTransport"
    ],
-   "scenarioStatus": "complete",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-mill_clinic_osaka-B",
@@ -696,8 +709,9 @@
     "4F2|mill_clinic_osaka__B|consultation",
     "4F2|mill_clinic_osaka__B|internationalTransport"
    ],
-   "scenarioStatus": "complete",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-mill_clinic_osaka-C",
@@ -750,7 +764,8 @@
     "4F2|mill_clinic_osaka__C|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-lpc_tenjin-A",
@@ -797,7 +812,8 @@
     "4F2|lpc_tenjin__A|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-lpc_tenjin-B",
@@ -844,7 +860,8 @@
     "4F2|lpc_tenjin__B|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-lpc_tenjin-C",
@@ -891,7 +908,8 @@
     "4F2|lpc_tenjin__C|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-online_kabukuri-A",
@@ -937,8 +955,9 @@
     "4F2|online_kabukuri__A|consultation",
     "4F2|online_kabukuri__A|internationalTransport"
    ],
-   "scenarioStatus": "complete",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-online_kabukuri-B",
@@ -984,8 +1003,9 @@
     "4F2|online_kabukuri__B|consultation",
     "4F2|online_kabukuri__B|internationalTransport"
    ],
-   "scenarioStatus": "complete",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-online_kabukuri-C",
@@ -1032,7 +1052,8 @@
     "4F2|online_kabukuri__C|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-auravita-A",
@@ -1078,8 +1099,9 @@
     "4F2|auravita__A|consultation",
     "4F2|auravita__A|internationalTransport"
    ],
-   "scenarioStatus": "complete",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-auravita-B",
@@ -1125,8 +1147,9 @@
     "4F2|auravita__B|consultation",
     "4F2|auravita__B|internationalTransport"
    ],
-   "scenarioStatus": "complete",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-auravita-C",
@@ -1173,7 +1196,8 @@
     "4F2|auravita__C|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-kireipas_online-A",
@@ -1219,8 +1243,9 @@
     "4F2|kireipas_online__A|consultation",
     "4F2|kireipas_online__A|internationalTransport"
    ],
-   "scenarioStatus": "complete",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-kireipas_online-B",
@@ -1266,8 +1291,9 @@
     "4F2|kireipas_online__B|consultation",
     "4F2|kireipas_online__B|internationalTransport"
    ],
-   "scenarioStatus": "complete",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-kireipas_online-C",
@@ -1314,7 +1340,8 @@
     "4F2|kireipas_online__C|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-koyomi_clinic-A",
@@ -1354,8 +1381,24 @@
     "4F2|koyomi_clinic__A|consultation",
     "4F2|koyomi_clinic__A|internationalTransport"
    ],
-   "scenarioStatus": "complete",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "visitorEligibilityStatus": "ineligible",
+   "visitorPolicy": {
+    "status": "ineligible",
+    "visitorMaxMonths": 1,
+    "visitorMaxPens": 4,
+    "exceptions": [
+     "정기 통원이 가능한 자",
+     "일본에 장기간 체재 중인 자",
+     "일본 국내에 거주하는 자"
+    ],
+    "exceptionApplicabilityAssumed": false,
+    "note": "2026-12-25 공지: 해외에서 도항해 진료받는 환자의 처방은 일률 최대 1개월분(4펜)까지. 정기 통원이 가능한 자·일본에 장기간 체재 중인 자·일본 국내에 거주하는 자는 예외이나 해당 여부는 확인되지 않아 가정하지 않음. 따라서 단기 해외 방문객의 3개월·12펜 시나리오 A에는 게시 3개월 가격 79,500엔을 실제 처방 가능 가격으로 적용하지 않음(가격 관찰값으로만 보존).",
+    "sourceUrl": "https://koyomi-clinic.com/blogs/news/overseas-patients-prescription-period-202612",
+    "checkedAt": "2026-12-29T21:11:20+09:00"
+   },
+   "note": "원정 전체 총비용 기준(v1.1): 필수 비용(국제교통·현지이동·숙박 등) 미확인 → scenarioStatus=partial, 완전 총액 아님. 게시 가격 79,500엔은 가격 관찰값으로 보존하나, 해외 단기 방문객 처방은 최대 1개월(4펜) 제한 → 3개월·12펜 시나리오 적용 불가(visitorEligibilityStatus=ineligible)."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-koyomi_clinic-B",
@@ -1395,8 +1438,24 @@
     "4F2|koyomi_clinic__B|consultation",
     "4F2|koyomi_clinic__B|internationalTransport"
    ],
-   "scenarioStatus": "complete",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "visitorEligibilityStatus": "ineligible",
+   "visitorPolicy": {
+    "status": "ineligible",
+    "visitorMaxMonths": 1,
+    "visitorMaxPens": 4,
+    "exceptions": [
+     "정기 통원이 가능한 자",
+     "일본에 장기간 체재 중인 자",
+     "일본 국내에 거주하는 자"
+    ],
+    "exceptionApplicabilityAssumed": false,
+    "note": "2026-12-25 공지: 해외에서 도항해 진료받는 환자의 처방은 일률 최대 1개월분(4펜)까지. 정기 통원이 가능한 자·일본에 장기간 체재 중인 자·일본 국내에 거주하는 자는 예외이나 해당 여부는 확인되지 않아 가정하지 않음. 따라서 단기 해외 방문객의 3개월·12펜 시나리오 B에는 게시 3개월 가격 121,500엔을 실제 처방 가능 가격으로 적용하지 않음(가격 관찰값으로만 보존).",
+    "sourceUrl": "https://koyomi-clinic.com/blogs/news/overseas-patients-prescription-period-202612",
+    "checkedAt": "2026-12-29T21:11:20+09:00"
+   },
+   "note": "원정 전체 총비용 기준(v1.1): 필수 비용(국제교통·현지이동·숙박 등) 미확인 → scenarioStatus=partial, 완전 총액 아님. 게시 가격 121,500엔은 가격 관찰값으로 보존하나, 해외 단기 방문객 처방은 최대 1개월(4펜) 제한 → 3개월·12펜 시나리오 적용 불가(visitorEligibilityStatus=ineligible)."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-koyomi_clinic-C",
@@ -1437,7 +1496,23 @@
     "4F2|koyomi_clinic__C|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "visitorEligibilityStatus": "ineligible",
+   "visitorPolicy": {
+    "status": "ineligible",
+    "visitorMaxMonths": 1,
+    "visitorMaxPens": 4,
+    "exceptions": [
+     "정기 통원이 가능한 자",
+     "일본에 장기간 체재 중인 자",
+     "일본 국내에 거주하는 자"
+    ],
+    "exceptionApplicabilityAssumed": false,
+    "note": "2026-12-25 공지: 해외에서 도항해 진료받는 환자의 처방은 일률 최대 1개월분(4펜)까지(예외: 정기 통원 가능·일본 장기 체재·일본 국내 거주 — 해당 여부 미확인, 가정하지 않음). 해외 단기 방문객의 3개월·12펜 혼합 C 시나리오에도 동일 적용(ineligible). 산술 계산값 ¥143,000(10mg 1개월 4펜 41,000 + 12.5mg 1개월 4펜 51,000×2)은 공식 혼합 패키지 가격이 아니며, 적격성 확인 전까지 완전한 여행객 총비용 후보로 취급하지 않음. 공식 12.5mg 단일 용량 3개월 게시가 ¥151,500은 별도.",
+    "sourceUrl": "https://koyomi-clinic.com/blogs/news/overseas-patients-prescription-period-202612",
+    "checkedAt": "2026-12-29T21:11:20+09:00"
+   },
+   "note": "원정 전체 총비용 기준(v1.1): 필수 비용(국제교통·현지이동·숙박 등) 미확인 → scenarioStatus=partial, 완전 총액 아님. ¥143,000은 공식 혼합 패키지 게시가가 아닌 산술 계산값(10mg 1개월 4펜 41,000 + 12.5mg 2개월 8펜 = 4펜 51,000×2 → 102,000, derived_component_sum)이며, 공식 12.5mg 단일 용량 3개월 게시가는 151,500엔(별도). 해외 단기 방문객 최대 1개월(4펜) 제한이 C에도 적용 → 3개월·12펜 시나리오 적용 불가(visitorEligibilityStatus=ineligible). 적격성 확인 전까지 완전한 여행객 총비용 후보로 취급하지 않음."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-ub_clinic_online-A",
@@ -1484,7 +1559,8 @@
     "4F2|ub_clinic_online__A|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-ub_clinic_online-B",
@@ -1531,7 +1607,8 @@
     "4F2|ub_clinic_online__B|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-ub_clinic_online-C",
@@ -1578,7 +1655,8 @@
     "4F2|ub_clinic_online__C|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-kyoto_ginza_biyo-A",
@@ -1625,7 +1703,8 @@
     "4F2|kyoto_ginza_biyo__A|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-kyoto_ginza_biyo-B",
@@ -1672,7 +1751,8 @@
     "4F2|kyoto_ginza_biyo__B|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-kyoto_ginza_biyo-C",
@@ -1719,7 +1799,8 @@
     "4F2|kyoto_ginza_biyo__C|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-iwate_kitakami_ekimae-A",
@@ -1765,8 +1846,9 @@
     "4F2|iwate_kitakami_ekimae__A|consultation",
     "4F2|iwate_kitakami_ekimae__A|internationalTransport"
    ],
-   "scenarioStatus": "complete",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-iwate_kitakami_ekimae-B",
@@ -1812,8 +1894,9 @@
     "4F2|iwate_kitakami_ekimae__B|consultation",
     "4F2|iwate_kitakami_ekimae__B|internationalTransport"
    ],
-   "scenarioStatus": "complete",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-iwate_kitakami_ekimae-C",
@@ -1860,7 +1943,8 @@
     "4F2|iwate_kitakami_ekimae__C|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-muse_velvaere_nagoya-A",
@@ -1901,7 +1985,8 @@
     "4F2|muse_velvaere_nagoya__A|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-muse_velvaere_nagoya-B",
@@ -1942,7 +2027,8 @@
     "4F2|muse_velvaere_nagoya__B|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-muse_velvaere_nagoya-C",
@@ -1983,7 +2069,8 @@
     "4F2|muse_velvaere_nagoya__C|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-muse_takimot_kyoto-A",
@@ -2024,7 +2111,8 @@
     "4F2|muse_takimot_kyoto__A|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-muse_takimot_kyoto-B",
@@ -2065,7 +2153,8 @@
     "4F2|muse_takimot_kyoto__B|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-muse_takimot_kyoto-C",
@@ -2106,7 +2195,8 @@
     "4F2|muse_takimot_kyoto__C|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-muse_terase_nagoya-A",
@@ -2147,7 +2237,8 @@
     "4F2|muse_terase_nagoya__A|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-muse_terase_nagoya-B",
@@ -2188,7 +2279,8 @@
     "4F2|muse_terase_nagoya__B|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-muse_terase_nagoya-C",
@@ -2229,7 +2321,8 @@
     "4F2|muse_terase_nagoya__C|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-muse_tokyofit-A",
@@ -2281,8 +2374,9 @@
     "4F2|muse_tokyofit__A|consultation",
     "4F2|muse_tokyofit__A|internationalTransport"
    ],
-   "scenarioStatus": "complete",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-muse_tokyofit-B",
@@ -2334,8 +2428,9 @@
     "4F2|muse_tokyofit__B|consultation",
     "4F2|muse_tokyofit__B|internationalTransport"
    ],
-   "scenarioStatus": "complete",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-muse_tokyofit-C",
@@ -2388,7 +2483,8 @@
     "4F2|muse_tokyofit__C|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-muse_kajiyama_kyoto-A",
@@ -2435,7 +2531,8 @@
     "4F2|muse_kajiyama_kyoto__A|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-muse_kajiyama_kyoto-B",
@@ -2482,7 +2579,8 @@
     "4F2|muse_kajiyama_kyoto__B|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-muse_kajiyama_kyoto-C",
@@ -2529,7 +2627,8 @@
     "4F2|muse_kajiyama_kyoto__C|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-muse_clara_sapporo-A",
@@ -2575,8 +2674,9 @@
     "4F2|muse_clara_sapporo__A|consultation",
     "4F2|muse_clara_sapporo__A|internationalTransport"
    ],
-   "scenarioStatus": "complete",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-muse_clara_sapporo-B",
@@ -2622,8 +2722,9 @@
     "4F2|muse_clara_sapporo__B|consultation",
     "4F2|muse_clara_sapporo__B|internationalTransport"
    ],
-   "scenarioStatus": "complete",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-muse_clara_sapporo-C",
@@ -2670,7 +2771,8 @@
     "4F2|muse_clara_sapporo__C|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-muse_okinawa_skincare-A",
@@ -2711,7 +2813,8 @@
     "4F2|muse_okinawa_skincare__A|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-muse_okinawa_skincare-B",
@@ -2752,7 +2855,8 @@
     "4F2|muse_okinawa_skincare__B|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-muse_okinawa_skincare-C",
@@ -2793,7 +2897,8 @@
     "4F2|muse_okinawa_skincare__C|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-muse_mulbell-A",
@@ -2834,7 +2939,8 @@
     "4F2|muse_mulbell__A|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-muse_mulbell-B",
@@ -2875,7 +2981,8 @@
     "4F2|muse_mulbell__B|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-muse_mulbell-C",
@@ -2916,7 +3023,8 @@
     "4F2|muse_mulbell__C|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-ecru_clinic_kyoto-A",
@@ -2962,8 +3070,9 @@
     "4F2|ecru_clinic_kyoto__A|consultation",
     "4F2|ecru_clinic_kyoto__A|internationalTransport"
    ],
-   "scenarioStatus": "complete",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-ecru_clinic_kyoto-B",
@@ -3009,8 +3118,9 @@
     "4F2|ecru_clinic_kyoto__B|consultation",
     "4F2|ecru_clinic_kyoto__B|internationalTransport"
    ],
-   "scenarioStatus": "complete",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-ecru_clinic_kyoto-C",
@@ -3057,7 +3167,8 @@
     "4F2|ecru_clinic_kyoto__C|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-geunal_clinic-A",
@@ -3098,7 +3209,8 @@
     "4F2|geunal_clinic__A|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-geunal_clinic-B",
@@ -3139,7 +3251,8 @@
     "4F2|geunal_clinic__B|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-geunal_clinic-C",
@@ -3180,7 +3293,8 @@
     "4F2|geunal_clinic__C|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-dmm_online-A",
@@ -3200,7 +3314,7 @@
     "resolution": "partially_resolved",
     "sourceUrl": "https://www.m-onlineclinic.com/pricing",
     "checkedAt": "2026-12-29T21:14:28+09:00",
-    "note": "공식 7.5mg 1개월(4본) 29,800엔 × 3 = 89,400엔 (신규는 단회 4본만 접수; 이전 기록 91,450과 차이)"
+    "note": "공식 7.5mg 単回 4본 29,800엔 × 3 = 89,400엔 — 산술 참고값(derived_4pen_x3)이며 공식 12펜 패키지·실제 신규 구매 가능 가격 아님. 공식 문구: 마운자로 신규 신청은 단회 4본만 접수(정기·まとめ買い 신규 접수 중지). 이전 기록 91,450과 차이."
    },
    "consultation": {
     "amount": 0,
@@ -3227,7 +3341,23 @@
     "4F2|dmm_online__A|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "visitorEligibilityStatus": "unconfirmed",
+   "visitorPolicy": {
+    "status": "unconfirmed",
+    "note": "비거주 해외 방문객의 마운자로 처방 적격성(호텔 수령 포함)은 이번 공식 페이지에서 확인되지 않음 → unconfirmed. 일본 국내 체류 요건과 일본 거주 요건은 별개 사안이며 이번 페이지에서 확인되지 않음 — 비거주 해외 방문객 처방 적격성과 혼동하지 않음.",
+    "sourceUrl": "https://www.m-onlineclinic.com/pricing",
+    "checkedAt": "2026-12-29T21:14:28+09:00"
+   },
+   "twelvePenAvailabilityStatus": "unconfirmed",
+   "purchaseConstraint": {
+    "newApplicationScope": "single_4pen_only",
+    "officialWording": "マンジャロの新規お申し込みは単回（4本）のみでの受付となります（定期便・まとめ買いの新規受付は現在行っておりません）",
+    "note": "신규 신청은 단회 4펜만 접수(정기·3개월 등 묶음 구매 신규 접수 중지). 4펜 단회 구매가 3회(또는 복수 회) 가능하다고 가정하지 않음. 12펜·3개월 패키지의 실제 제공 가능성은 unconfirmed.",
+    "sourceUrl": "https://www.m-onlineclinic.com/pricing",
+    "checkedAt": "2026-12-29T21:14:28+09:00"
+   },
+   "note": "원정 전체 총비용 기준(v1.1): 필수 비용(국제교통·현지이동·숙박 등) 미확인 → scenarioStatus=partial, 완전 총액 아님. ¥89,400은 공식 4펜 단회 29,800엔 × 3의 산술 참고값(derived_4pen_x3)이며 공식 12펜 패키지·실제 신규 구매 가능 가격 아님. 신규 신청은 단회 4펜만 접수(정기·묶음 구매 신규 접수 중지) → 12펜·3개월 처방 실제 제공 가능성 unconfirmed, 비거주 해외 방문객 처방 적격성 unconfirmed."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-dmm_online-B",
@@ -3247,7 +3377,7 @@
     "resolution": "partially_resolved",
     "sourceUrl": "https://www.m-onlineclinic.com/pricing",
     "checkedAt": "2026-12-29T21:14:28+09:00",
-    "note": "공식 10mg 4본 38,500엔 × 3 = 115,500엔"
+    "note": "공식 10mg 単回 4본 38,500엔 × 3 = 115,500엔 — 산술 참고값(derived_4pen_x3)이며 공식 12펜 패키지·실제 신규 구매 가능 가격 아님. 신규 신청은 단회 4본만 접수(정기·まとめ買い 신규 접수 중지). 이전 기록 116,050과 차이."
    },
    "consultation": {
     "amount": 0,
@@ -3274,7 +3404,23 @@
     "4F2|dmm_online__B|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "visitorEligibilityStatus": "unconfirmed",
+   "visitorPolicy": {
+    "status": "unconfirmed",
+    "note": "비거주 해외 방문객의 마운자로 처방 적격성(호텔 수령 포함)은 이번 공식 페이지에서 확인되지 않음 → unconfirmed. 일본 국내 체류 요건과 일본 거주 요건은 별개 사안이며 이번 페이지에서 확인되지 않음 — 비거주 해외 방문객 처방 적격성과 혼동하지 않음.",
+    "sourceUrl": "https://www.m-onlineclinic.com/pricing",
+    "checkedAt": "2026-12-29T21:14:28+09:00"
+   },
+   "twelvePenAvailabilityStatus": "unconfirmed",
+   "purchaseConstraint": {
+    "newApplicationScope": "single_4pen_only",
+    "officialWording": "マンジャロの新規お申し込みは単回（4本）のみでの受付となります（定期便・まとめ買いの新規受付は現在行っておりません）",
+    "note": "신규 신청은 단회 4펜만 접수(정기·3개월 등 묶음 구매 신규 접수 중지). 4펜 단회 구매가 3회(또는 복수 회) 가능하다고 가정하지 않음. 12펜·3개월 패키지의 실제 제공 가능성은 unconfirmed.",
+    "sourceUrl": "https://www.m-onlineclinic.com/pricing",
+    "checkedAt": "2026-12-29T21:14:28+09:00"
+   },
+   "note": "원정 전체 총비용 기준(v1.1): 필수 비용(국제교통·현지이동·숙박 등) 미확인 → scenarioStatus=partial, 완전 총액 아님. ¥115,500은 공식 4펜 단회 38,500엔 × 3의 산술 참고값(derived_4pen_x3)이며 공식 12펜 패키지·실제 신규 구매 가능 가격 아님. 신규 신청은 단회 4펜만 접수(정기·묶음 구매 신규 접수 중지) → 12펜·3개월 처방 실제 제공 가능성 unconfirmed, 비거주 해외 방문객 처방 적격성 unconfirmed."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-dmm_online-C",
@@ -3286,15 +3432,22 @@
    "pens": 12,
    "durationMonths": 3,
    "medicine": {
-    "amount": 132100,
+    "amount": null,
     "currency": "JPY",
-    "priceBasis": "derived_component_sum",
-    "verificationStatus": "derived",
+    "priceBasis": "none",
+    "verificationStatus": "unverified",
     "statusAfterRecheck": "unverified",
-    "resolution": "partially_resolved",
-    "sourceUrl": "https://www.m-onlineclinic.com/pricing",
-    "checkedAt": "2026-12-29T21:14:28+09:00",
-    "note": "10mg 4본 38,500 + 12.5mg 4본 46,800×2 = 132,100엔"
+    "resolution": "unverified",
+    "sourceUrl": null,
+    "checkedAt": null,
+    "note": "혼합 12펜 구성(10mg 4펜 + 12.5mg 8펜)의 공식 게시가·신규 구매 근거 없음 — 공식 페이지는 단회 4펜 가격만 게시(7.5mg 29,800 / 10mg 38,500 / 12.5mg 46,800엔)하고 신규 신청은 단회 4펜만 접수. 산술 참고값 132,100엔(10mg 4본 38,500 + 12.5mg 4본 46,800×2)은 적용 가격으로 사용하지 않음 → 미확인",
+    "arithmeticReference": {
+     "amount": 132100,
+     "formula": "10mg 4본 38,500 + 12.5mg 4본 46,800 × 2",
+     "priceBasis": "derived_component_sum",
+     "applicable": false,
+     "note": "실제 구성별 공식 가격·신규 구매 근거 없음(신규 신청 단회 4펜만) → 적용 가격 아님"
+    }
    },
    "consultation": {
     "amount": 0,
@@ -3321,7 +3474,23 @@
     "4F2|dmm_online__C|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "visitorEligibilityStatus": "unconfirmed",
+   "visitorPolicy": {
+    "status": "unconfirmed",
+    "note": "비거주 해외 방문객의 마운자로 처방 적격성(호텔 수령 포함)은 이번 공식 페이지에서 확인되지 않음 → unconfirmed. 일본 국내 체류 요건과 일본 거주 요건은 별개 사안이며 이번 페이지에서 확인되지 않음 — 비거주 해외 방문객 처방 적격성과 혼동하지 않음.",
+    "sourceUrl": "https://www.m-onlineclinic.com/pricing",
+    "checkedAt": "2026-12-29T21:14:28+09:00"
+   },
+   "twelvePenAvailabilityStatus": "unconfirmed",
+   "purchaseConstraint": {
+    "newApplicationScope": "single_4pen_only",
+    "officialWording": "マンジャロの新規お申し込みは単回（4本）のみでの受付となります（定期便・まとめ買いの新規受付は現在行っておりません）",
+    "note": "신규 신청은 단회 4펜만 접수(정기·3개월 등 묶음 구매 신규 접수 중지). 4펜 단회 구매가 3회(또는 복수 회) 가능하다고 가정하지 않음. 12펜·3개월 패키지의 실제 제공 가능성은 unconfirmed.",
+    "sourceUrl": "https://www.m-onlineclinic.com/pricing",
+    "checkedAt": "2026-12-29T21:14:28+09:00"
+   },
+   "note": "원정 전체 총비용 기준(v1.1): 필수 비용(국제교통·현지이동·숙박 등) 미확인 → scenarioStatus=partial, 완전 총액 아님. 혼합 12펜 구성(10mg 4펜 + 12.5mg 8펜)의 공식 게시가·신규 구매 근거 없음(신규 신청은 단회 4펜만 접수) → 약값 미확인(null). 4펜 가격 기준 산술 참고값 132,100엔(10mg 4본 38,500 + 12.5mg 4본 46,800×2)은 적용 가격 아님. 12펜·3개월 처방 실제 제공 가능성 unconfirmed, 비거주 해외 방문객 처방 적격성 unconfirmed."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-mirai_medical_hakata-A",
@@ -3362,7 +3531,8 @@
     "4F2|mirai_medical_hakata__A|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-mirai_medical_hakata-B",
@@ -3403,7 +3573,8 @@
     "4F2|mirai_medical_hakata__B|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-mirai_medical_hakata-C",
@@ -3444,7 +3615,8 @@
     "4F2|mirai_medical_hakata__C|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-niigata_shimura_skin-A",
@@ -3485,7 +3657,8 @@
     "4F2|niigata_shimura_skin__A|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-niigata_shimura_skin-B",
@@ -3526,7 +3699,8 @@
     "4F2|niigata_shimura_skin__B|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-niigata_shimura_skin-C",
@@ -3567,7 +3741,8 @@
     "4F2|niigata_shimura_skin__C|internationalTransport"
    ],
    "scenarioStatus": "unpriced",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "unpriced",
+   "note": "원정 전체 총비용 기준(v1.1): 약값·진찰료가 모두 미확인 → scenarioStatus=unpriced. 국제교통·현지이동·숙박 등 필수 비용도 미확인(완전 총액 아님)."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-hyogo_oomikai_kobe-A",
@@ -3613,8 +3788,9 @@
     "4F2|hyogo_oomikai_kobe__A|consultation",
     "4F2|hyogo_oomikai_kobe__A|internationalTransport"
    ],
-   "scenarioStatus": "complete",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-hyogo_oomikai_kobe-B",
@@ -3660,8 +3836,9 @@
     "4F2|hyogo_oomikai_kobe__B|consultation",
     "4F2|hyogo_oomikai_kobe__B|internationalTransport"
    ],
-   "scenarioStatus": "complete",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-hyogo_oomikai_kobe-C",
@@ -3708,7 +3885,8 @@
     "4F2|hyogo_oomikai_kobe__C|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-kyoto_oomikai-A",
@@ -3754,8 +3932,9 @@
     "4F2|kyoto_oomikai__A|consultation",
     "4F2|kyoto_oomikai__A|internationalTransport"
    ],
-   "scenarioStatus": "complete",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-kyoto_oomikai-B",
@@ -3801,8 +3980,9 @@
     "4F2|kyoto_oomikai__B|consultation",
     "4F2|kyoto_oomikai__B|internationalTransport"
    ],
-   "scenarioStatus": "complete",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-kyoto_oomikai-C",
@@ -3849,7 +4029,8 @@
     "4F2|kyoto_oomikai__C|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-okayama_oomikai-A",
@@ -3895,8 +4076,9 @@
     "4F2|okayama_oomikai__A|consultation",
     "4F2|okayama_oomikai__A|internationalTransport"
    ],
-   "scenarioStatus": "complete",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-okayama_oomikai-B",
@@ -3942,8 +4124,9 @@
     "4F2|okayama_oomikai__B|consultation",
     "4F2|okayama_oomikai__B|internationalTransport"
    ],
-   "scenarioStatus": "complete",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-okayama_oomikai-C",
@@ -3990,7 +4173,8 @@
     "4F2|okayama_oomikai__C|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-no_name_beauty-A",
@@ -4036,8 +4220,9 @@
     "4F2|no_name_beauty__A|consultation",
     "4F2|no_name_beauty__A|internationalTransport"
    ],
-   "scenarioStatus": "complete",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-no_name_beauty-B",
@@ -4083,8 +4268,9 @@
     "4F2|no_name_beauty__B|consultation",
     "4F2|no_name_beauty__B|internationalTransport"
    ],
-   "scenarioStatus": "complete",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "scenarioStatus": "partial",
+   "clinicPriceStatus": "complete",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   },
   {
    "auditId": "BST-2026-12-29-4features-data-boost-01-no_name_beauty-C",
@@ -4131,7 +4317,11 @@
     "4F2|no_name_beauty__C|internationalTransport"
    ],
    "scenarioStatus": "partial",
-   "note": "필수 비용(국제교통·현지이동·숙박 등)은 Muse/타 영역 미해당 — 완전 총액 아님(complete 승격 금지)"
+   "clinicPriceStatus": "partial",
+   "note": "원정 전체 총비용 기준(v1.1): 국제교통·현지이동·숙박 등 필수 비용이 미확인(필수 gap 잔존) → scenarioStatus=partial, 완전 총액 아님(complete 금지). clinicPriceStatus는 병원 내부 약값·진찰료 확인도만 나타내며 원정 총비용과 별개."
   }
- ]
+ ],
+ "revisedAt": "2026-12-29T21:45:31+09:00",
+ "revision": "v1.1",
+ "revisionNote": "PR #57 최종 보완조사: scenarioStatus를 원정 전체 총비용 완성도 기준으로 재평가(complete 0)하고, 병원 내부 약값·진찰료 확인도는 clinicPriceStatus로 분리. 코요미 A/B/C visitorEligibilityStatus=ineligible, DMM A/B/C visitorEligibilityStatus=unconfirmed·twelvePenAvailabilityStatus=unconfirmed(혼합 C 약값 미확인)."
 }

@@ -1,0 +1,403 @@
+{
+ "schemaVersion": "1.0.0",
+ "kind": "data-boost-v1.1-revision-change-records",
+ "roundId": "2026-12-29-4features-data-boost-01",
+ "revision": "v1.1",
+ "namespace": "pickle",
+ "sourceAgent": "pickle",
+ "createdAt": "2026-12-29T21:45:31+09:00",
+ "revisedFromCommit": "af7030a376b246efdac80bd73ff82a2ecbd6b9b6",
+ "description": "PR #57 최종 보완조사 v1.1 변경 이력(previousValue → newValue). 기존 v1.0 파일의 다른 레코드·수치는 보존.",
+ "recordCount": 13,
+ "records": [
+  {
+   "changeId": "BST-20261229-V11-001",
+   "category": "scenarioStatus_reevaluation",
+   "targetFile": "scenario-audit-90.json",
+   "targetId": "records[*].scenarioStatus",
+   "previousValue": {
+    "complete": 30,
+    "partial": 59,
+    "unpriced": 1
+   },
+   "newValue": {
+    "complete": 0,
+    "partial": 89,
+    "unpriced": 1
+   },
+   "targetIds": [
+    "ckk_online__A",
+    "ckk_online__B",
+    "marugoto_beauty__A",
+    "marugoto_beauty__B",
+    "mill_clinic_osaka__A",
+    "mill_clinic_osaka__B",
+    "online_kabukuri__A",
+    "online_kabukuri__B",
+    "auravita__A",
+    "auravita__B",
+    "kireipas_online__A",
+    "kireipas_online__B",
+    "koyomi_clinic__A",
+    "koyomi_clinic__B",
+    "iwate_kitakami_ekimae__A",
+    "iwate_kitakami_ekimae__B",
+    "muse_tokyofit__A",
+    "muse_tokyofit__B",
+    "muse_clara_sapporo__A",
+    "muse_clara_sapporo__B",
+    "ecru_clinic_kyoto__A",
+    "ecru_clinic_kyoto__B",
+    "hyogo_oomikai_kobe__A",
+    "hyogo_oomikai_kobe__B",
+    "kyoto_oomikai__A",
+    "kyoto_oomikai__B",
+    "okayama_oomikai__A",
+    "okayama_oomikai__B",
+    "no_name_beauty__A",
+    "no_name_beauty__B"
+   ],
+   "reason": "원정 전체 총비용 완성도 기준 재평가. complete 30건은 모두 필수 gap(국제교통·현지이동·숙박 등)이 미확인이고 note에도 complete 승격 금지가 적혀 있어 partial로 수정. 국제교통·현지이동·숙박 등 필수 항목이 미확인인 시나리오는 complete 불가.",
+   "sourceType": "internal_rule_reapplication",
+   "verificationStatus": "confirmed_rule",
+   "revisedAt": "2026-12-29T21:45:31+09:00"
+  },
+  {
+   "changeId": "BST-20261229-V11-002",
+   "category": "clinicPriceStatus_added",
+   "targetFile": "scenario-audit-90.json",
+   "targetId": "records[*].clinicPriceStatus",
+   "previousValue": null,
+   "newValue": {
+    "complete": 30,
+    "partial": 59,
+    "unpriced": 1
+   },
+   "reason": "병원 내부 약값·진찰료 확인도만 선택 필드 clinicPriceStatus로 분리(기존 scenarioStatus 의미는 원정 전체 총비용 기준으로 유지). complete=약값 official·진찰료 official, partial=약값 official/derived 또는 진찰료 official, unpriced=둘 다 미확인.",
+   "sourceType": "internal_classification",
+   "verificationStatus": "derived_from_existing_evidence",
+   "revisedAt": "2026-12-29T21:45:31+09:00"
+  },
+  {
+   "changeId": "BST-20261229-V11-003",
+   "category": "koyomi_visitor_eligibility",
+   "targetFile": "scenario-audit-90.json",
+   "targetId": "koyomi_clinic__A",
+   "field": "visitorEligibilityStatus",
+   "previousValue": null,
+   "newValue": {
+    "visitorEligibilityStatus": "ineligible",
+    "visitorPolicy.status": "ineligible",
+    "visitorMaxMonths": 1,
+    "visitorMaxPens": 4,
+    "priceObservationPreservedYen": 79500,
+    "exceptionApplicabilityAssumed": false
+   },
+   "reason": "2026-12-25 공지: 해외에서 도항해 진료받는 환자는 처방을 일률 최대 1개월분(4펜)까지로 제한(정기 통원·장기 체재·일본 거주는 예외, 해당 여부 미확인·가정 금지). 공식 게시 가격은 가격 관찰 자료로 그대로 보존하고, 해외 단기 방문객 3개월·12펜 시나리오에 실제 처방 가능한 가격으로 적용하지 않음.",
+   "sourceUrl": "https://koyomi-clinic.com/blogs/news/overseas-patients-prescription-period-202612",
+   "checkedAt": "2026-12-29T21:11:20+09:00",
+   "sourceType": "official_primary",
+   "verificationStatus": "official",
+   "revisedAt": "2026-12-29T21:45:31+09:00"
+  },
+  {
+   "changeId": "BST-20261229-V11-004",
+   "category": "koyomi_visitor_eligibility",
+   "targetFile": "scenario-audit-90.json",
+   "targetId": "koyomi_clinic__B",
+   "field": "visitorEligibilityStatus",
+   "previousValue": null,
+   "newValue": {
+    "visitorEligibilityStatus": "ineligible",
+    "visitorPolicy.status": "ineligible",
+    "visitorMaxMonths": 1,
+    "visitorMaxPens": 4,
+    "priceObservationPreservedYen": 121500,
+    "exceptionApplicabilityAssumed": false
+   },
+   "reason": "2026-12-25 공지: 해외에서 도항해 진료받는 환자는 처방을 일률 최대 1개월분(4펜)까지로 제한(정기 통원·장기 체재·일본 거주는 예외, 해당 여부 미확인·가정 금지). 공식 게시 가격은 가격 관찰 자료로 그대로 보존하고, 해외 단기 방문객 3개월·12펜 시나리오에 실제 처방 가능한 가격으로 적용하지 않음.",
+   "sourceUrl": "https://koyomi-clinic.com/blogs/news/overseas-patients-prescription-period-202612",
+   "checkedAt": "2026-12-29T21:11:20+09:00",
+   "sourceType": "official_primary",
+   "verificationStatus": "official",
+   "revisedAt": "2026-12-29T21:45:31+09:00"
+  },
+  {
+   "changeId": "BST-20261229-V11-005",
+   "category": "koyomi_visitor_eligibility",
+   "targetFile": "scenario-audit-90.json",
+   "targetId": "koyomi_clinic__C",
+   "field": "visitorEligibilityStatus",
+   "previousValue": null,
+   "newValue": {
+    "visitorEligibilityStatus": "ineligible",
+    "visitorPolicy.status": "ineligible",
+    "visitorMaxMonths": 1,
+    "visitorMaxPens": 4,
+    "priceObservationPreservedYen": 143000,
+    "exceptionApplicabilityAssumed": false
+   },
+   "reason": "2026-12-25 공지: 해외에서 도항해 진료받는 환자는 처방을 일률 최대 1개월분(4펜)까지로 제한(정기 통원·장기 체재·일본 거주는 예외, 해당 여부 미확인·가정 금지). 공식 게시 가격은 가격 관찰 자료로 그대로 보존하고, 해외 단기 방문객 3개월·12펜 시나리오에 실제 처방 가능한 가격으로 적용하지 않음.",
+   "sourceUrl": "https://koyomi-clinic.com/blogs/news/overseas-patients-prescription-period-202612",
+   "checkedAt": "2026-12-29T21:11:20+09:00",
+   "sourceType": "official_primary",
+   "verificationStatus": "official",
+   "revisedAt": "2026-12-29T21:45:31+09:00"
+  },
+  {
+   "changeId": "BST-20261229-V11-006",
+   "category": "koyomi_mixed_c_units",
+   "targetFile": "unresolved-conflicts.json",
+   "targetId": "UNC-02",
+   "field": "title/detail/sourceUrls/recommendedHandling",
+   "previousValue": {
+    "title": "こよみ 클리닉 가격 인하: 기존 81,500/123,500/145,000 → 공식 Shopify 79,500/121,500/143,000(3개월) 및 1개월 27,000/41,000/51,000",
+    "detail": "공식 Shopify 상품 JSON 가격이 현재 3개월 7.5mg 79,500엔·10mg 121,500엔·12.5mg 151,500엔, 1개월 27,000/41,000/51,000엔. 기존 main F2 백필(81,500/123,500/145,000)과 다름(2,000엔 차이)."
+   },
+   "newValue": {
+    "mixedC": 143000,
+    "mixedCBasis": "derived_component_sum",
+    "mixedCFormula": "10mg 1개월(4펜) 41,000 + 12.5mg 2개월(8펜 = 4펜 51,000 × 2 = 102,000) = 143,000",
+    "official3MonthSingleDose": {
+     "7.5mg": 79500,
+     "10mg": 121500,
+     "12.5mg": 151500
+    },
+    "official1Month4Pens": {
+     "7.5mg": 27000,
+     "10mg": 41000,
+     "12.5mg": 51000
+    },
+    "official12_5mg3Month": 151500,
+    "note": "¥143,000은 공식 혼합 패키지 가격이 아닌 산술 계산값. 공식 12.5mg 단일 용량 3개월 게시가 ¥151,500은 별도."
+   },
+   "reason": "코요미 혼합 C 가격 산식과 게시 단위(3개월 12펜 / 1개월 4펜)를 구분해 UNC-02 title/detail 재작성. 혼합 C를 확정 게시가·실제 구매 가능 가격·완전한 여행객 총비용 후보로 승격 금지.",
+   "sourceUrl": "https://koyomi-clinic.com/",
+   "checkedAt": "2026-12-29T21:11:20+09:00",
+   "sourceType": "official_primary",
+   "verificationStatus": "official",
+   "revisedAt": "2026-12-29T21:45:31+09:00"
+  },
+  {
+   "changeId": "BST-20261229-V11-007",
+   "category": "koyomi_visitor_policy_conflict",
+   "targetFile": "unresolved-conflicts.json",
+   "targetId": "UNC-03",
+   "field": "title/detail/recommendedHandling/sourceUrls",
+   "previousValue": {
+    "recommendedHandling": "해외 방문객 시나리오는 1개월(4펜) 기준으로 별도 산정. 12펜 시나리오는 conditional 처리"
+   },
+   "newValue": {
+    "visitorEligibilityStatus": {
+     "A": "ineligible",
+     "B": "ineligible",
+     "C": "ineligible"
+    },
+    "visitorMaxMonths": 1,
+    "visitorMaxPens": 4,
+    "exceptionApplicabilityAssumed": false,
+    "noticeDate": "2026-12-25"
+   },
+   "reason": "코요미 A/B/C 모두 해외 단기 방문객 최대 1개월(4펜) 제한을 적용해 visitorEligibilityStatus=ineligible로 분리. 예외 해당 여부는 가정하지 않음. 공식 1개월 게시가 27,000/41,000/51,000 별도 안내.",
+   "sourceUrl": "https://koyomi-clinic.com/blogs/news/overseas-patients-prescription-period-202612",
+   "checkedAt": "2026-12-29T21:11:20+09:00",
+   "sourceType": "official_primary",
+   "verificationStatus": "official",
+   "revisedAt": "2026-12-29T21:45:31+09:00"
+  },
+  {
+   "changeId": "BST-20261229-V11-008",
+   "category": "dmm_arithmetic_reference",
+   "targetFile": "scenario-audit-90.json",
+   "targetId": "dmm_online__A",
+   "field": "medicine.note / visitorEligibilityStatus / twelvePenAvailabilityStatus / purchaseConstraint",
+   "previousValue": {
+    "amount": 89400,
+    "priceBasis": "derived_4pen_x3",
+    "verificationStatus": "derived",
+    "resolution": "partially_resolved"
+   },
+   "newValue": {
+    "amount": 89400,
+    "priceBasis": "derived_4pen_x3",
+    "verificationStatus": "derived",
+    "resolution": "partially_resolved",
+    "applicability": "arithmetic_reference_only_not_purchase_price",
+    "officialSingle4PenYen": 29800,
+    "visitorEligibilityStatus": "unconfirmed",
+    "twelvePenAvailabilityStatus": "unconfirmed",
+    "newApplicationScope": "single_4pen_only"
+   },
+   "reason": "¥89400 = 공식 4펜 단회 29800엔 × 3의 산술 참고값(derived_4pen_x3). 공식 12펜 패키지·실제 신규 구매 가능 가격으로 표시하지 않으며 4펜 단회 구매 3회 가능 가정 금지. 신규 신청은 단회 4펜만 접수.",
+   "sourceUrl": "https://www.m-onlineclinic.com/pricing",
+   "checkedAt": "2026-12-29T21:14:28+09:00",
+   "sourceType": "official_primary",
+   "verificationStatus": "official",
+   "revisedAt": "2026-12-29T21:45:31+09:00"
+  },
+  {
+   "changeId": "BST-20261229-V11-009",
+   "category": "dmm_arithmetic_reference",
+   "targetFile": "scenario-audit-90.json",
+   "targetId": "dmm_online__B",
+   "field": "medicine.note / visitorEligibilityStatus / twelvePenAvailabilityStatus / purchaseConstraint",
+   "previousValue": {
+    "amount": 115500,
+    "priceBasis": "derived_4pen_x3",
+    "verificationStatus": "derived",
+    "resolution": "partially_resolved"
+   },
+   "newValue": {
+    "amount": 115500,
+    "priceBasis": "derived_4pen_x3",
+    "verificationStatus": "derived",
+    "resolution": "partially_resolved",
+    "applicability": "arithmetic_reference_only_not_purchase_price",
+    "officialSingle4PenYen": 38500,
+    "visitorEligibilityStatus": "unconfirmed",
+    "twelvePenAvailabilityStatus": "unconfirmed",
+    "newApplicationScope": "single_4pen_only"
+   },
+   "reason": "¥115500 = 공식 4펜 단회 38500엔 × 3의 산술 참고값(derived_4pen_x3). 공식 12펜 패키지·실제 신규 구매 가능 가격으로 표시하지 않으며 4펜 단회 구매 3회 가능 가정 금지. 신규 신청은 단회 4펜만 접수.",
+   "sourceUrl": "https://www.m-onlineclinic.com/pricing",
+   "checkedAt": "2026-12-29T21:14:28+09:00",
+   "sourceType": "official_primary",
+   "verificationStatus": "official",
+   "revisedAt": "2026-12-29T21:45:31+09:00"
+  },
+  {
+   "changeId": "BST-20261229-V11-010",
+   "category": "dmm_mixed_c_unverified",
+   "targetFile": "scenario-audit-90.json",
+   "targetId": "dmm_online__C",
+   "field": "medicine",
+   "previousValue": {
+    "amount": 132100,
+    "priceBasis": "derived_component_sum",
+    "verificationStatus": "derived",
+    "statusAfterRecheck": "unverified",
+    "resolution": "partially_resolved"
+   },
+   "newValue": {
+    "amount": null,
+    "priceBasis": "none",
+    "verificationStatus": "unverified",
+    "statusAfterRecheck": "unverified",
+    "resolution": "unverified",
+    "arithmeticReference.amount": 132100,
+    "arithmeticReference.applicable": false,
+    "visitorEligibilityStatus": "unconfirmed",
+    "twelvePenAvailabilityStatus": "unconfirmed"
+   },
+   "reason": "혼합 12펜(10mg 4펜 + 12.5mg 8펜) 구성의 공식 게시가·신규 구매 근거 없음(신규 신청은 단회 4펜만 접수) → 약값 미확인(null). 4펜 가격 기준 산술 참고값 132,100엔은 적용 가격 아님.",
+   "sourceUrl": "https://www.m-onlineclinic.com/pricing",
+   "checkedAt": "2026-12-29T21:14:28+09:00",
+   "sourceType": "official_primary",
+   "verificationStatus": "official",
+   "revisedAt": "2026-12-29T21:45:31+09:00"
+  },
+  {
+   "changeId": "BST-20261229-V11-011",
+   "category": "dmm_conflict_update",
+   "targetFile": "unresolved-conflicts.json",
+   "targetId": "UNC-08",
+   "field": "title/detail/recommendedHandling",
+   "previousValue": {
+    "recommendedHandling": "공식 4본 가격×3으로 갱신 검토"
+   },
+   "newValue": {
+    "derived4penX3": {
+     "A": 89400,
+     "B": 115500
+    },
+    "newApplicationScope": "single_4pen_only",
+    "twelvePenAvailabilityStatus": "unconfirmed",
+    "visitorEligibilityStatus": "unconfirmed",
+    "mixedCAmount": null,
+    "mixedCArithmeticReference": 132100
+   },
+   "reason": "DMM 4펜 단회 가격과 12펜 산술값 구분, 신규 주문 제한 문구(단회 4펜만 접수), 12펜 제공 가능성·비거주 해외 방문객 적격성 unconfirmed, 혼합 C 미확인을 UNC-08에 반영.",
+   "sourceUrl": "https://www.m-onlineclinic.com/pricing",
+   "checkedAt": "2026-12-29T21:14:28+09:00",
+   "sourceType": "official_primary",
+   "verificationStatus": "official",
+   "revisedAt": "2026-12-29T21:45:31+09:00"
+  },
+  {
+   "changeId": "BST-20261229-V11-012",
+   "category": "f2_cost_recheck_linkage",
+   "targetFile": "f2-cost-recheck.json",
+   "targetId": "koyomi_clinic(6 records) / dmm_online(6 records)",
+   "field": "visitorEligibilityStatus / twelvePenAvailabilityStatus / DMM C medicine",
+   "previousValue": {
+    "resolutionCounts": {
+     "partially_resolved": 42,
+     "resolved": 111,
+     "unverified": 27
+    }
+   },
+   "newValue": {
+    "resolutionCounts": {
+     "partially_resolved": 41,
+     "resolved": 111,
+     "unverified": 28
+    },
+    "DMM_C_medicine_amount": null,
+    "DMM_C_medicine_resolution": "unverified",
+    "koyomi_visitorEligibilityStatus": "ineligible",
+    "dmm_visitorEligibilityStatus": "unconfirmed"
+   },
+   "reason": "scenario-audit-90 v1.1 상태와 연결: 코요미·DMM 레코드에 방문객 적격성/12펜 제공 가능성 필드를 추가하고 DMM 혼합 C medicine을 미확인(null)으로 재평가(금액 132,100은 arithmeticReference로만 보존). 가격 확인 결과(resolution) 자체는 가격 관찰 기준.",
+   "sourceUrl": "https://www.m-onlineclinic.com/pricing",
+   "checkedAt": "2026-12-29T21:14:28+09:00",
+   "sourceType": "internal_linkage",
+   "verificationStatus": "derived_from_existing_evidence",
+   "revisedAt": "2026-12-29T21:45:31+09:00"
+  },
+  {
+   "changeId": "BST-20261229-V11-013",
+   "category": "summary_manifest_revision",
+   "targetFile": "summary.json / summary.md / manifest.json",
+   "targetId": "round 2026-12-29-4features-data-boost-01",
+   "field": "counts / revision metadata",
+   "previousValue": {
+    "summary.f2Audit.scenarioStatus": null,
+    "summary.f2Audit.clinicPriceStatus": null
+   },
+   "newValue": {
+    "f2Audit.scenarioStatus": {
+     "complete": 0,
+     "partial": 89,
+     "unpriced": 1
+    },
+    "f2Audit.clinicPriceStatus": {
+     "complete": 30,
+     "partial": 59,
+     "unpriced": 1
+    },
+    "f2CostRecheck.resolutionCounts": {
+     "partially_resolved": 41,
+     "resolved": 111,
+     "unverified": 28
+    },
+    "preservedNumbers": {
+     "f2PriorityList": 1918,
+     "candidateClinics": 30,
+     "scenarios": 90,
+     "recheck": 180,
+     "f1NewObservations": 239,
+     "f1Overlap15": 15,
+     "f1CrossPairs": 18,
+     "f4PriceSteps": 20,
+     "sources": 54
+    },
+    "revision": "v1.1",
+    "revisedFromCommit": "af7030a376b246efdac80bd73ff82a2ecbd6b9b6"
+   },
+   "reason": "summary.json·summary.md 수치·문구를 수정 JSON과 일치시키고 manifest.json의 파일 수·bytes·recordCount·SHA-256·totalBytes를 재계산. change-records.json 추가.",
+   "sourceType": "internal_revision",
+   "verificationStatus": "derived_from_existing_evidence",
+   "revisedAt": "2026-12-29T21:45:31+09:00"
+  }
+ ]
+}

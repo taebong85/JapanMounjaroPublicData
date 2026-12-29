@@ -7,6 +7,16 @@
 - 조사 기간: 2027-02-15 ~ 2027-03-03 (1인, 대한민국 → 일본)
 - 실제 조사 시각: 2026-12-29 21:11 ~ 21:18 KST (`checkedAt` 전건 `+09:00`)
 - 생성 시각: 2026-12-29T21:20:42+09:00
+- v1.1 개정 시각: 2026-12-29T21:45:31+09:00 (PR #57 최종 보완조사 — 추가 커밋, 기준 커밋 af7030a3)
+- 변경 이력: `change-records.json`
+
+## 0. v1.1 최종 보완 요약 (PR #57 최종 보완조사)
+
+- **시나리오 상태 재평가**: 90건 전수를 원정 전체 총비용 완성도 기준으로 재평가 → `scenarioStatus` **partial 89 · unpriced 1 · complete 0**. 국제교통·현지이동·숙박 등 필수 항목이 미확인인 시나리오는 `complete`로 두지 않았다.
+- **병원 내부 가격 확인도 분리**: `clinicPriceStatus` **complete 30 · partial 59 · unpriced 1** — 병원 내부 약값·진찰료 게시 가격 확인도만 나타내며 원정 전체 총비용·여행객 적격성과 별개다. (코요미 A/B는 `clinicPriceStatus=complete`이나 `visitorEligibilityStatus=ineligible`이다.)
+- **코요미 클리닉 방문객 적격성 분리**: A/B/C 모두 `visitorEligibilityStatus=ineligible`(해외 도항 환자 최대 1개월·4펜 제한, 2026-12-25 공지). 공식 게시 가격(3개월 7.5mg ¥79,500·10mg ¥121,500·12.5mg ¥151,500 / 1개월 4펜 ¥27,000·¥41,000·¥51,000)은 가격 관찰값으로 보존. 예외(정기 통원·장기 체재·일본 거주) 해당 여부는 가정하지 않음.
+- **DMM 4펜 단회 가격과 12펜 산술값 구분**: A ¥89,400 = 4펜 단회 ¥29,800 × 3, B ¥115,500 = 4펜 단회 ¥38,500 × 3 — `derived_4pen_x3` 산술 참고값이며 공식 12펜 패키지·실제 신규 구매 가능 가격 아님. 신규 신청은 단회 4펜만 접수(정기·묶음 구매 신규 접수 중지) → `twelvePenAvailabilityStatus=unconfirmed`, `visitorEligibilityStatus=unconfirmed`. 혼합 C는 구성별 근거가 없어 약값 미확인(null).
+- **코요미 혼합 C 산식·단위 명확화**: ¥143,000 = 10mg 1개월(4펜) ¥41,000 + 12.5mg 2개월(8펜 = 4펜 ¥51,000 × 2 = ¥102,000) → `derived_component_sum`(공식 혼합 패키지 가격 아님). 공식 12.5mg 단일 용량 3개월 게시가 ¥151,500은 별도. 상세는 `unresolved-conflicts.json` UNC-02.
 
 ## 1. 요약 수치
 
@@ -15,7 +25,8 @@
 | F2 high/required/unverified 우선순위 목록 | **1,918건** (지시문 1,918건과 정확히 일치) |
 | F2 후보 병원 | **30곳** |
 | F2 A/B/C 시나리오 감사 | **90건** (30×3) |
-| F2 고우선 필수 gap 재확인 | **180건** 제출 (목표 ≥60) → resolved 111 · partially_resolved 42 · unverified 27 |
+| F2 시나리오 상태(원정 총비용 기준) | scenarioStatus: **partial 89 · unpriced 1 · complete 0** / clinicPriceStatus: complete 30 · partial 59 · unpriced 1 |
+| F2 고우선 필수 gap 재확인 | **180건** 제출 (목표 ≥60) → resolved 111 · partially_resolved 41 · unverified 28 |
 | F1 신규 관찰 | **239건** (sourceUrl 227건 · checkedAt 224건) |
 | F1 기존 공통 시나리오 15개 재확인 | 15/15 가격 변동 없음·Muse와 숫자 일치 유지 / exact-key 일치 0 (양 팀 serviceType·pickupPath 불일치) |
 | F1 신규 정확 일치 교차 비교쌍 | **18개** (목표 ≥15) |
@@ -73,15 +84,18 @@
 ## 4. 90개 시나리오 감사 결과
 
 - 시나리오 정의: **A** 7.5mg 3개월·12펜 / **B** 10mg 3개월·12펜 / **C** 10mg 1개월(4펜)+12.5mg 2개월(8펜).
-- 약값 `verificationStatus`: derived 42, official 36, unverified 12
+- 약값 `verificationStatus`: official 36, derived 41, unverified 13
 - 진찰료 `verificationStatus`: official 75, unverified 15
 - 공식 12펜 패키지 게시가(`official`)·단가 산술 환산(`derived`)·미확인(`unverified`)을 분리했고, 혼합 C는 공식 판매·게시가 있을 때만 공식으로 두었다(이번 30곳 중 공식 혼합 세트 게시는 0건 → 모두 `derived_component_sum` 또는 `unverified`).
-- 시나리오 상태는 `complete`가 **0건**이다. 국제교통·현지이동·숙박 등 필수 항목이 미확인이라 완전 총액을 만들지 않았다.
+- 시나리오 상태(원정 전체 총비용 완성도 기준, v1.1 재평가): `scenarioStatus` complete **0** · partial 89 · unpriced 1. 국제교통·현지이동·숙박 등 필수 항목이 미확인이라 완전 총액(`complete`)을 만들지 않았다.
+- 병원 내부 가격 확인도(별도 필드): `clinicPriceStatus` complete 30 · partial 59 · unpriced 1 — 병원 내부 약값·진찰료 게시 가격 확인도만 의미하며 원정 총비용·여행객 적격성과 별개.
+- `visitorEligibilityStatus`: 코요미 클리닉 A/B/C = `ineligible`(해외 단기 방문객 최대 1개월·4펜 제한), DMM 온라인 A/B/C = `unconfirmed`(+ `twelvePenAvailabilityStatus=unconfirmed`). 공통 지침 상태값(`eligible`/`ineligible`/`conditional`/`unconfirmed`/`not_applicable`)만 사용.
+- 코요미 혼합 C ¥143,000은 공식 혼합 패키지가 아닌 산술 계산값(`derived_component_sum` = 10mg 1개월 4펜 ¥41,000 + 12.5mg 2개월 8펜 ¥51,000×2); 공식 12.5mg 단일 용량 3개월 게시가 ¥151,500은 별도. DMM A/B ¥89,400/¥115,500은 `derived_4pen_x3` 산술 참고값이며 실제 신규 구매 가능 가격이 아니다. DMM 혼합 C는 미확인(null).
 
 ## 5. F2 고우선 필수 gap 재확인 (180건)
 
 - 대상: 30개 병원 × A/B/C × (medicine, consultation) = **180건** (최소 60건 목표 초과).
-- 결과: `partially_resolved` 42, `resolved` 111, `unverified` 27
+- 결과: `partially_resolved` 41, `resolved` 111, `unverified` 28 (v1.1: DMM 혼합 C medicine 132,100 derived → 미확인(null) 재평가로 partially_resolved 1건·unverified 1건 이동)
 - `resolved` = 공식 게시값으로 확인 / `partially_resolved` = 공식 단가의 산술 환산(derived) 또는 조건부 / `unverified` = 공식 페이지에서 찾지 못함.
 - 파일: `f2-cost-recheck.json` (레코드마다 gapId·금액·통화·필수여부·근거·sourceUrl·checkedAt·resolution).
 
@@ -168,13 +182,13 @@
 ## 9. 미확인·충돌
 
 - **UNC-01** [value_conflict] 키레이패스 온라인 A/B 약값: 기존 Pickle 백필 91,400/116,000 vs 공식 페이지 138,470/163,310(単発 12본)·120,410/142,010(정기 12본)
-- **UNC-02** [value_conflict] こよみ 클리닉 가격 인하: 기존 81,500/123,500/145,000 → 공식 Shopify 79,500/121,500/143,000(3개월) 및 1개월 27,000/41,000/51,000
-- **UNC-03** [policy_scope_conflict] こよみ 해외 도항 환자 처방 최대 1개월(4펜) 제한 ↔ 3개월 12펜 시나리오(A/B/C)
+- **UNC-02** [value_conflict] こよみ 클리닉 가격 인하·가격 단위: 기존 81,500/123,500/145,000 → 공식 게시 3개월 단일 용량 79,500/121,500/151,500(12.5mg) 및 1개월(4펜) 27,000/41,000/51,000 — 혼합 C ¥143,000은 공식 패키지가 아닌 산술 계산값
+- **UNC-03** [policy_scope_conflict] こよみ 클리닉 해외 도항 환자 처방 최대 1개월(4펜) 제한 ↔ 3개월 12펜 시나리오(A/B/C) — A/B/C 모두 visitorEligibilityStatus=ineligible
 - **UNC-04** [derived_component_conflict] 카부쿠리 C(혼합) 금액: 기존 141,840(=10mg 4본 42,280 + 12.5mg 4본 49,780×2) vs 공식 8본 가격 사용 시 133,960(42,280+91,680)
 - **UNC-05** [derived_component_conflict] 기타카미 C 금액: 기존 169,400(12.5mg 1개월 59,800×2 + 49,800) vs 공식 2개월 8본 117,600 사용 시 167,400
 - **UNC-06** [derived_component_conflict] 도쿄핏 C 금액: 기존 143,400(=12.5mg 3개월 가격) vs 혼합 C(10mg 1개월 42,800 + 12.5mg 1개월 47,800×2) = 138,400
 - **UNC-07** [derived_component_conflict] 멀벨 C 금액: 기존 208,560(=12.5mg 12본 가격) vs 혼합 C = 10mg 4본 51,920 + 12.5mg 8본 142,560 = 194,480
-- **UNC-08** [value_conflict] DMM A/B: 기존 91,450/116,050 vs 공식 1개월(4본) 29,800/38,500 × 3 = 89,400/115,500
+- **UNC-08** [value_conflict] DMM 온라인 A/B: 기존 91,450/116,050 vs 공식 4펜 단회 29,800/38,500 × 3 = 89,400/115,500(산술 참고값 derived_4pen_x3) — 공식 12펜 패키지·신규 구매 가능 가격 아님
 - **UNC-09** [value_conflict] 미라이 메디컬 A: 기존 94,950 vs 공식 원내처방 1본 7,500×12 = 90,000
 - **UNC-10** [alias_duplicate] 중복 의심 provider: muse_terase_nagoya(테라세 나야바시) ↔ aichi_terrace_nayabashi(테라세 나야바시)
 - **UNC-11** [value_conflict] 교토 긴자 미용클리닉 진찰료: 기존 F1 fee.consultation=0(pickle_record) vs 공식 기본 진찰료 初診 3,300엔/再診 2,200엔
@@ -195,7 +209,10 @@
 - 다른 팀(Muse·GPT) 값·출처·checkedAt을 복사하지 않음. 교차 비교쌍의 counterpart 정보는 참조용으로만 병기.
 - 개인정보(실명·예약번호·카드·실제 지출·거주지) 0건 · 조사 대상국은 일본 단독(타국 데이터 0건) · 제외 대상 도구 언급 0건.
 - 기존 main 데이터·앱·APK 무수정(append-only 새 폴더만 추가).
+- v1.1 보완: `scenarioStatus=complete` **0건**, 필수 gap↔상태 모순 0건, note↔상태 일치 90/90, `clinicPriceStatus` 산식 일치 90/90.
+- v1.1 보완: 모든 JSON 파싱 PASS, `manifest.json` 파일 수·bytes·recordCount·SHA-256·totalBytes 재계산 일치, 전 파일 1 MiB 미만, push 후 raw.githubusercontent.com 전 파일 SHA-256 일치.
+- v1.1 보완: 개인정보(실명·예약번호·카드·실제 지출·동/구명)·타국 데이터·제외 도구 언급 0건 스캔 PASS. force push 없음, 새 PR 없음, PR #57 병합 없음.
 
 ## 11. 파일
 
-아래 `manifest.json` 참조 (파일명·바이트·레코드 수·SHA-256).
+아래 `manifest.json` 참조 (파일명·바이트·레코드 수·SHA-256). v1.1 보완 이력은 `change-records.json` 참조.

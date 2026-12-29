@@ -11,6 +11,10 @@
   "end": "2027-03-03"
  },
  "generatedAt": "2026-12-29T21:20:42+09:00",
+ "revision": "v1.1",
+ "revisedAt": "2026-12-29T21:45:31+09:00",
+ "revisedFromCommit": "af7030a376b246efdac80bd73ff82a2ecbd6b9b6",
+ "changeRecordFile": "change-records.json",
  "researchWindowKst": [
   "2026-12-29T21:11:00+09:00",
   "2026-12-29T21:18:00+09:00"
@@ -35,33 +39,45 @@
   "scenarios": 90,
   "records": 90,
   "medicineStatus": {
-   "derived": 42,
+   "derived": 41,
    "official": 36,
-   "unverified": 12
+   "unverified": 13
   },
   "consultationStatus": {
    "official": 75,
    "unverified": 15
-  }
+  },
+  "scenarioStatus": {
+   "complete": 0,
+   "partial": 89,
+   "unpriced": 1
+  },
+  "completeCostScenarios": 0,
+  "clinicPriceStatus": {
+   "complete": 30,
+   "partial": 59,
+   "unpriced": 1
+  },
+  "clinicPriceStatusNote": "병원 내부 약값·진찰료 확인도만(게시 가격 관찰 기준) 나타내며, 국제교통·현지이동·숙박 등 원정 전체 총비용 및 여행객 처방 적격성과 별개. 코요미 A/B는 clinicPriceStatus=complete(게시가 확인)이지만 visitorEligibilityStatus=ineligible로 12펜·3개월 시나리오 후보 아님."
  },
  "f2CostRecheck": {
   "records": 180,
   "targetMinimum": 60,
   "resolutionCounts": {
-   "partially_resolved": 42,
+   "partially_resolved": 41,
    "resolved": 111,
-   "unverified": 27
+   "unverified": 28
   },
   "medicineResolution": {
-   "partially_resolved": 42,
+   "partially_resolved": 41,
    "resolved": 36,
-   "unverified": 12
+   "unverified": 13
   },
   "consultationResolution": {
    "resolved": 75,
    "unverified": 15
   },
-  "gapsReconfirmedResolvedOrPartial": 153
+  "gapsReconfirmedResolvedOrPartial": 152
  },
  "f1": {
   "newObservations": 239,
@@ -96,9 +112,78 @@
  "unresolvedConflicts": 20,
  "resolvedPartialUnverifiedConflicting": {
   "resolved": 111,
-  "partially_resolved": 42,
-  "unverified": 27,
+  "partially_resolved": 41,
+  "unverified": 28,
   "conflicting": 11
  },
- "disclaimer": "complete 승격·canonical main 반영·앱/APK 변경 없음. checkoutPrice/finalPrice/actualExpense 미생성."
+ "disclaimer": "complete 승격·canonical main 반영·앱/APK 변경 없음. checkoutPrice/finalPrice/actualExpense 미생성.",
+ "visitorEligibility": {
+  "koyomi_clinic": {
+   "A": "ineligible",
+   "B": "ineligible",
+   "C": "ineligible",
+   "visitorMaxMonths": 1,
+   "visitorMaxPens": 4,
+   "exceptions": [
+    "정기 통원이 가능한 자",
+    "일본에 장기간 체재 중인 자",
+    "일본 국내에 거주하는 자"
+   ],
+   "exceptionApplicabilityAssumed": false,
+   "note": "해외 단기 방문객 3개월·12펜 시나리오 A/B/C 모두 ineligible(2026-12-25 최대 1개월·4펜 제한 공지). 공식 게시 가격은 가격 관찰값으로 보존.",
+   "sourceUrl": "https://koyomi-clinic.com/blogs/news/overseas-patients-prescription-period-202612",
+   "checkedAt": "2026-12-29T21:11:20+09:00"
+  },
+  "dmm_online": {
+   "A": "unconfirmed",
+   "B": "unconfirmed",
+   "C": "unconfirmed",
+   "twelvePenAvailabilityStatus": "unconfirmed",
+   "note": "비거주 해외 방문객 처방 적격성 미확인(일본 국내 체류·거주 요건과 별개). 신규 신청은 단회 4펜만 접수 → 12펜·3개월 제공 가능성 unconfirmed.",
+   "sourceUrl": "https://www.m-onlineclinic.com/pricing",
+   "checkedAt": "2026-12-29T21:14:28+09:00"
+  },
+  "statusEnum": [
+   "eligible",
+   "ineligible",
+   "conditional",
+   "unconfirmed",
+   "not_applicable"
+  ]
+ },
+ "koyomiPriceUnits": {
+  "official3MonthSingleDose": {
+   "7.5mg": 79500,
+   "10mg": 121500,
+   "12.5mg": 151500
+  },
+  "official1Month4Pens": {
+   "7.5mg": 27000,
+   "10mg": 41000,
+   "12.5mg": 51000
+  },
+  "mixedCDerivedComponentSum": 143000,
+  "mixedCFormula": "10mg 1개월(4펜) 41,000 + 12.5mg 2개월(8펜 = 4펜 51,000 × 2 = 102,000) = 143,000",
+  "mixedCBasis": "derived_component_sum",
+  "official12_5mg3Month": 151500,
+  "note": "¥143,000은 공식 혼합 패키지 가격이 아닌 산술 계산값(derived_component_sum). 공식 12.5mg 단일 용량 3개월 게시가 ¥151,500은 별도 상품."
+ },
+ "dmmPriceUnits": {
+  "officialSingle4Pen": {
+   "7.5mg": 29800,
+   "10mg": 38500,
+   "12.5mg": 46800
+  },
+  "derived4penX3": {
+   "A": 89400,
+   "B": 115500
+  },
+  "derived4penX3Basis": "derived_4pen_x3",
+  "derived4penX3Note": "산술 참고값 — 공식 12펜 패키지·실제 신규 구매 가능 가격 아님. 4펜 단회 구매 3회 가능 가정 금지.",
+  "newApplicationScope": "single_4pen_only",
+  "newApplicationWording": "マンジャロの新規お申し込みは単回（4本）のみでの受付となります（定期便・まとめ買いの新規受付は現在行っておりません）",
+  "twelvePenAvailabilityStatus": "unconfirmed",
+  "mixedCAmount": null,
+  "mixedCNote": "혼합 12펜 구성의 공식 게시가·신규 구매 근거 없음 → 미확인(null). 산술 참고값 ¥132,100은 적용 가격 아님."
+ }
 }
