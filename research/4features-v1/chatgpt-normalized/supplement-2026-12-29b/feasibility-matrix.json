@@ -1,0 +1,505 @@
+{
+  "schemaVersion": "1.2.0",
+  "sourceAgent": "chatgpt",
+  "checkedAt": "2026-12-29T11:55:14+09:00",
+  "recordCount": 12,
+  "summary": {
+    "feasible": 0,
+    "conditional": 0,
+    "pending": 12,
+    "infeasible": 0
+  },
+  "records": [
+    {
+      "recordId": "f1",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "hiro_clinic",
+      "scenarioId": "A",
+      "travelWindow": [
+        "2027-02-15",
+        "2027-03-03"
+      ],
+      "outbound": {
+        "status": "pending"
+      },
+      "return": {
+        "status": "pending"
+      },
+      "clinicHours": {
+        "status": "pending"
+      },
+      "appointment": {
+        "status": "pending"
+      },
+      "visitorPolicy": {
+        "status": "unverified"
+      },
+      "prescription": {
+        "status": "doctor_decides"
+      },
+      "stock": {
+        "status": "not_reserved"
+      },
+      "pickup": {
+        "status": "conditional_or_unverified"
+      },
+      "coldChain": {
+        "status": "clinic_or_PMDA_guidance_only"
+      },
+      "verdict": "pending",
+      "actuallyBookable": "unverified"
+    },
+    {
+      "recordId": "f2",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "hiro_clinic",
+      "scenarioId": "B",
+      "travelWindow": [
+        "2027-02-15",
+        "2027-03-03"
+      ],
+      "outbound": {
+        "status": "pending"
+      },
+      "return": {
+        "status": "pending"
+      },
+      "clinicHours": {
+        "status": "pending"
+      },
+      "appointment": {
+        "status": "pending"
+      },
+      "visitorPolicy": {
+        "status": "unverified"
+      },
+      "prescription": {
+        "status": "doctor_decides"
+      },
+      "stock": {
+        "status": "not_reserved"
+      },
+      "pickup": {
+        "status": "conditional_or_unverified"
+      },
+      "coldChain": {
+        "status": "clinic_or_PMDA_guidance_only"
+      },
+      "verdict": "pending",
+      "actuallyBookable": "unverified"
+    },
+    {
+      "recordId": "f3",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "okachi_clinic",
+      "scenarioId": "A",
+      "travelWindow": [
+        "2027-02-15",
+        "2027-03-03"
+      ],
+      "outbound": {
+        "status": "pending"
+      },
+      "return": {
+        "status": "pending"
+      },
+      "clinicHours": {
+        "status": "pending"
+      },
+      "appointment": {
+        "status": "pending"
+      },
+      "visitorPolicy": {
+        "status": "unverified"
+      },
+      "prescription": {
+        "status": "doctor_decides"
+      },
+      "stock": {
+        "status": "not_reserved"
+      },
+      "pickup": {
+        "status": "conditional_or_unverified"
+      },
+      "coldChain": {
+        "status": "clinic_or_PMDA_guidance_only"
+      },
+      "verdict": "pending",
+      "actuallyBookable": "unverified"
+    },
+    {
+      "recordId": "f4",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "okachi_clinic",
+      "scenarioId": "B",
+      "travelWindow": [
+        "2027-02-15",
+        "2027-03-03"
+      ],
+      "outbound": {
+        "status": "pending"
+      },
+      "return": {
+        "status": "pending"
+      },
+      "clinicHours": {
+        "status": "pending"
+      },
+      "appointment": {
+        "status": "pending"
+      },
+      "visitorPolicy": {
+        "status": "unverified"
+      },
+      "prescription": {
+        "status": "doctor_decides"
+      },
+      "stock": {
+        "status": "not_reserved"
+      },
+      "pickup": {
+        "status": "conditional_or_unverified"
+      },
+      "coldChain": {
+        "status": "clinic_or_PMDA_guidance_only"
+      },
+      "verdict": "pending",
+      "actuallyBookable": "unverified"
+    },
+    {
+      "recordId": "f5",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "mil_clinic_osaka",
+      "scenarioId": "A",
+      "travelWindow": [
+        "2027-02-15",
+        "2027-03-03"
+      ],
+      "outbound": {
+        "status": "pending"
+      },
+      "return": {
+        "status": "pending"
+      },
+      "clinicHours": {
+        "status": "pending"
+      },
+      "appointment": {
+        "status": "pending"
+      },
+      "visitorPolicy": {
+        "status": "verified_foreign_national_passport"
+      },
+      "prescription": {
+        "status": "doctor_decides"
+      },
+      "stock": {
+        "status": "not_reserved"
+      },
+      "pickup": {
+        "status": "conditional_or_unverified"
+      },
+      "coldChain": {
+        "status": "clinic_or_PMDA_guidance_only"
+      },
+      "verdict": "pending",
+      "actuallyBookable": "unverified"
+    },
+    {
+      "recordId": "f6",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "mil_clinic_osaka",
+      "scenarioId": "B",
+      "travelWindow": [
+        "2027-02-15",
+        "2027-03-03"
+      ],
+      "outbound": {
+        "status": "pending"
+      },
+      "return": {
+        "status": "pending"
+      },
+      "clinicHours": {
+        "status": "pending"
+      },
+      "appointment": {
+        "status": "pending"
+      },
+      "visitorPolicy": {
+        "status": "verified_foreign_national_passport"
+      },
+      "prescription": {
+        "status": "doctor_decides"
+      },
+      "stock": {
+        "status": "not_reserved"
+      },
+      "pickup": {
+        "status": "conditional_or_unverified"
+      },
+      "coldChain": {
+        "status": "clinic_or_PMDA_guidance_only"
+      },
+      "verdict": "pending",
+      "actuallyBookable": "unverified"
+    },
+    {
+      "recordId": "f7",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "sharecli_online",
+      "scenarioId": "A",
+      "travelWindow": [
+        "2027-02-15",
+        "2027-03-03"
+      ],
+      "outbound": {
+        "status": "pending"
+      },
+      "return": {
+        "status": "pending"
+      },
+      "clinicHours": {
+        "status": "pending"
+      },
+      "appointment": {
+        "status": "pending"
+      },
+      "visitorPolicy": {
+        "status": "unverified"
+      },
+      "prescription": {
+        "status": "doctor_decides"
+      },
+      "stock": {
+        "status": "not_reserved"
+      },
+      "pickup": {
+        "status": "conditional_or_unverified"
+      },
+      "coldChain": {
+        "status": "clinic_or_PMDA_guidance_only"
+      },
+      "verdict": "pending",
+      "actuallyBookable": "unverified"
+    },
+    {
+      "recordId": "f8",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "sharecli_online",
+      "scenarioId": "B",
+      "travelWindow": [
+        "2027-02-15",
+        "2027-03-03"
+      ],
+      "outbound": {
+        "status": "pending"
+      },
+      "return": {
+        "status": "pending"
+      },
+      "clinicHours": {
+        "status": "pending"
+      },
+      "appointment": {
+        "status": "pending"
+      },
+      "visitorPolicy": {
+        "status": "unverified"
+      },
+      "prescription": {
+        "status": "doctor_decides"
+      },
+      "stock": {
+        "status": "not_reserved"
+      },
+      "pickup": {
+        "status": "conditional_or_unverified"
+      },
+      "coldChain": {
+        "status": "clinic_or_PMDA_guidance_only"
+      },
+      "verdict": "pending",
+      "actuallyBookable": "unverified"
+    },
+    {
+      "recordId": "f9",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "ikegawa_clinic",
+      "scenarioId": "A",
+      "travelWindow": [
+        "2027-02-15",
+        "2027-03-03"
+      ],
+      "outbound": {
+        "status": "pending"
+      },
+      "return": {
+        "status": "pending"
+      },
+      "clinicHours": {
+        "status": "pending"
+      },
+      "appointment": {
+        "status": "pending"
+      },
+      "visitorPolicy": {
+        "status": "unverified"
+      },
+      "prescription": {
+        "status": "doctor_decides"
+      },
+      "stock": {
+        "status": "not_reserved"
+      },
+      "pickup": {
+        "status": "conditional_or_unverified"
+      },
+      "coldChain": {
+        "status": "clinic_or_PMDA_guidance_only"
+      },
+      "verdict": "pending",
+      "actuallyBookable": "unverified"
+    },
+    {
+      "recordId": "f10",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "ikegawa_clinic",
+      "scenarioId": "B",
+      "travelWindow": [
+        "2027-02-15",
+        "2027-03-03"
+      ],
+      "outbound": {
+        "status": "pending"
+      },
+      "return": {
+        "status": "pending"
+      },
+      "clinicHours": {
+        "status": "pending"
+      },
+      "appointment": {
+        "status": "pending"
+      },
+      "visitorPolicy": {
+        "status": "unverified"
+      },
+      "prescription": {
+        "status": "doctor_decides"
+      },
+      "stock": {
+        "status": "not_reserved"
+      },
+      "pickup": {
+        "status": "conditional_or_unverified"
+      },
+      "coldChain": {
+        "status": "clinic_or_PMDA_guidance_only"
+      },
+      "verdict": "pending",
+      "actuallyBookable": "unverified"
+    },
+    {
+      "recordId": "f11",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "revios_umeda",
+      "scenarioId": "A",
+      "travelWindow": [
+        "2027-02-15",
+        "2027-03-03"
+      ],
+      "outbound": {
+        "status": "pending"
+      },
+      "return": {
+        "status": "pending"
+      },
+      "clinicHours": {
+        "status": "pending"
+      },
+      "appointment": {
+        "status": "pending"
+      },
+      "visitorPolicy": {
+        "status": "unverified"
+      },
+      "prescription": {
+        "status": "doctor_decides"
+      },
+      "stock": {
+        "status": "not_reserved"
+      },
+      "pickup": {
+        "status": "conditional_or_unverified"
+      },
+      "coldChain": {
+        "status": "clinic_or_PMDA_guidance_only"
+      },
+      "verdict": "pending",
+      "actuallyBookable": "unverified"
+    },
+    {
+      "recordId": "f12",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "revios_umeda",
+      "scenarioId": "B",
+      "travelWindow": [
+        "2027-02-15",
+        "2027-03-03"
+      ],
+      "outbound": {
+        "status": "pending"
+      },
+      "return": {
+        "status": "pending"
+      },
+      "clinicHours": {
+        "status": "pending"
+      },
+      "appointment": {
+        "status": "pending"
+      },
+      "visitorPolicy": {
+        "status": "unverified"
+      },
+      "prescription": {
+        "status": "doctor_decides"
+      },
+      "stock": {
+        "status": "not_reserved"
+      },
+      "pickup": {
+        "status": "conditional_or_unverified"
+      },
+      "coldChain": {
+        "status": "clinic_or_PMDA_guidance_only"
+      },
+      "verdict": "pending",
+      "actuallyBookable": "unverified"
+    }
+  ],
+  "transportObservations": [
+    {
+      "routeId": "PUS-KIX-PUS",
+      "date": "2027-03-03",
+      "status": "infeasible_same_day_outbound",
+      "sourceUrl": "https://www.panstarcruise.com/product/osaka/info",
+      "notes": [
+        "수요일 부산발 항차 없음. 왕복 당일치기 불가."
+      ]
+    }
+  ]
+}
