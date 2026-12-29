@@ -73,7 +73,11 @@
             "F4": 8
           }
         },
-        "notes": "독립 감사만 수행. 타 팀 namespace·canonical data·main·앱·APK 수정 및 최종 채택 없음."
+        "notes": "독립 감사만 수행. 타 팀 namespace·canonical data·main·앱·APK 수정 및 최종 채택 없음.",
+        "originalSourceUrl": "https://github.com/taebong85/JapanMounjaroPublicData/tree/main/research/4features-v1/chatgpt-normalized",
+        "evidenceTier": "official_primary_sources_plus_normalized_crosswalk_review",
+        "comparisonScope": "F1 15 exact scenario price pairs; F2 20 amount/scope differences; F3 15 trip pairs and 11 corridors; F4 10 existing price-stage rows; GPT namespace F1-F4 revalidation.",
+        "blocker": "No date-specific paid reservation, seat availability, clinical appointment slot, patient-specific prescription approval, or end-to-end cold-chain pickup was evidenced; some official route pages could not be opened."
       }
     ],
     "sourceHistory": [
@@ -91,7 +95,11 @@
         ],
         "limitations": [
           "10mg4+12.5mg8 공식 C 패키지 미게시"
-        ]
+        ],
+        "originalSourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=16",
+        "evidenceTier": "official_primary_direct",
+        "comparisonScope": "clinic price, branch/visitor policy, consultation, shipping and pickup terms",
+        "blocker": "10mg4+12.5mg8 공식 C 패키지 미게시"
       },
       {
         "sourceRecordId": "CHATGPT-SRC-0055",
@@ -107,7 +115,11 @@
         ],
         "limitations": [
           "한국 체류 중 진단·처방 가능성은 별도 입증 필요"
-        ]
+        ],
+        "originalSourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=26",
+        "evidenceTier": "official_primary_direct",
+        "comparisonScope": "clinic price, branch/visitor policy, consultation, shipping and pickup terms",
+        "blocker": "한국 체류 중 진단·처방 가능성은 별도 입증 필요"
       },
       {
         "sourceRecordId": "CHATGPT-SRC-0056",
@@ -123,7 +135,11 @@
         ],
         "limitations": [
           "12펜은 박스가×6 환산, 공식 패키지 아님"
-        ]
+        ],
+        "originalSourceUrl": "https://baba-totalcareclinic.com/jiyu/",
+        "evidenceTier": "official_primary_direct",
+        "comparisonScope": "clinic price, branch/visitor policy, consultation, shipping and pickup terms",
+        "blocker": "12펜은 박스가×6 환산, 공식 패키지 아님"
       },
       {
         "sourceRecordId": "CHATGPT-SRC-0057",
@@ -139,7 +155,11 @@
         ],
         "limitations": [
           "정확한 C 10mg4+12.5mg8 3개월 패키지 미게시"
-        ]
+        ],
+        "originalSourceUrl": "https://marugotoclinic.jp/beauty.html",
+        "evidenceTier": "official_primary_direct",
+        "comparisonScope": "clinic price, branch/visitor policy, consultation, shipping and pickup terms",
+        "blocker": "정확한 C 10mg4+12.5mg8 3개월 패키지 미게시"
       },
       {
         "sourceRecordId": "CHATGPT-SRC-0058",
@@ -155,7 +175,11 @@
         ],
         "limitations": [
           "12펜은 산술환산"
-        ]
+        ],
+        "originalSourceUrl": "https://tenjin.lapis-clinic.com/en/news/medical-diet-price-revision-2026-09/",
+        "evidenceTier": "official_primary_direct",
+        "comparisonScope": "clinic price, branch/visitor policy, consultation, shipping and pickup terms",
+        "blocker": "12펜은 산술환산"
       },
       {
         "sourceRecordId": "CHATGPT-SRC-0059",
@@ -171,7 +195,11 @@
         ],
         "limitations": [
           "실제 처방량과 재고 보장 아님"
-        ]
+        ],
+        "originalSourceUrl": "https://milc.info/mnj/inbmnj/inbmnj-ko.html",
+        "evidenceTier": "official_primary_direct",
+        "comparisonScope": "clinic price, branch/visitor policy, consultation, shipping and pickup terms",
+        "blocker": "실제 처방량과 재고 보장 아님"
       },
       {
         "sourceRecordId": "CHATGPT-SRC-0060",
@@ -187,7 +215,11 @@
         ],
         "limitations": [
           "개별 병원 정책이지 전국 일률 금지 아님"
-        ]
+        ],
+        "originalSourceUrl": "https://koyomi-clinic.com/blogs/news/overseas-patients-prescription-period-202612",
+        "evidenceTier": "official_primary_direct",
+        "comparisonScope": "visitor prescription-period, order acceptance and delivery destination",
+        "blocker": "개별 병원 정책이지 전국 일률 금지 아님"
       },
       {
         "sourceRecordId": "CHATGPT-SRC-0061",
@@ -203,7 +235,11 @@
         ],
         "limitations": [
           "주문 재개는 쓰시마 배송 재개가 아님"
-        ]
+        ],
+        "originalSourceUrl": "https://koyomi-clinic.com/blogs/news/mounjaro-order-resume-202612",
+        "evidenceTier": "official_primary_direct",
+        "comparisonScope": "visitor prescription-period, order acceptance and delivery destination",
+        "blocker": "주문 재개는 쓰시마 배송 재개가 아님"
       },
       {
         "sourceRecordId": "CHATGPT-SRC-0062",
@@ -219,7 +255,11 @@
         ],
         "limitations": [
           "개별 병원 처방·재고 자격 입증 아님"
-        ]
+        ],
+        "originalSourceUrl": "https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/2499422G1024_1",
+        "evidenceTier": "official_primary_direct",
+        "comparisonScope": "regulatory product information and cold storage",
+        "blocker": "개별 병원 처방·재고 자격 입증 아님"
       },
       {
         "sourceRecordId": "CHATGPT-SRC-0063",
@@ -235,7 +275,11 @@
         ],
         "limitations": [
           "게시 시간표이며 날짜별 좌석·예약 확인 아님"
-        ]
+        ],
+        "originalSourceUrl": "https://www.flypeach.com/kr/others/discover_japan",
+        "evidenceTier": "official_primary_direct",
+        "comparisonScope": "published route timetable; not date-specific availability",
+        "blocker": "게시 시간표이며 날짜별 좌석·예약 확인 아님"
       },
       {
         "sourceRecordId": "CHATGPT-SRC-0064",
@@ -251,7 +295,11 @@
         ],
         "limitations": [
           "직접 페이지 열기 실패, 좌석·예약 미확인"
-        ]
+        ],
+        "originalSourceUrl": "https://www.koreaferry.kr/schedule",
+        "evidenceTier": "official_primary_search_result",
+        "comparisonScope": "ferry route timetable, published fare and date/booking status",
+        "blocker": "직접 페이지 열기 실패, 좌석·예약 미확인"
       },
       {
         "sourceRecordId": "CHATGPT-SRC-0065",
@@ -267,7 +315,11 @@
         ],
         "limitations": [
           "checkout·좌석 미확인, 서울-동해 이동 추가"
-        ]
+        ],
+        "originalSourceUrl": "https://dwship.co.kr/ko/routes/donghae-sakaiminato",
+        "evidenceTier": "official_primary_direct",
+        "comparisonScope": "ferry route timetable, published fare and date/booking status",
+        "blocker": "checkout·좌석 미확인, 서울-동해 이동 추가"
       },
       {
         "sourceRecordId": "CHATGPT-SRC-0066",
@@ -283,7 +335,11 @@
         ],
         "limitations": [
           "2/16 선박·방향·왕복 가격 미확정"
-        ]
+        ],
+        "originalSourceUrl": "https://www.daea.com/board/view/schedule?idx=36",
+        "evidenceTier": "official_primary_partial",
+        "comparisonScope": "ferry route timetable, published fare and date/booking status",
+        "blocker": "2/16 선박·방향·왕복 가격 미확정"
       },
       {
         "sourceRecordId": "CHATGPT-SRC-0067",
@@ -299,7 +355,11 @@
         ],
         "limitations": [
           "기존 도크 정비기간과 3/3 재개는 재확인하지 못함"
-        ]
+        ],
+        "originalSourceUrl": "https://www.osakacruise.co.kr/cruiseinfo/schedule/",
+        "evidenceTier": "official_primary_partial",
+        "comparisonScope": "ferry route timetable, published fare and date/booking status",
+        "blocker": "기존 도크 정비기간과 3/3 재개는 재확인하지 못함"
       },
       {
         "sourceRecordId": "CHATGPT-SRC-0068",
@@ -315,7 +375,11 @@
         ],
         "limitations": [
           "2027년 2월 수수료 및 좌석 미확인"
-        ]
+        ],
+        "originalSourceUrl": "https://www.pukwan.co.kr/WEB/003002/webpassenger/mb002",
+        "evidenceTier": "official_primary_url_access_failed",
+        "comparisonScope": "ferry route timetable, published fare and date/booking status",
+        "blocker": "2027년 2월 수수료 및 좌석 미확인"
       }
     ]
   }
