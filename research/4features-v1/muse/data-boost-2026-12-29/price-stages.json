@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-29T21:18:29+09:00",
+  "checkedAt": "2026-12-29T21:24:49+09:00",
   "records": [
     {
       "id": "muse-boost-price-flight-01",
@@ -779,8 +779,8 @@
       "actualExpense": null,
       "stage": "advertised_list",
       "stageStatus": "listed_unverified_checkout",
-      "verificationStatus": "secondary_citing_official_schedule",
-      "sourceUrl": "https://www.daea.com/board/view/schedule?idx=37",
+      "verificationStatus": "secondary_price_source_official_operational_source",
+      "sourceUrl": "https://hotdealscan.com/tsushima-ferry/",
       "originalSourceUrl": "https://hotdealscan.com/tsushima-ferry/",
       "bookingPageUrl": null,
       "sourceUrls": [
@@ -788,7 +788,7 @@
         "https://hotdealscan.com/tsushima-ferry/",
         "https://badahana.com/guides/ferry/busan-tsushima-ferry-2026/"
       ],
-      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "checkedAt": "2026-12-29T21:24:49+09:00",
       "relatedId": "muse-ferry-01",
       "taxIncluded": null,
       "mandatoryFees": null,
@@ -801,7 +801,7 @@
         "notes": "2027-02/03 유류할증료 미확인 null. 1월값은 참고로만 분리 표기, 총액에 자동 적용 금지"
       },
       "baggageIncluded": null,
-      "notes": "편도 정가이며 왕복 환산 금지. 유류할증료 2027-02/03 미확인 null, 터미널·출국세 별도. 특가 잔여석·날짜별 판매가·최종 결제화면 미확인(예약 미수행)",
+      "notes": "편도 정가이며 왕복 환산 금지. 유류할증료 2027-02/03 미확인 null, 터미널·출국세 별도. 특가 잔여석·날짜별 판매가·최종 결제화면 미확인(예약 미수행) 가격 출처는 2차 출처(https://hotdealscan.com/tsushima-ferry/)이며 공식 가격표 직접 확인이 아님. DAEA 공식 URL은 운항·운휴 상태 근거로 operationalSourceUrl에 분리.",
       "rankingEligible": false,
       "rawEvidence": {
         "id": "seaflower-hitakatsu",
@@ -831,7 +831,10 @@
           "https://hotdealscan.com/tsushima-ferry/",
           "https://badahana.com/guides/ferry/busan-tsushima-ferry-2026/"
         ]
-      }
+      },
+      "operationalSourceUrl": "https://www.daea.com/board/view/schedule?idx=37",
+      "priceSourceUrl": "https://hotdealscan.com/tsushima-ferry/",
+      "sourceRoleNote": "sourceUrl/priceSourceUrl=advertisedPrice 근거(2차 출처, 공식 가격표 직접 확인 아님); operationalSourceUrl=DAEA 공식 운항 일정·운휴 상태 근거(가격 근거 아님)"
     },
     {
       "id": "muse-boost-price-ferry-02",
@@ -850,15 +853,15 @@
       "actualExpense": null,
       "stage": "advertised_list",
       "stageStatus": "listed_unverified_checkout",
-      "verificationStatus": "secondary_citing_official_schedule",
-      "sourceUrl": "https://www.daea.com/board/view/schedule?idx=37",
+      "verificationStatus": "secondary_price_source_official_operational_source",
+      "sourceUrl": "https://badahana.com/guides/ferry/busan-tsushima-ferry-2026/",
       "originalSourceUrl": "https://badahana.com/guides/ferry/busan-tsushima-ferry-2026/",
       "bookingPageUrl": null,
       "sourceUrls": [
         "https://www.daea.com/board/view/schedule?idx=37",
         "https://badahana.com/guides/ferry/busan-tsushima-ferry-2026/"
       ],
-      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "checkedAt": "2026-12-29T21:24:49+09:00",
       "relatedId": "muse-ferry-02",
       "taxIncluded": null,
       "mandatoryFees": null,
@@ -867,7 +870,7 @@
         "fuelSurchargeJan2027Krw": 19500
       },
       "baggageIncluded": null,
-      "notes": "편도 정가이며 왕복 환산 금지. 유류할증료 2027-02/03 미확인 null, 터미널·출국세 별도. 날짜별 판매가·잔여석·최종 결제화면 미확인",
+      "notes": "편도 정가이며 왕복 환산 금지. 유류할증료 2027-02/03 미확인 null, 터미널·출국세 별도. 날짜별 판매가·잔여석·최종 결제화면 미확인 가격 출처는 2차 출처(https://badahana.com/guides/ferry/busan-tsushima-ferry-2026/)이며 공식 가격표 직접 확인이 아님. DAEA 공식 URL은 운항·운휴 상태 근거로 operationalSourceUrl에 분리.",
       "rankingEligible": false,
       "rawEvidence": {
         "id": "seaflower-izuhara",
@@ -891,7 +894,10 @@
         "sourceUrls": [
           "https://badahana.com/guides/ferry/busan-tsushima-ferry-2026/"
         ]
-      }
+      },
+      "operationalSourceUrl": "https://www.daea.com/board/view/schedule?idx=37",
+      "priceSourceUrl": "https://badahana.com/guides/ferry/busan-tsushima-ferry-2026/",
+      "sourceRoleNote": "sourceUrl/priceSourceUrl=advertisedPrice 근거(2차 출처, 공식 가격표 직접 확인 아님); operationalSourceUrl=DAEA 공식 운항 일정·운휴 상태 근거(가격 근거 아님)"
     },
     {
       "id": "muse-boost-price-ferry-03",
@@ -917,7 +923,7 @@
       "sourceUrls": [
         "https://badahana.com/guides/ferry/tsushima-link-ferry-2027/"
       ],
-      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "checkedAt": "2026-12-29T21:24:49+09:00",
       "relatedId": "muse-ferry-03",
       "taxIncluded": null,
       "mandatoryFees": null,
@@ -926,7 +932,7 @@
         "notes": "2026-11-01 이후 공지값(히타카츠 부산발 16,000원/히타카츠발 1,600엔 등)은 기간 외라 총액 적용 금지"
       },
       "baggageIncluded": null,
-      "notes": "편도 정가이며 왕복 환산 금지. 유류할증료 2027-02/03 미확인 null, 터미널·출국세 별도. 특가·잔여석·성수기 적용 여부·최종 결제화면 미확인",
+      "notes": "편도 정가이며 왕복 환산 금지. 유류할증료 2027-02/03 미확인 null, 터미널·출국세 별도. 특가·잔여석·성수기 적용 여부·최종 결제화면 미확인 가격 출처는 2차 출처이며 공식 가격표 직접 확인이 아님. 공식 운항 상태 출처는 별도 미연결(null).",
       "rankingEligible": false,
       "rawEvidence": {
         "id": "panstar-tsushima-link",
@@ -954,7 +960,10 @@
         "sourceUrls": [
           "https://badahana.com/guides/ferry/tsushima-link-ferry-2027/"
         ]
-      }
+      },
+      "priceSourceUrl": "https://badahana.com/guides/ferry/tsushima-link-ferry-2027/",
+      "operationalSourceUrl": null,
+      "sourceRoleNote": "sourceUrl/priceSourceUrl=advertisedPrice 근거(2차 출처, 공식 가격표 직접 확인 아님); 공식 운항 상태 출처는 이 레코드에 별도 연결되지 않음(null, 추정 금지)"
     },
     {
       "id": "muse-boost-price-ferry-04",
@@ -981,7 +990,7 @@
         "https://hotdealscan.com/tsushima-ferry/",
         "https://badahana.com/guides/ferry/busan-tsushima-ferry-2026/"
       ],
-      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "checkedAt": "2026-12-29T21:24:49+09:00",
       "relatedId": "muse-ferry-04",
       "taxIncluded": null,
       "mandatoryFees": null,
@@ -990,7 +999,7 @@
         "fuelSurchargeJan2027Krw": 11000
       },
       "baggageIncluded": null,
-      "notes": "편도 정가이며 왕복 환산 금지. 유류할증료 2027-02/03 미확인 null, 터미널·출국세 별도. 특가 판매가(예: 2027-01-20 조회 38,900~50,000원은 기간 외 참고값)·잔여석·최종 결제화면 미확인",
+      "notes": "편도 정가이며 왕복 환산 금지. 유류할증료 2027-02/03 미확인 null, 터미널·출국세 별도. 특가 판매가(예: 2027-01-20 조회 38,900~50,000원은 기간 외 참고값)·잔여석·최종 결제화면 미확인 가격 출처는 2차 출처이며 공식 가격표 직접 확인이 아님. 공식 운항 상태 출처는 별도 미연결(null).",
       "rankingEligible": false,
       "rawEvidence": {
         "id": "starline-nova",
@@ -1016,7 +1025,10 @@
           "https://hotdealscan.com/tsushima-ferry/",
           "https://badahana.com/guides/ferry/busan-tsushima-ferry-2026/"
         ]
-      }
+      },
+      "priceSourceUrl": "https://hotdealscan.com/tsushima-ferry/",
+      "operationalSourceUrl": null,
+      "sourceRoleNote": "sourceUrl/priceSourceUrl=advertisedPrice 근거(2차 출처, 공식 가격표 직접 확인 아님); 공식 운항 상태 출처는 이 레코드에 별도 연결되지 않음(null, 추정 금지)"
     },
     {
       "id": "muse-boost-price-lodging-01",

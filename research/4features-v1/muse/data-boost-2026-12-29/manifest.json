@@ -1,16 +1,16 @@
 {
   "runId": "2026-12-29-4features-data-boost-01",
-  "supplementVersion": "v1.1",
-  "generatedAt": "2026-12-29T21:18:29+09:00",
+  "supplementVersion": "v1.2",
+  "generatedAt": "2026-12-29T21:24:49+09:00",
   "fileCount": 9,
   "totalFileCount": 10,
-  "totalBytes": 391586,
+  "totalBytes": 281997,
   "files": [
     {
       "path": "research/4features-v1/muse/data-boost-2026-12-29/corridors.json",
-      "bytes": 190203,
-      "sha256": "99d9f633a6912bb1f6dd6509c3981428cae807e9d5c1db2ef3adb77ae519acab",
-      "recordCount": 49
+      "bytes": 74050,
+      "sha256": "10ebcbdc1187070dfc5e6076aea924347d79a87ba01c496b3879da89f379d4c4",
+      "recordCount": 31
     },
     {
       "path": "research/4features-v1/muse/data-boost-2026-12-29/route-candidates.json",
@@ -26,32 +26,32 @@
     },
     {
       "path": "research/4features-v1/muse/data-boost-2026-12-29/price-stages.json",
-      "bytes": 66280,
-      "sha256": "f62e32177baad3fd46df4e97cb32811ce9290a9cfe806daa15cc6445c1d608cd",
+      "bytes": 68433,
+      "sha256": "d1f76ebad034ce029d3c578b81018a5eede43d7f70ec3908677bcff627d3c715",
       "recordCount": 20
     },
     {
       "path": "research/4features-v1/muse/data-boost-2026-12-29/route-source-inventory.json",
-      "bytes": 11511,
-      "sha256": "3e905ba2f3ec70e72680603d6f1658bc6147674ffaa52c74d4c30c82372b9881",
+      "bytes": 12667,
+      "sha256": "cf3914bac9b507a4c4f0064373a8f1be61860e729eca80d1a5d1693bf6543b54",
       "recordCount": null
     },
     {
       "path": "research/4features-v1/muse/data-boost-2026-12-29/change-records.json",
-      "bytes": 3325,
-      "sha256": "716219a20ed295ce1f2445d8a401821d519a79f096349a43c61b8c639cc6e577",
-      "recordCount": 8
+      "bytes": 5800,
+      "sha256": "fc2150effe64b1a68307b395019c2ca154c8dc59643f95b7b715601c62570209",
+      "recordCount": 12
     },
     {
       "path": "research/4features-v1/muse/data-boost-2026-12-29/summary.json",
-      "bytes": 984,
-      "sha256": "e512def5fd6cc080dd71c9b297533aebe51e1edda560f3e2e4ccdbbff61c6631",
+      "bytes": 1197,
+      "sha256": "4449f572bf475cdefb5c086b048fee7c4dca72856e06197b5db715da7d495afb",
       "recordCount": null
     },
     {
       "path": "research/4features-v1/muse/data-boost-2026-12-29/summary.md",
-      "bytes": 1524,
-      "sha256": "c0844183b43633059151b1499c33417bb7bcf3d2e40b05fe60afcc08c802905f",
+      "bytes": 2091,
+      "sha256": "97da10d00b091c4c51c730cfc37bf7fe3e4147da743c554bc346b544b7e40286",
       "recordCount": null
     },
     {

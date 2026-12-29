@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-29T21:18:29+09:00",
+  "checkedAt": "2026-12-29T21:24:49+09:00",
   "records": [
     {
       "recordId": "route-candidates-18",
@@ -80,6 +80,46 @@
       "sourceUrl": null,
       "checkedAt": "2026-12-29T21:18:29+09:00",
       "verificationStatus": "unverified_checkout"
+    },
+    {
+      "recordId": "corridors-route-candidate-duplicates-18",
+      "targetField": "corridors.json.records",
+      "previousValue": "corridor_audit 31 + route_candidate 18 (route-candidates.json 18건과 ID·내용 동일 중복)",
+      "newValue": "corridor_audit 31만 유지, route_candidate 0; 신규 18건은 route-candidates.json에만 보존",
+      "reason": "PR #56 v1.2 중복 집계 방지",
+      "sourceUrl": null,
+      "checkedAt": "2026-12-29T21:24:49+09:00",
+      "verificationStatus": "verified_local_dedup"
+    },
+    {
+      "recordId": "muse-boost-price-ferry-01",
+      "targetField": "sourceUrl/operationalSourceUrl",
+      "previousValue": "https://www.daea.com/board/view/schedule?idx=37 (운항 근거가 가격 sourceUrl로 표기)",
+      "newValue": "sourceUrl=https://hotdealscan.com/tsushima-ferry/ (2차 가격 출처), operationalSourceUrl=https://www.daea.com/board/view/schedule?idx=37",
+      "reason": "가격 근거와 운항 상태 근거 분리, 공식 가격 미확인 유지",
+      "sourceUrl": "https://hotdealscan.com/tsushima-ferry/",
+      "checkedAt": "2026-12-29T21:24:49+09:00",
+      "verificationStatus": "secondary_price_source_official_operational_source"
+    },
+    {
+      "recordId": "muse-boost-price-ferry-02",
+      "targetField": "sourceUrl/operationalSourceUrl",
+      "previousValue": "https://www.daea.com/board/view/schedule?idx=37 (운항 근거가 가격 sourceUrl로 표기)",
+      "newValue": "sourceUrl=https://badahana.com/guides/ferry/busan-tsushima-ferry-2026/ (2차 가격 출처), operationalSourceUrl=https://www.daea.com/board/view/schedule?idx=37",
+      "reason": "가격 근거와 운항 상태 근거 분리, 공식 가격 미확인 유지",
+      "sourceUrl": "https://badahana.com/guides/ferry/busan-tsushima-ferry-2026/",
+      "checkedAt": "2026-12-29T21:24:49+09:00",
+      "verificationStatus": "secondary_price_source_official_operational_source"
+    },
+    {
+      "recordId": "muse-boost-price-ferry-03-04",
+      "targetField": "priceSourceUrl/operationalSourceUrl",
+      "previousValue": "sourceUrl=2차 가격 출처, 운항 출처 역할 미명시",
+      "newValue": "priceSourceUrl=기존 2차 가격 출처, operationalSourceUrl=null (공식 운항 출처 미연결, 추정 금지)",
+      "reason": "ferry-03/04 출처 역할 점검",
+      "sourceUrl": null,
+      "checkedAt": "2026-12-29T21:24:49+09:00",
+      "verificationStatus": "secondary_price_source"
     }
   ]
 }

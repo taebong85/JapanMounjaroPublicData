@@ -237,8 +237,8 @@
       "notes": "팬스타 오사카 노선이 여행기간 대부분 운휴라 세부 구간 미조사, 필요 시 별도 확인"
     }
   ],
-  "supplementVersion": "v1.1",
-  "checkedAt": "2026-12-29T21:18:29+09:00",
+  "supplementVersion": "v1.2",
+  "checkedAt": "2026-12-29T21:24:49+09:00",
   "returnMissingClassificationCounts": {
     "official_recheck_possible_date_specific": 16,
     "suspended_or_discontinued_no_return": 2,
@@ -278,5 +278,35 @@
     }
   ],
   "flightOfficialEvidenceNote": "공항 공식표는 근일/월간 범위만 공개. 날짜별 공식 예약화면 미확인으로 항공 12건 전부 route_candidate, dateSpecificVerified 0건.",
-  "lodgingOfficialEvidenceNote": "APA 3곳 공식 페이지에서 빈 냉장고와 통상요금 확인. 도요코인 3곳은 공식 페이지 텍스트에서 냉장고·요금 미확인, 호텔 제공 리스팅 근거 유지."
+  "lodgingOfficialEvidenceNote": "APA 3곳 공식 페이지에서 빈 냉장고와 통상요금 확인. 도요코인 3곳은 공식 페이지 텍스트에서 냉장고·요금 미확인, 호텔 제공 리스팅 근거 유지.",
+  "ferryPriceOperationalSourceSeparation": [
+    {
+      "id": "muse-boost-price-ferry-01",
+      "priceSourceUrl": "https://hotdealscan.com/tsushima-ferry/",
+      "priceSourceType": "secondary",
+      "operationalSourceUrl": "https://www.daea.com/board/view/schedule?idx=37",
+      "operationalSourceType": "official_schedule_suspension"
+    },
+    {
+      "id": "muse-boost-price-ferry-02",
+      "priceSourceUrl": "https://badahana.com/guides/ferry/busan-tsushima-ferry-2026/",
+      "priceSourceType": "secondary",
+      "operationalSourceUrl": "https://www.daea.com/board/view/schedule?idx=37",
+      "operationalSourceType": "official_schedule_suspension"
+    },
+    {
+      "id": "muse-boost-price-ferry-03",
+      "priceSourceUrl": "https://badahana.com/guides/ferry/tsushima-link-ferry-2027/",
+      "priceSourceType": "secondary",
+      "operationalSourceUrl": null,
+      "operationalSourceType": null
+    },
+    {
+      "id": "muse-boost-price-ferry-04",
+      "priceSourceUrl": "https://hotdealscan.com/tsushima-ferry/",
+      "priceSourceType": "secondary",
+      "operationalSourceUrl": null,
+      "operationalSourceType": null
+    }
+  ]
 }
