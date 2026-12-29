@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "1.2.0",
+  "sourceAgent": "chatgpt",
+  "checkedAt": "2026-12-29T23:58:24+09:00",
+  "baseMainSha": "48ecd33dda19779dbba22df61922fe5447ae11b1",
+  "feature": "F3_trip_feasibility",
+  "recordCount": 3,
+  "summary": {
+    "feasible": 0,
+    "conditional": 0,
+    "pending": 3,
+    "infeasible": 0
+  },
+  "records": [
+    {
+      "scenario": "A",
+      "verdict": "pending",
+      "outbound": null,
+      "return": null,
+      "clinicHours": null,
+      "appointment": null,
+      "visitorPolicy": null,
+      "prescription": null,
+      "stock": null,
+      "pickup": null,
+      "coldChain": null,
+      "checkedAt": "2026-12-29T23:58:24+09:00",
+      "sourceUrl": null,
+      "notes": "This run did not obtain a date-specific round-trip booking flow, clinic appointment, visitor prescription confirmation, dose-specific stock and complete cold-chain handover. Do not mark feasible."
+    },
+    {
+      "scenario": "B",
+      "verdict": "pending",
+      "outbound": null,
+      "return": null,
+      "clinicHours": null,
+      "appointment": null,
+      "visitorPolicy": null,
+      "prescription": null,
+      "stock": null,
+      "pickup": null,
+      "coldChain": null,
+      "checkedAt": "2026-12-29T23:58:24+09:00",
+      "sourceUrl": null,
+      "notes": "This run did not obtain a date-specific round-trip booking flow, clinic appointment, visitor prescription confirmation, dose-specific stock and complete cold-chain handover. Do not mark feasible."
+    },
+    {
+      "scenario": "C",
+      "verdict": "pending",
+      "outbound": null,
+      "return": null,
+      "clinicHours": null,
+      "appointment": null,
+      "visitorPolicy": null,
+      "prescription": null,
+      "stock": null,
+      "pickup": null,
+      "coldChain": null,
+      "checkedAt": "2026-12-29T23:58:24+09:00",
+      "sourceUrl": null,
+      "notes": "This run did not obtain a date-specific round-trip booking flow, clinic appointment, visitor prescription confirmation, dose-specific stock and complete cold-chain handover. Do not mark feasible."
+    }
+  ]
+}
