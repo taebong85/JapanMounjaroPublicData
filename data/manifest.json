@@ -4,7 +4,7 @@
   "dataset": "JapanMounjaroPublicData",
   "repository": "taebong85/JapanMounjaroPublicData",
   "branch": "main",
-  "generatedAt": "2026-12-29T18:17:20+09:00",
+  "generatedAt": "2026-12-29T21:23:43+09:00",
   "chunkRule": {
     "maxBytes": 1048576,
     "strictLessThanMaxBytes": true,
@@ -61,8 +61,8 @@
       "chatgpt": {
         "clinicVerifications": 63,
         "priceHistory": 38,
-        "researchHistory": 40,
-        "sourceHistory": 53,
+        "researchHistory": 41,
+        "sourceHistory": 68,
         "featureSupportClinics": 4,
         "changeEvents": 15,
         "featureSupportSnapshots": 6
@@ -152,7 +152,9 @@
       "data/archive/chatgpt/part-03.json",
       "data/archive/chatgpt/part-04.json",
       "data/archive/chatgpt/part-05.json",
-      "data/archive/chatgpt/part-06.json"
+      "data/archive/chatgpt/part-06.json",
+      "data/archive/chatgpt/part-07.json",
+      "data/archive/chatgpt/part-08.json"
     ],
     "transportDeals": [
       "data/transport-deals/part-01.json"
@@ -191,7 +193,7 @@
       "sourcePath": "archive.chatgpt",
       "recordType": "object",
       "part": 1,
-      "totalParts": 7,
+      "totalParts": 8,
       "recordCount": 14,
       "bytes": 13450,
       "sha256": "2c6b254976db90df22ed9de703be1b8ec1960dacc82ebb1bc3a4cd001b9919c1"
@@ -203,7 +205,7 @@
       "sourcePath": "archive.chatgpt",
       "recordType": "object",
       "part": 2,
-      "totalParts": 7,
+      "totalParts": 8,
       "recordCount": 11,
       "bytes": 10233,
       "sha256": "9a4ecafa13ec330f1d3394c3b9403e1580cefd94fa791ef809068fd3f4f21599"
@@ -215,7 +217,7 @@
       "sourcePath": "archive.chatgpt",
       "recordType": "object",
       "part": 3,
-      "totalParts": 7,
+      "totalParts": 8,
       "recordCount": 16,
       "bytes": 9997,
       "sha256": "76da8d7ecd0c0d68616519fff413fd2d6ab946711a366d10565d484703fbd341"
@@ -227,7 +229,7 @@
       "sourcePath": "archive.chatgpt",
       "recordType": "object",
       "part": 4,
-      "totalParts": 7,
+      "totalParts": 8,
       "recordCount": 110,
       "bytes": 132722,
       "sha256": "f02f7549afd0328b57515da854532ccefae6cf70c0c303c91e6b9e2f8a7633d8"
@@ -239,7 +241,7 @@
       "sourcePath": "archive.chatgpt",
       "recordType": "object",
       "part": 5,
-      "totalParts": 7,
+      "totalParts": 8,
       "recordCount": 13,
       "bytes": 17785,
       "sha256": "7c0038959a3e1770bbabb05282aaabe6f59b5bc00e42879847aa1173def1a514"
@@ -251,7 +253,7 @@
       "sourcePath": "archive.chatgpt",
       "recordType": "object",
       "part": 6,
-      "totalParts": 7,
+      "totalParts": 8,
       "recordCount": 22,
       "bytes": 41494,
       "sha256": "af35c3cf9d7a9781e7ac57f2994c19b43c8b1b0e106f7272aa070795ff03191f"
@@ -735,7 +737,7 @@
       "sourcePath": "archive.chatgpt",
       "recordType": "object",
       "part": 7,
-      "totalParts": 7,
+      "totalParts": 8,
       "recordCount": 14,
       "bytes": 32943,
       "sha256": "50efff9ea1799d9c27d02897bd37c75ff69631eeb181953d8abbc3f0121d9421"
@@ -858,10 +860,22 @@
       "totalParts": 1,
       "bytes": 411949,
       "sha256": "5f777cb6ac24b797ac855a354c0b858d8ebf50a30540438ecaafab332d0a8bd4"
+    },
+    {
+      "path": "data/archive/chatgpt/part-08.json",
+      "collection": "archive.chatgpt",
+      "datasetId": "archive-chatgpt",
+      "sourcePath": "archive.chatgpt",
+      "recordType": "object",
+      "part": 8,
+      "totalParts": 8,
+      "recordCount": 16,
+      "bytes": 12578,
+      "sha256": "9a7f51727cea48bfd5c12f2775cc5d97dc2acb1b3966b8e565453e470564ab04"
     }
   ],
-  "fileCount": 57,
-  "totalBytes": 17582751,
+  "fileCount": 58,
+  "totalBytes": 17595329,
   "maxFileBytes": 1045162,
   "maxFilePath": "data/clinics/part-02.json",
   "museRecheck": {
