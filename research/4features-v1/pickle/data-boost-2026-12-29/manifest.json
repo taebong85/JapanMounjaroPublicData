@@ -1,0 +1,115 @@
+{
+ "schemaVersion": "1.0.0",
+ "roundId": "2026-12-29-4features-data-boost-01",
+ "team": "pickle",
+ "namespace": "pickle",
+ "baseMainSha": "e3be136f9a78e72d9efa32b39d8593451c89623d",
+ "branch": "pickle/4features-data-boost-2026-12-29",
+ "generatedAt": "2026-12-29T21:20:42+09:00",
+ "datasetDir": "research/4features-v1/pickle/data-boost-2026-12-29",
+ "fileCount": 16,
+ "totalBytes": 1614155,
+ "maxFileBytes": 863652,
+ "allFilesUnder1MiB": true,
+ "files": [
+  {
+   "path": "candidate-clinics-30.json",
+   "bytes": 27327,
+   "sha256": "d0b918bb304f934f1a7a51e7a0b337341b0f4e71a585a0933c97da45b71abe73",
+   "recordCount": 30
+  },
+  {
+   "path": "change-records.json",
+   "bytes": 16915,
+   "sha256": "cd794920481dc379a39c29d93180ae08c07b1808b48fd32042ba496dd5140786",
+   "recordCount": 13
+  },
+  {
+   "path": "f1-cross-pairs.json",
+   "bytes": 21520,
+   "sha256": "e41e461032fb0e1603578564493444dca13789bd1de2a8debb7bc5f0c6344a48",
+   "recordCount": 18
+  },
+  {
+   "path": "f1-observations-new.json",
+   "bytes": 163971,
+   "sha256": "1599bfbfdc078412c3f52cf2fc95238df3a778e28d062f2e088f7f22820d91ba",
+   "recordCount": 239
+  },
+  {
+   "path": "f1-overlap-15-recheck.json",
+   "bytes": 20790,
+   "sha256": "a6826bc2650ece2a7b35646c3353344295db9702d0139815c2d4c6b09e1d4f68",
+   "recordCount": 15
+  },
+  {
+   "path": "f2-cost-recheck.json",
+   "bytes": 147181,
+   "sha256": "94a8d983ac63a0f80bd5687c24deead9b6659c991db1e8a9f54af581e6523d88",
+   "recordCount": 180
+  },
+  {
+   "path": "f2-priority-list-part-01.json",
+   "bytes": 863652,
+   "sha256": "f6692511d29e91cfa06f3bdc083b897e9cde90ca3ee96e0d082f0e35e0e0b37a",
+   "recordCount": 1787
+  },
+  {
+   "path": "f2-priority-list-part-02.json",
+   "bytes": 60314,
+   "sha256": "4c6e052c9e1e7acd3bce591d04ce9417ad2244a18732706ee1d1b0918e18360d",
+   "recordCount": 131
+  },
+  {
+   "path": "f2-priority-list.json",
+   "bytes": 1272,
+   "sha256": "429df76c1e6efc76e2b928806256d900b37467c1a7ab501b91ec1a66f9b78e00",
+   "recordCount": 1918
+  },
+  {
+   "path": "f4-price-steps-20.json",
+   "bytes": 27243,
+   "sha256": "b11b29698075fdee37ef279fc5ac2ab25dbff43c1f372a8617d46d4a3c483e71",
+   "recordCount": 20
+  },
+  {
+   "path": "scenario-audit-90.json",
+   "bytes": 175803,
+   "sha256": "ad1d64f495999dd53763400516203ae5a37dc733ee266f688dbd6fbc8d3cfb21",
+   "recordCount": 90
+  },
+  {
+   "path": "sources.json",
+   "bytes": 24608,
+   "sha256": "54a8c3439de37403a3def696ea1207886b51945b227da74c79abf116512353d1",
+   "recordCount": 54
+  },
+  {
+   "path": "summary.json",
+   "bytes": 5779,
+   "sha256": "1f055603f68ce1698400211bb0f46e2585a6b107f8ce0b1322bc99cb2050bdee",
+   "recordCount": null
+  },
+  {
+   "path": "summary.md",
+   "bytes": 25826,
+   "sha256": "703cff33103353f8f803d5eba2d9ffe6dd52a35b987e64a095918fbe7189360a",
+   "recordCount": null
+  },
+  {
+   "path": "unresolved-conflicts.json",
+   "bytes": 16930,
+   "sha256": "bc3b74d2161927f7c7350447f0d5c8bfc3d171c98a77fe209dd753846e8f3db1",
+   "recordCount": 20
+  },
+  {
+   "path": "unresolved-conflicts.md",
+   "bytes": 15024,
+   "sha256": "8d57158cfb13e621b53772bec049067f03b1ae5ff31f00cd20a6ff85e54f49f5",
+   "recordCount": null
+  }
+ ],
+ "revision": "v1.1",
+ "revisedAt": "2026-12-29T21:45:31+09:00",
+ "revisedFromCommit": "af7030a376b246efdac80bd73ff82a2ecbd6b9b6"
+}

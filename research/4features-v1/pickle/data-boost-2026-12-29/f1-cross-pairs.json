@@ -1,0 +1,709 @@
+{
+ "schemaVersion": "1.0.0",
+ "roundId": "2026-12-29-4features-data-boost-01",
+ "sourceAgent": "pickle",
+ "namespace": "pickle",
+ "collection": "pickle.dataBoost.f1CrossPairsNew",
+ "feature": "F1",
+ "baseMainSha": "e3be136f9a78e72d9efa32b39d8593451c89623d",
+ "generatedAt": "2026-12-29T21:20:42+09:00",
+ "definition": "canonicalProviderId + clinicId + branchId + scenarioCode + dosePlan + pens + durationMonths + serviceType + pickupPath 가 양 팀 관찰에서 모두 동일(양쪽 null 포함)한 새 교차 비교쌍. 기존 main에서 이미 양 팀 키가 일치하던 쌍은 제외.",
+ "recordCount": 18,
+ "summary": {
+  "newExactPairs": 18,
+  "byCounterpartAgent": {
+   "gpt": 11,
+   "muse": 7
+  },
+  "numericMatch": 13,
+  "pickleValueOnly": 2,
+  "bothNullUnverified": 3,
+  "otherValueDiff": 0
+ },
+ "records": [
+  {
+   "pairId": "PBL-BST-20261229-PAIR-01",
+   "pairKey": "ckk_online|price.7.5mg.12pens|7.5mg|12|3|online|cold_delivery",
+   "exactKey": {
+    "clinicId": "ckk_online",
+    "fieldName": "price.7.5mg.12pens",
+    "dose": "7.5mg",
+    "pens": 12,
+    "durationMonths": 3,
+    "serviceType": "online",
+    "pickupPath": "cold_delivery"
+   },
+   "keyComponentsAllEqual": true,
+   "pickleObservation": {
+    "id": "PBL-BST-20261229-F1-0014",
+    "value": 64500,
+    "priceBasis": "official_page",
+    "evidenceStatus": "single_source",
+    "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=16",
+    "checkedAt": "2026-12-29T21:11:10+09:00"
+   },
+   "counterpartObservation": {
+    "id": "gpt12x-001",
+    "sourceAgent": "gpt",
+    "value": 64500,
+    "priceBasis": "official",
+    "evidenceStatus": "consistent",
+    "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=16",
+    "checkedAt": "2026-12-28T14:50:00+09:00"
+   },
+   "valueComparison": {
+    "pickleValue": 64500,
+    "counterpartValue": 64500,
+    "match": true,
+    "status": "numeric_match"
+   },
+   "pairStatus": "exact_key_cross_team_pair"
+  },
+  {
+   "pairId": "PBL-BST-20261229-PAIR-02",
+   "pairKey": "ckk_online|price.10mg.12pens|10mg|12|3|online|cold_delivery",
+   "exactKey": {
+    "clinicId": "ckk_online",
+    "fieldName": "price.10mg.12pens",
+    "dose": "10mg",
+    "pens": 12,
+    "durationMonths": 3,
+    "serviceType": "online",
+    "pickupPath": "cold_delivery"
+   },
+   "keyComponentsAllEqual": true,
+   "pickleObservation": {
+    "id": "PBL-BST-20261229-F1-0015",
+    "value": 82500,
+    "priceBasis": "official_page",
+    "evidenceStatus": "single_source",
+    "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=16",
+    "checkedAt": "2026-12-29T21:11:10+09:00"
+   },
+   "counterpartObservation": {
+    "id": "gpt12x-002",
+    "sourceAgent": "gpt",
+    "value": 82500,
+    "priceBasis": "official",
+    "evidenceStatus": "consistent",
+    "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=16",
+    "checkedAt": "2026-12-28T14:50:00+09:00"
+   },
+   "valueComparison": {
+    "pickleValue": 82500,
+    "counterpartValue": 82500,
+    "match": true,
+    "status": "numeric_match"
+   },
+   "pairStatus": "exact_key_cross_team_pair"
+  },
+  {
+   "pairId": "PBL-BST-20261229-PAIR-03",
+   "pairKey": "marugoto_beauty|price.7.5mg.12pens|7.5mg|12|3|online_or_clinic|delivery",
+   "exactKey": {
+    "clinicId": "marugoto_beauty",
+    "fieldName": "price.7.5mg.12pens",
+    "dose": "7.5mg",
+    "pens": 12,
+    "durationMonths": 3,
+    "serviceType": "online_or_clinic",
+    "pickupPath": "delivery"
+   },
+   "keyComponentsAllEqual": true,
+   "pickleObservation": {
+    "id": "PBL-BST-20261229-F1-0024",
+    "value": 70500,
+    "priceBasis": "official_page",
+    "evidenceStatus": "single_source",
+    "sourceUrl": "https://marugotoclinic.jp/beauty.html",
+    "checkedAt": "2026-12-29T21:11:12+09:00"
+   },
+   "counterpartObservation": {
+    "id": "gpt12x-011",
+    "sourceAgent": "gpt",
+    "value": 70500,
+    "priceBasis": "official",
+    "evidenceStatus": "single_source",
+    "sourceUrl": "https://www.marugotoclinic.jp/beauty.html",
+    "checkedAt": "2026-12-28T14:50:00+09:00"
+   },
+   "valueComparison": {
+    "pickleValue": 70500,
+    "counterpartValue": 70500,
+    "match": true,
+    "status": "numeric_match"
+   },
+   "pairStatus": "exact_key_cross_team_pair"
+  },
+  {
+   "pairId": "PBL-BST-20261229-PAIR-04",
+   "pairKey": "marugoto_beauty|price.10mg.12pens|10mg|12|3|online_or_clinic|delivery",
+   "exactKey": {
+    "clinicId": "marugoto_beauty",
+    "fieldName": "price.10mg.12pens",
+    "dose": "10mg",
+    "pens": 12,
+    "durationMonths": 3,
+    "serviceType": "online_or_clinic",
+    "pickupPath": "delivery"
+   },
+   "keyComponentsAllEqual": true,
+   "pickleObservation": {
+    "id": "PBL-BST-20261229-F1-0025",
+    "value": 92500,
+    "priceBasis": "official_page",
+    "evidenceStatus": "single_source",
+    "sourceUrl": "https://marugotoclinic.jp/beauty.html",
+    "checkedAt": "2026-12-29T21:11:12+09:00"
+   },
+   "counterpartObservation": {
+    "id": "gpt12x-012",
+    "sourceAgent": "gpt",
+    "value": 92500,
+    "priceBasis": "official",
+    "evidenceStatus": "single_source",
+    "sourceUrl": "https://www.marugotoclinic.jp/beauty.html",
+    "checkedAt": "2026-12-28T14:50:00+09:00"
+   },
+   "valueComparison": {
+    "pickleValue": 92500,
+    "counterpartValue": 92500,
+    "match": true,
+    "status": "numeric_match"
+   },
+   "pairStatus": "exact_key_cross_team_pair"
+  },
+  {
+   "pairId": "PBL-BST-20261229-PAIR-05",
+   "pairKey": "lpc_tenjin|price.7.5mg.4pens|7.5mg|4|None|clinic|unknown",
+   "exactKey": {
+    "clinicId": "lpc_tenjin",
+    "fieldName": "price.7.5mg.4pens",
+    "dose": "7.5mg",
+    "pens": 4,
+    "durationMonths": null,
+    "serviceType": "clinic",
+    "pickupPath": "unknown"
+   },
+   "keyComponentsAllEqual": true,
+   "pickleObservation": {
+    "id": "PBL-BST-20261229-F1-0042",
+    "value": 27000,
+    "priceBasis": "official_page",
+    "evidenceStatus": "single_source",
+    "sourceUrl": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/",
+    "checkedAt": "2026-12-29T21:11:16+09:00"
+   },
+   "counterpartObservation": {
+    "id": "gpt12x-006",
+    "sourceAgent": "gpt",
+    "value": 27000,
+    "priceBasis": "official",
+    "evidenceStatus": "consistent",
+    "sourceUrl": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/",
+    "checkedAt": "2026-12-28T14:50:00+09:00"
+   },
+   "valueComparison": {
+    "pickleValue": 27000,
+    "counterpartValue": 27000,
+    "match": true,
+    "status": "numeric_match"
+   },
+   "pairStatus": "exact_key_cross_team_pair"
+  },
+  {
+   "pairId": "PBL-BST-20261229-PAIR-06",
+   "pairKey": "lpc_tenjin|price.10mg.4pens|10mg|4|None|clinic|unknown",
+   "exactKey": {
+    "clinicId": "lpc_tenjin",
+    "fieldName": "price.10mg.4pens",
+    "dose": "10mg",
+    "pens": 4,
+    "durationMonths": null,
+    "serviceType": "clinic",
+    "pickupPath": "unknown"
+   },
+   "keyComponentsAllEqual": true,
+   "pickleObservation": {
+    "id": "PBL-BST-20261229-F1-0043",
+    "value": 33000,
+    "priceBasis": "official_page",
+    "evidenceStatus": "single_source",
+    "sourceUrl": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/",
+    "checkedAt": "2026-12-29T21:11:16+09:00"
+   },
+   "counterpartObservation": {
+    "id": "gpt12x-007",
+    "sourceAgent": "gpt",
+    "value": 33000,
+    "priceBasis": "official",
+    "evidenceStatus": "consistent",
+    "sourceUrl": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/",
+    "checkedAt": "2026-12-28T14:50:00+09:00"
+   },
+   "valueComparison": {
+    "pickleValue": 33000,
+    "counterpartValue": 33000,
+    "match": true,
+    "status": "numeric_match"
+   },
+   "pairStatus": "exact_key_cross_team_pair"
+  },
+  {
+   "pairId": "PBL-BST-20261229-PAIR-07",
+   "pairKey": "baba_totalcare|price.7.5mg.2pens|7.5mg|2|0|in_person|clinic_pickup",
+   "exactKey": {
+    "clinicId": "baba_totalcare",
+    "fieldName": "price.7.5mg.2pens",
+    "dose": "7.5mg",
+    "pens": 2,
+    "durationMonths": 0,
+    "serviceType": "in_person",
+    "pickupPath": "clinic_pickup"
+   },
+   "keyComponentsAllEqual": true,
+   "pickleObservation": {
+    "id": "PBL-BST-20261229-F1-0228",
+    "value": 12000,
+    "priceBasis": "official_page",
+    "evidenceStatus": "single_source",
+    "sourceUrl": "https://baba-totalcareclinic.com/private-practice/",
+    "checkedAt": "2026-12-29T21:11:07+09:00"
+   },
+   "counterpartObservation": {
+    "id": "gpt12x-009",
+    "sourceAgent": "gpt",
+    "value": 12000,
+    "priceBasis": "official",
+    "evidenceStatus": "single_source",
+    "sourceUrl": "https://baba-totalcareclinic.com/jiyu/",
+    "checkedAt": "2026-12-28T14:50:00+09:00"
+   },
+   "valueComparison": {
+    "pickleValue": 12000,
+    "counterpartValue": 12000,
+    "match": true,
+    "status": "numeric_match"
+   },
+   "pairStatus": "exact_key_cross_team_pair"
+  },
+  {
+   "pairId": "PBL-BST-20261229-PAIR-08",
+   "pairKey": "baba_totalcare|stock.10mg_plus|10mg+|None|None|None|None",
+   "exactKey": {
+    "clinicId": "baba_totalcare",
+    "fieldName": "stock.10mg_plus",
+    "dose": "10mg+",
+    "pens": null,
+    "durationMonths": null,
+    "serviceType": null,
+    "pickupPath": null
+   },
+   "keyComponentsAllEqual": true,
+   "pickleObservation": {
+    "id": "PBL-BST-20261229-F1-0229",
+    "value": "preconsultation_required_no_stock_displayed",
+    "priceBasis": "official_page",
+    "evidenceStatus": "single_source",
+    "sourceUrl": "https://baba-totalcareclinic.com/private-practice/",
+    "checkedAt": "2026-12-29T21:11:07+09:00"
+   },
+   "counterpartObservation": {
+    "id": "gpt12x-010",
+    "sourceAgent": "gpt",
+    "value": "preconsultation_required_no_stock_displayed",
+    "priceBasis": "official",
+    "evidenceStatus": "single_source",
+    "sourceUrl": "https://baba-totalcareclinic.com/jiyu/",
+    "checkedAt": "2026-12-28T14:50:00+09:00"
+   },
+   "valueComparison": {
+    "pickleValue": "preconsultation_required_no_stock_displayed",
+    "counterpartValue": "preconsultation_required_no_stock_displayed",
+    "match": true,
+    "status": "numeric_match"
+   },
+   "pairStatus": "exact_key_cross_team_pair"
+  },
+  {
+   "pairId": "PBL-BST-20261229-PAIR-09",
+   "pairKey": "koyomi_clinic|visitor.maxPrescriptionMonths|None|None|None|online|None",
+   "exactKey": {
+    "clinicId": "koyomi_clinic",
+    "fieldName": "visitor.maxPrescriptionMonths",
+    "dose": null,
+    "pens": null,
+    "durationMonths": null,
+    "serviceType": "online",
+    "pickupPath": null
+   },
+   "keyComponentsAllEqual": true,
+   "pickleObservation": {
+    "id": "PBL-BST-20261229-F1-0230",
+    "value": 1,
+    "priceBasis": "official_page",
+    "evidenceStatus": "single_source",
+    "sourceUrl": "https://koyomi-clinic.com/blogs/news/overseas-patients-prescription-period-202612",
+    "checkedAt": "2026-12-29T21:11:20+09:00"
+   },
+   "counterpartObservation": {
+    "id": "gpt12x-003",
+    "sourceAgent": "gpt",
+    "value": 1,
+    "priceBasis": "official",
+    "evidenceStatus": "consistent",
+    "sourceUrl": "https://koyomi-clinic.com/blogs/news/overseas-patients-prescription-period-202612",
+    "checkedAt": "2026-12-28T14:50:00+09:00"
+   },
+   "valueComparison": {
+    "pickleValue": 1,
+    "counterpartValue": 1,
+    "match": true,
+    "status": "numeric_match"
+   },
+   "pairStatus": "exact_key_cross_team_pair"
+  },
+  {
+   "pairId": "PBL-BST-20261229-PAIR-10",
+   "pairKey": "koyomi_clinic|orders.newOrders|all|None|None|None|None",
+   "exactKey": {
+    "clinicId": "koyomi_clinic",
+    "fieldName": "orders.newOrders",
+    "dose": "all",
+    "pens": null,
+    "durationMonths": null,
+    "serviceType": null,
+    "pickupPath": null
+   },
+   "keyComponentsAllEqual": true,
+   "pickleObservation": {
+    "id": "PBL-BST-20261229-F1-0231",
+    "value": "resumed_2026-12-14",
+    "priceBasis": "official_page",
+    "evidenceStatus": "single_source",
+    "sourceUrl": "https://koyomi-clinic.com/blogs/news/mounjaro-order-resume-202612",
+    "checkedAt": "2026-12-29T21:11:20+09:00"
+   },
+   "counterpartObservation": {
+    "id": "gpt12x-004",
+    "sourceAgent": "gpt",
+    "value": "resumed_2026-12-14",
+    "priceBasis": "official",
+    "evidenceStatus": "single_source",
+    "sourceUrl": "https://koyomi-clinic.com/blogs/news/mounjaro-order-resume-202612",
+    "checkedAt": "2026-12-28T14:50:00+09:00"
+   },
+   "valueComparison": {
+    "pickleValue": "resumed_2026-12-14",
+    "counterpartValue": "resumed_2026-12-14",
+    "match": true,
+    "status": "numeric_match"
+   },
+   "pairStatus": "exact_key_cross_team_pair"
+  },
+  {
+   "pairId": "PBL-BST-20261229-PAIR-11",
+   "pairKey": "koyomi_clinic|pickup.tsushimaDelivery|None|None|None|None|delivery",
+   "exactKey": {
+    "clinicId": "koyomi_clinic",
+    "fieldName": "pickup.tsushimaDelivery",
+    "dose": null,
+    "pens": null,
+    "durationMonths": null,
+    "serviceType": null,
+    "pickupPath": "delivery"
+   },
+   "keyComponentsAllEqual": true,
+   "pickleObservation": {
+    "id": "PBL-BST-20261229-F1-0232",
+    "value": "suspended",
+    "priceBasis": "official_page",
+    "evidenceStatus": "single_source",
+    "sourceUrl": "https://koyomi-clinic.com/blogs/news/mounjaro-order-resume-202612",
+    "checkedAt": "2026-12-29T21:11:20+09:00"
+   },
+   "counterpartObservation": {
+    "id": "gpt12x-005",
+    "sourceAgent": "gpt",
+    "value": "suspended",
+    "priceBasis": "official",
+    "evidenceStatus": "single_source",
+    "sourceUrl": "https://koyomi-clinic.com/blogs/news/mounjaro-order-resume-202612",
+    "checkedAt": "2026-12-28T14:50:00+09:00"
+   },
+   "valueComparison": {
+    "pickleValue": "suspended",
+    "counterpartValue": "suspended",
+    "match": true,
+    "status": "numeric_match"
+   },
+   "pairStatus": "exact_key_cross_team_pair"
+  },
+  {
+   "pairId": "PBL-BST-20261229-PAIR-12",
+   "pairKey": "lpc_tenjin|fee.certificate|7.5mg|12|3|None|None",
+   "exactKey": {
+    "clinicId": "lpc_tenjin",
+    "fieldName": "fee.certificate",
+    "dose": "7.5mg",
+    "pens": 12,
+    "durationMonths": 3,
+    "serviceType": null,
+    "pickupPath": null
+   },
+   "keyComponentsAllEqual": true,
+   "pickleObservation": {
+    "id": "PBL-BST-20261229-F1-0233",
+    "value": 3000,
+    "priceBasis": "official_page",
+    "evidenceStatus": "single_source",
+    "sourceUrl": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/",
+    "checkedAt": "2026-12-29T21:11:16+09:00"
+   },
+   "counterpartObservation": {
+    "id": "muse-2026-12-28-0930-lpc_tenjin-planA#certificateYen",
+    "sourceAgent": "muse",
+    "value": 3000,
+    "priceBasis": "official_page_crawl",
+    "evidenceStatus": "single_source",
+    "sourceUrl": "https://tenjin.lapis-clinic.com/ko/column/tirzepatide-news-consultation-policy/",
+    "checkedAt": "2026-12-28T09:29:00+09:00"
+   },
+   "valueComparison": {
+    "pickleValue": 3000,
+    "counterpartValue": 3000,
+    "match": true,
+    "status": "numeric_match"
+   },
+   "pairStatus": "exact_key_cross_team_pair"
+  },
+  {
+   "pairId": "PBL-BST-20261229-PAIR-13",
+   "pairKey": "lpc_tenjin|fee.certificate|10mg|12|3|None|None",
+   "exactKey": {
+    "clinicId": "lpc_tenjin",
+    "fieldName": "fee.certificate",
+    "dose": "10mg",
+    "pens": 12,
+    "durationMonths": 3,
+    "serviceType": null,
+    "pickupPath": null
+   },
+   "keyComponentsAllEqual": true,
+   "pickleObservation": {
+    "id": "PBL-BST-20261229-F1-0234",
+    "value": 3000,
+    "priceBasis": "official_page",
+    "evidenceStatus": "single_source",
+    "sourceUrl": "https://tenjin.lapis-clinic.com/news/medical-diet-price-revision-2026-09/",
+    "checkedAt": "2026-12-29T21:11:16+09:00"
+   },
+   "counterpartObservation": {
+    "id": "muse-2026-12-28-0930-lpc_tenjin-planB#certificateYen",
+    "sourceAgent": "muse",
+    "value": 3000,
+    "priceBasis": "official_page_crawl",
+    "evidenceStatus": "single_source",
+    "sourceUrl": "https://tenjin.lapis-clinic.com/ko/column/tirzepatide-news-consultation-policy/",
+    "checkedAt": "2026-12-28T09:29:00+09:00"
+   },
+   "valueComparison": {
+    "pickleValue": 3000,
+    "counterpartValue": 3000,
+    "match": true,
+    "status": "numeric_match"
+   },
+   "pairStatus": "exact_key_cross_team_pair"
+  },
+  {
+   "pairId": "PBL-BST-20261229-PAIR-14",
+   "pairKey": "ckk_online|fee.certificate|7.5mg|12|3|None|None",
+   "exactKey": {
+    "clinicId": "ckk_online",
+    "fieldName": "fee.certificate",
+    "dose": "7.5mg",
+    "pens": 12,
+    "durationMonths": 3,
+    "serviceType": null,
+    "pickupPath": null
+   },
+   "keyComponentsAllEqual": true,
+   "pickleObservation": {
+    "id": "PBL-BST-20261229-F1-0235",
+    "value": null,
+    "priceBasis": "none",
+    "evidenceStatus": "unverified",
+    "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=26",
+    "checkedAt": "2026-12-29T21:11:11+09:00"
+   },
+   "counterpartObservation": {
+    "id": "muse-2026-12-28-0930-ckk_online-planA#certificateYen",
+    "sourceAgent": "muse",
+    "value": null,
+    "priceBasis": "official_page_crawl",
+    "evidenceStatus": "unconfirmed",
+    "sourceUrl": null,
+    "checkedAt": "2026-12-28T09:29:00+09:00"
+   },
+   "valueComparison": {
+    "pickleValue": null,
+    "counterpartValue": null,
+    "match": false,
+    "status": "both_null_unverified"
+   },
+   "pairStatus": "exact_key_cross_team_pair"
+  },
+  {
+   "pairId": "PBL-BST-20261229-PAIR-15",
+   "pairKey": "ckk_online|fee.certificate|10mg|12|3|None|None",
+   "exactKey": {
+    "clinicId": "ckk_online",
+    "fieldName": "fee.certificate",
+    "dose": "10mg",
+    "pens": 12,
+    "durationMonths": 3,
+    "serviceType": null,
+    "pickupPath": null
+   },
+   "keyComponentsAllEqual": true,
+   "pickleObservation": {
+    "id": "PBL-BST-20261229-F1-0236",
+    "value": null,
+    "priceBasis": "none",
+    "evidenceStatus": "unverified",
+    "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=26",
+    "checkedAt": "2026-12-29T21:11:11+09:00"
+   },
+   "counterpartObservation": {
+    "id": "muse-2026-12-28-0930-ckk_online-planB#certificateYen",
+    "sourceAgent": "muse",
+    "value": null,
+    "priceBasis": "official_page_crawl",
+    "evidenceStatus": "unconfirmed",
+    "sourceUrl": null,
+    "checkedAt": "2026-12-28T09:29:00+09:00"
+   },
+   "valueComparison": {
+    "pickleValue": null,
+    "counterpartValue": null,
+    "match": false,
+    "status": "both_null_unverified"
+   },
+   "pairStatus": "exact_key_cross_team_pair"
+  },
+  {
+   "pairId": "PBL-BST-20261229-PAIR-16",
+   "pairKey": "ckk_online|fee.certificate|mixedC|12|3|None|None",
+   "exactKey": {
+    "clinicId": "ckk_online",
+    "fieldName": "fee.certificate",
+    "dose": "mixedC",
+    "pens": 12,
+    "durationMonths": 3,
+    "serviceType": null,
+    "pickupPath": null
+   },
+   "keyComponentsAllEqual": true,
+   "pickleObservation": {
+    "id": "PBL-BST-20261229-F1-0237",
+    "value": null,
+    "priceBasis": "none",
+    "evidenceStatus": "unverified",
+    "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=26",
+    "checkedAt": "2026-12-29T21:11:11+09:00"
+   },
+   "counterpartObservation": {
+    "id": "muse-2026-12-28-0930-ckk_online-planC#certificateYen",
+    "sourceAgent": "muse",
+    "value": null,
+    "priceBasis": "official_page_crawl",
+    "evidenceStatus": "unconfirmed",
+    "sourceUrl": null,
+    "checkedAt": "2026-12-28T09:29:00+09:00"
+   },
+   "valueComparison": {
+    "pickleValue": null,
+    "counterpartValue": null,
+    "match": false,
+    "status": "both_null_unverified"
+   },
+   "pairStatus": "exact_key_cross_team_pair"
+  },
+  {
+   "pairId": "PBL-BST-20261229-PAIR-17",
+   "pairKey": "mill_clinic_osaka|fee.certificate|7.5mg|12|3|None|None",
+   "exactKey": {
+    "clinicId": "mill_clinic_osaka",
+    "fieldName": "fee.certificate",
+    "dose": "7.5mg",
+    "pens": 12,
+    "durationMonths": 3,
+    "serviceType": null,
+    "pickupPath": null
+   },
+   "keyComponentsAllEqual": true,
+   "pickleObservation": {
+    "id": "PBL-BST-20261229-F1-0238",
+    "value": 0,
+    "priceBasis": "official_page",
+    "evidenceStatus": "single_source",
+    "sourceUrl": "https://milc.info/mnj/inbmnj/inbmnj-ko.html",
+    "checkedAt": "2026-12-29T21:11:14+09:00"
+   },
+   "counterpartObservation": {
+    "id": "muse-2026-12-28-0930-mill_clinic_osaka-planA#certificateYen",
+    "sourceAgent": "muse",
+    "value": null,
+    "priceBasis": "official_page_crawl",
+    "evidenceStatus": "unconfirmed",
+    "sourceUrl": null,
+    "checkedAt": "2026-12-28T09:29:00+09:00"
+   },
+   "valueComparison": {
+    "pickleValue": 0,
+    "counterpartValue": null,
+    "match": false,
+    "status": "pickle_value_only"
+   },
+   "pairStatus": "exact_key_cross_team_pair"
+  },
+  {
+   "pairId": "PBL-BST-20261229-PAIR-18",
+   "pairKey": "mill_clinic_osaka|fee.certificate|mixedC|12|3|None|None",
+   "exactKey": {
+    "clinicId": "mill_clinic_osaka",
+    "fieldName": "fee.certificate",
+    "dose": "mixedC",
+    "pens": 12,
+    "durationMonths": 3,
+    "serviceType": null,
+    "pickupPath": null
+   },
+   "keyComponentsAllEqual": true,
+   "pickleObservation": {
+    "id": "PBL-BST-20261229-F1-0239",
+    "value": 0,
+    "priceBasis": "official_page",
+    "evidenceStatus": "single_source",
+    "sourceUrl": "https://milc.info/mnj/inbmnj/inbmnj-ko.html",
+    "checkedAt": "2026-12-29T21:11:14+09:00"
+   },
+   "counterpartObservation": {
+    "id": "muse-2026-12-28-0930-mill_clinic_osaka-planC#certificateYen",
+    "sourceAgent": "muse",
+    "value": null,
+    "priceBasis": "official_page_crawl",
+    "evidenceStatus": "unconfirmed",
+    "sourceUrl": null,
+    "checkedAt": "2026-12-28T09:29:00+09:00"
+   },
+   "valueComparison": {
+    "pickleValue": 0,
+    "counterpartValue": null,
+    "match": false,
+    "status": "pickle_value_only"
+   },
+   "pairStatus": "exact_key_cross_team_pair"
+  }
+ ]
+}
