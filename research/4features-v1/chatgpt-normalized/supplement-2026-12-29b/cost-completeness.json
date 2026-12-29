@@ -1,0 +1,1037 @@
+{
+  "schemaVersion": "1.2.0",
+  "sourceAgent": "chatgpt",
+  "checkedAt": "2026-12-29T11:55:14+09:00",
+  "recordCount": 64,
+  "summary": {
+    "complete": 0,
+    "partial": 10,
+    "unpriced": 0
+  },
+  "records": [
+    {
+      "recordId": "c1",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "hiro_clinic",
+      "scenarioId": "A",
+      "costType": "medicine",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "verified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c2",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "hiro_clinic",
+      "scenarioId": "A",
+      "costType": "consultation",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c3",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "hiro_clinic",
+      "scenarioId": "A",
+      "costType": "internationalTransport",
+      "required": true,
+      "amount": null,
+      "currency": "KRW",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c4",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "hiro_clinic",
+      "scenarioId": "A",
+      "costType": "koreaLocalTransport",
+      "required": true,
+      "amount": null,
+      "currency": "KRW",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c5",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "hiro_clinic",
+      "scenarioId": "A",
+      "costType": "japanLocalTransport",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c6",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "hiro_clinic",
+      "scenarioId": "A",
+      "costType": "delivery",
+      "required": false,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c7",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "hiro_clinic",
+      "scenarioId": "A",
+      "costType": "lodging",
+      "required": false,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c8",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "hiro_clinic",
+      "scenarioId": "A",
+      "costType": "taxAndPaymentFee",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c9",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "hiro_clinic",
+      "scenarioId": "B",
+      "costType": "medicine",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "verified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c10",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "hiro_clinic",
+      "scenarioId": "B",
+      "costType": "consultation",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c11",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "hiro_clinic",
+      "scenarioId": "B",
+      "costType": "internationalTransport",
+      "required": true,
+      "amount": null,
+      "currency": "KRW",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c12",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "hiro_clinic",
+      "scenarioId": "B",
+      "costType": "koreaLocalTransport",
+      "required": true,
+      "amount": null,
+      "currency": "KRW",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c13",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "hiro_clinic",
+      "scenarioId": "B",
+      "costType": "japanLocalTransport",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c14",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "hiro_clinic",
+      "scenarioId": "B",
+      "costType": "delivery",
+      "required": false,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c15",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "hiro_clinic",
+      "scenarioId": "B",
+      "costType": "lodging",
+      "required": false,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c16",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "hiro_clinic",
+      "scenarioId": "B",
+      "costType": "taxAndPaymentFee",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c17",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "okachi_clinic",
+      "scenarioId": "A",
+      "costType": "medicine",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "verified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c18",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "okachi_clinic",
+      "scenarioId": "A",
+      "costType": "consultation",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c19",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "okachi_clinic",
+      "scenarioId": "A",
+      "costType": "internationalTransport",
+      "required": true,
+      "amount": null,
+      "currency": "KRW",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c20",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "okachi_clinic",
+      "scenarioId": "A",
+      "costType": "koreaLocalTransport",
+      "required": true,
+      "amount": null,
+      "currency": "KRW",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c21",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "okachi_clinic",
+      "scenarioId": "A",
+      "costType": "japanLocalTransport",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c22",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "okachi_clinic",
+      "scenarioId": "A",
+      "costType": "delivery",
+      "required": false,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c23",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "okachi_clinic",
+      "scenarioId": "A",
+      "costType": "lodging",
+      "required": false,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c24",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "okachi_clinic",
+      "scenarioId": "A",
+      "costType": "taxAndPaymentFee",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c25",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "okachi_clinic",
+      "scenarioId": "B",
+      "costType": "medicine",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "verified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c26",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "okachi_clinic",
+      "scenarioId": "B",
+      "costType": "consultation",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c27",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "okachi_clinic",
+      "scenarioId": "B",
+      "costType": "internationalTransport",
+      "required": true,
+      "amount": null,
+      "currency": "KRW",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c28",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "okachi_clinic",
+      "scenarioId": "B",
+      "costType": "koreaLocalTransport",
+      "required": true,
+      "amount": null,
+      "currency": "KRW",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c29",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "okachi_clinic",
+      "scenarioId": "B",
+      "costType": "japanLocalTransport",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c30",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "okachi_clinic",
+      "scenarioId": "B",
+      "costType": "delivery",
+      "required": false,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c31",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "okachi_clinic",
+      "scenarioId": "B",
+      "costType": "lodging",
+      "required": false,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c32",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "okachi_clinic",
+      "scenarioId": "B",
+      "costType": "taxAndPaymentFee",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c33",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "mil_clinic_osaka",
+      "scenarioId": "A",
+      "costType": "medicine",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "verified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c34",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "mil_clinic_osaka",
+      "scenarioId": "A",
+      "costType": "consultation",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c35",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "mil_clinic_osaka",
+      "scenarioId": "A",
+      "costType": "internationalTransport",
+      "required": true,
+      "amount": null,
+      "currency": "KRW",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c36",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "mil_clinic_osaka",
+      "scenarioId": "A",
+      "costType": "koreaLocalTransport",
+      "required": true,
+      "amount": null,
+      "currency": "KRW",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c37",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "mil_clinic_osaka",
+      "scenarioId": "A",
+      "costType": "japanLocalTransport",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c38",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "mil_clinic_osaka",
+      "scenarioId": "A",
+      "costType": "delivery",
+      "required": false,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c39",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "mil_clinic_osaka",
+      "scenarioId": "A",
+      "costType": "lodging",
+      "required": false,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c40",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "mil_clinic_osaka",
+      "scenarioId": "A",
+      "costType": "taxAndPaymentFee",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c41",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "mil_clinic_osaka",
+      "scenarioId": "B",
+      "costType": "medicine",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "verified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c42",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "mil_clinic_osaka",
+      "scenarioId": "B",
+      "costType": "consultation",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c43",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "mil_clinic_osaka",
+      "scenarioId": "B",
+      "costType": "internationalTransport",
+      "required": true,
+      "amount": null,
+      "currency": "KRW",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c44",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "mil_clinic_osaka",
+      "scenarioId": "B",
+      "costType": "koreaLocalTransport",
+      "required": true,
+      "amount": null,
+      "currency": "KRW",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c45",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "mil_clinic_osaka",
+      "scenarioId": "B",
+      "costType": "japanLocalTransport",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c46",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "mil_clinic_osaka",
+      "scenarioId": "B",
+      "costType": "delivery",
+      "required": false,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c47",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "mil_clinic_osaka",
+      "scenarioId": "B",
+      "costType": "lodging",
+      "required": false,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c48",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "mil_clinic_osaka",
+      "scenarioId": "B",
+      "costType": "taxAndPaymentFee",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c49",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "sharecli_online",
+      "scenarioId": "A",
+      "costType": "medicine",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "verified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c50",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "sharecli_online",
+      "scenarioId": "A",
+      "costType": "consultation",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c51",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "sharecli_online",
+      "scenarioId": "A",
+      "costType": "internationalTransport",
+      "required": true,
+      "amount": null,
+      "currency": "KRW",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c52",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "sharecli_online",
+      "scenarioId": "A",
+      "costType": "koreaLocalTransport",
+      "required": true,
+      "amount": null,
+      "currency": "KRW",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c53",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "sharecli_online",
+      "scenarioId": "A",
+      "costType": "japanLocalTransport",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c54",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "sharecli_online",
+      "scenarioId": "A",
+      "costType": "delivery",
+      "required": false,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c55",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "sharecli_online",
+      "scenarioId": "A",
+      "costType": "lodging",
+      "required": false,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c56",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "sharecli_online",
+      "scenarioId": "A",
+      "costType": "taxAndPaymentFee",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c57",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "revios_umeda",
+      "scenarioId": "A",
+      "costType": "medicine",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "verified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c58",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "revios_umeda",
+      "scenarioId": "A",
+      "costType": "consultation",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c59",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "revios_umeda",
+      "scenarioId": "A",
+      "costType": "internationalTransport",
+      "required": true,
+      "amount": null,
+      "currency": "KRW",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c60",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "revios_umeda",
+      "scenarioId": "A",
+      "costType": "koreaLocalTransport",
+      "required": true,
+      "amount": null,
+      "currency": "KRW",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c61",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "revios_umeda",
+      "scenarioId": "A",
+      "costType": "japanLocalTransport",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c62",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "revios_umeda",
+      "scenarioId": "A",
+      "costType": "delivery",
+      "required": false,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c63",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "revios_umeda",
+      "scenarioId": "A",
+      "costType": "lodging",
+      "required": false,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    },
+    {
+      "recordId": "c64",
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-29T11:55:14+09:00",
+      "clinicId": "revios_umeda",
+      "scenarioId": "A",
+      "costType": "taxAndPaymentFee",
+      "required": true,
+      "amount": null,
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": null,
+      "notes": [
+        "동일 날짜 왕복 운임·국내/현지 이동·예약 조건 미확인. 완전 총액 산정 불가."
+      ]
+    }
+  ]
+}
