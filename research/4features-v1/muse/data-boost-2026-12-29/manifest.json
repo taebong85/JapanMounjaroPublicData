@@ -1,50 +1,63 @@
 {
   "runId": "2026-12-29-4features-data-boost-01",
-  "generatedAt": "2026-12-29T21:08:00+09:00",
-  "fileCount": 7,
-  "totalFileCount": 8,
-  "totalBytes": 125788,
+  "supplementVersion": "v1.1",
+  "generatedAt": "2026-12-29T21:18:29+09:00",
+  "fileCount": 9,
+  "totalFileCount": 10,
+  "totalBytes": 391586,
   "files": [
     {
-      "path": "research/4features-v1/muse/data-boost-2026-12-29/blockers.md",
-      "bytes": 494,
-      "sha256": "e36ee68590900f6c84794e5eb9a9f312b9be122e46c2a69d2cf67020bb91c2a8",
-      "recordCount": null
-    },
-    {
-      "path": "research/4features-v1/muse/data-boost-2026-12-29/clinic-scenarios.json",
-      "bytes": 22000,
-      "sha256": "fac7470a1e1048d33c4ce869973f42ae9892074406043cf3da3a7c86e30db0e0",
-      "recordCount": 18
-    },
-    {
       "path": "research/4features-v1/muse/data-boost-2026-12-29/corridors.json",
-      "bytes": 60228,
-      "sha256": "5d7fc13bbe8dd814a6c8febc1522f9a401f8e13c082b850bc83ccaf3a17c8f70",
+      "bytes": 190203,
+      "sha256": "99d9f633a6912bb1f6dd6509c3981428cae807e9d5c1db2ef3adb77ae519acab",
       "recordCount": 49
     },
     {
+      "path": "research/4features-v1/muse/data-boost-2026-12-29/route-candidates.json",
+      "bytes": 116536,
+      "sha256": "5bf8b6dbbfa2c34db83b131e433bb0f85c185460257b4457a0ecf4db026ff9c3",
+      "recordCount": 18
+    },
+    {
+      "path": "research/4features-v1/muse/data-boost-2026-12-29/clinic-scenarios.json",
+      "bytes": 439,
+      "sha256": "3e37a215f3e6eba55b1cba5c62f812cf81dd97f1e265d5fa23e4f03b1f40e5ca",
+      "recordCount": 0
+    },
+    {
       "path": "research/4features-v1/muse/data-boost-2026-12-29/price-stages.json",
-      "bytes": 33212,
-      "sha256": "821e6034aa4f8a12f7e4a2c284972d1bc9644b1016c5e69b05f6fcde4e17e98b",
+      "bytes": 66280,
+      "sha256": "f62e32177baad3fd46df4e97cb32811ce9290a9cfe806daa15cc6445c1d608cd",
       "recordCount": 20
     },
     {
       "path": "research/4features-v1/muse/data-boost-2026-12-29/route-source-inventory.json",
-      "bytes": 9168,
-      "sha256": "13b8fe4c5787e49eb85c07cfc0c5678b742a01dc28721b7b823eed23d61f5da4",
-      "recordCount": 0
+      "bytes": 11511,
+      "sha256": "3e905ba2f3ec70e72680603d6f1658bc6147674ffaa52c74d4c30c82372b9881",
+      "recordCount": null
+    },
+    {
+      "path": "research/4features-v1/muse/data-boost-2026-12-29/change-records.json",
+      "bytes": 3325,
+      "sha256": "716219a20ed295ce1f2445d8a401821d519a79f096349a43c61b8c639cc6e577",
+      "recordCount": 8
     },
     {
       "path": "research/4features-v1/muse/data-boost-2026-12-29/summary.json",
-      "bytes": 390,
-      "sha256": "8654c76bc1648399137d8192e8badb5a5ea22693f603f5f3efb23da7eea99147",
-      "recordCount": 0
+      "bytes": 984,
+      "sha256": "e512def5fd6cc080dd71c9b297533aebe51e1edda560f3e2e4ccdbbff61c6631",
+      "recordCount": null
     },
     {
       "path": "research/4features-v1/muse/data-boost-2026-12-29/summary.md",
-      "bytes": 296,
-      "sha256": "6e7ce548b0dc421ca0243199cb25ead9048ec6656819adefac129a0e4ee77b31",
+      "bytes": 1524,
+      "sha256": "c0844183b43633059151b1499c33417bb7bcf3d2e40b05fe60afcc08c802905f",
+      "recordCount": null
+    },
+    {
+      "path": "research/4features-v1/muse/data-boost-2026-12-29/blockers.md",
+      "bytes": 784,
+      "sha256": "50f959f8d52e9f9faac11e33f7c73b99ee66df2b0e9810bdaf45d4e6fcbb9d94",
       "recordCount": null
     }
   ]

@@ -236,5 +236,47 @@
       "verificationStatus": "unverified",
       "notes": "팬스타 오사카 노선이 여행기간 대부분 운휴라 세부 구간 미조사, 필요 시 별도 확인"
     }
-  ]
+  ],
+  "supplementVersion": "v1.1",
+  "checkedAt": "2026-12-29T21:18:29+09:00",
+  "returnMissingClassificationCounts": {
+    "official_recheck_possible_date_specific": 16,
+    "suspended_or_discontinued_no_return": 2,
+    "historical_unverified_date_not_specific": 7,
+    "return_present": 6
+  },
+  "officialSourcesAdded": [
+    {
+      "topic": "씨플라워 운휴 2027-03-03~03-17",
+      "sourceUrl": "https://www.daea.com/board/view/schedule?idx=37",
+      "evidenceLevel": "official_url_cited_by_secondary; direct_fetch_failed_2026-12-29",
+      "status": "2027-03-03 unavailable; 2027-03-02 conflicting (3/2 vs 3/3 start)"
+    },
+    {
+      "topic": "팬스타 미라클 운휴 한국 공식",
+      "sourceUrl": "https://panstarcruise.com/support/notice/321",
+      "evidenceLevel": "official_direct",
+      "status": "dock 2027-02-11~03-02, resume 2027-03-03 planned, changeable"
+    },
+    {
+      "topic": "팬스타 미라클 점검 일본 공식",
+      "sourceUrl": "https://www.panstar.jp/",
+      "evidenceLevel": "official_direct",
+      "status": "inspection 2027-02-11~03-03; conflicting with Korean notice on 03-03"
+    },
+    {
+      "topic": "퀸비틀 사업 철수",
+      "sourceUrl": "https://www.jrkyushu.co.jp/news/__icsFiles/afieldfile/2024/12/23/241223_notification_jr_kyushu_jet_ferry.pdf",
+      "evidenceLevel": "official_search_result",
+      "status": "discontinued, unavailable in travel window"
+    },
+    {
+      "topic": "뉴카멜리아 하카타 야간편",
+      "sourceUrl": "https://www.camellia-line.co.jp/news_post/%e5%8d%9a%e5%a4%9a%e7%99%ba%e5%a4%9c%e9%96%93%e4%be%bf%e8%bf%bd%e5%8a%a0%e9%81%8b%e8%88%aa%e6%b1%ba%e5%ae%9a%ef%bc%8f%ed%95%98%ec%b9%b4%ed%83%80%eb%b0%9c-%ec%95%bc%ea%b0%84-3/",
+      "evidenceLevel": "official_direct",
+      "status": "2027-02-13/02-20 Hakata night sailing; supports no Busan departure same day / no Hakata day departure next day"
+    }
+  ],
+  "flightOfficialEvidenceNote": "공항 공식표는 근일/월간 범위만 공개. 날짜별 공식 예약화면 미확인으로 항공 12건 전부 route_candidate, dateSpecificVerified 0건.",
+  "lodgingOfficialEvidenceNote": "APA 3곳 공식 페이지에서 빈 냉장고와 통상요금 확인. 도요코인 3곳은 공식 페이지 텍스트에서 냉장고·요금 미확인, 호텔 제공 리스팅 근거 유지."
 }
