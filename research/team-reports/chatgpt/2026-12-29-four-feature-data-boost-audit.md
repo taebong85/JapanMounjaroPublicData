@@ -120,8 +120,56 @@ GPT 기존 F4 8행은 advertised_only 4, derived_not_official_package 2, unprice
 
 ## 7. 보존·데이터 무결성·개인정보
 
-GPT 전용 `data/archive/chatgpt/part-08.json`에 researchHistory 1건과 sourceHistory 15건을 append했다. 기존 archive part는 덮어쓰지 않았다. 신규 archive 파일은 12,578 bytes이며 SHA-256 `9a7f51727cea48bfd5c12f2775cc5d97dc2acb1b3966b8e565453e470564ab04`; 표준 `abc` 테스트 벡터 통과 후 계산했다. manifest는 fileCount 58, totalBytes 17,595,329로 갱신했다.
+GPT 전용 `data/archive/chatgpt/part-08.json`에 researchHistory 1건과 sourceHistory 15건을 append했다. 기존 archive part는 덮어쓰지 않았다. 신규 archive 파일은 17,853 bytes이며 SHA-256 `0d36585d83236ca95092d776a11412c62bf7aee8a7635a6bdd590a2b2bfbbcaf`; 표준 `abc` 테스트 벡터 통과 후 계산했다. manifest는 fileCount 58, totalBytes 17,600,604로 갱신했다.
 
 예약번호, PIN, 개인 연락처, 진료기록, 영수증, 결제정보, API key/token은 공개 저장소에 저장하지 않았다. CI는 실행하지 않았으며 PASS로 주장하지 않는다.
 
 Pickle/Muse namespace, canonical data, main, 앱/loader/UI, APK는 수정하지 않았다. 최종 채택·통합·main 병합·앱 반영은 총괄 승인 사항으로 남긴다.
+
+
+## 부록 A — F2 우선 20개 개별 감사
+
+| 시나리오 | 비용유형 | Pickle 관측 | Muse 관측 | 감사 blocker |
+|---|---|---:|---:|---|
+| baba_totalcare|A | internationalTransport | 293500 KRW | 290388 KRW | Route/date/flight/listing URL or return segment mismatch |
+| baba_totalcare|A | koreaLocalTransport | 12600 KRW | 11700 KRW | Origin and included local transit segments not normalized |
+| lpc_tenjin|A | internationalTransport | 293500 KRW | 290388 KRW | Route/date/flight/listing URL or return segment mismatch |
+| lpc_tenjin|A | koreaLocalTransport | 12600 KRW | 11700 KRW | Origin and included local transit segments not normalized |
+| lpc_tenjin|B | internationalTransport | 293500 KRW | 290388 KRW | Route/date/flight/listing URL or return segment mismatch |
+| lpc_tenjin|B | koreaLocalTransport | 12600 KRW | 11700 KRW | Origin and included local transit segments not normalized |
+| mill_clinic_osaka|A | internationalTransport | 268200 KRW | 303200 KRW | Route/date/flight/listing URL or return segment mismatch |
+| mill_clinic_osaka|A | koreaLocalTransport | 12600 KRW | 11700 KRW | Origin and included local transit segments not normalized |
+| mill_clinic_osaka|C | internationalTransport | 268200 KRW | 303200 KRW | Route/date/flight/listing URL or return segment mismatch |
+| mill_clinic_osaka|C | koreaLocalTransport | 12600 KRW | 11700 KRW | Origin and included local transit segments not normalized |
+| slim_clinic@slim_nagoya|B | internationalTransport | 268200 KRW | 250300 KRW | Route/date/flight/listing URL or return segment mismatch |
+| slim_clinic@slim_nagoya|B | japanLocalTransport | 1940 JPY | 1960 JPY | KIX-Nankai Osaka transport was assigned to Nagoya branch |
+| slim_clinic@slim_nagoya|B | koreaLocalTransport | 12600 KRW | 11700 KRW | Origin and included local transit segments not normalized |
+| slim_clinic@slim_nagoya|C | internationalTransport | 268200 KRW | 250300 KRW | Route/date/flight/listing URL or return segment mismatch |
+| slim_clinic@slim_nagoya|C | japanLocalTransport | 1940 JPY | 1960 JPY | KIX-Nankai Osaka transport was assigned to Nagoya branch |
+| slim_clinic@slim_nagoya|C | koreaLocalTransport | 12600 KRW | 11700 KRW | Origin and included local transit segments not normalized |
+| slim_clinic@slim_osaka|B | internationalTransport | 268200 KRW | 303200 KRW | Route/date/flight/listing URL or return segment mismatch |
+| slim_clinic@slim_osaka|B | koreaLocalTransport | 12600 KRW | 11700 KRW | Origin and included local transit segments not normalized |
+| slim_clinic@slim_osaka|C | internationalTransport | 268200 KRW | 303200 KRW | Route/date/flight/listing URL or return segment mismatch |
+| slim_clinic@slim_osaka|C | koreaLocalTransport | 12600 KRW | 11700 KRW | Origin and included local transit segments not normalized |
+
+20개 모두 동일 예약·동일 출발지·동일 날짜·동일 구간이라고 입증되지 않았다. 따라서 금액차이로 최종 최저가 순위를 조정하지 않는다.
+
+## 부록 B — F3 trip crosswalk 15개 개별 감사
+
+| 시나리오 | 기존 상태 | Pickle 도시/관문 | Muse 진료도시/배송지 | blocker |
+|---|---|---|---|---|
+| baba_totalcare|A | same_city_legacy_vs_dated_listing | 후쿠오카/FUK | ?/? | Muse route is 2026-12-25 carry-forward without confirmed return time; Pickle uses a 2027-03-03 dated listing with missing return time. Not the same booked round trip. |
+| ckk_online|A | delivery_destination_unverified | 도쿄/NRT | Tokyo/Tsushima | Muse's candidate destination is Tsushima, not provider location. Pickle city travel evidence does not prove delivery/pickup at Tsushima. |
+| ckk_online|B | delivery_destination_unverified | 도쿄/NRT | Tokyo/Tsushima | Muse's candidate destination is Tsushima, not provider location. Pickle city travel evidence does not prove delivery/pickup at Tsushima. |
+| ckk_online|C | delivery_destination_unverified | 도쿄/NRT | Tokyo/Tsushima | Muse's candidate destination is Tsushima, not provider location. Pickle city travel evidence does not prove delivery/pickup at Tsushima. |
+| lpc_tenjin|A | same_city_legacy_vs_dated_listing | 후쿠오카/FUK | ?/? | Muse route is 2026-12-25 carry-forward without confirmed return time; Pickle uses a 2027-03-03 dated listing with missing return time. Not the same booked round trip. |
+| lpc_tenjin|B | same_city_legacy_vs_dated_listing | 후쿠오카/FUK | ?/? | Muse route is 2026-12-25 carry-forward without confirmed return time; Pickle uses a 2027-03-03 dated listing with missing return time. Not the same booked round trip. |
+| marugoto_beauty|A | delivery_destination_unverified | 도쿄/NRT | Tokyo/Tsushima | Muse's candidate destination is Tsushima, not provider location. Pickle city travel evidence does not prove delivery/pickup at Tsushima. |
+| marugoto_beauty|B | delivery_destination_unverified | 도쿄/NRT | Tokyo/Tsushima | Muse's candidate destination is Tsushima, not provider location. Pickle city travel evidence does not prove delivery/pickup at Tsushima. |
+| marugoto_beauty|C | delivery_destination_unverified | 도쿄/NRT | Tokyo/Tsushima | Muse's candidate destination is Tsushima, not provider location. Pickle city travel evidence does not prove delivery/pickup at Tsushima. |
+| mill_clinic_osaka|A | same_city_different_itinerary | 오사카/KIX | ?/? | Both relate to Osaka/KIX but return times/flight observations and price snapshots differ (e.g. Muse 18:10 vs Pickle 18:00). Separate itinerary records. |
+| mill_clinic_osaka|C | same_city_different_itinerary | 오사카/KIX | ?/? | Both relate to Osaka/KIX but return times/flight observations and price snapshots differ (e.g. Muse 18:10 vs Pickle 18:00). Separate itinerary records. |
+| slim_clinic@slim_nagoya|B | branch_location_mismatch | 오사카/KIX | ?/? | Pickle chain-level route is Osaka/KIX; Muse branch is Nagoya. Never transfer Osaka route evidence to Nagoya. |
+| slim_clinic@slim_nagoya|C | branch_location_mismatch | 오사카/KIX | ?/? | Pickle chain-level route is Osaka/KIX; Muse branch is Nagoya. Never transfer Osaka route evidence to Nagoya. |
+| slim_clinic@slim_osaka|B | same_city_different_itinerary | 오사카/KIX | ?/? | Both relate to Osaka/KIX but return times/flight observations and price snapshots differ (e.g. Muse 18:10 vs Pickle 18:00). Separate itinerary records. |
+| slim_clinic@slim_osaka|C | same_city_different_itinerary | 오사카/KIX | ?/? | Both relate to Osaka/KIX but return times/flight observations and price snapshots differ (e.g. Muse 18:10 vs Pickle 18:00). Separate itinerary records. |
