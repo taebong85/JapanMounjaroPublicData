@@ -196,7 +196,7 @@
       "totalParts": 8,
       "recordCount": 14,
       "bytes": 13450,
-      "sha256": "c4273661299b77201cab17c108e348cca58f791870fd5e91a49e084dc1f102d8b"
+      "sha256": "c4273661299b77201cab17c108c98e766ea4fda776989f05b98e0f5c0e22db0f"
     },
     {
       "path": "data/archive/chatgpt/part-02.json",
@@ -244,7 +244,7 @@
       "totalParts": 8,
       "recordCount": 13,
       "bytes": 17785,
-      "sha256": "0648960c026e5f48efc01b8c3a0b4cea4c4651529981c3d53ffc3007d4e1ea9d"
+      "sha256": "e197b80bb54a765b9519e085f67cc011207a8ce53fa9e1d874bd9fa8ca13641b"
     },
     {
       "path": "data/archive/chatgpt/part-06.json",
@@ -256,7 +256,7 @@
       "totalParts": 8,
       "recordCount": 22,
       "bytes": 41494,
-      "sha256": "0ec64369967d8780e736cf412cb15c42e8ca766e38b4a48f4db57bac3fa598e6"
+      "sha256": "6f9fac48ab2b378030002083c76d5c81c71a1a04f689ccc542ba38a79a532178"
     },
     {
       "path": "data/archive/lodgingLodgingBackfill2026_12_24.json",
@@ -740,7 +740,7 @@
       "totalParts": 8,
       "recordCount": 14,
       "bytes": 32943,
-      "sha256": "29f12702da0fec5647ed1a1d3b27512ada996e9b6c7cd32c641614be3105d3f0"
+      "sha256": "14304822eea6a296b75a0d1cfcf3602659d99bc5cc78cfed96a93f64b074d5e5"
     },
     {
       "path": "data/four-features/ai-observations/part-01.json",
