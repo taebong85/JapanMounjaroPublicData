@@ -1,0 +1,13 @@
+{
+  "runId": "2026-12-29-4features-data-boost-01",
+  "checkedAt": "2026-12-29T21:08:00+09:00",
+  "existingCorridorsAudited": 31,
+  "returnDepartureMissing": 25,
+  "newRoundTripRoutes": 18,
+  "flightRoutes": 12,
+  "ferryRoutes": 6,
+  "priceStages": 20,
+  "checkoutPriceVerified": 0,
+  "actuallyBookableVerified": 0,
+  "notes": "All checkoutPrice null with reason; no login/booking/payment"
+}

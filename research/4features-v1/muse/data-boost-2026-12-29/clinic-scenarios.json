@@ -1,0 +1,725 @@
+{
+  "checkedAt": "2026-12-29T21:08:00+09:00",
+  "records": [
+    {
+      "id": "muse-boost-scenario-01",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "recordType": "clinic_scenario",
+      "clinicId": null,
+      "clinicName": null,
+      "scenarioId": null,
+      "tripType": null,
+      "transportMode": "flight",
+      "corridorId": "muse-flight---01",
+      "verdict": "pending",
+      "arithmeticFeasible": null,
+      "actuallyBookable": "unverified",
+      "visitorEligibility": "unverified",
+      "clinicHoursKnown": false,
+      "clinicHoursText": null,
+      "segments": [
+        {
+          "flightNumber": "KE2101",
+          "departureTimeLocal": "09:00",
+          "arrivalTimeLocal": "11:05",
+          "operatingDays": "daily (source)",
+          "terminals": {
+            "departure": "I (unverified for this flight)",
+            "arrival": "3 (unverified for this flight)"
+          }
+        },
+        {
+          "flightNumber": "KE2104",
+          "departureTimeLocal": "19:50",
+          "arrivalTimeLocal": "22:25",
+          "operatingDays": "daily (source)",
+          "terminals": {
+            "departure": "3 (unverified for this flight)",
+            "arrival": "I (unverified for this flight)"
+          }
+        }
+      ],
+      "blockers": [
+        "clinic hours/visitor eligibility/stock not re-verified in this boost",
+        "checkout fare unverified"
+      ],
+      "assumptions": [],
+      "checkedAt": "2026-12-29T21:08:00+09:00",
+      "sourceUrl": null,
+      "notes": "Route-level scenario; clinic linkage pending"
+    },
+    {
+      "id": "muse-boost-scenario-02",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "recordType": "clinic_scenario",
+      "clinicId": null,
+      "clinicName": null,
+      "scenarioId": null,
+      "tripType": null,
+      "transportMode": "flight",
+      "corridorId": "muse-flight---02",
+      "verdict": "pending",
+      "arithmeticFeasible": null,
+      "actuallyBookable": "unverified",
+      "visitorEligibility": "unverified",
+      "clinicHoursKnown": false,
+      "clinicHoursText": null,
+      "segments": [
+        {
+          "flightNumber": "KE2115",
+          "departureTimeLocal": "07:55",
+          "arrivalTimeLocal": "09:45",
+          "operatingDays": "daily (source)",
+          "terminals": null
+        },
+        {
+          "flightNumber": "KE2120",
+          "departureTimeLocal": "19:55",
+          "arrivalTimeLocal": "21:55",
+          "operatingDays": "daily (source)",
+          "terminals": null
+        }
+      ],
+      "blockers": [
+        "clinic hours/visitor eligibility/stock not re-verified in this boost",
+        "checkout fare unverified"
+      ],
+      "assumptions": [],
+      "checkedAt": "2026-12-29T21:08:00+09:00",
+      "sourceUrl": null,
+      "notes": "Route-level scenario; clinic linkage pending"
+    },
+    {
+      "id": "muse-boost-scenario-03",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "recordType": "clinic_scenario",
+      "clinicId": null,
+      "clinicName": null,
+      "scenarioId": null,
+      "tripType": null,
+      "transportMode": "flight",
+      "corridorId": "muse-flight---03",
+      "verdict": "pending",
+      "arithmeticFeasible": null,
+      "actuallyBookable": "unverified",
+      "visitorEligibility": "unverified",
+      "clinicHoursKnown": false,
+      "clinicHoursText": null,
+      "segments": [
+        {
+          "flightNumber": "KE787",
+          "departureTimeLocal": "07:45",
+          "arrivalTimeLocal": "09:15",
+          "operatingDays": "daily (source)",
+          "terminals": {
+            "departure": "2 (unverified for this flight)",
+            "arrival": "I (unverified for this flight)"
+          }
+        },
+        {
+          "flightNumber": "KE782",
+          "departureTimeLocal": "21:05",
+          "arrivalTimeLocal": "22:35",
+          "operatingDays": "daily (source)",
+          "terminals": {
+            "departure": "I (unverified)",
+            "arrival": "2 (unverified)"
+          }
+        }
+      ],
+      "blockers": [
+        "clinic hours/visitor eligibility/stock not re-verified in this boost",
+        "checkout fare unverified"
+      ],
+      "assumptions": [],
+      "checkedAt": "2026-12-29T21:08:00+09:00",
+      "sourceUrl": null,
+      "notes": "Route-level scenario; clinic linkage pending"
+    },
+    {
+      "id": "muse-boost-scenario-04",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "recordType": "clinic_scenario",
+      "clinicId": null,
+      "clinicName": null,
+      "scenarioId": null,
+      "tripType": null,
+      "transportMode": "flight",
+      "corridorId": "muse-flight---04",
+      "verdict": "pending",
+      "arithmeticFeasible": null,
+      "actuallyBookable": "unverified",
+      "visitorEligibility": "unverified",
+      "clinicHoursKnown": false,
+      "clinicHoursText": null,
+      "segments": [
+        {
+          "flightNumber": "KE729",
+          "departureTimeLocal": "07:20",
+          "arrivalTimeLocal": "09:15",
+          "operatingDays": "daily / 7x weekly (source)",
+          "terminals": {
+            "departure": "2",
+            "arrival": "1"
+          }
+        },
+        {
+          "flightNumber": "KE730",
+          "departureTimeLocal": "10:30",
+          "arrivalTimeLocal": "12:35",
+          "operatingDays": "daily / 7x weekly (source)",
+          "terminals": null
+        }
+      ],
+      "blockers": [
+        "clinic hours/visitor eligibility/stock not re-verified in this boost",
+        "checkout fare unverified"
+      ],
+      "assumptions": [],
+      "checkedAt": "2026-12-29T21:08:00+09:00",
+      "sourceUrl": null,
+      "notes": "Route-level scenario; clinic linkage pending"
+    },
+    {
+      "id": "muse-boost-scenario-05",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "recordType": "clinic_scenario",
+      "clinicId": null,
+      "clinicName": null,
+      "scenarioId": null,
+      "tripType": null,
+      "transportMode": "flight",
+      "corridorId": "muse-flight---05",
+      "verdict": "pending",
+      "arithmeticFeasible": null,
+      "actuallyBookable": "unverified",
+      "visitorEligibility": "unverified",
+      "clinicHoursKnown": false,
+      "clinicHoursText": null,
+      "segments": [
+        {
+          "flightNumber": "7C1301",
+          "departureTimeLocal": "07:00",
+          "arrivalTimeLocal": "09:00",
+          "operatingDays": "daily (source)",
+          "terminals": {
+            "departure": "1",
+            "arrival": "2"
+          }
+        },
+        {
+          "flightNumber": "7C1302",
+          "departureTimeLocal": "09:50",
+          "arrivalTimeLocal": "11:55",
+          "operatingDays": "daily (source)",
+          "terminals": {
+            "departure": "2",
+            "arrival": "1"
+          }
+        }
+      ],
+      "blockers": [
+        "clinic hours/visitor eligibility/stock not re-verified in this boost",
+        "checkout fare unverified"
+      ],
+      "assumptions": [],
+      "checkedAt": "2026-12-29T21:08:00+09:00",
+      "sourceUrl": null,
+      "notes": "Route-level scenario; clinic linkage pending"
+    },
+    {
+      "id": "muse-boost-scenario-06",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "recordType": "clinic_scenario",
+      "clinicId": null,
+      "clinicName": null,
+      "scenarioId": null,
+      "tripType": null,
+      "transportMode": "flight",
+      "corridorId": "muse-flight---06",
+      "verdict": "pending",
+      "arithmeticFeasible": null,
+      "actuallyBookable": "unverified",
+      "visitorEligibility": "unverified",
+      "clinicHoursKnown": false,
+      "clinicHoursText": null,
+      "segments": [
+        {
+          "flightNumber": "KE745",
+          "departureTimeLocal": "10:35",
+          "arrivalTimeLocal": "12:30",
+          "operatingDays": "daily / 7x weekly (source)",
+          "terminals": null
+        },
+        {
+          "flightNumber": "KE746",
+          "departureTimeLocal": "13:40",
+          "arrivalTimeLocal": "15:50",
+          "operatingDays": "daily / 7x weekly (source)",
+          "terminals": {
+            "departure": "1 (KE744 pattern, unverified for KE746)",
+            "arrival": "2"
+          }
+        }
+      ],
+      "blockers": [
+        "clinic hours/visitor eligibility/stock not re-verified in this boost",
+        "checkout fare unverified"
+      ],
+      "assumptions": [],
+      "checkedAt": "2026-12-29T21:08:00+09:00",
+      "sourceUrl": null,
+      "notes": "Route-level scenario; clinic linkage pending"
+    },
+    {
+      "id": "muse-boost-scenario-07",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "recordType": "clinic_scenario",
+      "clinicId": null,
+      "clinicName": null,
+      "scenarioId": null,
+      "tripType": null,
+      "transportMode": "flight",
+      "corridorId": "muse-flight---07",
+      "verdict": "pending",
+      "arithmeticFeasible": null,
+      "actuallyBookable": "unverified",
+      "visitorEligibility": "unverified",
+      "clinicHoursKnown": false,
+      "clinicHoursText": null,
+      "segments": [
+        {
+          "flightNumber": "KE703",
+          "departureTimeLocal": "09:55",
+          "arrivalTimeLocal": "12:25",
+          "operatingDays": "daily (source)",
+          "terminals": {
+            "departure": "2",
+            "arrival": "1"
+          }
+        },
+        {
+          "flightNumber": "KE704",
+          "departureTimeLocal": "14:00",
+          "arrivalTimeLocal": "16:40",
+          "operatingDays": "daily (source)",
+          "terminals": {
+            "departure": "1",
+            "arrival": "2"
+          }
+        }
+      ],
+      "blockers": [
+        "clinic hours/visitor eligibility/stock not re-verified in this boost",
+        "checkout fare unverified"
+      ],
+      "assumptions": [],
+      "checkedAt": "2026-12-29T21:08:00+09:00",
+      "sourceUrl": null,
+      "notes": "Route-level scenario; clinic linkage pending"
+    },
+    {
+      "id": "muse-boost-scenario-08",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "recordType": "clinic_scenario",
+      "clinicId": null,
+      "clinicName": null,
+      "scenarioId": null,
+      "tripType": null,
+      "transportMode": "flight",
+      "corridorId": "muse-flight---08",
+      "verdict": "pending",
+      "arithmeticFeasible": null,
+      "actuallyBookable": "unverified",
+      "visitorEligibility": "unverified",
+      "clinicHoursKnown": false,
+      "clinicHoursText": null,
+      "segments": [
+        {
+          "flightNumber": "7C1101",
+          "departureTimeLocal": "08:10",
+          "arrivalTimeLocal": "10:40",
+          "operatingDays": "daily 1-7 (official Jeju snippet)",
+          "terminals": null
+        },
+        {
+          "flightNumber": "7C1102",
+          "departureTimeLocal": "11:40",
+          "arrivalTimeLocal": "14:30",
+          "operatingDays": "daily 1-7 (official Jeju snippet)",
+          "terminals": null
+        }
+      ],
+      "blockers": [
+        "clinic hours/visitor eligibility/stock not re-verified in this boost",
+        "checkout fare unverified"
+      ],
+      "assumptions": [],
+      "checkedAt": "2026-12-29T21:08:00+09:00",
+      "sourceUrl": null,
+      "notes": "Route-level scenario; clinic linkage pending"
+    },
+    {
+      "id": "muse-boost-scenario-09",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "recordType": "clinic_scenario",
+      "clinicId": null,
+      "clinicName": null,
+      "scenarioId": null,
+      "tripType": null,
+      "transportMode": "flight",
+      "corridorId": "muse-flight---09",
+      "verdict": "pending",
+      "arithmeticFeasible": null,
+      "actuallyBookable": "unverified",
+      "visitorEligibility": "unverified",
+      "clinicHoursKnown": false,
+      "clinicHoursText": null,
+      "segments": [
+        {
+          "flightNumber": "BX501",
+          "departureTimeLocal": "07:30",
+          "arrivalTimeLocal": "08:30",
+          "operatingDays": "outbound daily; return Mon/Wed/Fri/Sun arrival pattern (source)",
+          "terminals": null
+        },
+        {
+          "flightNumber": "BX516",
+          "departureTimeLocal": "19:55",
+          "arrivalTimeLocal": "21:00",
+          "operatingDays": "outbound daily; return Mon/Wed/Fri/Sun arrival pattern (source)",
+          "terminals": {
+            "departure": "I (BX502 pattern, unverified)",
+            "arrival": "I (unverified)"
+          }
+        }
+      ],
+      "blockers": [
+        "clinic hours/visitor eligibility/stock not re-verified in this boost",
+        "checkout fare unverified"
+      ],
+      "assumptions": [],
+      "checkedAt": "2026-12-29T21:08:00+09:00",
+      "sourceUrl": null,
+      "notes": "Route-level scenario; clinic linkage pending"
+    },
+    {
+      "id": "muse-boost-scenario-10",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "recordType": "clinic_scenario",
+      "clinicId": null,
+      "clinicName": null,
+      "scenarioId": null,
+      "tripType": null,
+      "transportMode": "flight",
+      "corridorId": "muse-flight---10",
+      "verdict": "pending",
+      "arithmeticFeasible": null,
+      "actuallyBookable": "unverified",
+      "visitorEligibility": "unverified",
+      "clinicHoursKnown": false,
+      "clinicHoursText": null,
+      "segments": [
+        {
+          "flightNumber": "BX607",
+          "departureTimeLocal": "08:30",
+          "arrivalTimeLocal": "10:05",
+          "operatingDays": "daily / 7x weekly (source)",
+          "terminals": null
+        },
+        {
+          "flightNumber": "BX608",
+          "departureTimeLocal": "11:00",
+          "arrivalTimeLocal": "13:00",
+          "operatingDays": "daily / 7x weekly (source)",
+          "terminals": null
+        }
+      ],
+      "blockers": [
+        "clinic hours/visitor eligibility/stock not re-verified in this boost",
+        "checkout fare unverified"
+      ],
+      "assumptions": [],
+      "checkedAt": "2026-12-29T21:08:00+09:00",
+      "sourceUrl": null,
+      "notes": "Route-level scenario; clinic linkage pending"
+    },
+    {
+      "id": "muse-boost-scenario-11",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "recordType": "clinic_scenario",
+      "clinicId": null,
+      "clinicName": null,
+      "scenarioId": null,
+      "tripType": null,
+      "transportMode": "flight",
+      "corridorId": "muse-flight---11",
+      "verdict": "pending",
+      "arithmeticFeasible": null,
+      "actuallyBookable": "unverified",
+      "visitorEligibility": "unverified",
+      "clinicHoursKnown": false,
+      "clinicHoursText": null,
+      "segments": [
+        {
+          "flightNumber": "BX717",
+          "departureTimeLocal": "08:20",
+          "arrivalTimeLocal": "10:25",
+          "operatingDays": "daily (source)",
+          "terminals": null
+        },
+        {
+          "flightNumber": "BX718",
+          "departureTimeLocal": "11:25",
+          "arrivalTimeLocal": "13:55",
+          "operatingDays": "daily (source)",
+          "terminals": {
+            "departure": "1",
+            "arrival": "I"
+          }
+        }
+      ],
+      "blockers": [
+        "clinic hours/visitor eligibility/stock not re-verified in this boost",
+        "checkout fare unverified"
+      ],
+      "assumptions": [],
+      "checkedAt": "2026-12-29T21:08:00+09:00",
+      "sourceUrl": null,
+      "notes": "Route-level scenario; clinic linkage pending"
+    },
+    {
+      "id": "muse-boost-scenario-12",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "recordType": "clinic_scenario",
+      "clinicId": null,
+      "clinicName": null,
+      "scenarioId": null,
+      "tripType": null,
+      "transportMode": "flight",
+      "corridorId": "muse-flight---12",
+      "verdict": "pending",
+      "arithmeticFeasible": null,
+      "actuallyBookable": "unverified",
+      "visitorEligibility": "unverified",
+      "clinicHoursKnown": false,
+      "clinicHoursText": null,
+      "segments": [
+        {
+          "flightNumber": "KE2133",
+          "departureTimeLocal": "17:30",
+          "arrivalTimeLocal": "18:55",
+          "operatingDays": "daily / 7x weekly (source)",
+          "terminals": null
+        },
+        {
+          "flightNumber": "KE2134",
+          "departureTimeLocal": "19:55",
+          "arrivalTimeLocal": "21:30",
+          "operatingDays": "daily / 7x weekly (source)",
+          "terminals": null
+        }
+      ],
+      "blockers": [
+        "clinic hours/visitor eligibility/stock not re-verified in this boost",
+        "checkout fare unverified"
+      ],
+      "assumptions": [],
+      "checkedAt": "2026-12-29T21:08:00+09:00",
+      "sourceUrl": null,
+      "notes": "Route-level scenario; clinic linkage pending"
+    },
+    {
+      "id": "muse-boost-scenario-13",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "recordType": "clinic_scenario",
+      "clinicId": null,
+      "clinicName": null,
+      "scenarioId": null,
+      "tripType": null,
+      "transportMode": "ferry",
+      "corridorId": "muse-ferry-01",
+      "verdict": "pending",
+      "arithmeticFeasible": null,
+      "actuallyBookable": "unverified",
+      "visitorEligibility": "unverified",
+      "clinicHoursKnown": false,
+      "clinicHoursText": null,
+      "segments": [
+        null,
+        null
+      ],
+      "blockers": [
+        "clinic hours/visitor eligibility/stock not re-verified in this boost",
+        "checkout fare unverified"
+      ],
+      "assumptions": [],
+      "checkedAt": "2026-12-29T21:08:00+09:00",
+      "sourceUrl": null,
+      "notes": "Route-level scenario; clinic linkage pending"
+    },
+    {
+      "id": "muse-boost-scenario-14",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "recordType": "clinic_scenario",
+      "clinicId": null,
+      "clinicName": null,
+      "scenarioId": null,
+      "tripType": null,
+      "transportMode": "ferry",
+      "corridorId": "muse-ferry-02",
+      "verdict": "pending",
+      "arithmeticFeasible": null,
+      "actuallyBookable": "unverified",
+      "visitorEligibility": "unverified",
+      "clinicHoursKnown": false,
+      "clinicHoursText": null,
+      "segments": [
+        null,
+        null
+      ],
+      "blockers": [
+        "clinic hours/visitor eligibility/stock not re-verified in this boost",
+        "checkout fare unverified"
+      ],
+      "assumptions": [],
+      "checkedAt": "2026-12-29T21:08:00+09:00",
+      "sourceUrl": null,
+      "notes": "Route-level scenario; clinic linkage pending"
+    },
+    {
+      "id": "muse-boost-scenario-15",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "recordType": "clinic_scenario",
+      "clinicId": null,
+      "clinicName": null,
+      "scenarioId": null,
+      "tripType": null,
+      "transportMode": "ferry",
+      "corridorId": "muse-ferry-03",
+      "verdict": "pending",
+      "arithmeticFeasible": null,
+      "actuallyBookable": "unverified",
+      "visitorEligibility": "unverified",
+      "clinicHoursKnown": false,
+      "clinicHoursText": null,
+      "segments": [
+        null,
+        null
+      ],
+      "blockers": [
+        "clinic hours/visitor eligibility/stock not re-verified in this boost",
+        "checkout fare unverified"
+      ],
+      "assumptions": [],
+      "checkedAt": "2026-12-29T21:08:00+09:00",
+      "sourceUrl": null,
+      "notes": "Route-level scenario; clinic linkage pending"
+    },
+    {
+      "id": "muse-boost-scenario-16",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "recordType": "clinic_scenario",
+      "clinicId": null,
+      "clinicName": null,
+      "scenarioId": null,
+      "tripType": null,
+      "transportMode": "ferry",
+      "corridorId": "muse-ferry-04",
+      "verdict": "pending",
+      "arithmeticFeasible": null,
+      "actuallyBookable": "unverified",
+      "visitorEligibility": "unverified",
+      "clinicHoursKnown": false,
+      "clinicHoursText": null,
+      "segments": [
+        null,
+        null
+      ],
+      "blockers": [
+        "clinic hours/visitor eligibility/stock not re-verified in this boost",
+        "checkout fare unverified"
+      ],
+      "assumptions": [],
+      "checkedAt": "2026-12-29T21:08:00+09:00",
+      "sourceUrl": null,
+      "notes": "Route-level scenario; clinic linkage pending"
+    },
+    {
+      "id": "muse-boost-scenario-17",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "recordType": "clinic_scenario",
+      "clinicId": null,
+      "clinicName": null,
+      "scenarioId": null,
+      "tripType": null,
+      "transportMode": "ferry",
+      "corridorId": "muse-ferry-05",
+      "verdict": "pending",
+      "arithmeticFeasible": null,
+      "actuallyBookable": "unverified",
+      "visitorEligibility": "unverified",
+      "clinicHoursKnown": false,
+      "clinicHoursText": null,
+      "segments": [
+        null,
+        null
+      ],
+      "blockers": [
+        "clinic hours/visitor eligibility/stock not re-verified in this boost",
+        "checkout fare unverified"
+      ],
+      "assumptions": [],
+      "checkedAt": "2026-12-29T21:08:00+09:00",
+      "sourceUrl": null,
+      "notes": "Route-level scenario; clinic linkage pending"
+    },
+    {
+      "id": "muse-boost-scenario-18",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "recordType": "clinic_scenario",
+      "clinicId": null,
+      "clinicName": null,
+      "scenarioId": null,
+      "tripType": null,
+      "transportMode": "ferry",
+      "corridorId": "muse-ferry-06",
+      "verdict": "pending",
+      "arithmeticFeasible": null,
+      "actuallyBookable": "unverified",
+      "visitorEligibility": "unverified",
+      "clinicHoursKnown": false,
+      "clinicHoursText": null,
+      "segments": [
+        null,
+        null
+      ],
+      "blockers": [
+        "clinic hours/visitor eligibility/stock not re-verified in this boost",
+        "checkout fare unverified"
+      ],
+      "assumptions": [],
+      "checkedAt": "2026-12-29T21:08:00+09:00",
+      "sourceUrl": null,
+      "notes": "Route-level scenario; clinic linkage pending"
+    }
+  ]
+}

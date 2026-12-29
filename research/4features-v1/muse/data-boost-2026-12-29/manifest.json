@@ -1,0 +1,51 @@
+{
+  "runId": "2026-12-29-4features-data-boost-01",
+  "generatedAt": "2026-12-29T21:08:00+09:00",
+  "fileCount": 7,
+  "totalFileCount": 8,
+  "totalBytes": 125788,
+  "files": [
+    {
+      "path": "research/4features-v1/muse/data-boost-2026-12-29/blockers.md",
+      "bytes": 494,
+      "sha256": "e36ee68590900f6c84794e5eb9a9f312b9be122e46c2a69d2cf67020bb91c2a8",
+      "recordCount": null
+    },
+    {
+      "path": "research/4features-v1/muse/data-boost-2026-12-29/clinic-scenarios.json",
+      "bytes": 22000,
+      "sha256": "fac7470a1e1048d33c4ce869973f42ae9892074406043cf3da3a7c86e30db0e0",
+      "recordCount": 18
+    },
+    {
+      "path": "research/4features-v1/muse/data-boost-2026-12-29/corridors.json",
+      "bytes": 60228,
+      "sha256": "5d7fc13bbe8dd814a6c8febc1522f9a401f8e13c082b850bc83ccaf3a17c8f70",
+      "recordCount": 49
+    },
+    {
+      "path": "research/4features-v1/muse/data-boost-2026-12-29/price-stages.json",
+      "bytes": 33212,
+      "sha256": "821e6034aa4f8a12f7e4a2c284972d1bc9644b1016c5e69b05f6fcde4e17e98b",
+      "recordCount": 20
+    },
+    {
+      "path": "research/4features-v1/muse/data-boost-2026-12-29/route-source-inventory.json",
+      "bytes": 9168,
+      "sha256": "13b8fe4c5787e49eb85c07cfc0c5678b742a01dc28721b7b823eed23d61f5da4",
+      "recordCount": 0
+    },
+    {
+      "path": "research/4features-v1/muse/data-boost-2026-12-29/summary.json",
+      "bytes": 390,
+      "sha256": "8654c76bc1648399137d8192e8badb5a5ea22693f603f5f3efb23da7eea99147",
+      "recordCount": 0
+    },
+    {
+      "path": "research/4features-v1/muse/data-boost-2026-12-29/summary.md",
+      "bytes": 296,
+      "sha256": "6e7ce548b0dc421ca0243199cb25ead9048ec6656819adefac129a0e4ee77b31",
+      "recordCount": null
+    }
+  ]
+}
