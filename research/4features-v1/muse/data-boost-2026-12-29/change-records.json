@@ -1,0 +1,125 @@
+{
+  "checkedAt": "2026-12-29T21:24:49+09:00",
+  "records": [
+    {
+      "recordId": "route-candidates-18",
+      "targetField": "classification",
+      "previousValue": "new round-trip routes 18",
+      "newValue": "route_candidate_timetable_template 18, dateSpecificVerified 0",
+      "reason": "날짜별 공식 예약화면 미확인",
+      "sourceUrl": null,
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "verificationStatus": "unverified"
+    },
+    {
+      "recordId": "clinic-scenarios-18",
+      "targetField": "recordType",
+      "previousValue": "clinic scenario 18 with null clinicId/scenarioId/tripType",
+      "newValue": "route-candidate 18, clinic-scenarios linked 0",
+      "reason": "병원 연결 없음",
+      "sourceUrl": null,
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "verificationStatus": "unverified"
+    },
+    {
+      "recordId": "muse-boost-flight-05",
+      "targetField": "outboundSegment.arrivalTime",
+      "previousValue": "09:00",
+      "newValue": "08:50",
+      "reason": "제주항공 공식 스케줄 목록",
+      "sourceUrl": "https://cargo.jejuair.net",
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "verificationStatus": "official_schedule_list"
+    },
+    {
+      "recordId": "muse-boost-flight-08",
+      "targetField": "segments.times",
+      "previousValue": "08:10-10:40 / 11:40-14:30",
+      "newValue": "08:10-10:35 / 11:35-14:30",
+      "reason": "제주항공 공식 목록 및 현재 동계 운항기록",
+      "sourceUrl": "https://www.jejuair.net/",
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "verificationStatus": "official_and_secondary"
+    },
+    {
+      "recordId": "muse-boost-flight-12",
+      "targetField": "returnSegment.arrivalTime",
+      "previousValue": "21:30",
+      "newValue": "21:35",
+      "reason": "센트레아 공식 월간표",
+      "sourceUrl": "https://www.centrair.jp/ko/flight/schedule/international-departure-01.html",
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "verificationStatus": "official"
+    },
+    {
+      "recordId": "panstar-miracle",
+      "targetField": "suspension",
+      "previousValue": "2027-02-11~03-02, 03-03 재개 예정",
+      "newValue": "conflicting: KR resume 03-03 vs JP inspection through 03-03",
+      "reason": "공식 양쪽 직접 확인",
+      "sourceUrl": "https://panstarcruise.com/support/notice/321",
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "verificationStatus": "conflicting"
+    },
+    {
+      "recordId": "seaflower",
+      "targetField": "suspension",
+      "previousValue": "2027-03-03~03-17 운휴, 03-02 운항 예정",
+      "newValue": "03-03 운휴, 03-02 conflicting",
+      "reason": "2차 1곳 3/2 시작 표기, 공식 직접열람 실패",
+      "sourceUrl": "https://www.daea.com/board/view/schedule?idx=37",
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "verificationStatus": "conflicting"
+    },
+    {
+      "recordId": "price-stages-20",
+      "targetField": "advertisedPrice/sourceUrl/productOrService",
+      "previousValue": "None-None, object prices, sourceUrl null",
+      "newValue": "numeric or null, route names, sourceUrl filled",
+      "reason": "F4 정규화",
+      "sourceUrl": null,
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "verificationStatus": "unverified_checkout"
+    },
+    {
+      "recordId": "corridors-route-candidate-duplicates-18",
+      "targetField": "corridors.json.records",
+      "previousValue": "corridor_audit 31 + route_candidate 18 (route-candidates.json 18건과 ID·내용 동일 중복)",
+      "newValue": "corridor_audit 31만 유지, route_candidate 0; 신규 18건은 route-candidates.json에만 보존",
+      "reason": "PR #56 v1.2 중복 집계 방지",
+      "sourceUrl": null,
+      "checkedAt": "2026-12-29T21:24:49+09:00",
+      "verificationStatus": "verified_local_dedup"
+    },
+    {
+      "recordId": "muse-boost-price-ferry-01",
+      "targetField": "sourceUrl/operationalSourceUrl",
+      "previousValue": "https://www.daea.com/board/view/schedule?idx=37 (운항 근거가 가격 sourceUrl로 표기)",
+      "newValue": "sourceUrl=https://hotdealscan.com/tsushima-ferry/ (2차 가격 출처), operationalSourceUrl=https://www.daea.com/board/view/schedule?idx=37",
+      "reason": "가격 근거와 운항 상태 근거 분리, 공식 가격 미확인 유지",
+      "sourceUrl": "https://hotdealscan.com/tsushima-ferry/",
+      "checkedAt": "2026-12-29T21:24:49+09:00",
+      "verificationStatus": "secondary_price_source_official_operational_source"
+    },
+    {
+      "recordId": "muse-boost-price-ferry-02",
+      "targetField": "sourceUrl/operationalSourceUrl",
+      "previousValue": "https://www.daea.com/board/view/schedule?idx=37 (운항 근거가 가격 sourceUrl로 표기)",
+      "newValue": "sourceUrl=https://badahana.com/guides/ferry/busan-tsushima-ferry-2026/ (2차 가격 출처), operationalSourceUrl=https://www.daea.com/board/view/schedule?idx=37",
+      "reason": "가격 근거와 운항 상태 근거 분리, 공식 가격 미확인 유지",
+      "sourceUrl": "https://badahana.com/guides/ferry/busan-tsushima-ferry-2026/",
+      "checkedAt": "2026-12-29T21:24:49+09:00",
+      "verificationStatus": "secondary_price_source_official_operational_source"
+    },
+    {
+      "recordId": "muse-boost-price-ferry-03-04",
+      "targetField": "priceSourceUrl/operationalSourceUrl",
+      "previousValue": "sourceUrl=2차 가격 출처, 운항 출처 역할 미명시",
+      "newValue": "priceSourceUrl=기존 2차 가격 출처, operationalSourceUrl=null (공식 운항 출처 미연결, 추정 금지)",
+      "reason": "ferry-03/04 출처 역할 점검",
+      "sourceUrl": null,
+      "checkedAt": "2026-12-29T21:24:49+09:00",
+      "verificationStatus": "secondary_price_source"
+    }
+  ]
+}

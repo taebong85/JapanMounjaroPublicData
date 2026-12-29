@@ -1,0 +1,36 @@
+{
+  "runId": "2026-12-29-4features-data-boost-01",
+  "supplementVersion": "v1.2",
+  "checkedAt": "2026-12-29T21:24:49+09:00",
+  "existingCorridorsAudited": 31,
+  "returnDepartureMissing": 25,
+  "returnMissingClassification": {
+    "officialRecheckPossible": 16,
+    "suspendedOrDiscontinued": 2,
+    "historicalUnverified": 7,
+    "resolvedReturnTimes": 0
+  },
+  "routeCandidates": 18,
+  "flightCandidates": 12,
+  "ferryCandidates": 6,
+  "dateSpecificVerifiedRoundTrips": 0,
+  "timetableCandidates": 18,
+  "linkedClinicScenarios": 0,
+  "priceStages": 20,
+  "advertisedPriceNumeric": 7,
+  "checkoutPriceVerified": 0,
+  "actuallyBookableVerified": 0,
+  "suspensionsReflected": [
+    "seaflower 2027-03-03 unavailable, 03-02 conflicting",
+    "panstar miracle conflicting resume date",
+    "new camellia 2027-02-20/21 no sailing",
+    "queen beetle discontinued"
+  ],
+  "notes": "억지 확정 없음. 전 후보 pending/unverified, checkout/final/actual null, rankingEligible false.",
+  "corridorsJsonRecords": 31,
+  "corridorsJsonRouteCandidates": 0,
+  "routeCandidatesJsonRecords": 18,
+  "duplicateCandidateIds": 0,
+  "clinicScenariosJsonRecords": 0,
+  "ferryPriceOperationalSourceSeparated": 4
+}

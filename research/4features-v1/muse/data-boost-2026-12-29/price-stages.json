@@ -1,0 +1,1417 @@
+{
+  "checkedAt": "2026-12-29T21:24:49+09:00",
+  "records": [
+    {
+      "id": "muse-boost-price-flight-01",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "clinicId": null,
+      "scenarioId": null,
+      "category": "flight",
+      "productOrService": "서울(김포 GMP) → 도쿄(하네다 HND) 왕복 후보 (KE2101/KE2104)",
+      "provider": "Korean Air",
+      "priceBasis": "round_trip_1_person_unverified",
+      "currency": "KRW",
+      "advertisedPrice": null,
+      "checkoutPrice": null,
+      "finalPrice": null,
+      "actualExpense": null,
+      "stage": "advertised_listing_unverified",
+      "stageStatus": "unverified",
+      "verificationStatus": "unverified_official_checkout",
+      "sourceUrl": "https://flight.mustarddata.com/airlines/korean-air/routes/GMP-HND/",
+      "originalSourceUrl": "https://flight.mustarddata.com/airlines/korean-air/routes/GMP-HND/",
+      "bookingPageUrl": null,
+      "sourceUrls": [
+        "https://flight.mustarddata.com/airlines/korean-air/routes/GMP-HND/",
+        "https://www.airportia.com/flights/ke2110/tokyo/seoul/"
+      ],
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "relatedId": "muse-flight-gmp-hnd-ke",
+      "taxIncluded": null,
+      "mandatoryFees": null,
+      "baggageIncluded": null,
+      "notes": "공식 예약화면 날짜별 운임 미확인. advertised/checkout/final 전부 null. 항공사 공식 예약/결제 공개화면을 이 조사에서 열람·확인하지 못함. 검색 스니펫·집계사이트 가격을 현재가로 사용하지 않음",
+      "rankingEligible": false,
+      "rawEvidence": {
+        "id": "GMP-HND-KE",
+        "carrier": "Korean Air",
+        "origin": "GMP",
+        "destination": "HND",
+        "exampleDates": {
+          "outbound": "2027-02-17",
+          "return": "2027-02-18",
+          "note": "예시 날짜이며 해당 날짜 운항·좌석·운임은 공식 예약화면에서 미확인"
+        },
+        "outbound": {
+          "flightNumber": "KE2101",
+          "departureTimeLocal": "09:00",
+          "arrivalTimeLocal": "11:05",
+          "operatingDays": "daily (source)",
+          "terminals": {
+            "departure": "I (unverified for this flight)",
+            "arrival": "3 (unverified for this flight)"
+          }
+        },
+        "return": {
+          "flightNumber": "KE2104",
+          "departureTimeLocal": "19:50",
+          "arrivalTimeLocal": "22:25",
+          "operatingDays": "daily (source)",
+          "terminals": {
+            "departure": "3 (unverified for this flight)",
+            "arrival": "I (unverified for this flight)"
+          }
+        },
+        "fare": null,
+        "checkoutPrice": null,
+        "checkoutPriceNullReason": "항공사 공식 예약/결제 공개화면을 이 조사에서 열람·확인하지 못함. 검색 스니펫·집계사이트 가격을 현재가로 사용하지 않음",
+        "taxIncluded": null,
+        "baggageIncluded": null,
+        "fareClass": null,
+        "verificationStatus": "unverified_official_checkout; schedule_from_winter_season_sources",
+        "scheduleSeasonNote": "2026 동계 스케줄(대체로 2026-10-25~2027-03-27) 자료 기준. 2027-02-15~2027-03-03 기간 내이나 날짜별 운항은 재확인 필요",
+        "sourceUrls": [
+          "https://flight.mustarddata.com/airlines/korean-air/routes/GMP-HND/",
+          "https://www.airportia.com/flights/ke2110/tokyo/seoul/"
+        ],
+        "checkedAt": "2026-12-29T21:08:00+09:00",
+        "notes": "같은 노선 KE2109/KE2110에서 GMP I·HND T3 확인. KE2101/2104 개별 터미널은 미확인. 당일 왕복 가능 시간대이나 예시 귀국은 익일 표기."
+      }
+    },
+    {
+      "id": "muse-boost-price-flight-02",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "clinicId": null,
+      "scenarioId": null,
+      "category": "flight",
+      "productOrService": "서울(김포 GMP) → 오사카(간사이 KIX) 왕복 후보 (KE2115/KE2120)",
+      "provider": "Korean Air",
+      "priceBasis": "round_trip_1_person_unverified",
+      "currency": "KRW",
+      "advertisedPrice": null,
+      "checkoutPrice": null,
+      "finalPrice": null,
+      "actualExpense": null,
+      "stage": "advertised_listing_unverified",
+      "stageStatus": "unverified",
+      "verificationStatus": "unverified_official_checkout",
+      "sourceUrl": "https://flight.mustarddata.com/departures/routes/GMP-KIX/",
+      "originalSourceUrl": "https://flight.mustarddata.com/departures/routes/GMP-KIX/",
+      "bookingPageUrl": null,
+      "sourceUrls": [
+        "https://flight.mustarddata.com/departures/routes/GMP-KIX/",
+        "https://flight.mustarddata.com/arrivals/routes/KIX-GMP/"
+      ],
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "relatedId": "muse-flight-gmp-kix-ke",
+      "taxIncluded": null,
+      "mandatoryFees": null,
+      "baggageIncluded": null,
+      "notes": "공식 예약화면 날짜별 운임 미확인. advertised/checkout/final 전부 null. 항공사 공식 예약/결제 공개화면을 이 조사에서 열람·확인하지 못함. 검색 스니펫·집계사이트 가격을 현재가로 사용하지 않음",
+      "rankingEligible": false,
+      "rawEvidence": {
+        "id": "GMP-KIX-KE",
+        "carrier": "Korean Air",
+        "origin": "GMP",
+        "destination": "KIX",
+        "exampleDates": {
+          "outbound": "2027-02-17",
+          "return": "2027-02-18",
+          "note": "예시 날짜이며 해당 날짜 운항·좌석·운임은 공식 예약화면에서 미확인"
+        },
+        "outbound": {
+          "flightNumber": "KE2115",
+          "departureTimeLocal": "07:55",
+          "arrivalTimeLocal": "09:45",
+          "operatingDays": "daily (source)",
+          "terminals": null
+        },
+        "return": {
+          "flightNumber": "KE2120",
+          "departureTimeLocal": "19:55",
+          "arrivalTimeLocal": "21:55",
+          "operatingDays": "daily (source)",
+          "terminals": null
+        },
+        "fare": null,
+        "checkoutPrice": null,
+        "checkoutPriceNullReason": "항공사 공식 예약/결제 공개화면을 이 조사에서 열람·확인하지 못함. 검색 스니펫·집계사이트 가격을 현재가로 사용하지 않음",
+        "taxIncluded": null,
+        "baggageIncluded": null,
+        "fareClass": null,
+        "verificationStatus": "unverified_official_checkout; schedule_from_winter_season_sources",
+        "scheduleSeasonNote": "2026 동계 스케줄(대체로 2026-10-25~2027-03-27) 자료 기준. 2027-02-15~2027-03-03 기간 내이나 날짜별 운항은 재확인 필요",
+        "sourceUrls": [
+          "https://flight.mustarddata.com/departures/routes/GMP-KIX/",
+          "https://flight.mustarddata.com/arrivals/routes/KIX-GMP/"
+        ],
+        "checkedAt": "2026-12-29T21:08:00+09:00",
+        "notes": "터미널 미확인=null. 일부 KE 편 시각은 자료 간 차이 있어 KE2115/KE2120만 채택."
+      }
+    },
+    {
+      "id": "muse-boost-price-flight-03",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "clinicId": null,
+      "scenarioId": null,
+      "category": "flight",
+      "productOrService": "서울(인천 ICN) → 후쿠오카(FUK) 왕복 후보 (KE787/KE782)",
+      "provider": "Korean Air",
+      "priceBasis": "round_trip_1_person_unverified",
+      "currency": "KRW",
+      "advertisedPrice": null,
+      "checkoutPrice": null,
+      "finalPrice": null,
+      "actualExpense": null,
+      "stage": "advertised_listing_unverified",
+      "stageStatus": "unverified",
+      "verificationStatus": "unverified_official_checkout",
+      "sourceUrl": "https://jongjonggoes.com/flights/",
+      "originalSourceUrl": "https://jongjonggoes.com/flights/",
+      "bookingPageUrl": null,
+      "sourceUrls": [
+        "https://jongjonggoes.com/flights/",
+        "https://flight.mustarddata.com/departures/routes/ICN-FUK/",
+        "https://www.airportia.com/flights/ke781/seoul/fukuoka/"
+      ],
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "relatedId": "muse-flight-icn-fuk-ke",
+      "taxIncluded": null,
+      "mandatoryFees": null,
+      "baggageIncluded": null,
+      "notes": "공식 예약화면 날짜별 운임 미확인. advertised/checkout/final 전부 null. 항공사 공식 예약/결제 공개화면을 이 조사에서 열람·확인하지 못함. 검색 스니펫·집계사이트 가격을 현재가로 사용하지 않음",
+      "rankingEligible": false,
+      "rawEvidence": {
+        "id": "ICN-FUK-KE",
+        "carrier": "Korean Air",
+        "origin": "ICN",
+        "destination": "FUK",
+        "exampleDates": {
+          "outbound": "2027-02-17",
+          "return": "2027-02-18",
+          "note": "예시 날짜이며 해당 날짜 운항·좌석·운임은 공식 예약화면에서 미확인"
+        },
+        "outbound": {
+          "flightNumber": "KE787",
+          "departureTimeLocal": "07:45",
+          "arrivalTimeLocal": "09:15",
+          "operatingDays": "daily (source)",
+          "terminals": {
+            "departure": "2 (unverified for this flight)",
+            "arrival": "I (unverified for this flight)"
+          }
+        },
+        "return": {
+          "flightNumber": "KE782",
+          "departureTimeLocal": "21:05",
+          "arrivalTimeLocal": "22:35",
+          "operatingDays": "daily (source)",
+          "terminals": {
+            "departure": "I (unverified)",
+            "arrival": "2 (unverified)"
+          }
+        },
+        "fare": null,
+        "checkoutPrice": null,
+        "checkoutPriceNullReason": "항공사 공식 예약/결제 공개화면을 이 조사에서 열람·확인하지 못함. 검색 스니펫·집계사이트 가격을 현재가로 사용하지 않음",
+        "taxIncluded": null,
+        "baggageIncluded": null,
+        "fareClass": null,
+        "verificationStatus": "unverified_official_checkout; schedule_from_winter_season_sources",
+        "scheduleSeasonNote": "2026 동계 스케줄(대체로 2026-10-25~2027-03-27) 자료 기준. 2027-02-15~2027-03-03 기간 내이나 날짜별 운항은 재확인 필요",
+        "sourceUrls": [
+          "https://jongjonggoes.com/flights/",
+          "https://flight.mustarddata.com/departures/routes/ICN-FUK/",
+          "https://www.airportia.com/flights/ke781/seoul/fukuoka/"
+        ],
+        "checkedAt": "2026-12-29T21:08:00+09:00",
+        "notes": "KE782 출발 21:05는 후쿠오카공항 시간표 요약, 도착 22:35는 별도 시간표 자료. KE777은 운항요일 자료 충돌로 제외."
+      }
+    },
+    {
+      "id": "muse-boost-price-flight-04",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "clinicId": null,
+      "scenarioId": null,
+      "category": "flight",
+      "productOrService": "서울(인천 ICN) → 오사카(간사이 KIX) 왕복 후보 (KE729/KE730)",
+      "provider": "Korean Air",
+      "priceBasis": "round_trip_1_person_unverified",
+      "currency": "KRW",
+      "advertisedPrice": null,
+      "checkoutPrice": null,
+      "finalPrice": null,
+      "actualExpense": null,
+      "stage": "advertised_listing_unverified",
+      "stageStatus": "unverified",
+      "verificationStatus": "unverified_official_checkout",
+      "sourceUrl": "https://www.airportia.com/flights/ke729/seoul/osaka/",
+      "originalSourceUrl": "https://www.airportia.com/flights/ke729/seoul/osaka/",
+      "bookingPageUrl": null,
+      "sourceUrls": [
+        "https://www.airportia.com/flights/ke729/seoul/osaka/",
+        "https://namu.wiki/w/%EC%9D%B8%EC%B2%9C-%EA%B0%84%EC%82%AC%EC%9D%B4%20%ED%95%AD%EA%B3%B5%EB%85%B8%EC%84%A0"
+      ],
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "relatedId": "muse-flight-icn-kix-ke",
+      "taxIncluded": null,
+      "mandatoryFees": null,
+      "baggageIncluded": null,
+      "notes": "공식 예약화면 날짜별 운임 미확인. advertised/checkout/final 전부 null. 항공사 공식 예약/결제 공개화면을 이 조사에서 열람·확인하지 못함. 검색 스니펫·집계사이트 가격을 현재가로 사용하지 않음",
+      "rankingEligible": false,
+      "rawEvidence": {
+        "id": "ICN-KIX-KE",
+        "carrier": "Korean Air",
+        "origin": "ICN",
+        "destination": "KIX",
+        "exampleDates": {
+          "outbound": "2027-02-17",
+          "return": "2027-02-18",
+          "note": "예시 날짜이며 해당 날짜 운항·좌석·운임은 공식 예약화면에서 미확인"
+        },
+        "outbound": {
+          "flightNumber": "KE729",
+          "departureTimeLocal": "07:20",
+          "arrivalTimeLocal": "09:15",
+          "operatingDays": "daily / 7x weekly (source)",
+          "terminals": {
+            "departure": "2",
+            "arrival": "1"
+          }
+        },
+        "return": {
+          "flightNumber": "KE730",
+          "departureTimeLocal": "10:30",
+          "arrivalTimeLocal": "12:35",
+          "operatingDays": "daily / 7x weekly (source)",
+          "terminals": null
+        },
+        "fare": null,
+        "checkoutPrice": null,
+        "checkoutPriceNullReason": "항공사 공식 예약/결제 공개화면을 이 조사에서 열람·확인하지 못함. 검색 스니펫·집계사이트 가격을 현재가로 사용하지 않음",
+        "taxIncluded": null,
+        "baggageIncluded": null,
+        "fareClass": null,
+        "verificationStatus": "unverified_official_checkout; schedule_from_winter_season_sources",
+        "scheduleSeasonNote": "2026 동계 스케줄(대체로 2026-10-25~2027-03-27) 자료 기준. 2027-02-15~2027-03-03 기간 내이나 날짜별 운항은 재확인 필요",
+        "sourceUrls": [
+          "https://www.airportia.com/flights/ke729/seoul/osaka/",
+          "https://namu.wiki/w/%EC%9D%B8%EC%B2%9C-%EA%B0%84%EC%82%AC%EC%9D%B4%20%ED%95%AD%EA%B3%B5%EB%85%B8%EC%84%A0"
+        ],
+        "checkedAt": "2026-12-29T21:08:00+09:00",
+        "notes": "귀국은 익일 오전편 예시. 귀국 터미널 미확인."
+      }
+    },
+    {
+      "id": "muse-boost-price-flight-05",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "clinicId": null,
+      "scenarioId": null,
+      "category": "flight",
+      "productOrService": "서울(인천 ICN) → 오사카(간사이 KIX) 왕복 후보 (7C1301/7C1302)",
+      "provider": "Jeju Air",
+      "priceBasis": "round_trip_1_person_unverified",
+      "currency": "KRW",
+      "advertisedPrice": null,
+      "checkoutPrice": null,
+      "finalPrice": null,
+      "actualExpense": null,
+      "stage": "advertised_listing_unverified",
+      "stageStatus": "unverified",
+      "verificationStatus": "unverified_official_checkout",
+      "sourceUrl": "https://flight.mustarddata.com/airlines/jeju-air/routes/ICN-KIX/",
+      "originalSourceUrl": "https://flight.mustarddata.com/airlines/jeju-air/routes/ICN-KIX/",
+      "bookingPageUrl": null,
+      "sourceUrls": [
+        "https://flight.mustarddata.com/airlines/jeju-air/routes/ICN-KIX/",
+        "https://www.airportia.com/flights/7c1302/osaka/seoul/",
+        "https://www.kansai-airport.or.jp/kr/flight/search?direction=DEP&KUBUN=ID&submit=1&IATA=PVG"
+      ],
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "relatedId": "muse-flight-icn-kix-7c",
+      "taxIncluded": null,
+      "mandatoryFees": null,
+      "baggageIncluded": null,
+      "notes": "공식 예약화면 날짜별 운임 미확인. advertised/checkout/final 전부 null. 항공사 공식 예약/결제 공개화면을 이 조사에서 열람·확인하지 못함. 검색 스니펫·집계사이트 가격을 현재가로 사용하지 않음",
+      "rankingEligible": false,
+      "rawEvidence": {
+        "id": "ICN-KIX-7C",
+        "carrier": "Jeju Air",
+        "origin": "ICN",
+        "destination": "KIX",
+        "exampleDates": {
+          "outbound": "2027-02-17",
+          "return": "2027-02-18",
+          "note": "예시 날짜이며 해당 날짜 운항·좌석·운임은 공식 예약화면에서 미확인"
+        },
+        "outbound": {
+          "flightNumber": "7C1301",
+          "departureTimeLocal": "07:00",
+          "arrivalTimeLocal": "09:00",
+          "operatingDays": "daily (source)",
+          "terminals": {
+            "departure": "1",
+            "arrival": "2"
+          }
+        },
+        "return": {
+          "flightNumber": "7C1302",
+          "departureTimeLocal": "09:50",
+          "arrivalTimeLocal": "11:55",
+          "operatingDays": "daily (source)",
+          "terminals": {
+            "departure": "2",
+            "arrival": "1"
+          }
+        },
+        "fare": null,
+        "checkoutPrice": null,
+        "checkoutPriceNullReason": "항공사 공식 예약/결제 공개화면을 이 조사에서 열람·확인하지 못함. 검색 스니펫·집계사이트 가격을 현재가로 사용하지 않음",
+        "taxIncluded": null,
+        "baggageIncluded": null,
+        "fareClass": null,
+        "verificationStatus": "unverified_official_checkout; schedule_from_winter_season_sources",
+        "scheduleSeasonNote": "2026 동계 스케줄(대체로 2026-10-25~2027-03-27) 자료 기준. 2027-02-15~2027-03-03 기간 내이나 날짜별 운항은 재확인 필요",
+        "sourceUrls": [
+          "https://flight.mustarddata.com/airlines/jeju-air/routes/ICN-KIX/",
+          "https://www.airportia.com/flights/7c1302/osaka/seoul/",
+          "https://www.kansai-airport.or.jp/kr/flight/search?direction=DEP&KUBUN=ID&submit=1&IATA=PVG"
+        ],
+        "checkedAt": "2026-12-29T21:08:00+09:00",
+        "notes": "7C1302는 구자료 10:05-12:05와 달리 2026-12 자료 09:50-11:55 채택. 간사이공항 공식 페이지에서 T2 확인 스니펫."
+      }
+    },
+    {
+      "id": "muse-boost-price-flight-06",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "clinicId": null,
+      "scenarioId": null,
+      "category": "flight",
+      "productOrService": "서울(인천 ICN) → 나고야(주부 NGO) 왕복 후보 (KE745/KE746)",
+      "provider": "Korean Air",
+      "priceBasis": "round_trip_1_person_unverified",
+      "currency": "KRW",
+      "advertisedPrice": null,
+      "checkoutPrice": null,
+      "finalPrice": null,
+      "actualExpense": null,
+      "stage": "advertised_listing_unverified",
+      "stageStatus": "unverified",
+      "verificationStatus": "unverified_official_checkout",
+      "sourceUrl": "https://flight.mustarddata.com/departures/routes/ICN-NGO/",
+      "originalSourceUrl": "https://flight.mustarddata.com/departures/routes/ICN-NGO/",
+      "bookingPageUrl": null,
+      "sourceUrls": [
+        "https://flight.mustarddata.com/departures/routes/ICN-NGO/",
+        "https://www.airportia.com/route/tokoname-seoul-flights-ngo-icn/",
+        "https://www.centrair.jp/ko/flight/detail.html?fno=D-I-20261216-ke746"
+      ],
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "relatedId": "muse-flight-icn-ngo-ke",
+      "taxIncluded": null,
+      "mandatoryFees": null,
+      "baggageIncluded": null,
+      "notes": "공식 예약화면 날짜별 운임 미확인. advertised/checkout/final 전부 null. 항공사 공식 예약/결제 공개화면을 이 조사에서 열람·확인하지 못함. 검색 스니펫·집계사이트 가격을 현재가로 사용하지 않음",
+      "rankingEligible": false,
+      "rawEvidence": {
+        "id": "ICN-NGO-KE",
+        "carrier": "Korean Air",
+        "origin": "ICN",
+        "destination": "NGO",
+        "exampleDates": {
+          "outbound": "2027-02-17",
+          "return": "2027-02-18",
+          "note": "예시 날짜이며 해당 날짜 운항·좌석·운임은 공식 예약화면에서 미확인"
+        },
+        "outbound": {
+          "flightNumber": "KE745",
+          "departureTimeLocal": "10:35",
+          "arrivalTimeLocal": "12:30",
+          "operatingDays": "daily / 7x weekly (source)",
+          "terminals": null
+        },
+        "return": {
+          "flightNumber": "KE746",
+          "departureTimeLocal": "13:40",
+          "arrivalTimeLocal": "15:50",
+          "operatingDays": "daily / 7x weekly (source)",
+          "terminals": {
+            "departure": "1 (KE744 pattern, unverified for KE746)",
+            "arrival": "2"
+          }
+        },
+        "fare": null,
+        "checkoutPrice": null,
+        "checkoutPriceNullReason": "항공사 공식 예약/결제 공개화면을 이 조사에서 열람·확인하지 못함. 검색 스니펫·집계사이트 가격을 현재가로 사용하지 않음",
+        "taxIncluded": null,
+        "baggageIncluded": null,
+        "fareClass": null,
+        "verificationStatus": "unverified_official_checkout; schedule_from_winter_season_sources",
+        "scheduleSeasonNote": "2026 동계 스케줄(대체로 2026-10-25~2027-03-27) 자료 기준. 2027-02-15~2027-03-03 기간 내이나 날짜별 운항은 재확인 필요",
+        "sourceUrls": [
+          "https://flight.mustarddata.com/departures/routes/ICN-NGO/",
+          "https://www.airportia.com/route/tokoname-seoul-flights-ngo-icn/",
+          "https://www.centrair.jp/ko/flight/detail.html?fno=D-I-20261216-ke746"
+        ],
+        "checkedAt": "2026-12-29T21:08:00+09:00",
+        "notes": "센트레아 공식 KE746 13:40-15:50 스니펫. KE743 시각 충돌로 제외."
+      }
+    },
+    {
+      "id": "muse-boost-price-flight-07",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "clinicId": null,
+      "scenarioId": null,
+      "category": "flight",
+      "productOrService": "서울(인천 ICN) → 도쿄(나리타 NRT) 왕복 후보 (KE703/KE704)",
+      "provider": "Korean Air",
+      "priceBasis": "round_trip_1_person_unverified",
+      "currency": "KRW",
+      "advertisedPrice": null,
+      "checkoutPrice": null,
+      "finalPrice": null,
+      "actualExpense": null,
+      "stage": "advertised_listing_unverified",
+      "stageStatus": "unverified",
+      "verificationStatus": "unverified_official_checkout",
+      "sourceUrl": "https://flight.mustarddata.com/airlines/korean-air/routes/ICN-NRT/",
+      "originalSourceUrl": "https://flight.mustarddata.com/airlines/korean-air/routes/ICN-NRT/",
+      "bookingPageUrl": null,
+      "sourceUrls": [
+        "https://flight.mustarddata.com/airlines/korean-air/routes/ICN-NRT/",
+        "https://www.airportia.com/flights/ke704/tokyo/seoul/"
+      ],
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "relatedId": "muse-flight-icn-nrt-ke",
+      "taxIncluded": null,
+      "mandatoryFees": null,
+      "baggageIncluded": null,
+      "notes": "공식 예약화면 날짜별 운임 미확인. advertised/checkout/final 전부 null. 항공사 공식 예약/결제 공개화면을 이 조사에서 열람·확인하지 못함. 검색 스니펫·집계사이트 가격을 현재가로 사용하지 않음",
+      "rankingEligible": false,
+      "rawEvidence": {
+        "id": "ICN-NRT-KE",
+        "carrier": "Korean Air",
+        "origin": "ICN",
+        "destination": "NRT",
+        "exampleDates": {
+          "outbound": "2027-02-17",
+          "return": "2027-02-18",
+          "note": "예시 날짜이며 해당 날짜 운항·좌석·운임은 공식 예약화면에서 미확인"
+        },
+        "outbound": {
+          "flightNumber": "KE703",
+          "departureTimeLocal": "09:55",
+          "arrivalTimeLocal": "12:25",
+          "operatingDays": "daily (source)",
+          "terminals": {
+            "departure": "2",
+            "arrival": "1"
+          }
+        },
+        "return": {
+          "flightNumber": "KE704",
+          "departureTimeLocal": "14:00",
+          "arrivalTimeLocal": "16:40",
+          "operatingDays": "daily (source)",
+          "terminals": {
+            "departure": "1",
+            "arrival": "2"
+          }
+        },
+        "fare": null,
+        "checkoutPrice": null,
+        "checkoutPriceNullReason": "항공사 공식 예약/결제 공개화면을 이 조사에서 열람·확인하지 못함. 검색 스니펫·집계사이트 가격을 현재가로 사용하지 않음",
+        "taxIncluded": null,
+        "baggageIncluded": null,
+        "fareClass": null,
+        "verificationStatus": "unverified_official_checkout; schedule_from_winter_season_sources",
+        "scheduleSeasonNote": "2026 동계 스케줄(대체로 2026-10-25~2027-03-27) 자료 기준. 2027-02-15~2027-03-03 기간 내이나 날짜별 운항은 재확인 필요",
+        "sourceUrls": [
+          "https://flight.mustarddata.com/airlines/korean-air/routes/ICN-NRT/",
+          "https://www.airportia.com/flights/ke704/tokyo/seoul/"
+        ],
+        "checkedAt": "2026-12-29T21:08:00+09:00",
+        "notes": "터미널은 운항현황 집계 기준, 공식 예약화면 미확인."
+      }
+    },
+    {
+      "id": "muse-boost-price-flight-08",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "clinicId": null,
+      "scenarioId": null,
+      "category": "flight",
+      "productOrService": "서울(인천 ICN) → 도쿄(나리타 NRT) 왕복 후보 (7C1101/7C1102)",
+      "provider": "Jeju Air",
+      "priceBasis": "round_trip_1_person_unverified",
+      "currency": "KRW",
+      "advertisedPrice": null,
+      "checkoutPrice": null,
+      "finalPrice": null,
+      "actualExpense": null,
+      "stage": "advertised_listing_unverified",
+      "stageStatus": "unverified",
+      "verificationStatus": "unverified_official_checkout",
+      "sourceUrl": "https://www.jejuair.net/ko/prepare/flight/viewScheduleInfo.do?arrDate&arrivalCodeData=NRT&arrivalNm=도쿄(나리타)&depDate=2026-09-21&departureCodeData=ICN&departureNm=서울(인천)&index=1&tripType=OW",
+      "originalSourceUrl": "https://www.jejuair.net/ko/prepare/flight/viewScheduleInfo.do?arrDate&arrivalCodeData=NRT&arrivalNm=도쿄(나리타)&depDate=2026-09-21&departureCodeData=ICN&departureNm=서울(인천)&index=1&tripType=OW",
+      "bookingPageUrl": null,
+      "sourceUrls": [
+        "https://www.jejuair.net/ko/prepare/flight/viewScheduleInfo.do?arrDate&arrivalCodeData=NRT&arrivalNm=도쿄(나리타)&depDate=2026-09-21&departureCodeData=ICN&departureNm=서울(인천)&index=1&tripType=OW",
+        "https://www.jejuair.net/ko/prepare/flight/viewScheduleInfo.do?arrDate&arrivalCodeData=ICN&arrivalNm=서울(인천)&depDate=2026-08-11&departureCodeData=NRT&departureNm=도쿄(나리타)&index=2&tripType=OW"
+      ],
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "relatedId": "muse-flight-icn-nrt-7c",
+      "taxIncluded": null,
+      "mandatoryFees": null,
+      "baggageIncluded": null,
+      "notes": "공식 예약화면 날짜별 운임 미확인. advertised/checkout/final 전부 null. 항공사 공식 예약/결제 공개화면을 이 조사에서 열람·확인하지 못함. 검색 스니펫·집계사이트 가격을 현재가로 사용하지 않음",
+      "rankingEligible": false,
+      "rawEvidence": {
+        "id": "ICN-NRT-7C",
+        "carrier": "Jeju Air",
+        "origin": "ICN",
+        "destination": "NRT",
+        "exampleDates": {
+          "outbound": "2027-02-17",
+          "return": "2027-02-18",
+          "note": "예시 날짜이며 해당 날짜 운항·좌석·운임은 공식 예약화면에서 미확인"
+        },
+        "outbound": {
+          "flightNumber": "7C1101",
+          "departureTimeLocal": "08:10",
+          "arrivalTimeLocal": "10:40",
+          "operatingDays": "daily 1-7 (official Jeju snippet)",
+          "terminals": null
+        },
+        "return": {
+          "flightNumber": "7C1102",
+          "departureTimeLocal": "11:40",
+          "arrivalTimeLocal": "14:30",
+          "operatingDays": "daily 1-7 (official Jeju snippet)",
+          "terminals": null
+        },
+        "fare": null,
+        "checkoutPrice": null,
+        "checkoutPriceNullReason": "항공사 공식 예약/결제 공개화면을 이 조사에서 열람·확인하지 못함. 검색 스니펫·집계사이트 가격을 현재가로 사용하지 않음",
+        "taxIncluded": null,
+        "baggageIncluded": null,
+        "fareClass": null,
+        "verificationStatus": "unverified_official_checkout; schedule_from_winter_season_sources",
+        "scheduleSeasonNote": "2026 동계 스케줄(대체로 2026-10-25~2027-03-27) 자료 기준. 2027-02-15~2027-03-03 기간 내이나 날짜별 운항은 재확인 필요",
+        "sourceUrls": [
+          "https://www.jejuair.net/ko/prepare/flight/viewScheduleInfo.do?arrDate&arrivalCodeData=NRT&arrivalNm=도쿄(나리타)&depDate=2026-09-21&departureCodeData=ICN&departureNm=서울(인천)&index=1&tripType=OW",
+          "https://www.jejuair.net/ko/prepare/flight/viewScheduleInfo.do?arrDate&arrivalCodeData=ICN&arrivalNm=서울(인천)&depDate=2026-08-11&departureCodeData=NRT&departureNm=도쿄(나리타)&index=2&tripType=OW"
+        ],
+        "checkedAt": "2026-12-29T21:08:00+09:00",
+        "notes": "제주항공 공식 운항스케줄 페이지 검색 스니펫에서 편명·시각·요일 확인. URL의 depDate는 검색 인덱스 날짜이며 예시 여행일이 아님. 터미널 미확인."
+      }
+    },
+    {
+      "id": "muse-boost-price-flight-09",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "clinicId": null,
+      "scenarioId": null,
+      "category": "flight",
+      "productOrService": "부산(김해 PUS) → 후쿠오카(FUK) 왕복 후보 (BX501/BX516)",
+      "provider": "Air Busan",
+      "priceBasis": "round_trip_1_person_unverified",
+      "currency": "KRW",
+      "advertisedPrice": null,
+      "checkoutPrice": null,
+      "finalPrice": null,
+      "actualExpense": null,
+      "stage": "advertised_listing_unverified",
+      "stageStatus": "unverified",
+      "verificationStatus": "unverified_official_checkout",
+      "sourceUrl": "https://gajatrip.com/route/pus-fuk.html",
+      "originalSourceUrl": "https://gajatrip.com/route/pus-fuk.html",
+      "bookingPageUrl": null,
+      "sourceUrls": [
+        "https://gajatrip.com/route/pus-fuk.html",
+        "https://www.fukuoka-airport.jp/ko/flight/schedule/detail.html?rcd=PUS",
+        "https://flight.mustarddata.com/airlines/air-busan/routes/FUK-PUS/"
+      ],
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "relatedId": "muse-flight-pus-fuk-bx",
+      "taxIncluded": null,
+      "mandatoryFees": null,
+      "baggageIncluded": null,
+      "notes": "공식 예약화면 날짜별 운임 미확인. advertised/checkout/final 전부 null. 항공사 공식 예약/결제 공개화면을 이 조사에서 열람·확인하지 못함. 검색 스니펫·집계사이트 가격을 현재가로 사용하지 않음",
+      "rankingEligible": false,
+      "rawEvidence": {
+        "id": "PUS-FUK-BX",
+        "carrier": "Air Busan",
+        "origin": "PUS",
+        "destination": "FUK",
+        "exampleDates": {
+          "outbound": "2027-02-15",
+          "return": "2027-02-15",
+          "note": "예시 날짜이며 해당 날짜 운항·좌석·운임은 공식 예약화면에서 미확인"
+        },
+        "outbound": {
+          "flightNumber": "BX501",
+          "departureTimeLocal": "07:30",
+          "arrivalTimeLocal": "08:30",
+          "operatingDays": "outbound daily; return Mon/Wed/Fri/Sun arrival pattern (source)",
+          "terminals": null
+        },
+        "return": {
+          "flightNumber": "BX516",
+          "departureTimeLocal": "19:55",
+          "arrivalTimeLocal": "21:00",
+          "operatingDays": "outbound daily; return Mon/Wed/Fri/Sun arrival pattern (source)",
+          "terminals": {
+            "departure": "I (BX502 pattern, unverified)",
+            "arrival": "I (unverified)"
+          }
+        },
+        "fare": null,
+        "checkoutPrice": null,
+        "checkoutPriceNullReason": "항공사 공식 예약/결제 공개화면을 이 조사에서 열람·확인하지 못함. 검색 스니펫·집계사이트 가격을 현재가로 사용하지 않음",
+        "taxIncluded": null,
+        "baggageIncluded": null,
+        "fareClass": null,
+        "verificationStatus": "unverified_official_checkout; schedule_from_winter_season_sources",
+        "scheduleSeasonNote": "2026 동계 스케줄(대체로 2026-10-25~2027-03-27) 자료 기준. 2027-02-15~2027-03-03 기간 내이나 날짜별 운항은 재확인 필요",
+        "sourceUrls": [
+          "https://gajatrip.com/route/pus-fuk.html",
+          "https://www.fukuoka-airport.jp/ko/flight/schedule/detail.html?rcd=PUS",
+          "https://flight.mustarddata.com/airlines/air-busan/routes/FUK-PUS/"
+        ],
+        "checkedAt": "2026-12-29T21:08:00+09:00",
+        "notes": "후쿠오카공항 공식 페이지 BX502 09:25-10:25·BX516 19:55-21:00 스니펫. BX516 요일 제한 때문에 예시 귀국일을 월요일로 별도 표기 필요."
+      }
+    },
+    {
+      "id": "muse-boost-price-flight-10",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "clinicId": null,
+      "scenarioId": null,
+      "category": "flight",
+      "productOrService": "부산(김해 PUS) → 오사카(간사이 KIX) 왕복 후보 (BX607/BX608)",
+      "provider": "Air Busan",
+      "priceBasis": "round_trip_1_person_unverified",
+      "currency": "KRW",
+      "advertisedPrice": null,
+      "checkoutPrice": null,
+      "finalPrice": null,
+      "actualExpense": null,
+      "stage": "advertised_listing_unverified",
+      "stageStatus": "unverified",
+      "verificationStatus": "unverified_official_checkout",
+      "sourceUrl": "https://flight.mustarddata.com/departures/routes/PUS-KIX/",
+      "originalSourceUrl": "https://flight.mustarddata.com/departures/routes/PUS-KIX/",
+      "bookingPageUrl": null,
+      "sourceUrls": [
+        "https://flight.mustarddata.com/departures/routes/PUS-KIX/",
+        "https://namu.wiki/w/%EB%B6%80%EC%82%B0-%EA%B0%84%EC%82%AC%EC%9D%B4%20%ED%95%AD%EA%B3%B5%EB%85%B8%EC%84%A0?from=%EB%B6%80%EC%82%B0-%EC%98%A4%EC%82%AC%EC%B9%B4%20%ED%95%AD%EA%B3%B5%EB%85%B8%EC%84%A0"
+      ],
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "relatedId": "muse-flight-pus-kix-bx",
+      "taxIncluded": null,
+      "mandatoryFees": null,
+      "baggageIncluded": null,
+      "notes": "공식 예약화면 날짜별 운임 미확인. advertised/checkout/final 전부 null. 항공사 공식 예약/결제 공개화면을 이 조사에서 열람·확인하지 못함. 검색 스니펫·집계사이트 가격을 현재가로 사용하지 않음",
+      "rankingEligible": false,
+      "rawEvidence": {
+        "id": "PUS-KIX-BX",
+        "carrier": "Air Busan",
+        "origin": "PUS",
+        "destination": "KIX",
+        "exampleDates": {
+          "outbound": "2027-02-17",
+          "return": "2027-02-18",
+          "note": "예시 날짜이며 해당 날짜 운항·좌석·운임은 공식 예약화면에서 미확인"
+        },
+        "outbound": {
+          "flightNumber": "BX607",
+          "departureTimeLocal": "08:30",
+          "arrivalTimeLocal": "10:05",
+          "operatingDays": "daily / 7x weekly (source)",
+          "terminals": null
+        },
+        "return": {
+          "flightNumber": "BX608",
+          "departureTimeLocal": "11:00",
+          "arrivalTimeLocal": "13:00",
+          "operatingDays": "daily / 7x weekly (source)",
+          "terminals": null
+        },
+        "fare": null,
+        "checkoutPrice": null,
+        "checkoutPriceNullReason": "항공사 공식 예약/결제 공개화면을 이 조사에서 열람·확인하지 못함. 검색 스니펫·집계사이트 가격을 현재가로 사용하지 않음",
+        "taxIncluded": null,
+        "baggageIncluded": null,
+        "fareClass": null,
+        "verificationStatus": "unverified_official_checkout; schedule_from_winter_season_sources",
+        "scheduleSeasonNote": "2026 동계 스케줄(대체로 2026-10-25~2027-03-27) 자료 기준. 2027-02-15~2027-03-03 기간 내이나 날짜별 운항은 재확인 필요",
+        "sourceUrls": [
+          "https://flight.mustarddata.com/departures/routes/PUS-KIX/",
+          "https://namu.wiki/w/%EB%B6%80%EC%82%B0-%EA%B0%84%EC%82%AC%EC%9D%B4%20%ED%95%AD%EA%B3%B5%EB%85%B8%EC%84%A0?from=%EB%B6%80%EC%82%B0-%EC%98%A4%EC%82%AC%EC%B9%B4%20%ED%95%AD%EA%B3%B5%EB%85%B8%EC%84%A0"
+        ],
+        "checkedAt": "2026-12-29T21:08:00+09:00",
+        "notes": "BX617/BX122 편명 자료 충돌 있어 오전편만 채택. 터미널 미확인."
+      }
+    },
+    {
+      "id": "muse-boost-price-ferry-01",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "clinicId": null,
+      "scenarioId": null,
+      "category": "ferry",
+      "productOrService": "부산항국제여객터미널-히타카츠 (씨플라워호)",
+      "provider": "대아고속해운",
+      "priceBasis": "adult_1_person_one_way_list_from_busan",
+      "currency": "KRW",
+      "advertisedPrice": 90000,
+      "checkoutPrice": null,
+      "finalPrice": null,
+      "actualExpense": null,
+      "stage": "advertised_list",
+      "stageStatus": "listed_unverified_checkout",
+      "verificationStatus": "secondary_price_source_official_operational_source",
+      "sourceUrl": "https://hotdealscan.com/tsushima-ferry/",
+      "originalSourceUrl": "https://hotdealscan.com/tsushima-ferry/",
+      "bookingPageUrl": null,
+      "sourceUrls": [
+        "https://www.daea.com/board/view/schedule?idx=37",
+        "https://hotdealscan.com/tsushima-ferry/",
+        "https://badahana.com/guides/ferry/busan-tsushima-ferry-2026/"
+      ],
+      "checkedAt": "2026-12-29T21:24:49+09:00",
+      "relatedId": "muse-ferry-01",
+      "taxIncluded": null,
+      "mandatoryFees": null,
+      "mandatoryFeesDetail": {
+        "fuelSurchargeFebMar2027": null,
+        "fuelSurchargeJan2027Krw": 11000,
+        "busanTerminalAndDepartureKrw": 7000,
+        "tsushimaTerminalJpy": 500,
+        "japanDepartureTaxJpy": 3000,
+        "notes": "2027-02/03 유류할증료 미확인 null. 1월값은 참고로만 분리 표기, 총액에 자동 적용 금지"
+      },
+      "baggageIncluded": null,
+      "notes": "편도 정가이며 왕복 환산 금지. 유류할증료 2027-02/03 미확인 null, 터미널·출국세 별도. 특가 잔여석·날짜별 판매가·최종 결제화면 미확인(예약 미수행) 가격 출처는 2차 출처(https://hotdealscan.com/tsushima-ferry/)이며 공식 가격표 직접 확인이 아님. DAEA 공식 URL은 운항·운휴 상태 근거로 operationalSourceUrl에 분리.",
+      "rankingEligible": false,
+      "rawEvidence": {
+        "id": "seaflower-hitakatsu",
+        "operator": "대아고속해운",
+        "vessel": "씨플라워호",
+        "route": "부산항국제여객터미널-히타카츠",
+        "schedule2027JanMar": "월·수·금·일 부산 09:40→히타카츠 11:10, 토 07:50→09:20 및 11:30→13:00; 복귀 월-토 히타카츠 15:40→부산 17:10, 일 13:00/16:40 출발(도착시각 일부 미확인)",
+        "suspension": "2027-03-03~2027-03-17 선박검사 운휴 — 여행기간 마지막 날 2027-03-03부터 운휴 시작이므로 03-03 씨플라워 이용 불가로 처리, 02-15~03-02는 요일표 기준 운항 예정(연휴 예외 미확인)",
+        "listFareAdultOneWay": {
+          "amount": 90000,
+          "currency": "KRW",
+          "basis": "부산 출발 일반 편도 정가"
+        },
+        "extraFees": {
+          "fuelSurchargeFebMar2027": null,
+          "fuelSurchargeJan2027Krw": 11000,
+          "busanTerminalAndDepartureKrw": 7000,
+          "tsushimaTerminalJpy": 500,
+          "japanDepartureTaxJpy": 3000,
+          "notes": "2027-02/03 유류할증료 미확인 null. 1월값은 참고로만 분리 표기, 총액에 자동 적용 금지"
+        },
+        "advertisedPriceKrw": 90000,
+        "checkoutPrice": null,
+        "checkoutNullReason": "특가 잔여석·날짜별 판매가·최종 결제화면 미확인(예약 미수행)",
+        "verificationStatus": "secondary_citing_official_schedule",
+        "sourceUrls": [
+          "https://hotdealscan.com/tsushima-ferry/",
+          "https://badahana.com/guides/ferry/busan-tsushima-ferry-2026/"
+        ]
+      },
+      "operationalSourceUrl": "https://www.daea.com/board/view/schedule?idx=37",
+      "priceSourceUrl": "https://hotdealscan.com/tsushima-ferry/",
+      "sourceRoleNote": "sourceUrl/priceSourceUrl=advertisedPrice 근거(2차 출처, 공식 가격표 직접 확인 아님); operationalSourceUrl=DAEA 공식 운항 일정·운휴 상태 근거(가격 근거 아님)"
+    },
+    {
+      "id": "muse-boost-price-ferry-02",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "clinicId": null,
+      "scenarioId": null,
+      "category": "ferry",
+      "productOrService": "부산-이즈하라 (씨플라워호)",
+      "provider": "대아고속해운",
+      "priceBasis": "adult_1_person_one_way_list_from_busan",
+      "currency": "KRW",
+      "advertisedPrice": 110000,
+      "checkoutPrice": null,
+      "finalPrice": null,
+      "actualExpense": null,
+      "stage": "advertised_list",
+      "stageStatus": "listed_unverified_checkout",
+      "verificationStatus": "secondary_price_source_official_operational_source",
+      "sourceUrl": "https://badahana.com/guides/ferry/busan-tsushima-ferry-2026/",
+      "originalSourceUrl": "https://badahana.com/guides/ferry/busan-tsushima-ferry-2026/",
+      "bookingPageUrl": null,
+      "sourceUrls": [
+        "https://www.daea.com/board/view/schedule?idx=37",
+        "https://badahana.com/guides/ferry/busan-tsushima-ferry-2026/"
+      ],
+      "checkedAt": "2026-12-29T21:24:49+09:00",
+      "relatedId": "muse-ferry-02",
+      "taxIncluded": null,
+      "mandatoryFees": null,
+      "mandatoryFeesDetail": {
+        "fuelSurchargeFebMar2027": null,
+        "fuelSurchargeJan2027Krw": 19500
+      },
+      "baggageIncluded": null,
+      "notes": "편도 정가이며 왕복 환산 금지. 유류할증료 2027-02/03 미확인 null, 터미널·출국세 별도. 날짜별 판매가·잔여석·최종 결제화면 미확인 가격 출처는 2차 출처(https://badahana.com/guides/ferry/busan-tsushima-ferry-2026/)이며 공식 가격표 직접 확인이 아님. DAEA 공식 URL은 운항·운휴 상태 근거로 operationalSourceUrl에 분리.",
+      "rankingEligible": false,
+      "rawEvidence": {
+        "id": "seaflower-izuhara",
+        "operator": "대아고속해운",
+        "vessel": "씨플라워호",
+        "route": "부산-이즈하라",
+        "schedule2027JanMar": "화·목 부산 09:20 출발 이즈하라행, 복귀 이즈하라 14:15→히타카츠 경유→부산 17:10 (도착시각 출처 간 11:50 등 차이 있어 이즈하라 도착시각 unverified)",
+        "suspension": "2027-03-03~2027-03-17 운휴 (위와 동일)",
+        "listFareAdultOneWay": {
+          "amount": 110000,
+          "currency": "KRW"
+        },
+        "extraFees": {
+          "fuelSurchargeFebMar2027": null,
+          "fuelSurchargeJan2027Krw": 19500
+        },
+        "advertisedPriceKrw": 110000,
+        "checkoutPrice": null,
+        "checkoutNullReason": "날짜별 판매가·잔여석·최종 결제화면 미확인",
+        "verificationStatus": "secondary_citing_official_schedule",
+        "sourceUrls": [
+          "https://badahana.com/guides/ferry/busan-tsushima-ferry-2026/"
+        ]
+      },
+      "operationalSourceUrl": "https://www.daea.com/board/view/schedule?idx=37",
+      "priceSourceUrl": "https://badahana.com/guides/ferry/busan-tsushima-ferry-2026/",
+      "sourceRoleNote": "sourceUrl/priceSourceUrl=advertisedPrice 근거(2차 출처, 공식 가격표 직접 확인 아님); operationalSourceUrl=DAEA 공식 운항 일정·운휴 상태 근거(가격 근거 아님)"
+    },
+    {
+      "id": "muse-boost-price-ferry-03",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "clinicId": null,
+      "scenarioId": null,
+      "category": "ferry",
+      "productOrService": "부산-히타카츠/이즈하라 (쓰시마링크호)",
+      "provider": "팬스타크루즈",
+      "priceBasis": "adult_1_person_one_way_list_from_busan",
+      "currency": "KRW",
+      "advertisedPrice": 90000,
+      "checkoutPrice": null,
+      "finalPrice": null,
+      "actualExpense": null,
+      "stage": "advertised_list",
+      "stageStatus": "listed_unverified_checkout",
+      "verificationStatus": "secondary_citing_official_2026-12-27",
+      "sourceUrl": "https://badahana.com/guides/ferry/tsushima-link-ferry-2027/",
+      "originalSourceUrl": "https://badahana.com/guides/ferry/tsushima-link-ferry-2027/",
+      "bookingPageUrl": null,
+      "sourceUrls": [
+        "https://badahana.com/guides/ferry/tsushima-link-ferry-2027/"
+      ],
+      "checkedAt": "2026-12-29T21:24:49+09:00",
+      "relatedId": "muse-ferry-03",
+      "taxIncluded": null,
+      "mandatoryFees": null,
+      "mandatoryFeesDetail": {
+        "fuelSurchargeFebMar2027": null,
+        "notes": "2026-11-01 이후 공지값(히타카츠 부산발 16,000원/히타카츠발 1,600엔 등)은 기간 외라 총액 적용 금지"
+      },
+      "baggageIncluded": null,
+      "notes": "편도 정가이며 왕복 환산 금지. 유류할증료 2027-02/03 미확인 null, 터미널·출국세 별도. 특가·잔여석·성수기 적용 여부·최종 결제화면 미확인 가격 출처는 2차 출처이며 공식 가격표 직접 확인이 아님. 공식 운항 상태 출처는 별도 미연결(null).",
+      "rankingEligible": false,
+      "rawEvidence": {
+        "id": "panstar-tsushima-link",
+        "operator": "팬스타크루즈",
+        "vessel": "쓰시마링크호",
+        "route": "부산-히타카츠/이즈하라",
+        "schedule2027Jan19Mar": "부산 매일 08:40→히타카츠 10:00(일부 본문 09:50 표기 충돌), 토 추가 12:20→13:40, 월·수·금 히타카츠 경유 이즈하라 11:20 도착; 복귀 화·목·토 히타카츠 16:40→부산 18:00, 일 히타카츠 13:20(2월)/17:10 출발, 월·수·금 이즈하라 16:00→부산 18:20. 월·수·금 히타카츠발 복귀 없음",
+        "suspension": "2027-01-05~2027-01-18 정기검사(여행기간 외). 여행기간 내 운휴 공지 미확인",
+        "listFareAdultOneWay": {
+          "hitakatsuWeekdayKrw": 90000,
+          "hitakatsuWeekendPeakKrw": 110000,
+          "izuharaWeekdayKrw": 110000,
+          "izuharaWeekendPeakKrw": 130000,
+          "peakDates2027FebMar": null,
+          "peakNullReason": "2027 성수기 날짜 공지 미확인"
+        },
+        "extraFees": {
+          "fuelSurchargeFebMar2027": null,
+          "notes": "2026-11-01 이후 공지값(히타카츠 부산발 16,000원/히타카츠발 1,600엔 등)은 기간 외라 총액 적용 금지"
+        },
+        "advertisedPriceKrw": 90000,
+        "checkoutPrice": null,
+        "checkoutNullReason": "특가·잔여석·성수기 적용 여부·최종 결제화면 미확인",
+        "verificationStatus": "secondary_citing_official_2026-12-27",
+        "sourceUrls": [
+          "https://badahana.com/guides/ferry/tsushima-link-ferry-2027/"
+        ]
+      },
+      "priceSourceUrl": "https://badahana.com/guides/ferry/tsushima-link-ferry-2027/",
+      "operationalSourceUrl": null,
+      "sourceRoleNote": "sourceUrl/priceSourceUrl=advertisedPrice 근거(2차 출처, 공식 가격표 직접 확인 아님); 공식 운항 상태 출처는 이 레코드에 별도 연결되지 않음(null, 추정 금지)"
+    },
+    {
+      "id": "muse-boost-price-ferry-04",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "clinicId": null,
+      "scenarioId": null,
+      "category": "ferry",
+      "productOrService": "부산-히타카츠 (2027-01~03 이즈하라 운항 없음) (노바호)",
+      "provider": "스타라인",
+      "priceBasis": "adult_1_person_one_way_list_from_busan",
+      "currency": "KRW",
+      "advertisedPrice": 100000,
+      "checkoutPrice": null,
+      "finalPrice": null,
+      "actualExpense": null,
+      "stage": "advertised_list",
+      "stageStatus": "listed_unverified_checkout",
+      "verificationStatus": "secondary_citing_official_schedule",
+      "sourceUrl": "https://hotdealscan.com/tsushima-ferry/",
+      "originalSourceUrl": "https://hotdealscan.com/tsushima-ferry/",
+      "bookingPageUrl": null,
+      "sourceUrls": [
+        "https://hotdealscan.com/tsushima-ferry/",
+        "https://badahana.com/guides/ferry/busan-tsushima-ferry-2026/"
+      ],
+      "checkedAt": "2026-12-29T21:24:49+09:00",
+      "relatedId": "muse-ferry-04",
+      "taxIncluded": null,
+      "mandatoryFees": null,
+      "mandatoryFeesDetail": {
+        "fuelSurchargeFebMar2027": null,
+        "fuelSurchargeJan2027Krw": 11000
+      },
+      "baggageIncluded": null,
+      "notes": "편도 정가이며 왕복 환산 금지. 유류할증료 2027-02/03 미확인 null, 터미널·출국세 별도. 특가 판매가(예: 2027-01-20 조회 38,900~50,000원은 기간 외 참고값)·잔여석·최종 결제화면 미확인 가격 출처는 2차 출처이며 공식 가격표 직접 확인이 아님. 공식 운항 상태 출처는 별도 미연결(null).",
+      "rankingEligible": false,
+      "rawEvidence": {
+        "id": "starline-nova",
+        "operator": "스타라인",
+        "vessel": "노바호",
+        "route": "부산-히타카츠 (2027-01~03 이즈하라 운항 없음)",
+        "schedule2027JanMar": "매일 부산 09:10→히타카츠 10:30(일부 자료 10:20 표기 충돌), 토/일부 평일 추가 12:30→13:50; 복귀 매일 히타카츠 16:10→부산 17:30(일부 17:40), 일/일부 날짜 추가편",
+        "suspension": "2027-01~03 운항표상 휴항일 없음으로 정리됨. 03-03 운항 여부 날짜별 재확인 필요",
+        "listFareAdultOneWay": {
+          "amount": 100000,
+          "currency": "KRW",
+          "roundTripListKrw": 200000
+        },
+        "extraFees": {
+          "fuelSurchargeFebMar2027": null,
+          "fuelSurchargeJan2027Krw": 11000
+        },
+        "advertisedPriceKrw": 100000,
+        "checkoutPrice": null,
+        "checkoutNullReason": "특가 판매가(예: 2027-01-20 조회 38,900~50,000원은 기간 외 참고값)·잔여석·최종 결제화면 미확인",
+        "verificationStatus": "secondary_citing_official_schedule",
+        "sourceUrls": [
+          "https://hotdealscan.com/tsushima-ferry/",
+          "https://badahana.com/guides/ferry/busan-tsushima-ferry-2026/"
+        ]
+      },
+      "priceSourceUrl": "https://hotdealscan.com/tsushima-ferry/",
+      "operationalSourceUrl": null,
+      "sourceRoleNote": "sourceUrl/priceSourceUrl=advertisedPrice 근거(2차 출처, 공식 가격표 직접 확인 아님); 공식 운항 상태 출처는 이 레코드에 별도 연결되지 않음(null, 추정 금지)"
+    },
+    {
+      "id": "muse-boost-price-lodging-01",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "clinicId": null,
+      "scenarioId": null,
+      "category": "lodging",
+      "productOrService": "아파호텔 난바 신사이바시 (APA Hotel Namba Shinsaibashi)",
+      "provider": "아파호텔 난바 신사이바시 (APA Hotel Namba Shinsaibashi)",
+      "priceBasis": "official_room_rate_from_jpy_unit_not_stated",
+      "currency": "JPY",
+      "advertisedPrice": 15000,
+      "checkoutPrice": null,
+      "finalPrice": null,
+      "actualExpense": null,
+      "stage": "advertised_list",
+      "stageStatus": "listed_not_date_specific",
+      "verificationStatus": "official_pricelist",
+      "sourceUrl": "https://www.apahotel.com/hotel/kansai/osaka/namba/pricelist/",
+      "originalSourceUrl": "https://www.apahotel.com/hotel/kansai/osaka/namba/",
+      "bookingPageUrl": "https://www.apahotel.com/hotel/kansai/osaka/namba/calendar/",
+      "sourceUrls": [
+        "https://www.apahotel.com/hotel/kansai/osaka/namba/",
+        "https://www.apahotel.com/hotel/kansai/osaka/namba/pricelist/",
+        "https://www.apahotel.com/hotel/kansai/osaka/namba/calendar/"
+      ],
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "relatedId": "osaka-apa-namba-shinsaibashi",
+      "taxIncluded": null,
+      "taxNote": "APA 요금표는 서비스료·소비세 포함 명시, 숙박세 포함 여부 미표기",
+      "mandatoryFees": null,
+      "baggageIncluded": null,
+      "inRoomRefrigerator": true,
+      "refrigeratorEvidenceLevel": "official_hotel_page",
+      "refrigeratorTemperatureRange": null,
+      "medicineStorageSuitability": "unknown",
+      "notes": "날짜지정 공실·가격 미조회, checkout null. 객실 냉장고 존재만으로 의약품 보관 적합 판정 금지. 2027-02-15~03-03 날짜별 공실·세금/수수료 포함 최종 결제화면 미확인(예약 미수행)",
+      "rankingEligible": false,
+      "rawEvidence": {
+        "id": "osaka-apa-namba-shinsaibashi",
+        "city": "오사카",
+        "name": "아파호텔 난바 신사이바시 (APA Hotel Namba Shinsaibashi)",
+        "area": "난바역 도보 5~8분, 신사이바시역 도보 7분 (공식)",
+        "inRoomRefrigerator": {
+          "confirmed": true,
+          "evidence": "じゃらん 시설 Q&A(2025-04-23 갱신): 객실 냉장고는 빈 상태, 전원 투입 필요, 냉동실 없음, 강하게 하면 얇은 얼음 가능 수준. 楽天 객실설비에도 냉장고 표기",
+          "evidenceLevel": "hotel_supplied_listing",
+          "temperatureRange": null,
+          "medicineStorageSuitability": "unknown — 2-8℃ 유지·동결 위험 미확인, 냉장고 존재만으로 적합 판정 금지"
+        },
+        "advertisedPrice": {
+          "amountJpyFrom": 15000,
+          "room": "싱글룸",
+          "basis": "공식 요금표 '객실통상요금 15,000엔~' (날짜 지정 아님)",
+          "priceStage": "advertised_list"
+        },
+        "checkoutPrice": null,
+        "checkoutNullReason": "2027-02-15~03-03 날짜별 공실·세금/수수료 포함 최종 결제화면 미확인(예약 미수행)",
+        "sourceUrls": [
+          "https://www.apahotel.com/hotel/kansai/osaka/namba/",
+          "https://www.apahotel.com/hotel/kansai/osaka/namba/pricelist/",
+          "https://www.jalan.net/yad342059/qa/0003189403.html"
+        ]
+      }
+    },
+    {
+      "id": "muse-boost-price-lodging-02",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "clinicId": null,
+      "scenarioId": null,
+      "category": "lodging",
+      "productOrService": "도요코인 오사카 난바 (Toyoko Inn Osaka Namba)",
+      "provider": "도요코인 오사카 난바 (Toyoko Inn Osaka Namba)",
+      "priceBasis": "unverified",
+      "currency": "JPY",
+      "advertisedPrice": null,
+      "checkoutPrice": null,
+      "finalPrice": null,
+      "actualExpense": null,
+      "stage": "unverified",
+      "stageStatus": "unverified",
+      "verificationStatus": "unverified",
+      "sourceUrl": "https://www.toyoko-inn.com/search/detail/00351/",
+      "originalSourceUrl": "https://www.toyoko-inn.com/search/detail/00351/",
+      "bookingPageUrl": null,
+      "sourceUrls": [
+        "https://www.toyoko-inn.com/search/detail/00351/",
+        "https://travel.rakuten.co.jp/HOTEL/187493/187493.html"
+      ],
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "relatedId": "osaka-toyoko-namba",
+      "taxIncluded": null,
+      "taxNote": "공식 요금표 미확인",
+      "mandatoryFees": null,
+      "baggageIncluded": null,
+      "inRoomRefrigerator": true,
+      "refrigeratorEvidenceLevel": "hotel_supplied_listing",
+      "refrigeratorTemperatureRange": null,
+      "medicineStorageSuitability": "unknown",
+      "notes": "날짜지정 공실·가격 미조회, checkout null. 객실 냉장고 존재만으로 의약품 보관 적합 판정 금지. 날짜별 공실·최종 결제화면 미확인",
+      "rankingEligible": false,
+      "rawEvidence": {
+        "id": "osaka-toyoko-namba",
+        "city": "오사카",
+        "name": "도요코인 오사카 난바 (Toyoko Inn Osaka Namba)",
+        "area": "난바역 24번 출구 도보 2분",
+        "inRoomRefrigerator": {
+          "confirmed": true,
+          "evidence": "楽天 FAQ(2026-03-11 갱신): 전 객실 빈 냉장고 설치. じゃらん 표준설비: 빈 냉장고",
+          "evidenceLevel": "hotel_supplied_listing",
+          "temperatureRange": null,
+          "medicineStorageSuitability": "unknown"
+        },
+        "advertisedPrice": null,
+        "advertisedNullReason": "공식 날짜별/정가 요금표 미확인 — 검색 결과의 타 날짜 가격은 여행일 가격으로 전용 금지",
+        "priceStage": "unverified",
+        "checkoutPrice": null,
+        "checkoutNullReason": "날짜별 공실·최종 결제화면 미확인",
+        "sourceUrls": [
+          "https://travel.rakuten.co.jp/HOTEL/187493/187493.html",
+          "https://www.jalan.net/yad361564/"
+        ]
+      }
+    },
+    {
+      "id": "muse-boost-price-lodging-03",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "clinicId": null,
+      "scenarioId": null,
+      "category": "lodging",
+      "productOrService": "아파호텔 후쿠오카 텐진 (APA Hotel Fukuoka Tenjin)",
+      "provider": "아파호텔 후쿠오카 텐진 (APA Hotel Fukuoka Tenjin)",
+      "priceBasis": "official_room_rate_from_jpy_unit_not_stated",
+      "currency": "JPY",
+      "advertisedPrice": 29000,
+      "checkoutPrice": null,
+      "finalPrice": null,
+      "actualExpense": null,
+      "stage": "advertised_list",
+      "stageStatus": "listed_not_date_specific",
+      "verificationStatus": "official_pricelist",
+      "sourceUrl": "https://www.apahotel.com/hotel/kyushu-okinawa/fukuoka/fukuoka-tenjin/pricelist/",
+      "originalSourceUrl": "https://www.apahotel.com/hotel/kyushu-okinawa/fukuoka/fukuoka-tenjin/",
+      "bookingPageUrl": "https://www.apahotel.com/hotel/kyushu-okinawa/fukuoka/fukuoka-tenjin/calendar/",
+      "sourceUrls": [
+        "https://www.apahotel.com/hotel/kyushu-okinawa/fukuoka/fukuoka-tenjin/",
+        "https://www.apahotel.com/hotel/kyushu-okinawa/fukuoka/fukuoka-tenjin/pricelist/",
+        "https://www.apahotel.com/hotel/kyushu-okinawa/fukuoka/fukuoka-tenjin/calendar/"
+      ],
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "relatedId": "fukuoka-apa-tenjin",
+      "taxIncluded": null,
+      "taxNote": "APA 요금표는 서비스료·소비세 포함 명시, 숙박세 포함 여부 미표기",
+      "mandatoryFees": null,
+      "baggageIncluded": null,
+      "inRoomRefrigerator": true,
+      "refrigeratorEvidenceLevel": "official_hotel_page",
+      "refrigeratorTemperatureRange": null,
+      "medicineStorageSuitability": "unknown",
+      "notes": "날짜지정 공실·가격 미조회, checkout null. 객실 냉장고 존재만으로 의약품 보관 적합 판정 금지. 날짜별 공실·최종 결제화면 미확인",
+      "rankingEligible": false,
+      "rawEvidence": {
+        "id": "fukuoka-apa-tenjin",
+        "city": "후쿠오카",
+        "name": "아파호텔 후쿠오카 텐진 (APA Hotel Fukuoka Tenjin)",
+        "area": "텐진미나미역 6번 출구 도보 약 3분 (공식)",
+        "inRoomRefrigerator": {
+          "confirmed": true,
+          "evidence": "楽天·じゃらん 객실설비: 냉장고/빈 냉장고 표기",
+          "evidenceLevel": "hotel_supplied_listing",
+          "temperatureRange": null,
+          "medicineStorageSuitability": "unknown"
+        },
+        "advertisedPrice": {
+          "amountJpyFrom": 29000,
+          "room": "스탠다드 더블룸",
+          "basis": "공식 요금표 통상요금 29,000엔~ (날짜 지정 아님, 싱글룸 없음 표기)",
+          "priceStage": "advertised_list"
+        },
+        "checkoutPrice": null,
+        "checkoutNullReason": "날짜별 공실·최종 결제화면 미확인",
+        "sourceUrls": [
+          "https://www.apahotel.com/hotel/kyushu-okinawa/fukuoka/fukuoka-tenjin/",
+          "https://www.apahotel.com/hotel/kyushu-okinawa/fukuoka/fukuoka-tenjin/pricelist/",
+          "https://travel.rakuten.co.jp/HOTEL/202100/202100.html"
+        ]
+      }
+    },
+    {
+      "id": "muse-boost-price-lodging-04",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "clinicId": null,
+      "scenarioId": null,
+      "category": "lodging",
+      "productOrService": "도요코인 하카타구치 에키마에 (Toyoko Inn Hakata-guchi Ekimae)",
+      "provider": "도요코인 하카타구치 에키마에 (Toyoko Inn Hakata-guchi Ekimae)",
+      "priceBasis": "unverified",
+      "currency": "JPY",
+      "advertisedPrice": null,
+      "checkoutPrice": null,
+      "finalPrice": null,
+      "actualExpense": null,
+      "stage": "unverified",
+      "stageStatus": "unverified",
+      "verificationStatus": "unverified",
+      "sourceUrl": "https://www.toyoko-inn.com/search/detail/00043/",
+      "originalSourceUrl": "https://www.toyoko-inn.com/search/detail/00043/",
+      "bookingPageUrl": null,
+      "sourceUrls": [
+        "https://www.toyoko-inn.com/search/detail/00043/",
+        "https://travel.rakuten.co.jp/HOTEL/54538/54538.html"
+      ],
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "relatedId": "fukuoka-toyoko-hakataguchi",
+      "taxIncluded": null,
+      "taxNote": "공식 요금표 미확인",
+      "mandatoryFees": null,
+      "baggageIncluded": null,
+      "inRoomRefrigerator": true,
+      "refrigeratorEvidenceLevel": "hotel_supplied_listing",
+      "refrigeratorTemperatureRange": null,
+      "medicineStorageSuitability": "unknown",
+      "notes": "날짜지정 공실·가격 미조회, checkout null. 객실 냉장고 존재만으로 의약품 보관 적합 판정 금지. 날짜별 공실·최종 결제화면 미확인",
+      "rankingEligible": false,
+      "rawEvidence": {
+        "id": "fukuoka-toyoko-hakataguchi",
+        "city": "후쿠오카",
+        "name": "도요코인 하카타구치 에키마에 (Toyoko Inn Hakata-guchi Ekimae)",
+        "area": "하카타역 하카타구치 도보 2분, 지하철 하카타역 서6번 도보 1분",
+        "inRoomRefrigerator": {
+          "confirmed": true,
+          "evidence": "楽天 FAQ(2026-03-11 갱신): 전 객실 빈 냉장고",
+          "evidenceLevel": "hotel_supplied_listing",
+          "temperatureRange": null,
+          "medicineStorageSuitability": "unknown"
+        },
+        "advertisedPrice": null,
+        "advertisedNullReason": "공식 요금 미확인",
+        "priceStage": "unverified",
+        "checkoutPrice": null,
+        "checkoutNullReason": "날짜별 공실·최종 결제화면 미확인",
+        "sourceUrls": [
+          "https://travel.rakuten.co.jp/HOTEL/54538/54538.html"
+        ]
+      }
+    },
+    {
+      "id": "muse-boost-price-lodging-05",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "clinicId": null,
+      "scenarioId": null,
+      "category": "lodging",
+      "productOrService": "아파호텔 나고야 사카에 (APA Hotel Nagoya Sakae)",
+      "provider": "아파호텔 나고야 사카에 (APA Hotel Nagoya Sakae)",
+      "priceBasis": "official_room_rate_from_jpy_unit_not_stated",
+      "currency": "JPY",
+      "advertisedPrice": 15000,
+      "checkoutPrice": null,
+      "finalPrice": null,
+      "actualExpense": null,
+      "stage": "advertised_list",
+      "stageStatus": "listed_not_date_specific",
+      "verificationStatus": "official_pricelist",
+      "sourceUrl": "https://www.apahotel.com/hotel/tokai/aichi/nagoyasakae/pricelist/",
+      "originalSourceUrl": "https://www.apahotel.com/hotel/tokai/aichi/nagoyasakae/",
+      "bookingPageUrl": "https://www.apahotel.com/hotel/tokai/aichi/nagoyasakae/planlist/",
+      "sourceUrls": [
+        "https://www.apahotel.com/hotel/tokai/aichi/nagoyasakae/",
+        "https://www.apahotel.com/hotel/tokai/aichi/nagoyasakae/pricelist/",
+        "https://www.apahotel.com/hotel/tokai/aichi/nagoyasakae/planlist/"
+      ],
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "relatedId": "nagoya-apa-sakae",
+      "taxIncluded": null,
+      "taxNote": "APA 요금표는 서비스료·소비세 포함 명시, 숙박세 포함 여부 미표기",
+      "mandatoryFees": null,
+      "baggageIncluded": null,
+      "inRoomRefrigerator": true,
+      "refrigeratorEvidenceLevel": "official_hotel_page",
+      "refrigeratorTemperatureRange": null,
+      "medicineStorageSuitability": "unknown",
+      "notes": "날짜지정 공실·가격 미조회, checkout null. 객실 냉장고 존재만으로 의약품 보관 적합 판정 금지. 날짜별 공실·시즌 구분·최종 결제화면 미확인",
+      "rankingEligible": false,
+      "rawEvidence": {
+        "id": "nagoya-apa-sakae",
+        "city": "나고야",
+        "name": "아파호텔 나고야 사카에 (APA Hotel Nagoya Sakae)",
+        "area": "사카에역 도보 5분 (공식)",
+        "inRoomRefrigerator": {
+          "confirmed": true,
+          "evidence": "じゃらん 표준설비: 빈 냉장고, 전원 스위치 투입 안내 사진 캡션. 楽天 객실설비 냉장고",
+          "evidenceLevel": "hotel_supplied_listing",
+          "temperatureRange": null,
+          "medicineStorageSuitability": "unknown — 전원 OFF 상태로 시작할 수 있어 온도 안정화 시간 미확인"
+        },
+        "advertisedPrice": {
+          "amountJpyFrom": 15000,
+          "room": "싱글룸 통상기",
+          "highSeasonFromJpy": 27000,
+          "basis": "공식 요금표 (날짜 지정 아님, 여행기간이 통상/하이 중 어느 쪽인지 미확인)",
+          "priceStage": "advertised_list"
+        },
+        "checkoutPrice": null,
+        "checkoutNullReason": "날짜별 공실·시즌 구분·최종 결제화면 미확인",
+        "sourceUrls": [
+          "https://www.apahotel.com/hotel/tokai/aichi/nagoyasakae/",
+          "https://www.apahotel.com/hotel/tokai/aichi/nagoyasakae/pricelist/",
+          "https://travel.rakuten.co.jp/HOTEL/128576/128576.html"
+        ]
+      }
+    },
+    {
+      "id": "muse-boost-price-lodging-06",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "clinicId": null,
+      "scenarioId": null,
+      "category": "lodging",
+      "productOrService": "도요코인 나고야 사카에 (Toyoko Inn Nagoya Sakae)",
+      "provider": "도요코인 나고야 사카에 (Toyoko Inn Nagoya Sakae)",
+      "priceBasis": "unverified",
+      "currency": "JPY",
+      "advertisedPrice": null,
+      "checkoutPrice": null,
+      "finalPrice": null,
+      "actualExpense": null,
+      "stage": "unverified",
+      "stageStatus": "unverified",
+      "verificationStatus": "unverified",
+      "sourceUrl": "https://www.toyoko-inn.com/search/detail/00207/",
+      "originalSourceUrl": "https://www.toyoko-inn.com/search/detail/00207/",
+      "bookingPageUrl": null,
+      "sourceUrls": [
+        "https://www.toyoko-inn.com/search/detail/00207/",
+        "https://travel.rakuten.co.jp/HOTEL/108330/108330.html"
+      ],
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "relatedId": "nagoya-toyoko-sakae",
+      "taxIncluded": null,
+      "taxNote": "공식 요금표 미확인",
+      "mandatoryFees": null,
+      "baggageIncluded": null,
+      "inRoomRefrigerator": true,
+      "refrigeratorEvidenceLevel": "hotel_supplied_listing",
+      "refrigeratorTemperatureRange": null,
+      "medicineStorageSuitability": "unknown",
+      "notes": "날짜지정 공실·가격 미조회, checkout null. 객실 냉장고 존재만으로 의약품 보관 적합 판정 금지. 날짜별 공실·최종 결제화면 미확인",
+      "rankingEligible": false,
+      "rawEvidence": {
+        "id": "nagoya-toyoko-sakae",
+        "city": "나고야",
+        "name": "도요코인 나고야 사카에 (Toyoko Inn Nagoya Sakae)",
+        "area": "사카에역 5번 출구 도보 8분, 신사카에마치역 1번 출구 도보 6분",
+        "inRoomRefrigerator": {
+          "confirmed": true,
+          "evidence": "楽天 FAQ(2026-03-11 갱신): 전 객실 빈 냉장고",
+          "evidenceLevel": "hotel_supplied_listing",
+          "temperatureRange": null,
+          "medicineStorageSuitability": "unknown"
+        },
+        "advertisedPrice": null,
+        "advertisedNullReason": "공식 요금 미확인",
+        "priceStage": "unverified",
+        "checkoutPrice": null,
+        "checkoutNullReason": "날짜별 공실·최종 결제화면 미확인",
+        "sourceUrls": [
+          "https://travel.rakuten.co.jp/HOTEL/108330/108330.html",
+          "https://www.jalan.net/yad320224/"
+        ]
+      }
+    }
+  ],
+  "counts": {
+    "flight": 10,
+    "ferry": 4,
+    "lodging": 6,
+    "total": 20,
+    "advertisedPriceNumeric": 7,
+    "checkoutPriceVerified": 0
+  }
+}

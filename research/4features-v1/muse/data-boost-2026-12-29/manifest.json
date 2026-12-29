@@ -1,0 +1,64 @@
+{
+  "runId": "2026-12-29-4features-data-boost-01",
+  "supplementVersion": "v1.2",
+  "generatedAt": "2026-12-29T21:24:49+09:00",
+  "fileCount": 9,
+  "totalFileCount": 10,
+  "totalBytes": 281997,
+  "files": [
+    {
+      "path": "research/4features-v1/muse/data-boost-2026-12-29/corridors.json",
+      "bytes": 74050,
+      "sha256": "10ebcbdc1187070dfc5e6076aea924347d79a87ba01c496b3879da89f379d4c4",
+      "recordCount": 31
+    },
+    {
+      "path": "research/4features-v1/muse/data-boost-2026-12-29/route-candidates.json",
+      "bytes": 116536,
+      "sha256": "5bf8b6dbbfa2c34db83b131e433bb0f85c185460257b4457a0ecf4db026ff9c3",
+      "recordCount": 18
+    },
+    {
+      "path": "research/4features-v1/muse/data-boost-2026-12-29/clinic-scenarios.json",
+      "bytes": 439,
+      "sha256": "3e37a215f3e6eba55b1cba5c62f812cf81dd97f1e265d5fa23e4f03b1f40e5ca",
+      "recordCount": 0
+    },
+    {
+      "path": "research/4features-v1/muse/data-boost-2026-12-29/price-stages.json",
+      "bytes": 68433,
+      "sha256": "d1f76ebad034ce029d3c578b81018a5eede43d7f70ec3908677bcff627d3c715",
+      "recordCount": 20
+    },
+    {
+      "path": "research/4features-v1/muse/data-boost-2026-12-29/route-source-inventory.json",
+      "bytes": 12667,
+      "sha256": "cf3914bac9b507a4c4f0064373a8f1be61860e729eca80d1a5d1693bf6543b54",
+      "recordCount": null
+    },
+    {
+      "path": "research/4features-v1/muse/data-boost-2026-12-29/change-records.json",
+      "bytes": 5800,
+      "sha256": "fc2150effe64b1a68307b395019c2ca154c8dc59643f95b7b715601c62570209",
+      "recordCount": 12
+    },
+    {
+      "path": "research/4features-v1/muse/data-boost-2026-12-29/summary.json",
+      "bytes": 1197,
+      "sha256": "4449f572bf475cdefb5c086b048fee7c4dca72856e06197b5db715da7d495afb",
+      "recordCount": null
+    },
+    {
+      "path": "research/4features-v1/muse/data-boost-2026-12-29/summary.md",
+      "bytes": 2091,
+      "sha256": "97da10d00b091c4c51c730cfc37bf7fe3e4147da743c554bc346b544b7e40286",
+      "recordCount": null
+    },
+    {
+      "path": "research/4features-v1/muse/data-boost-2026-12-29/blockers.md",
+      "bytes": 784,
+      "sha256": "50f959f8d52e9f9faac11e33f7c73b99ee66df2b0e9810bdaf45d4e6fcbb9d94",
+      "recordCount": null
+    }
+  ]
+}

@@ -1,0 +1,312 @@
+{
+  "mainHeadSha": "e3be136f9a78e72d9efa32b39d8593451c89623d",
+  "location": {
+    "path": "data/four-features/feasibility-corridors/part-01.json",
+    "collection": "fourFeature.feasibilityCorridors",
+    "part": 1,
+    "totalParts": 1,
+    "recordCount": 31,
+    "bytes": 78538,
+    "blobSha": "7813db60a02f70432d10c6d8d995f78a7a204cce",
+    "manifestSha256": "c7bc55743c8b3253d59370e792c4ab29a03471c891d1e94e130d402ef76085d7",
+    "manifestPath": "data/manifest.json",
+    "manifestCorridorCount": 31
+  },
+  "summary": {
+    "total": 31,
+    "sourceAgent": {
+      "pickle": 31
+    },
+    "transportMode": {
+      "flight": 24,
+      "ferry": 7
+    },
+    "tripType": {
+      "day_trip": 11,
+      "1_night": 14,
+      "overnight_ferry": 4,
+      "2_night": 1,
+      "unavailable": 1
+    },
+    "verdict": {
+      "conditional": 12,
+      "pending": 17,
+      "infeasible": 2
+    },
+    "returnDepartureTimePresent": 6,
+    "returnDepartureTimeMissing": 25,
+    "outboundDepartureTimeMissing": 9,
+    "missingByMode": {
+      "flight": 23,
+      "ferry": 2
+    },
+    "missingByVerdict": {
+      "pending": 16,
+      "conditional": 7,
+      "infeasible": 2
+    }
+  },
+  "returnDepartureMissingCorridorIds": [
+    "corr-flight-icn-kix-20270303-peach1035-268000",
+    "corr-flight-icn-kix-20270302-0303-1night-jinair1450",
+    "corr-flight-gmp-kix-20270303-daytrip-jeju0800",
+    "corr-flight-gmp-kix-20270302-0303-1night-peach1310",
+    "corr-flight-icn-fuk-20270303-daytrip-jinair0655",
+    "corr-flight-icn-fuk-20270303-trinity1445-318000",
+    "corr-flight-icn-tyo-20270303-daytrip-eastar0715",
+    "corr-flight-icn-ngo-20270303-daytrip-jinair0730",
+    "corr-flight-gmp-ngo-20270303-peach1110",
+    "corr-flight-icn-cts-20270302-0303-1night-koreanair0800",
+    "corr-flight-icn-oka-20270302-0303-1night-eastar1510",
+    "corr-flight-icn-tak-20270302-0303-1night-jinair1410",
+    "corr-flight-icn-koj-20270302-0303-1night-jeju1240",
+    "corr-flight-icn-ygj-20270302-0303-1night-airseoul1315",
+    "corr-flight-icn-hij-20270303-daytrip-jeju0745",
+    "corr-flight-icn-sdj-historical-260947",
+    "corr-flight-icn-myj-historical-346200",
+    "corr-flight-icn-kmj-historical-302800",
+    "corr-flight-icn-kij-historical-340000",
+    "corr-flight-icn-oit-historical-282900",
+    "corr-flight-icn-ngs-historical-380200",
+    "corr-flight-icn-okj-historical-272700",
+    "corr-ferry-busan-osaka-panstar-miracle-drydock",
+    "corr-ferry-busan-hakata-jrbeetle-discontinued",
+    "corr-flight-icn-fuk-20270303-daytrip-jeju0630"
+  ],
+  "flightMethod": "browser.search로 항공사 공식 페이지 우선 탐색. 대한항공·에어부산 공식 시간표/운임은 검색 텍스트로 직접 확인되지 않아 공항 공공데이터 기반 집계·공항 공식 스니펫으로 보완하고 unverified로 표기. 제주항공은 공식 운항스케줄 스니펫 확인.",
+  "ferryKeyFindings": [
+    "씨플라워 2027-03-03~03-17 운휴: 여행기간 마지막 날 03-03 이용 불가, 대안은 노바/팬스타(요일별 복귀편 주의).",
+    "팬스타 부산-오사카 미라클 2027-02-11~03-02 점검 운휴: 여행기간 내 오사카 배편 사실상 불가(03-03 재개 예정 unverified).",
+    "뉴카멜리아 2027-02-20 부산발 없음·02-21 하카타발 없음 일치, 02-13/14는 출처 충돌 conflicting.",
+    "퀸비틀(부산-하카타 고속선) 운항 없음 확정 방향.",
+    "숙박 6곳 모두 객실 냉장고 표기 확인, 단 온도범위·의약품 보관 적합성은 전부 unknown, checkoutPrice 전부 null.",
+    "선박 특가·잔여석, 2027-02/03 유류할증료(쓰시마), 숙박 날짜별 가격은 전부 미확인 null — 총액 산정 시 +/partial 유지 필요."
+  ],
+  "localTransport": [
+    {
+      "id": "kix-namba-airport-express",
+      "city": "오사카",
+      "segment": "간사이공항-난바",
+      "mode": "난카이 공항급행",
+      "fareJpyOneWay": 970,
+      "durationMin": "약 43-45",
+      "notes": "2026-12 확인 정리본 기준, 2027-02 운임 개정 여부 unverified",
+      "sourceUrls": [
+        "https://crossclublog.net/kansai-airport-access/"
+      ]
+    },
+    {
+      "id": "kix-namba-rapit",
+      "city": "오사카",
+      "segment": "간사이공항-난바",
+      "mode": "난카이 라피트 레귤러",
+      "fareJpyOneWay": 1670,
+      "digitalTicketJpy": 1410,
+      "durationMin": "34-39",
+      "notes": "운임 970+특급 700(2026-04-01부터). 디지털티켓은 운임 포함 1,410",
+      "sourceUrls": [
+        "https://crossclublog.net/kansai-airport-access/"
+      ]
+    },
+    {
+      "id": "namba-shinsaibashi",
+      "city": "오사카",
+      "segment": "난바-신사이바시",
+      "mode": "오사카메트로 미도스지선",
+      "fareJpyOneWay": 190,
+      "durationMin": "1-2",
+      "notes": "도보 이동 가능 구간이나 도보 시간은 미측정 null",
+      "walkMin": null,
+      "sourceUrls": [
+        "https://ekitan.com/transit/fare/sf-5436/st-5727"
+      ]
+    },
+    {
+      "id": "fuk-intl-hakata-bus",
+      "city": "후쿠오카",
+      "segment": "후쿠오카공항 국제선-하카타역",
+      "mode": "니시테츠 직행버스",
+      "fareJpyOneWay": 400,
+      "icFareJpy": 380,
+      "durationMin": "약 18 (니시테츠 공식 안내) / 교통상황 변동",
+      "sourceUrls": [
+        "https://www.nishitetsu.jp/en/access/",
+        "https://insidefukuoka.com/fukuoka-airport-to-city/"
+      ]
+    },
+    {
+      "id": "fuk-intl-tenjin-bus",
+      "city": "후쿠오카",
+      "segment": "후쿠오카공항 국제선-텐진",
+      "mode": "니시테츠 공항익스프레스",
+      "fareJpyOneWay": 500,
+      "icFareJpy": 480,
+      "durationMin": "약 30",
+      "sourceUrls": [
+        "https://insidefukuoka.com/fukuoka-airport-to-city/"
+      ]
+    },
+    {
+      "id": "fuk-subway",
+      "city": "후쿠오카",
+      "segment": "후쿠오카공항역(국내선)-하카타/텐진",
+      "mode": "후쿠오카시 지하철 공항선 (국제선-국내선 무료 셔틀 약 10분 별도)",
+      "fareJpyOneWay": 260,
+      "durationMin": "하카타 5, 텐진 11",
+      "sourceUrls": [
+        "https://insidefukuoka.com/fukuoka-airport-to-city/"
+      ]
+    },
+    {
+      "id": "hakata-tenjin-subway",
+      "city": "후쿠오카",
+      "segment": "하카타-텐진",
+      "mode": "지하철 공항선",
+      "fareJpyOneWay": 210,
+      "durationMin": "약 5",
+      "sourceUrls": [
+        "https://fukuoka.zukan.site/en/access/"
+      ]
+    },
+    {
+      "id": "hakata-kasuga-jr",
+      "city": "후쿠오카",
+      "segment": "하카타-카스가 (바바 토탈케어 가스가 방면 후보 구간, 병원-역 도보 미확인)",
+      "mode": "JR 가고시마본선",
+      "fareJpyOneWay": 270,
+      "durationMin": "12-16",
+      "clinicWalkMin": null,
+      "clinicWalkNullReason": "병원 정확한 최인접역·도보시간 이번 조사에서 공식 확인 못함",
+      "sourceUrls": [
+        "https://ekitan.com/transit/fare/sf-7930/st-7486"
+      ]
+    },
+    {
+      "id": "hakata-port-hakata-tenjin",
+      "city": "후쿠오카",
+      "segment": "하카타항 국제터미널-하카타역/텐진",
+      "mode": "니시테츠 버스",
+      "fareJpyOneWay": null,
+      "detail": "하카타역행 260엔 약 17-20분, 텐진행 210엔 약 13-15분 (니시테츠 공식 안내·시간표)",
+      "sourceUrls": [
+        "https://www.nishitetsu.jp/en/access/"
+      ]
+    },
+    {
+      "id": "ngo-nagoya-meitetsu",
+      "city": "나고야",
+      "segment": "주부국제공항(센트레아)-메이테츠 나고야",
+      "mode": "메이테츠 특급 일반차 / 뮤스카이",
+      "fareJpyOneWay": 980,
+      "muskyTotalJpy": 1430,
+      "durationMin": "특급 약 36, 뮤스카이 28-30, 준급 49",
+      "notes": "메이테츠 공식 환승검색 인용(2026-12-28/29 크롤)",
+      "sourceUrls": [
+        "https://lovingnagoya.com/centrair-airport-to-nagoya/"
+      ]
+    },
+    {
+      "id": "nagoya-sakae-subway",
+      "city": "나고야",
+      "segment": "나고야역-사카에",
+      "mode": "나고야시 지하철 히가시야마선",
+      "fareJpyOneWay": 210,
+      "durationMin": "약 5",
+      "sourceUrls": [
+        "https://nagoya-globalsupport.com/meieki-sakae-access/"
+      ]
+    },
+    {
+      "id": "tsushima-local",
+      "city": "쓰시마",
+      "segment": "히타카츠/이즈하라 항-수령지점(영업소 등)",
+      "mode": null,
+      "fareJpyOneWay": null,
+      "durationMin": null,
+      "verificationStatus": "unverified",
+      "notes": "수령지점 위치 자체가 미확정이라 현지교통비 null 유지. CKK 원격배송비 3,500엔은 쓰시마 제외라 현지교통비로 전용 금지(기존 규칙)"
+    },
+    {
+      "id": "osaka-port-namba",
+      "city": "오사카",
+      "segment": "오사카항(팬스타)-난바/신사이바시",
+      "mode": null,
+      "fareJpyOneWay": null,
+      "durationMin": null,
+      "verificationStatus": "unverified",
+      "notes": "팬스타 오사카 노선이 여행기간 대부분 운휴라 세부 구간 미조사, 필요 시 별도 확인"
+    }
+  ],
+  "supplementVersion": "v1.2",
+  "checkedAt": "2026-12-29T21:24:49+09:00",
+  "returnMissingClassificationCounts": {
+    "official_recheck_possible_date_specific": 16,
+    "suspended_or_discontinued_no_return": 2,
+    "historical_unverified_date_not_specific": 7,
+    "return_present": 6
+  },
+  "officialSourcesAdded": [
+    {
+      "topic": "씨플라워 운휴 2027-03-03~03-17",
+      "sourceUrl": "https://www.daea.com/board/view/schedule?idx=37",
+      "evidenceLevel": "official_url_cited_by_secondary; direct_fetch_failed_2026-12-29",
+      "status": "2027-03-03 unavailable; 2027-03-02 conflicting (3/2 vs 3/3 start)"
+    },
+    {
+      "topic": "팬스타 미라클 운휴 한국 공식",
+      "sourceUrl": "https://panstarcruise.com/support/notice/321",
+      "evidenceLevel": "official_direct",
+      "status": "dock 2027-02-11~03-02, resume 2027-03-03 planned, changeable"
+    },
+    {
+      "topic": "팬스타 미라클 점검 일본 공식",
+      "sourceUrl": "https://www.panstar.jp/",
+      "evidenceLevel": "official_direct",
+      "status": "inspection 2027-02-11~03-03; conflicting with Korean notice on 03-03"
+    },
+    {
+      "topic": "퀸비틀 사업 철수",
+      "sourceUrl": "https://www.jrkyushu.co.jp/news/__icsFiles/afieldfile/2024/12/23/241223_notification_jr_kyushu_jet_ferry.pdf",
+      "evidenceLevel": "official_search_result",
+      "status": "discontinued, unavailable in travel window"
+    },
+    {
+      "topic": "뉴카멜리아 하카타 야간편",
+      "sourceUrl": "https://www.camellia-line.co.jp/news_post/%e5%8d%9a%e5%a4%9a%e7%99%ba%e5%a4%9c%e9%96%93%e4%be%bf%e8%bf%bd%e5%8a%a0%e9%81%8b%e8%88%aa%e6%b1%ba%e5%ae%9a%ef%bc%8f%ed%95%98%ec%b9%b4%ed%83%80%eb%b0%9c-%ec%95%bc%ea%b0%84-3/",
+      "evidenceLevel": "official_direct",
+      "status": "2027-02-13/02-20 Hakata night sailing; supports no Busan departure same day / no Hakata day departure next day"
+    }
+  ],
+  "flightOfficialEvidenceNote": "공항 공식표는 근일/월간 범위만 공개. 날짜별 공식 예약화면 미확인으로 항공 12건 전부 route_candidate, dateSpecificVerified 0건.",
+  "lodgingOfficialEvidenceNote": "APA 3곳 공식 페이지에서 빈 냉장고와 통상요금 확인. 도요코인 3곳은 공식 페이지 텍스트에서 냉장고·요금 미확인, 호텔 제공 리스팅 근거 유지.",
+  "ferryPriceOperationalSourceSeparation": [
+    {
+      "id": "muse-boost-price-ferry-01",
+      "priceSourceUrl": "https://hotdealscan.com/tsushima-ferry/",
+      "priceSourceType": "secondary",
+      "operationalSourceUrl": "https://www.daea.com/board/view/schedule?idx=37",
+      "operationalSourceType": "official_schedule_suspension"
+    },
+    {
+      "id": "muse-boost-price-ferry-02",
+      "priceSourceUrl": "https://badahana.com/guides/ferry/busan-tsushima-ferry-2026/",
+      "priceSourceType": "secondary",
+      "operationalSourceUrl": "https://www.daea.com/board/view/schedule?idx=37",
+      "operationalSourceType": "official_schedule_suspension"
+    },
+    {
+      "id": "muse-boost-price-ferry-03",
+      "priceSourceUrl": "https://badahana.com/guides/ferry/tsushima-link-ferry-2027/",
+      "priceSourceType": "secondary",
+      "operationalSourceUrl": null,
+      "operationalSourceType": null
+    },
+    {
+      "id": "muse-boost-price-ferry-04",
+      "priceSourceUrl": "https://hotdealscan.com/tsushima-ferry/",
+      "priceSourceType": "secondary",
+      "operationalSourceUrl": null,
+      "operationalSourceType": null
+    }
+  ]
+}

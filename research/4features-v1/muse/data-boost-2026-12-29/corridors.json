@@ -1,0 +1,1936 @@
+{
+  "runId": "2026-12-29-4features-data-boost-01",
+  "supplementVersion": "v1.2",
+  "mainHeadSha": "e3be136f9a78e72d9efa32b39d8593451c89623d",
+  "checkedAt": "2026-12-29T21:24:49+09:00",
+  "existingCorridorAuditCount": 31,
+  "returnDepartureMissingCount": 25,
+  "returnMissingClassificationCounts": {
+    "official_recheck_possible_date_specific": 16,
+    "suspended_or_discontinued_no_return": 2,
+    "historical_unverified_date_not_specific": 7
+  },
+  "newRouteCandidateCount": 18,
+  "dateSpecificVerifiedRoundTripCount": 0,
+  "records": [
+    {
+      "id": "muse-boost-audit-corr-flight-icn-kix-20270303-daytrip-peach0730-airbusan1800",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "recordType": "corridor_audit",
+      "corridorId": "corr-flight-icn-kix-20270303-daytrip-peach0730-airbusan1800",
+      "sourceScenarioId": "scn-flight-icn-kix-20270303-daytrip-peach0730-airbusan1800",
+      "origin": "서울(인천 ICN)",
+      "originCode": "ICN",
+      "destinationGateway": "오사카(간사이 KIX)",
+      "gatewayCode": "KIX",
+      "clinicCities": [
+        "오사카",
+        "교토",
+        "고베"
+      ],
+      "transportMode": "flight",
+      "tripType": "day_trip",
+      "nights": 0,
+      "carrier": "Peach + Air Busan (혼합 항공사)",
+      "outboundDate": "2027-03-03",
+      "returnDate": "2027-03-03",
+      "outboundSegment": {
+        "origin": "서울(인천 ICN)",
+        "destination": "오사카(간사이 KIX)",
+        "departureTime": "07:30",
+        "arrivalTime": "09:15",
+        "fare": 271500,
+        "currency": "KRW",
+        "verificationStatus": "listing_observed",
+        "checkedAt": "2026-12-27T08:15:06+09:00",
+        "sourceUrl": "https://www.flypeach.com/"
+      },
+      "localTransitSegment": null,
+      "returnSegment": {
+        "origin": "오사카(간사이 KIX)",
+        "destination": "서울(인천 ICN)",
+        "departureTime": "18:00",
+        "arrivalTime": "20:15",
+        "fare": 271500,
+        "currency": "KRW",
+        "verificationStatus": "listing_observed",
+        "checkedAt": "2026-12-27T08:15:06+09:00",
+        "sourceUrl": "https://www.flypeach.com/"
+      },
+      "fareType": "listing_observed_round_trip_combined",
+      "arithmeticFeasible": true,
+      "actuallyBookable": "unverified",
+      "verdict": "conditional",
+      "originalVerdict": "conditional",
+      "returnDepartureMissingClassification": "return_departure_present",
+      "blockers": [],
+      "assumptions": [
+        "기존 corridor는 Pickle 원본을 복사해 채택하지 않고 Muse 감사 분류만 기록"
+      ],
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "sourceUrl": "https://www.flypeach.com/",
+      "sourceUrls": [
+        "https://www.flypeach.com/"
+      ],
+      "note": "Existing corridor audited; return departure classification added in v1.1 supplement"
+    },
+    {
+      "id": "muse-boost-audit-corr-flight-icn-kix-20270303-peach1035-268000",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "recordType": "corridor_audit",
+      "corridorId": "corr-flight-icn-kix-20270303-peach1035-268000",
+      "sourceScenarioId": "scn-flight-icn-kix-20270303-peach1035-268000",
+      "origin": "서울(인천 ICN)",
+      "originCode": "ICN",
+      "destinationGateway": "오사카(간사이 KIX)",
+      "gatewayCode": "KIX",
+      "clinicCities": [
+        "오사카",
+        "교토",
+        "고베"
+      ],
+      "transportMode": "flight",
+      "tripType": "day_trip",
+      "nights": 0,
+      "carrier": "Peach (왕복 최저 귀국편 결합)",
+      "outboundDate": "2027-03-03",
+      "returnDate": "2027-03-03",
+      "outboundSegment": {
+        "origin": "서울(인천 ICN)",
+        "destination": "오사카(간사이 KIX)",
+        "departureTime": "10:35",
+        "arrivalTime": "12:20",
+        "fare": 283700,
+        "currency": "KRW",
+        "verificationStatus": "listing_observed",
+        "checkedAt": "2026-12-27T20:14:35+09:00",
+        "sourceUrl": "https://www.flypeach.com/"
+      },
+      "localTransitSegment": null,
+      "returnSegment": {
+        "origin": "오사카(간사이 KIX)",
+        "destination": "서울(인천 ICN)",
+        "departureTime": null,
+        "arrivalTime": null,
+        "fare": 283700,
+        "currency": "KRW",
+        "verificationStatus": "listing_observed",
+        "checkedAt": "2026-12-27T20:14:35+09:00",
+        "sourceUrl": "https://www.flypeach.com/"
+      },
+      "fareType": "listing_observed_round_trip_combined",
+      "arithmeticFeasible": null,
+      "actuallyBookable": "unverified",
+      "verdict": "pending",
+      "originalVerdict": "pending",
+      "returnDepartureMissingClassification": "official_recheck_possible_date_specific",
+      "blockers": [
+        "귀국편 출발 시각 미확인(검색 목록에 결합 귀국편 시각 없음)"
+      ],
+      "assumptions": [
+        "기존 corridor는 Pickle 원본을 복사해 채택하지 않고 Muse 감사 분류만 기록"
+      ],
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "sourceUrl": "https://www.flypeach.com/",
+      "sourceUrls": [
+        "https://www.flypeach.com/"
+      ],
+      "note": "Existing corridor audited; return departure classification added in v1.1 supplement"
+    },
+    {
+      "id": "muse-boost-audit-corr-flight-icn-kix-20270302-0303-1night-jinair1450",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "recordType": "corridor_audit",
+      "corridorId": "corr-flight-icn-kix-20270302-0303-1night-jinair1450",
+      "sourceScenarioId": "scn-flight-icn-kix-20270302-0303-1night-jinair1450",
+      "origin": "서울(인천 ICN)",
+      "originCode": "ICN",
+      "destinationGateway": "오사카(간사이 KIX)",
+      "gatewayCode": "KIX",
+      "clinicCities": [
+        "오사카",
+        "교토",
+        "고베"
+      ],
+      "transportMode": "flight",
+      "tripType": "1_night",
+      "nights": 1,
+      "carrier": "Jin Air (최저 귀국편 결합)",
+      "outboundDate": "2027-03-02",
+      "returnDate": "2027-03-03",
+      "outboundSegment": {
+        "origin": "서울(인천 ICN)",
+        "destination": "오사카(간사이 KIX)",
+        "departureTime": "20:40",
+        "arrivalTime": "22:25",
+        "fare": 267700,
+        "currency": "KRW",
+        "verificationStatus": "listing_observed",
+        "checkedAt": "2026-12-27T08:16:00+09:00",
+        "sourceUrl": "https://www.jinair.com/"
+      },
+      "localTransitSegment": null,
+      "returnSegment": {
+        "origin": "오사카(간사이 KIX)",
+        "destination": "서울(인천 ICN)",
+        "departureTime": null,
+        "arrivalTime": null,
+        "fare": 267700,
+        "currency": "KRW",
+        "verificationStatus": "listing_observed",
+        "checkedAt": "2026-12-27T08:16:00+09:00",
+        "sourceUrl": "https://www.jinair.com/"
+      },
+      "fareType": "listing_observed_round_trip_combined",
+      "arithmeticFeasible": null,
+      "actuallyBookable": "unverified",
+      "verdict": "pending",
+      "originalVerdict": "conditional",
+      "returnDepartureMissingClassification": "official_recheck_possible_date_specific",
+      "blockers": [
+        "귀국편 출발 시각 미확인 — conditional 근거 약함, 공식 재조회 필요"
+      ],
+      "assumptions": [
+        "기존 corridor는 Pickle 원본을 복사해 채택하지 않고 Muse 감사 분류만 기록"
+      ],
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "sourceUrl": "https://www.jinair.com/",
+      "sourceUrls": [
+        "https://www.jinair.com/"
+      ],
+      "note": "Existing corridor audited; return departure classification added in v1.1 supplement"
+    },
+    {
+      "id": "muse-boost-audit-corr-flight-gmp-kix-20270303-daytrip-jeju0800",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "recordType": "corridor_audit",
+      "corridorId": "corr-flight-gmp-kix-20270303-daytrip-jeju0800",
+      "sourceScenarioId": "scn-flight-gmp-kix-20270303-daytrip-jeju0800",
+      "origin": "서울(김포 GMP)",
+      "originCode": "GMP",
+      "destinationGateway": "오사카(간사이 KIX)",
+      "gatewayCode": "KIX",
+      "clinicCities": [
+        "오사카",
+        "교토",
+        "고베"
+      ],
+      "transportMode": "flight",
+      "tripType": "day_trip",
+      "nights": 0,
+      "carrier": "Jeju Air (왕복 최저 귀국편 결합)",
+      "outboundDate": "2027-03-03",
+      "returnDate": "2027-03-03",
+      "outboundSegment": {
+        "origin": "서울(김포 GMP)",
+        "destination": "오사카(간사이 KIX)",
+        "departureTime": "08:00",
+        "arrivalTime": "09:45",
+        "fare": 363200,
+        "currency": "KRW",
+        "verificationStatus": "listing_observed",
+        "checkedAt": "2026-12-27T20:17:30+09:00",
+        "sourceUrl": "https://www.jejuair.net/"
+      },
+      "localTransitSegment": null,
+      "returnSegment": {
+        "origin": "오사카(간사이 KIX)",
+        "destination": "서울(김포 GMP)",
+        "departureTime": null,
+        "arrivalTime": null,
+        "fare": 363200,
+        "currency": "KRW",
+        "verificationStatus": "listing_observed",
+        "checkedAt": "2026-12-27T20:17:30+09:00",
+        "sourceUrl": "https://www.jejuair.net/"
+      },
+      "fareType": "listing_observed_round_trip_combined",
+      "arithmeticFeasible": null,
+      "actuallyBookable": "unverified",
+      "verdict": "pending",
+      "originalVerdict": "pending",
+      "returnDepartureMissingClassification": "official_recheck_possible_date_specific",
+      "blockers": [
+        "귀국편 출발 시각 미확인(검색 목록에 결합 귀국편 시각 없음)"
+      ],
+      "assumptions": [
+        "기존 corridor는 Pickle 원본을 복사해 채택하지 않고 Muse 감사 분류만 기록"
+      ],
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "sourceUrl": "https://www.jejuair.net/",
+      "sourceUrls": [
+        "https://www.jejuair.net/"
+      ],
+      "note": "Existing corridor audited; return departure classification added in v1.1 supplement"
+    },
+    {
+      "id": "muse-boost-audit-corr-flight-gmp-kix-20270302-0303-1night-peach1310",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "recordType": "corridor_audit",
+      "corridorId": "corr-flight-gmp-kix-20270302-0303-1night-peach1310",
+      "sourceScenarioId": "scn-flight-gmp-kix-20270302-0303-1night-peach1310",
+      "origin": "서울(김포 GMP)",
+      "originCode": "GMP",
+      "destinationGateway": "오사카(간사이 KIX)",
+      "gatewayCode": "KIX",
+      "clinicCities": [
+        "오사카",
+        "교토",
+        "고베"
+      ],
+      "transportMode": "flight",
+      "tripType": "1_night",
+      "nights": 1,
+      "carrier": "Peach (왕복 최저 귀국편 결합)",
+      "outboundDate": "2027-03-02",
+      "returnDate": "2027-03-03",
+      "outboundSegment": {
+        "origin": "서울(김포 GMP)",
+        "destination": "오사카(간사이 KIX)",
+        "departureTime": "13:10",
+        "arrivalTime": "14:55",
+        "fare": 337200,
+        "currency": "KRW",
+        "verificationStatus": "listing_observed",
+        "checkedAt": "2026-12-27T20:18:20+09:00",
+        "sourceUrl": "https://www.flypeach.com/"
+      },
+      "localTransitSegment": null,
+      "returnSegment": {
+        "origin": "오사카(간사이 KIX)",
+        "destination": "서울(김포 GMP)",
+        "departureTime": null,
+        "arrivalTime": null,
+        "fare": 337200,
+        "currency": "KRW",
+        "verificationStatus": "listing_observed",
+        "checkedAt": "2026-12-27T20:18:20+09:00",
+        "sourceUrl": "https://www.flypeach.com/"
+      },
+      "fareType": "listing_observed_round_trip_combined",
+      "arithmeticFeasible": null,
+      "actuallyBookable": "unverified",
+      "verdict": "pending",
+      "originalVerdict": "conditional",
+      "returnDepartureMissingClassification": "official_recheck_possible_date_specific",
+      "blockers": [
+        "귀국편 출발 시각 미확인 — conditional 근거 약함, 공식 재조회 필요"
+      ],
+      "assumptions": [
+        "기존 corridor는 Pickle 원본을 복사해 채택하지 않고 Muse 감사 분류만 기록"
+      ],
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "sourceUrl": "https://www.flypeach.com/",
+      "sourceUrls": [
+        "https://www.flypeach.com/"
+      ],
+      "note": "Existing corridor audited; return departure classification added in v1.1 supplement"
+    },
+    {
+      "id": "muse-boost-audit-corr-flight-icn-fuk-20270303-daytrip-jinair0655",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "recordType": "corridor_audit",
+      "corridorId": "corr-flight-icn-fuk-20270303-daytrip-jinair0655",
+      "sourceScenarioId": "scn-flight-icn-fuk-20270303-daytrip-jinair0655",
+      "origin": "서울(인천 ICN)",
+      "originCode": "ICN",
+      "destinationGateway": "후쿠오카(FUK)",
+      "gatewayCode": "FUK",
+      "clinicCities": [
+        "후쿠오카"
+      ],
+      "transportMode": "flight",
+      "tripType": "day_trip",
+      "nights": 0,
+      "carrier": "Jin Air (왕복 최저 귀국편 결합)",
+      "outboundDate": "2027-03-03",
+      "returnDate": "2027-03-03",
+      "outboundSegment": {
+        "origin": "서울(인천 ICN)",
+        "destination": "후쿠오카(FUK)",
+        "departureTime": "06:55",
+        "arrivalTime": "08:15",
+        "fare": 301800,
+        "currency": "KRW",
+        "verificationStatus": "listing_observed",
+        "checkedAt": "2026-12-27T08:17:10+09:00",
+        "sourceUrl": "https://www.jinair.com/"
+      },
+      "localTransitSegment": null,
+      "returnSegment": {
+        "origin": "후쿠오카(FUK)",
+        "destination": "서울(인천 ICN)",
+        "departureTime": null,
+        "arrivalTime": null,
+        "fare": 301800,
+        "currency": "KRW",
+        "verificationStatus": "listing_observed",
+        "checkedAt": "2026-12-27T08:17:10+09:00",
+        "sourceUrl": "https://www.jinair.com/"
+      },
+      "fareType": "listing_observed_round_trip_combined",
+      "arithmeticFeasible": null,
+      "actuallyBookable": "unverified",
+      "verdict": "pending",
+      "originalVerdict": "pending",
+      "returnDepartureMissingClassification": "official_recheck_possible_date_specific",
+      "blockers": [
+        "귀국편 출발 시각 미확인(검색 목록에 결합 귀국편 시각 없음)"
+      ],
+      "assumptions": [
+        "기존 corridor는 Pickle 원본을 복사해 채택하지 않고 Muse 감사 분류만 기록"
+      ],
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "sourceUrl": "https://www.jinair.com/",
+      "sourceUrls": [
+        "https://www.jinair.com/"
+      ],
+      "note": "Existing corridor audited; return departure classification added in v1.1 supplement"
+    },
+    {
+      "id": "muse-boost-audit-corr-flight-icn-fuk-20270303-trinity1445-318000",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "recordType": "corridor_audit",
+      "corridorId": "corr-flight-icn-fuk-20270303-trinity1445-318000",
+      "sourceScenarioId": "scn-flight-icn-fuk-20270303-trinity1445-318000",
+      "origin": "서울(인천 ICN)",
+      "originCode": "ICN",
+      "destinationGateway": "후쿠오카(FUK)",
+      "gatewayCode": "FUK",
+      "clinicCities": [
+        "후쿠오카"
+      ],
+      "transportMode": "flight",
+      "tripType": "day_trip",
+      "nights": 0,
+      "carrier": "Trinity Airways (왕복 최저 귀국편 결합)",
+      "outboundDate": "2027-03-03",
+      "returnDate": "2027-03-03",
+      "outboundSegment": {
+        "origin": "서울(인천 ICN)",
+        "destination": "후쿠오카(FUK)",
+        "departureTime": "14:45",
+        "arrivalTime": "16:20",
+        "fare": 318000,
+        "currency": "KRW",
+        "verificationStatus": "listing_observed",
+        "checkedAt": "2026-12-27T20:16:31+09:00",
+        "sourceUrl": "https://www.trinityairways.com/"
+      },
+      "localTransitSegment": null,
+      "returnSegment": {
+        "origin": "후쿠오카(FUK)",
+        "destination": "서울(인천 ICN)",
+        "departureTime": null,
+        "arrivalTime": null,
+        "fare": 318000,
+        "currency": "KRW",
+        "verificationStatus": "listing_observed",
+        "checkedAt": "2026-12-27T20:16:31+09:00",
+        "sourceUrl": "https://www.trinityairways.com/"
+      },
+      "fareType": "listing_observed_round_trip_combined",
+      "arithmeticFeasible": null,
+      "actuallyBookable": "unverified",
+      "verdict": "pending",
+      "originalVerdict": "pending",
+      "returnDepartureMissingClassification": "official_recheck_possible_date_specific",
+      "blockers": [
+        "귀국편 출발 시각 미확인(검색 목록에 결합 귀국편 시각 없음)"
+      ],
+      "assumptions": [
+        "기존 corridor는 Pickle 원본을 복사해 채택하지 않고 Muse 감사 분류만 기록"
+      ],
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "sourceUrl": "https://www.trinityairways.com/",
+      "sourceUrls": [
+        "https://www.trinityairways.com/"
+      ],
+      "note": "Existing corridor audited; return departure classification added in v1.1 supplement"
+    },
+    {
+      "id": "muse-boost-audit-corr-flight-icn-tyo-20270303-daytrip-eastar0715",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "recordType": "corridor_audit",
+      "corridorId": "corr-flight-icn-tyo-20270303-daytrip-eastar0715",
+      "sourceScenarioId": "scn-flight-icn-tyo-20270303-daytrip-eastar0715",
+      "origin": "서울(인천 ICN)",
+      "originCode": "ICN",
+      "destinationGateway": "도쿄(나리타 NRT)",
+      "gatewayCode": "NRT",
+      "clinicCities": [
+        "도쿄",
+        "요코하마",
+        "지바",
+        "사이타마"
+      ],
+      "transportMode": "flight",
+      "tripType": "day_trip",
+      "nights": 0,
+      "carrier": "Eastar Jet (왕복 최저 귀국편 결합)",
+      "outboundDate": "2027-03-03",
+      "returnDate": "2027-03-03",
+      "outboundSegment": {
+        "origin": "서울(인천 ICN)",
+        "destination": "도쿄(나리타 NRT)",
+        "departureTime": "07:15",
+        "arrivalTime": "10:10",
+        "fare": 379300,
+        "currency": "KRW",
+        "verificationStatus": "listing_observed",
+        "checkedAt": "2026-12-25T21:36:00+09:00",
+        "sourceUrl": "https://www.eastarjet.com/"
+      },
+      "localTransitSegment": null,
+      "returnSegment": {
+        "origin": "도쿄(나리타 NRT)",
+        "destination": "서울(인천 ICN)",
+        "departureTime": null,
+        "arrivalTime": null,
+        "fare": 379300,
+        "currency": "KRW",
+        "verificationStatus": "listing_observed",
+        "checkedAt": "2026-12-25T21:36:00+09:00",
+        "sourceUrl": "https://www.eastarjet.com/"
+      },
+      "fareType": "listing_observed_round_trip_combined",
+      "arithmeticFeasible": null,
+      "actuallyBookable": "unverified",
+      "verdict": "pending",
+      "originalVerdict": "pending",
+      "returnDepartureMissingClassification": "official_recheck_possible_date_specific",
+      "blockers": [
+        "귀국편 출발 시각 미확인(검색 목록에 결합 귀국편 시각 없음)"
+      ],
+      "assumptions": [
+        "기존 corridor는 Pickle 원본을 복사해 채택하지 않고 Muse 감사 분류만 기록"
+      ],
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "sourceUrl": "https://www.eastarjet.com/",
+      "sourceUrls": [
+        "https://www.eastarjet.com/"
+      ],
+      "note": "Existing corridor audited; return departure classification added in v1.1 supplement"
+    },
+    {
+      "id": "muse-boost-audit-corr-flight-icn-ngo-20270303-daytrip-jinair0730",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "recordType": "corridor_audit",
+      "corridorId": "corr-flight-icn-ngo-20270303-daytrip-jinair0730",
+      "sourceScenarioId": "scn-flight-icn-ngo-20270303-daytrip-jinair0730",
+      "origin": "서울(인천 ICN)",
+      "originCode": "ICN",
+      "destinationGateway": "나고야(주부 NGO)",
+      "gatewayCode": "NGO",
+      "clinicCities": [
+        "나고야"
+      ],
+      "transportMode": "flight",
+      "tripType": "day_trip",
+      "nights": 0,
+      "carrier": "Jin Air (왕복 최저 귀국편 결합)",
+      "outboundDate": "2027-03-03",
+      "returnDate": "2027-03-03",
+      "outboundSegment": {
+        "origin": "서울(인천 ICN)",
+        "destination": "나고야(주부 NGO)",
+        "departureTime": "07:30",
+        "arrivalTime": "09:30",
+        "fare": 249200,
+        "currency": "KRW",
+        "verificationStatus": "listing_observed",
+        "checkedAt": "2026-12-27T08:17:20+09:00",
+        "sourceUrl": "https://www.jinair.com/"
+      },
+      "localTransitSegment": null,
+      "returnSegment": {
+        "origin": "나고야(주부 NGO)",
+        "destination": "서울(인천 ICN)",
+        "departureTime": null,
+        "arrivalTime": null,
+        "fare": 249200,
+        "currency": "KRW",
+        "verificationStatus": "listing_observed",
+        "checkedAt": "2026-12-27T08:17:20+09:00",
+        "sourceUrl": "https://www.jinair.com/"
+      },
+      "fareType": "listing_observed_round_trip_combined",
+      "arithmeticFeasible": null,
+      "actuallyBookable": "unverified",
+      "verdict": "pending",
+      "originalVerdict": "pending",
+      "returnDepartureMissingClassification": "official_recheck_possible_date_specific",
+      "blockers": [
+        "귀국편 출발 시각 미확인(검색 목록에 결합 귀국편 시각 없음)"
+      ],
+      "assumptions": [
+        "기존 corridor는 Pickle 원본을 복사해 채택하지 않고 Muse 감사 분류만 기록"
+      ],
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "sourceUrl": "https://www.jinair.com/",
+      "sourceUrls": [
+        "https://www.jinair.com/"
+      ],
+      "note": "Existing corridor audited; return departure classification added in v1.1 supplement"
+    },
+    {
+      "id": "muse-boost-audit-corr-flight-gmp-ngo-20270303-peach1110",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "recordType": "corridor_audit",
+      "corridorId": "corr-flight-gmp-ngo-20270303-peach1110",
+      "sourceScenarioId": "scn-flight-gmp-ngo-20270303-peach1110",
+      "origin": "서울(김포 GMP)",
+      "originCode": "GMP",
+      "destinationGateway": "나고야(주부 NGO)",
+      "gatewayCode": "NGO",
+      "clinicCities": [
+        "나고야"
+      ],
+      "transportMode": "flight",
+      "tripType": "day_trip",
+      "nights": 0,
+      "carrier": "Peach (왕복 최저 귀국편 결합)",
+      "outboundDate": "2027-03-03",
+      "returnDate": "2027-03-03",
+      "outboundSegment": {
+        "origin": "서울(김포 GMP)",
+        "destination": "나고야(주부 NGO)",
+        "departureTime": "11:10",
+        "arrivalTime": "13:00",
+        "fare": 285100,
+        "currency": "KRW",
+        "verificationStatus": "listing_observed",
+        "checkedAt": "2026-12-25T21:37:00+09:00",
+        "sourceUrl": "https://www.flypeach.com/"
+      },
+      "localTransitSegment": null,
+      "returnSegment": {
+        "origin": "나고야(주부 NGO)",
+        "destination": "서울(김포 GMP)",
+        "departureTime": null,
+        "arrivalTime": null,
+        "fare": 285100,
+        "currency": "KRW",
+        "verificationStatus": "listing_observed",
+        "checkedAt": "2026-12-25T21:37:00+09:00",
+        "sourceUrl": "https://www.flypeach.com/"
+      },
+      "fareType": "listing_observed_round_trip_combined",
+      "arithmeticFeasible": null,
+      "actuallyBookable": "unverified",
+      "verdict": "pending",
+      "originalVerdict": "pending",
+      "returnDepartureMissingClassification": "official_recheck_possible_date_specific",
+      "blockers": [
+        "귀국편 출발 시각 미확인(검색 목록에 결합 귀국편 시각 없음)"
+      ],
+      "assumptions": [
+        "기존 corridor는 Pickle 원본을 복사해 채택하지 않고 Muse 감사 분류만 기록"
+      ],
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "sourceUrl": "https://www.flypeach.com/",
+      "sourceUrls": [
+        "https://www.flypeach.com/"
+      ],
+      "note": "Existing corridor audited; return departure classification added in v1.1 supplement"
+    },
+    {
+      "id": "muse-boost-audit-corr-flight-icn-cts-20270302-0303-1night-koreanair0800",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "recordType": "corridor_audit",
+      "corridorId": "corr-flight-icn-cts-20270302-0303-1night-koreanair0800",
+      "sourceScenarioId": "scn-flight-icn-cts-20270302-0303-1night-koreanair0800",
+      "origin": "서울(인천 ICN)",
+      "originCode": "ICN",
+      "destinationGateway": "삿포로(신치토세 CTS)",
+      "gatewayCode": "CTS",
+      "clinicCities": [
+        "삿포로"
+      ],
+      "transportMode": "flight",
+      "tripType": "1_night",
+      "nights": 1,
+      "carrier": "Korean Air (왕복 최저 귀국편 결합)",
+      "outboundDate": "2027-03-02",
+      "returnDate": "2027-03-03",
+      "outboundSegment": {
+        "origin": "서울(인천 ICN)",
+        "destination": "삿포로(신치토세 CTS)",
+        "departureTime": "08:00",
+        "arrivalTime": "10:45",
+        "fare": 410100,
+        "currency": "KRW",
+        "verificationStatus": "listing_observed",
+        "checkedAt": "2026-12-25T21:38:00+09:00",
+        "sourceUrl": "https://www.koreanair.com/"
+      },
+      "localTransitSegment": null,
+      "returnSegment": {
+        "origin": "삿포로(신치토세 CTS)",
+        "destination": "서울(인천 ICN)",
+        "departureTime": null,
+        "arrivalTime": null,
+        "fare": 410100,
+        "currency": "KRW",
+        "verificationStatus": "listing_observed",
+        "checkedAt": "2026-12-25T21:38:00+09:00",
+        "sourceUrl": "https://www.koreanair.com/"
+      },
+      "fareType": "listing_observed_round_trip_combined",
+      "arithmeticFeasible": null,
+      "actuallyBookable": "unverified",
+      "verdict": "pending",
+      "originalVerdict": "conditional",
+      "returnDepartureMissingClassification": "official_recheck_possible_date_specific",
+      "blockers": [
+        "귀국편 출발 시각 미확인 — conditional 근거 약함, 공식 재조회 필요"
+      ],
+      "assumptions": [
+        "기존 corridor는 Pickle 원본을 복사해 채택하지 않고 Muse 감사 분류만 기록"
+      ],
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "sourceUrl": "https://www.koreanair.com/",
+      "sourceUrls": [
+        "https://www.koreanair.com/"
+      ],
+      "note": "Existing corridor audited; return departure classification added in v1.1 supplement"
+    },
+    {
+      "id": "muse-boost-audit-corr-flight-icn-oka-20270302-0303-1night-eastar1510",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "recordType": "corridor_audit",
+      "corridorId": "corr-flight-icn-oka-20270302-0303-1night-eastar1510",
+      "sourceScenarioId": "scn-flight-icn-oka-20270302-0303-1night-eastar1510",
+      "origin": "서울(인천 ICN)",
+      "originCode": "ICN",
+      "destinationGateway": "나하(오키나와 OKA)",
+      "gatewayCode": "OKA",
+      "clinicCities": [
+        "나하"
+      ],
+      "transportMode": "flight",
+      "tripType": "1_night",
+      "nights": 1,
+      "carrier": "Eastar Jet (왕복 최저 귀국편 결합)",
+      "outboundDate": "2027-03-02",
+      "returnDate": "2027-03-03",
+      "outboundSegment": {
+        "origin": "서울(인천 ICN)",
+        "destination": "나하(오키나와 OKA)",
+        "departureTime": "15:10",
+        "arrivalTime": "17:35",
+        "fare": 344600,
+        "currency": "KRW",
+        "verificationStatus": "listing_observed",
+        "checkedAt": "2026-12-25T21:39:00+09:00",
+        "sourceUrl": "https://www.eastarjet.com/"
+      },
+      "localTransitSegment": null,
+      "returnSegment": {
+        "origin": "나하(오키나와 OKA)",
+        "destination": "서울(인천 ICN)",
+        "departureTime": null,
+        "arrivalTime": null,
+        "fare": 344600,
+        "currency": "KRW",
+        "verificationStatus": "listing_observed",
+        "checkedAt": "2026-12-25T21:39:00+09:00",
+        "sourceUrl": "https://www.eastarjet.com/"
+      },
+      "fareType": "listing_observed_round_trip_combined",
+      "arithmeticFeasible": null,
+      "actuallyBookable": "unverified",
+      "verdict": "pending",
+      "originalVerdict": "conditional",
+      "returnDepartureMissingClassification": "official_recheck_possible_date_specific",
+      "blockers": [
+        "귀국편 출발 시각 미확인 — conditional 근거 약함, 공식 재조회 필요"
+      ],
+      "assumptions": [
+        "기존 corridor는 Pickle 원본을 복사해 채택하지 않고 Muse 감사 분류만 기록"
+      ],
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "sourceUrl": "https://www.eastarjet.com/",
+      "sourceUrls": [
+        "https://www.eastarjet.com/"
+      ],
+      "note": "Existing corridor audited; return departure classification added in v1.1 supplement"
+    },
+    {
+      "id": "muse-boost-audit-corr-flight-icn-tak-20270302-0303-1night-jinair1410",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "recordType": "corridor_audit",
+      "corridorId": "corr-flight-icn-tak-20270302-0303-1night-jinair1410",
+      "sourceScenarioId": "scn-flight-icn-tak-20270302-0303-1night-jinair1410",
+      "origin": "서울(인천 ICN)",
+      "originCode": "ICN",
+      "destinationGateway": "다카마쓰(TAK)",
+      "gatewayCode": "TAK",
+      "clinicCities": [
+        "다카마쓰",
+        "마쓰야마",
+        "도쿠시마",
+        "고치"
+      ],
+      "transportMode": "flight",
+      "tripType": "1_night",
+      "nights": 1,
+      "carrier": "Jin Air (왕복 최저 귀국편 결합)",
+      "outboundDate": "2027-03-02",
+      "returnDate": "2027-03-03",
+      "outboundSegment": {
+        "origin": "서울(인천 ICN)",
+        "destination": "다카마쓰(TAK)",
+        "departureTime": "14:10",
+        "arrivalTime": "15:50",
+        "fare": 316600,
+        "currency": "KRW",
+        "verificationStatus": "listing_observed",
+        "checkedAt": "2026-12-25T21:32:00+09:00",
+        "sourceUrl": "https://www.jinair.com/"
+      },
+      "localTransitSegment": null,
+      "returnSegment": {
+        "origin": "다카마쓰(TAK)",
+        "destination": "서울(인천 ICN)",
+        "departureTime": null,
+        "arrivalTime": null,
+        "fare": 316600,
+        "currency": "KRW",
+        "verificationStatus": "listing_observed",
+        "checkedAt": "2026-12-25T21:32:00+09:00",
+        "sourceUrl": "https://www.jinair.com/"
+      },
+      "fareType": "listing_observed_round_trip_combined",
+      "arithmeticFeasible": null,
+      "actuallyBookable": "unverified",
+      "verdict": "pending",
+      "originalVerdict": "conditional",
+      "returnDepartureMissingClassification": "official_recheck_possible_date_specific",
+      "blockers": [
+        "귀국편 출발 시각 미확인 — conditional 근거 약함, 공식 재조회 필요"
+      ],
+      "assumptions": [
+        "기존 corridor는 Pickle 원본을 복사해 채택하지 않고 Muse 감사 분류만 기록"
+      ],
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "sourceUrl": "https://www.jinair.com/",
+      "sourceUrls": [
+        "https://www.jinair.com/"
+      ],
+      "note": "Existing corridor audited; return departure classification added in v1.1 supplement"
+    },
+    {
+      "id": "muse-boost-audit-corr-flight-icn-koj-20270302-0303-1night-jeju1240",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "recordType": "corridor_audit",
+      "corridorId": "corr-flight-icn-koj-20270302-0303-1night-jeju1240",
+      "sourceScenarioId": "scn-flight-icn-koj-20270302-0303-1night-jeju1240",
+      "origin": "서울(인천 ICN)",
+      "originCode": "ICN",
+      "destinationGateway": "가고시마(KOJ)",
+      "gatewayCode": "KOJ",
+      "clinicCities": [
+        "가고시마"
+      ],
+      "transportMode": "flight",
+      "tripType": "1_night",
+      "nights": 1,
+      "carrier": "Jeju Air (왕복 최저 귀국편 결합)",
+      "outboundDate": "2027-03-02",
+      "returnDate": "2027-03-03",
+      "outboundSegment": {
+        "origin": "서울(인천 ICN)",
+        "destination": "가고시마(KOJ)",
+        "departureTime": "12:40",
+        "arrivalTime": "14:15",
+        "fare": 383200,
+        "currency": "KRW",
+        "verificationStatus": "listing_observed",
+        "checkedAt": "2026-12-25T21:40:00+09:00",
+        "sourceUrl": "https://www.jejuair.net/"
+      },
+      "localTransitSegment": null,
+      "returnSegment": {
+        "origin": "가고시마(KOJ)",
+        "destination": "서울(인천 ICN)",
+        "departureTime": null,
+        "arrivalTime": null,
+        "fare": 383200,
+        "currency": "KRW",
+        "verificationStatus": "listing_observed",
+        "checkedAt": "2026-12-25T21:40:00+09:00",
+        "sourceUrl": "https://www.jejuair.net/"
+      },
+      "fareType": "listing_observed_round_trip_combined",
+      "arithmeticFeasible": null,
+      "actuallyBookable": "unverified",
+      "verdict": "pending",
+      "originalVerdict": "conditional",
+      "returnDepartureMissingClassification": "official_recheck_possible_date_specific",
+      "blockers": [
+        "귀국편 출발 시각 미확인 — conditional 근거 약함, 공식 재조회 필요"
+      ],
+      "assumptions": [
+        "기존 corridor는 Pickle 원본을 복사해 채택하지 않고 Muse 감사 분류만 기록"
+      ],
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "sourceUrl": "https://www.jejuair.net/",
+      "sourceUrls": [
+        "https://www.jejuair.net/"
+      ],
+      "note": "Existing corridor audited; return departure classification added in v1.1 supplement"
+    },
+    {
+      "id": "muse-boost-audit-corr-flight-icn-ygj-20270302-0303-1night-airseoul1315",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "recordType": "corridor_audit",
+      "corridorId": "corr-flight-icn-ygj-20270302-0303-1night-airseoul1315",
+      "sourceScenarioId": "scn-flight-icn-ygj-20270302-0303-1night-airseoul1315",
+      "origin": "서울(인천 ICN)",
+      "originCode": "ICN",
+      "destinationGateway": "요나고(YGJ)",
+      "gatewayCode": "YGJ",
+      "clinicCities": [
+        "요나고",
+        "돗토리",
+        "마쓰에"
+      ],
+      "transportMode": "flight",
+      "tripType": "1_night",
+      "nights": 1,
+      "carrier": "Air Seoul (왕복 최저 귀국편 결합)",
+      "outboundDate": "2027-03-02",
+      "returnDate": "2027-03-03",
+      "outboundSegment": {
+        "origin": "서울(인천 ICN)",
+        "destination": "요나고(YGJ)",
+        "departureTime": "13:15",
+        "arrivalTime": "14:50",
+        "fare": 326200,
+        "currency": "KRW",
+        "verificationStatus": "listing_observed",
+        "checkedAt": "2026-12-25T21:41:00+09:00",
+        "sourceUrl": "https://flyairseoul.com/"
+      },
+      "localTransitSegment": null,
+      "returnSegment": {
+        "origin": "요나고(YGJ)",
+        "destination": "서울(인천 ICN)",
+        "departureTime": null,
+        "arrivalTime": null,
+        "fare": 326200,
+        "currency": "KRW",
+        "verificationStatus": "listing_observed",
+        "checkedAt": "2026-12-25T21:41:00+09:00",
+        "sourceUrl": "https://flyairseoul.com/"
+      },
+      "fareType": "listing_observed_round_trip_combined",
+      "arithmeticFeasible": null,
+      "actuallyBookable": "unverified",
+      "verdict": "pending",
+      "originalVerdict": "conditional",
+      "returnDepartureMissingClassification": "official_recheck_possible_date_specific",
+      "blockers": [
+        "귀국편 출발 시각 미확인 — conditional 근거 약함, 공식 재조회 필요"
+      ],
+      "assumptions": [
+        "기존 corridor는 Pickle 원본을 복사해 채택하지 않고 Muse 감사 분류만 기록"
+      ],
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "sourceUrl": "https://flyairseoul.com/",
+      "sourceUrls": [
+        "https://flyairseoul.com/"
+      ],
+      "note": "Existing corridor audited; return departure classification added in v1.1 supplement"
+    },
+    {
+      "id": "muse-boost-audit-corr-flight-icn-hij-20270303-daytrip-jeju0745",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "recordType": "corridor_audit",
+      "corridorId": "corr-flight-icn-hij-20270303-daytrip-jeju0745",
+      "sourceScenarioId": "scn-flight-icn-hij-20270303-daytrip-jeju0745",
+      "origin": "서울(인천 ICN)",
+      "originCode": "ICN",
+      "destinationGateway": "히로시마(HIJ)",
+      "gatewayCode": "HIJ",
+      "clinicCities": [
+        "히로시마"
+      ],
+      "transportMode": "flight",
+      "tripType": "day_trip",
+      "nights": 0,
+      "carrier": "Jeju Air (왕복 최저 귀국편 결합)",
+      "outboundDate": "2027-03-03",
+      "returnDate": "2027-03-03",
+      "outboundSegment": {
+        "origin": "서울(인천 ICN)",
+        "destination": "히로시마(HIJ)",
+        "departureTime": "07:45",
+        "arrivalTime": "09:30",
+        "fare": 314000,
+        "currency": "KRW",
+        "verificationStatus": "listing_observed",
+        "checkedAt": "2026-12-25T21:42:00+09:00",
+        "sourceUrl": "https://www.jejuair.net/"
+      },
+      "localTransitSegment": null,
+      "returnSegment": {
+        "origin": "히로시마(HIJ)",
+        "destination": "서울(인천 ICN)",
+        "departureTime": null,
+        "arrivalTime": null,
+        "fare": 314000,
+        "currency": "KRW",
+        "verificationStatus": "listing_observed",
+        "checkedAt": "2026-12-25T21:42:00+09:00",
+        "sourceUrl": "https://www.jejuair.net/"
+      },
+      "fareType": "listing_observed_round_trip_combined",
+      "arithmeticFeasible": null,
+      "actuallyBookable": "unverified",
+      "verdict": "pending",
+      "originalVerdict": "pending",
+      "returnDepartureMissingClassification": "official_recheck_possible_date_specific",
+      "blockers": [
+        "귀국편 출발 시각 미확인(검색 목록에 결합 귀국편 시각 없음)"
+      ],
+      "assumptions": [
+        "기존 corridor는 Pickle 원본을 복사해 채택하지 않고 Muse 감사 분류만 기록"
+      ],
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "sourceUrl": "https://www.jejuair.net/",
+      "sourceUrls": [
+        "https://www.jejuair.net/"
+      ],
+      "note": "Existing corridor audited; return departure classification added in v1.1 supplement"
+    },
+    {
+      "id": "muse-boost-audit-corr-flight-icn-sdj-historical-260947",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "recordType": "corridor_audit",
+      "corridorId": "corr-flight-icn-sdj-historical-260947",
+      "sourceScenarioId": "scn-flight-icn-sdj-historical-260947",
+      "origin": "서울(인천 ICN)",
+      "originCode": "ICN",
+      "destinationGateway": "센다이(SDJ)",
+      "gatewayCode": "SDJ",
+      "clinicCities": [
+        "센다이"
+      ],
+      "transportMode": "flight",
+      "tripType": "1_night",
+      "nights": 1,
+      "carrier": "진에어·아시아나·대한항공 등 ICN↔SDJ",
+      "outboundDate": null,
+      "returnDate": null,
+      "outboundSegment": {
+        "origin": "서울(인천 ICN)",
+        "destination": "센다이(SDJ)",
+        "departureTime": null,
+        "arrivalTime": null,
+        "fare": 260947,
+        "currency": "KRW",
+        "verificationStatus": "historical",
+        "checkedAt": "2026-12-24T09:30:00+09:00",
+        "sourceUrl": "https://flights.stubbyplanner.com/to/sendai/202702"
+      },
+      "localTransitSegment": null,
+      "returnSegment": {
+        "origin": "센다이(SDJ)",
+        "destination": "서울(인천 ICN)",
+        "departureTime": null,
+        "arrivalTime": null,
+        "fare": 260947,
+        "currency": "KRW",
+        "verificationStatus": "historical",
+        "checkedAt": "2026-12-24T09:30:00+09:00",
+        "sourceUrl": "https://flights.stubbyplanner.com/to/sendai/202702"
+      },
+      "fareType": "listing_observed_round_trip_combined",
+      "arithmeticFeasible": null,
+      "actuallyBookable": "unverified",
+      "verdict": "pending",
+      "originalVerdict": "pending",
+      "returnDepartureMissingClassification": "historical_unverified_date_not_specific",
+      "blockers": [],
+      "assumptions": [
+        "기존 corridor는 Pickle 원본을 복사해 채택하지 않고 Muse 감사 분류만 기록"
+      ],
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "sourceUrl": "https://flights.stubbyplanner.com/to/sendai/202702",
+      "sourceUrls": [
+        "https://flights.stubbyplanner.com/to/sendai/202702"
+      ],
+      "note": "Existing corridor audited; return departure classification added in v1.1 supplement"
+    },
+    {
+      "id": "muse-boost-audit-corr-flight-icn-myj-historical-346200",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "recordType": "corridor_audit",
+      "corridorId": "corr-flight-icn-myj-historical-346200",
+      "sourceScenarioId": "scn-flight-icn-myj-historical-346200",
+      "origin": "서울(인천 ICN)",
+      "originCode": "ICN",
+      "destinationGateway": "마쓰야마(MYJ)",
+      "gatewayCode": "MYJ",
+      "clinicCities": [
+        "마쓰야마"
+      ],
+      "transportMode": "flight",
+      "tripType": "1_night",
+      "nights": 1,
+      "carrier": "제주항공 등 ICN↔MYJ",
+      "outboundDate": null,
+      "returnDate": null,
+      "outboundSegment": {
+        "origin": "서울(인천 ICN)",
+        "destination": "마쓰야마(MYJ)",
+        "departureTime": null,
+        "arrivalTime": null,
+        "fare": 346200,
+        "currency": "KRW",
+        "verificationStatus": "historical",
+        "checkedAt": "2026-12-24T09:30:00+09:00",
+        "sourceUrl": "https://farepage.com/ko/flights/icn-myj"
+      },
+      "localTransitSegment": null,
+      "returnSegment": {
+        "origin": "마쓰야마(MYJ)",
+        "destination": "서울(인천 ICN)",
+        "departureTime": null,
+        "arrivalTime": null,
+        "fare": 346200,
+        "currency": "KRW",
+        "verificationStatus": "historical",
+        "checkedAt": "2026-12-24T09:30:00+09:00",
+        "sourceUrl": "https://farepage.com/ko/flights/icn-myj"
+      },
+      "fareType": "listing_observed_round_trip_combined",
+      "arithmeticFeasible": null,
+      "actuallyBookable": "unverified",
+      "verdict": "pending",
+      "originalVerdict": "pending",
+      "returnDepartureMissingClassification": "historical_unverified_date_not_specific",
+      "blockers": [],
+      "assumptions": [
+        "기존 corridor는 Pickle 원본을 복사해 채택하지 않고 Muse 감사 분류만 기록"
+      ],
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "sourceUrl": "https://farepage.com/ko/flights/icn-myj",
+      "sourceUrls": [
+        "https://farepage.com/ko/flights/icn-myj"
+      ],
+      "note": "Existing corridor audited; return departure classification added in v1.1 supplement"
+    },
+    {
+      "id": "muse-boost-audit-corr-flight-icn-kmj-historical-302800",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "recordType": "corridor_audit",
+      "corridorId": "corr-flight-icn-kmj-historical-302800",
+      "sourceScenarioId": "scn-flight-icn-kmj-historical-302800",
+      "origin": "서울(인천 ICN)",
+      "originCode": "ICN",
+      "destinationGateway": "구마모토(KMJ)",
+      "gatewayCode": "KMJ",
+      "clinicCities": [
+        "구마모토"
+      ],
+      "transportMode": "flight",
+      "tripType": "1_night",
+      "nights": 1,
+      "carrier": "티웨이항공·대한항공 ICN↔KMJ",
+      "outboundDate": null,
+      "returnDate": null,
+      "outboundSegment": {
+        "origin": "서울(인천 ICN)",
+        "destination": "구마모토(KMJ)",
+        "departureTime": null,
+        "arrivalTime": null,
+        "fare": 302800,
+        "currency": "KRW",
+        "verificationStatus": "historical",
+        "checkedAt": "2026-12-24T09:30:00+09:00",
+        "sourceUrl": "https://farepage.com/ko/flights/icn-kmj"
+      },
+      "localTransitSegment": null,
+      "returnSegment": {
+        "origin": "구마모토(KMJ)",
+        "destination": "서울(인천 ICN)",
+        "departureTime": null,
+        "arrivalTime": null,
+        "fare": 302800,
+        "currency": "KRW",
+        "verificationStatus": "historical",
+        "checkedAt": "2026-12-24T09:30:00+09:00",
+        "sourceUrl": "https://farepage.com/ko/flights/icn-kmj"
+      },
+      "fareType": "listing_observed_round_trip_combined",
+      "arithmeticFeasible": null,
+      "actuallyBookable": "unverified",
+      "verdict": "pending",
+      "originalVerdict": "pending",
+      "returnDepartureMissingClassification": "historical_unverified_date_not_specific",
+      "blockers": [],
+      "assumptions": [
+        "기존 corridor는 Pickle 원본을 복사해 채택하지 않고 Muse 감사 분류만 기록"
+      ],
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "sourceUrl": "https://farepage.com/ko/flights/icn-kmj",
+      "sourceUrls": [
+        "https://farepage.com/ko/flights/icn-kmj"
+      ],
+      "note": "Existing corridor audited; return departure classification added in v1.1 supplement"
+    },
+    {
+      "id": "muse-boost-audit-corr-flight-icn-kij-historical-340000",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "recordType": "corridor_audit",
+      "corridorId": "corr-flight-icn-kij-historical-340000",
+      "sourceScenarioId": "scn-flight-icn-kij-historical-340000",
+      "origin": "서울(인천 ICN)",
+      "originCode": "ICN",
+      "destinationGateway": "니가타(KIJ)",
+      "gatewayCode": "KIJ",
+      "clinicCities": [
+        "니가타"
+      ],
+      "transportMode": "flight",
+      "tripType": "1_night",
+      "nights": 1,
+      "carrier": "대한항공 ICN↔KIJ",
+      "outboundDate": null,
+      "returnDate": null,
+      "outboundSegment": {
+        "origin": "서울(인천 ICN)",
+        "destination": "니가타(KIJ)",
+        "departureTime": null,
+        "arrivalTime": null,
+        "fare": 340000,
+        "currency": "KRW",
+        "verificationStatus": "historical",
+        "checkedAt": "2026-12-24T20:40:00+09:00",
+        "sourceUrl": "https://farepage.com/ko/flights/icn-kij"
+      },
+      "localTransitSegment": null,
+      "returnSegment": {
+        "origin": "니가타(KIJ)",
+        "destination": "서울(인천 ICN)",
+        "departureTime": null,
+        "arrivalTime": null,
+        "fare": 340000,
+        "currency": "KRW",
+        "verificationStatus": "historical",
+        "checkedAt": "2026-12-24T20:40:00+09:00",
+        "sourceUrl": "https://farepage.com/ko/flights/icn-kij"
+      },
+      "fareType": "listing_observed_round_trip_combined",
+      "arithmeticFeasible": null,
+      "actuallyBookable": "unverified",
+      "verdict": "pending",
+      "originalVerdict": "pending",
+      "returnDepartureMissingClassification": "historical_unverified_date_not_specific",
+      "blockers": [],
+      "assumptions": [
+        "기존 corridor는 Pickle 원본을 복사해 채택하지 않고 Muse 감사 분류만 기록"
+      ],
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "sourceUrl": "https://farepage.com/ko/flights/icn-kij",
+      "sourceUrls": [
+        "https://farepage.com/ko/flights/icn-kij"
+      ],
+      "note": "Existing corridor audited; return departure classification added in v1.1 supplement"
+    },
+    {
+      "id": "muse-boost-audit-corr-flight-icn-oit-historical-282900",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "recordType": "corridor_audit",
+      "corridorId": "corr-flight-icn-oit-historical-282900",
+      "sourceScenarioId": "scn-flight-icn-oit-historical-282900",
+      "origin": "서울(인천 ICN)",
+      "originCode": "ICN",
+      "destinationGateway": "오이타(OIT)",
+      "gatewayCode": "OIT",
+      "clinicCities": [
+        "오이타"
+      ],
+      "transportMode": "flight",
+      "tripType": "1_night",
+      "nights": 1,
+      "carrier": "제주항공·대한항공 ICN↔OIT",
+      "outboundDate": null,
+      "returnDate": null,
+      "outboundSegment": {
+        "origin": "서울(인천 ICN)",
+        "destination": "오이타(OIT)",
+        "departureTime": null,
+        "arrivalTime": null,
+        "fare": 282900,
+        "currency": "KRW",
+        "verificationStatus": "historical",
+        "checkedAt": "2026-12-24T09:30:00+09:00",
+        "sourceUrl": "https://kr.trip.com/flights/airport-icn-oit/"
+      },
+      "localTransitSegment": null,
+      "returnSegment": {
+        "origin": "오이타(OIT)",
+        "destination": "서울(인천 ICN)",
+        "departureTime": null,
+        "arrivalTime": null,
+        "fare": 282900,
+        "currency": "KRW",
+        "verificationStatus": "historical",
+        "checkedAt": "2026-12-24T09:30:00+09:00",
+        "sourceUrl": "https://kr.trip.com/flights/airport-icn-oit/"
+      },
+      "fareType": "listing_observed_round_trip_combined",
+      "arithmeticFeasible": null,
+      "actuallyBookable": "unverified",
+      "verdict": "pending",
+      "originalVerdict": "pending",
+      "returnDepartureMissingClassification": "historical_unverified_date_not_specific",
+      "blockers": [],
+      "assumptions": [
+        "기존 corridor는 Pickle 원본을 복사해 채택하지 않고 Muse 감사 분류만 기록"
+      ],
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "sourceUrl": "https://kr.trip.com/flights/airport-icn-oit/",
+      "sourceUrls": [
+        "https://kr.trip.com/flights/airport-icn-oit/"
+      ],
+      "note": "Existing corridor audited; return departure classification added in v1.1 supplement"
+    },
+    {
+      "id": "muse-boost-audit-corr-flight-icn-ngs-historical-380200",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "recordType": "corridor_audit",
+      "corridorId": "corr-flight-icn-ngs-historical-380200",
+      "sourceScenarioId": "scn-flight-icn-ngs-historical-380200",
+      "origin": "서울(인천 ICN)",
+      "originCode": "ICN",
+      "destinationGateway": "나가사키(NGS)",
+      "gatewayCode": "NGS",
+      "clinicCities": [
+        "나가사키"
+      ],
+      "transportMode": "flight",
+      "tripType": "1_night",
+      "nights": 1,
+      "carrier": "대한항공 ICN↔NGS",
+      "outboundDate": null,
+      "returnDate": null,
+      "outboundSegment": {
+        "origin": "서울(인천 ICN)",
+        "destination": "나가사키(NGS)",
+        "departureTime": null,
+        "arrivalTime": null,
+        "fare": 380200,
+        "currency": "KRW",
+        "verificationStatus": "historical",
+        "checkedAt": "2026-12-24T20:40:00+09:00",
+        "sourceUrl": "https://rockpin.ai/ko-kr/flights/%EC%84%9C%EC%9A%B8-%EB%82%98%EA%B0%80%EC%82%AC%ED%82%A4"
+      },
+      "localTransitSegment": null,
+      "returnSegment": {
+        "origin": "나가사키(NGS)",
+        "destination": "서울(인천 ICN)",
+        "departureTime": null,
+        "arrivalTime": null,
+        "fare": 380200,
+        "currency": "KRW",
+        "verificationStatus": "historical",
+        "checkedAt": "2026-12-24T20:40:00+09:00",
+        "sourceUrl": "https://rockpin.ai/ko-kr/flights/%EC%84%9C%EC%9A%B8-%EB%82%98%EA%B0%80%EC%82%AC%ED%82%A4"
+      },
+      "fareType": "listing_observed_round_trip_combined",
+      "arithmeticFeasible": null,
+      "actuallyBookable": "unverified",
+      "verdict": "pending",
+      "originalVerdict": "pending",
+      "returnDepartureMissingClassification": "historical_unverified_date_not_specific",
+      "blockers": [],
+      "assumptions": [
+        "기존 corridor는 Pickle 원본을 복사해 채택하지 않고 Muse 감사 분류만 기록"
+      ],
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "sourceUrl": "https://rockpin.ai/ko-kr/flights/%EC%84%9C%EC%9A%B8-%EB%82%98%EA%B0%80%EC%82%AC%ED%82%A4",
+      "sourceUrls": [
+        "https://rockpin.ai/ko-kr/flights/%EC%84%9C%EC%9A%B8-%EB%82%98%EA%B0%80%EC%82%AC%ED%82%A4"
+      ],
+      "note": "Existing corridor audited; return departure classification added in v1.1 supplement"
+    },
+    {
+      "id": "muse-boost-audit-corr-flight-icn-okj-historical-272700",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "recordType": "corridor_audit",
+      "corridorId": "corr-flight-icn-okj-historical-272700",
+      "sourceScenarioId": "scn-flight-icn-okj-historical-272700",
+      "origin": "서울(인천 ICN)",
+      "originCode": "ICN",
+      "destinationGateway": "오카야마(OKJ)",
+      "gatewayCode": "OKJ",
+      "clinicCities": [
+        "오카야마"
+      ],
+      "transportMode": "flight",
+      "tripType": "1_night",
+      "nights": 1,
+      "carrier": "진에어 등 ICN↔OKJ",
+      "outboundDate": null,
+      "returnDate": null,
+      "outboundSegment": {
+        "origin": "서울(인천 ICN)",
+        "destination": "오카야마(OKJ)",
+        "departureTime": null,
+        "arrivalTime": null,
+        "fare": 272700,
+        "currency": "KRW",
+        "verificationStatus": "historical",
+        "checkedAt": "2026-12-24T09:30:00+09:00",
+        "sourceUrl": "https://kr.trip.com/flights/gimpo-to-osaka/tickets-gmp-kix"
+      },
+      "localTransitSegment": null,
+      "returnSegment": {
+        "origin": "오카야마(OKJ)",
+        "destination": "서울(인천 ICN)",
+        "departureTime": null,
+        "arrivalTime": null,
+        "fare": 272700,
+        "currency": "KRW",
+        "verificationStatus": "historical",
+        "checkedAt": "2026-12-24T09:30:00+09:00",
+        "sourceUrl": "https://kr.trip.com/flights/gimpo-to-osaka/tickets-gmp-kix"
+      },
+      "fareType": "listing_observed_round_trip_combined",
+      "arithmeticFeasible": null,
+      "actuallyBookable": "unverified",
+      "verdict": "pending",
+      "originalVerdict": "pending",
+      "returnDepartureMissingClassification": "historical_unverified_date_not_specific",
+      "blockers": [],
+      "assumptions": [
+        "기존 corridor는 Pickle 원본을 복사해 채택하지 않고 Muse 감사 분류만 기록"
+      ],
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "sourceUrl": "https://kr.trip.com/flights/gimpo-to-osaka/tickets-gmp-kix",
+      "sourceUrls": [
+        "https://kr.trip.com/flights/gimpo-to-osaka/tickets-gmp-kix"
+      ],
+      "note": "Existing corridor audited; return departure classification added in v1.1 supplement"
+    },
+    {
+      "id": "muse-boost-audit-corr-ferry-busan-hakata-camellia-20270216",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "recordType": "corridor_audit",
+      "corridorId": "corr-ferry-busan-hakata-camellia-20270216",
+      "sourceScenarioId": "scn-ferry-busan-hakata-camellia-20270216",
+      "origin": "부산항 국제여객터미널",
+      "originCode": "PUS",
+      "destinationGateway": "하카타항 국제터미널",
+      "gatewayCode": "FUK-PORT",
+      "clinicCities": [
+        "후쿠오카"
+      ],
+      "transportMode": "ferry",
+      "tripType": "overnight_ferry",
+      "nights": 1,
+      "carrier": "고려훼리(뉴 카멜리아 / Camellia Line)",
+      "outboundDate": "2027-02-16",
+      "returnDate": "2027-02-17",
+      "outboundSegment": {
+        "origin": "부산항 국제여객터미널",
+        "destination": "하카타항 국제터미널",
+        "departureTime": "22:30",
+        "arrivalTime": "07:30",
+        "fare": 372510,
+        "currency": "KRW",
+        "verificationStatus": "official_published",
+        "checkedAt": "2026-12-25T21:45:00+09:00",
+        "sourceUrl": "https://www.koreaferry.kr/schedule"
+      },
+      "localTransitSegment": null,
+      "returnSegment": {
+        "origin": "하카타항 국제터미널",
+        "destination": "부산항 국제여객터미널",
+        "departureTime": "12:30",
+        "arrivalTime": "18:30",
+        "fare": 372510,
+        "currency": "KRW",
+        "verificationStatus": "official_published",
+        "checkedAt": "2026-12-25T21:45:00+09:00",
+        "sourceUrl": "https://www.koreaferry.kr/schedule"
+      },
+      "fareType": null,
+      "arithmeticFeasible": true,
+      "actuallyBookable": "unverified",
+      "verdict": "conditional",
+      "originalVerdict": "conditional",
+      "returnDepartureMissingClassification": "return_departure_present",
+      "blockers": [],
+      "assumptions": [
+        "기존 corridor는 Pickle 원본을 복사해 채택하지 않고 Muse 감사 분류만 기록"
+      ],
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "sourceUrl": "https://www.koreaferry.kr/schedule",
+      "sourceUrls": [
+        "https://www.koreaferry.kr/schedule"
+      ],
+      "note": "Existing corridor audited; return departure classification added in v1.1 supplement"
+    },
+    {
+      "id": "muse-boost-audit-corr-ferry-busan-shimonoseki-pukwan-20270217",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "recordType": "corridor_audit",
+      "corridorId": "corr-ferry-busan-shimonoseki-pukwan-20270217",
+      "sourceScenarioId": "scn-ferry-busan-shimonoseki-pukwan-20270217",
+      "origin": "부산항 국제여객터미널",
+      "originCode": "PUS",
+      "destinationGateway": "시모노세키항 국제터미널",
+      "gatewayCode": "SHIMONOSEKI-PORT",
+      "clinicCities": [
+        "시모노세키"
+      ],
+      "transportMode": "ferry",
+      "tripType": "overnight_ferry",
+      "nights": 1,
+      "carrier": "부관훼리(성희·하마유 교대)",
+      "outboundDate": "2027-02-17",
+      "returnDate": "2027-02-18",
+      "outboundSegment": {
+        "origin": "부산항 국제여객터미널",
+        "destination": "시모노세키항 국제터미널",
+        "departureTime": "21:00",
+        "arrivalTime": "08:00",
+        "fare": 309812,
+        "currency": "KRW",
+        "verificationStatus": "official_published",
+        "checkedAt": "2026-12-25T21:50:00+09:00",
+        "sourceUrl": "https://www.pukwan.co.kr/WEB/003002/webpassenger/mb002"
+      },
+      "localTransitSegment": null,
+      "returnSegment": {
+        "origin": "시모노세키항 국제터미널",
+        "destination": "부산항 국제여객터미널",
+        "departureTime": "19:45",
+        "arrivalTime": "08:00",
+        "fare": 309812,
+        "currency": "KRW",
+        "verificationStatus": "official_published",
+        "checkedAt": "2026-12-25T21:50:00+09:00",
+        "sourceUrl": "https://www.pukwan.co.kr/WEB/003002/webpassenger/mb002"
+      },
+      "fareType": null,
+      "arithmeticFeasible": true,
+      "actuallyBookable": "unverified",
+      "verdict": "conditional",
+      "originalVerdict": "conditional",
+      "returnDepartureMissingClassification": "return_departure_present",
+      "blockers": [],
+      "assumptions": [
+        "기존 corridor는 Pickle 원본을 복사해 채택하지 않고 Muse 감사 분류만 기록"
+      ],
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "sourceUrl": "https://www.pukwan.co.kr/WEB/003002/webpassenger/mb002",
+      "sourceUrls": [
+        "https://www.pukwan.co.kr/WEB/003002/webpassenger/mb002"
+      ],
+      "note": "Existing corridor audited; return departure classification added in v1.1 supplement"
+    },
+    {
+      "id": "muse-boost-audit-corr-ferry-promo-pukwan-feb-earlybird-2027",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "recordType": "corridor_audit",
+      "corridorId": "corr-ferry-promo-pukwan-feb-earlybird-2027",
+      "sourceScenarioId": "scn-ferry-promo-pukwan-feb-earlybird-2027",
+      "origin": "부산항 국제여객터미널",
+      "originCode": "PUS",
+      "destinationGateway": "시모노세키항 국제터미널",
+      "gatewayCode": "SHIMONOSEKI-PORT",
+      "clinicCities": [
+        "시모노세키"
+      ],
+      "transportMode": "ferry",
+      "tripType": "overnight_ferry",
+      "nights": 1,
+      "carrier": "부관훼리(성희·하마유 교대)",
+      "outboundDate": null,
+      "returnDate": null,
+      "outboundSegment": {
+        "origin": "부산항 국제여객터미널",
+        "destination": "시모노세키항 국제터미널",
+        "departureTime": "21:00",
+        "arrivalTime": "08:00",
+        "fare": 156000,
+        "currency": "KRW",
+        "verificationStatus": "official_published",
+        "checkedAt": "2026-12-25T21:52:00+09:00",
+        "sourceUrl": "https://www.pukwan.co.kr/"
+      },
+      "localTransitSegment": null,
+      "returnSegment": {
+        "origin": "시모노세키항 국제터미널",
+        "destination": "부산항 국제여객터미널",
+        "departureTime": "19:45",
+        "arrivalTime": "08:00",
+        "fare": 156000,
+        "currency": "KRW",
+        "verificationStatus": "official_published",
+        "checkedAt": "2026-12-25T21:52:00+09:00",
+        "sourceUrl": "https://www.pukwan.co.kr/"
+      },
+      "fareType": null,
+      "arithmeticFeasible": true,
+      "actuallyBookable": "unverified",
+      "verdict": "conditional",
+      "originalVerdict": "conditional",
+      "returnDepartureMissingClassification": "return_departure_present",
+      "blockers": [],
+      "assumptions": [
+        "기존 corridor는 Pickle 원본을 복사해 채택하지 않고 Muse 감사 분류만 기록"
+      ],
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "sourceUrl": "https://www.pukwan.co.kr/",
+      "sourceUrls": [
+        "https://www.pukwan.co.kr/"
+      ],
+      "note": "Existing corridor audited; return departure classification added in v1.1 supplement"
+    },
+    {
+      "id": "muse-boost-audit-corr-ferry-busan-osaka-panstar-miracle-drydock",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "recordType": "corridor_audit",
+      "corridorId": "corr-ferry-busan-osaka-panstar-miracle-drydock",
+      "sourceScenarioId": "scn-ferry-busan-osaka-panstar-miracle-drydock",
+      "origin": "부산항 국제여객터미널",
+      "originCode": "PUS",
+      "destinationGateway": "오사카항 국제페리터미널",
+      "gatewayCode": "OSAKA-PORT",
+      "clinicCities": [
+        "오사카"
+      ],
+      "transportMode": "ferry",
+      "tripType": "overnight_ferry",
+      "nights": 1,
+      "carrier": "팬스타크루즈(팬스타 미라클)",
+      "outboundDate": "2027-02-16",
+      "returnDate": "2027-02-17",
+      "outboundSegment": {
+        "origin": "부산항 국제여객터미널",
+        "destination": "오사카항 국제페리터미널",
+        "departureTime": null,
+        "arrivalTime": null,
+        "fare": null,
+        "currency": "KRW",
+        "verificationStatus": "official_published",
+        "checkedAt": "2026-12-25T21:55:00+09:00",
+        "sourceUrl": "https://www.osakacruise.co.kr/"
+      },
+      "localTransitSegment": null,
+      "returnSegment": {
+        "origin": "오사카항 국제페리터미널",
+        "destination": "부산항 국제여객터미널",
+        "departureTime": null,
+        "arrivalTime": null,
+        "fare": null,
+        "currency": "KRW",
+        "verificationStatus": "official_published",
+        "checkedAt": "2026-12-25T21:55:00+09:00",
+        "sourceUrl": "https://www.osakacruise.co.kr/"
+      },
+      "fareType": null,
+      "arithmeticFeasible": false,
+      "actuallyBookable": "unverified",
+      "verdict": "infeasible",
+      "originalVerdict": "infeasible",
+      "returnDepartureMissingClassification": "suspended_or_discontinued_no_return",
+      "blockers": [
+        "팬스타 미라클 정기점검(도크) 2027-02-11~03-02 — 조사 기간 2/15~3/2 운항 중단, 3/3 재개(기간 종료일)로 왕복 사용 불가"
+      ],
+      "assumptions": [
+        "기존 corridor는 Pickle 원본을 복사해 채택하지 않고 Muse 감사 분류만 기록"
+      ],
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "sourceUrl": "https://www.osakacruise.co.kr/",
+      "sourceUrls": [
+        "https://www.osakacruise.co.kr/"
+      ],
+      "note": "Existing corridor audited; return departure classification added in v1.1 supplement"
+    },
+    {
+      "id": "muse-boost-audit-corr-ferry-busan-tsushima-hitakatsu-20270216",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "recordType": "corridor_audit",
+      "corridorId": "corr-ferry-busan-tsushima-hitakatsu-20270216",
+      "sourceScenarioId": "scn-ferry-busan-tsushima-hitakatsu-20270216",
+      "origin": "부산항 국제여객터미널",
+      "originCode": "PUS",
+      "destinationGateway": "쓰시마 히타카츠항(·이즈하라항)",
+      "gatewayCode": "TSUSHIMA",
+      "clinicCities": [],
+      "transportMode": "ferry",
+      "tripType": "day_trip",
+      "nights": 0,
+      "carrier": "팬스타라인(쓰시마링크) / 대아고속해운(씨플라워) / 스타라인(노바)",
+      "outboundDate": "2027-02-16",
+      "returnDate": "2027-02-16",
+      "outboundSegment": {
+        "origin": "부산항 국제여객터미널",
+        "destination": "쓰시마 히타카츠항(·이즈하라항)",
+        "departureTime": "08:40",
+        "arrivalTime": "10:00",
+        "fare": null,
+        "currency": "KRW",
+        "verificationStatus": "listing_observed",
+        "checkedAt": "2026-12-25T21:58:00+09:00",
+        "sourceUrl": "https://www.daea.com/board/view/schedule?idx=36"
+      },
+      "localTransitSegment": null,
+      "returnSegment": {
+        "origin": "쓰시마 히타카츠항(·이즈하라항)",
+        "destination": "부산항 국제여객터미널",
+        "departureTime": "16:40",
+        "arrivalTime": "18:00",
+        "fare": null,
+        "currency": "KRW",
+        "verificationStatus": "listing_observed",
+        "checkedAt": "2026-12-25T21:58:00+09:00",
+        "sourceUrl": "https://www.daea.com/board/view/schedule?idx=36"
+      },
+      "fareType": null,
+      "arithmeticFeasible": null,
+      "actuallyBookable": "unverified",
+      "verdict": "pending",
+      "originalVerdict": "pending",
+      "returnDepartureMissingClassification": "return_departure_present",
+      "blockers": [
+        "왕복 운임 미확인(편도 요금만 확인)"
+      ],
+      "assumptions": [
+        "기존 corridor는 Pickle 원본을 복사해 채택하지 않고 Muse 감사 분류만 기록"
+      ],
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "sourceUrl": "https://www.daea.com/board/view/schedule?idx=36",
+      "sourceUrls": [
+        "https://www.daea.com/board/view/schedule?idx=36"
+      ],
+      "note": "Existing corridor audited; return departure classification added in v1.1 supplement"
+    },
+    {
+      "id": "muse-boost-audit-corr-ferry-donghae-sakaiminato-eastern-dream-20270218",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "recordType": "corridor_audit",
+      "corridorId": "corr-ferry-donghae-sakaiminato-eastern-dream-20270218",
+      "sourceScenarioId": "scn-ferry-donghae-sakaiminato-eastern-dream-20270218",
+      "origin": "동해항 국제여객터미널",
+      "originCode": "DONGHAE",
+      "destinationGateway": "사카이미나토항 국제여객터미널",
+      "gatewayCode": "SAKAIMINATO-PORT",
+      "clinicCities": [
+        "돗토리",
+        "요나고",
+        "마쓰에"
+      ],
+      "transportMode": "ferry",
+      "tripType": "2_night",
+      "nights": 2,
+      "carrier": "두원상선(이스턴드림호)",
+      "outboundDate": "2027-02-18",
+      "returnDate": "2027-02-20",
+      "outboundSegment": {
+        "origin": "동해항 국제여객터미널",
+        "destination": "사카이미나토항 국제여객터미널",
+        "departureTime": "17:30",
+        "arrivalTime": "17:00",
+        "fare": 322620,
+        "currency": "KRW",
+        "verificationStatus": "official_published",
+        "checkedAt": "2026-12-25T22:00:00+09:00",
+        "sourceUrl": "https://dwship.co.kr/ko/routes/donghae-sakaiminato"
+      },
+      "localTransitSegment": null,
+      "returnSegment": {
+        "origin": "사카이미나토항 국제여객터미널",
+        "destination": "동해항 국제여객터미널",
+        "departureTime": "18:00",
+        "arrivalTime": "17:30",
+        "fare": 322620,
+        "currency": "KRW",
+        "verificationStatus": "official_published",
+        "checkedAt": "2026-12-25T22:00:00+09:00",
+        "sourceUrl": "https://dwship.co.kr/ko/routes/donghae-sakaiminato"
+      },
+      "fareType": null,
+      "arithmeticFeasible": true,
+      "actuallyBookable": "unverified",
+      "verdict": "conditional",
+      "originalVerdict": "conditional",
+      "returnDepartureMissingClassification": "return_departure_present",
+      "blockers": [],
+      "assumptions": [
+        "기존 corridor는 Pickle 원본을 복사해 채택하지 않고 Muse 감사 분류만 기록"
+      ],
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "sourceUrl": "https://dwship.co.kr/ko/routes/donghae-sakaiminato",
+      "sourceUrls": [
+        "https://dwship.co.kr/ko/routes/donghae-sakaiminato"
+      ],
+      "note": "Existing corridor audited; return departure classification added in v1.1 supplement"
+    },
+    {
+      "id": "muse-boost-audit-corr-ferry-busan-hakata-jrbeetle-discontinued",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "recordType": "corridor_audit",
+      "corridorId": "corr-ferry-busan-hakata-jrbeetle-discontinued",
+      "sourceScenarioId": "scn-ferry-busan-hakata-jrbeetle-discontinued",
+      "origin": "부산항",
+      "originCode": "PUS",
+      "destinationGateway": "하카타항",
+      "gatewayCode": "FUK-PORT",
+      "clinicCities": [
+        "후쿠오카"
+      ],
+      "transportMode": "ferry",
+      "tripType": "unavailable",
+      "nights": null,
+      "carrier": "JR큐슈고속선(퀸비틀·비틀)",
+      "outboundDate": null,
+      "returnDate": null,
+      "outboundSegment": {
+        "origin": "부산항",
+        "destination": "하카타항",
+        "departureTime": null,
+        "arrivalTime": null,
+        "fare": null,
+        "currency": "KRW",
+        "verificationStatus": "historical",
+        "checkedAt": "2026-12-25T22:02:00+09:00",
+        "sourceUrl": "https://www.busan.com/view/busan/view.php?code=2024122417554988096"
+      },
+      "localTransitSegment": null,
+      "returnSegment": {
+        "origin": "하카타항",
+        "destination": "부산항",
+        "departureTime": null,
+        "arrivalTime": null,
+        "fare": null,
+        "currency": "KRW",
+        "verificationStatus": "historical",
+        "checkedAt": "2026-12-25T22:02:00+09:00",
+        "sourceUrl": "https://www.busan.com/view/busan/view.php?code=2024122417554988096"
+      },
+      "fareType": null,
+      "arithmeticFeasible": false,
+      "actuallyBookable": "unverified",
+      "verdict": "infeasible",
+      "originalVerdict": "infeasible",
+      "returnDepartureMissingClassification": "suspended_or_discontinued_no_return",
+      "blockers": [
+        "운항 중단(폐지) 노선"
+      ],
+      "assumptions": [
+        "기존 corridor는 Pickle 원본을 복사해 채택하지 않고 Muse 감사 분류만 기록"
+      ],
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "sourceUrl": "https://www.busan.com/view/busan/view.php?code=2024122417554988096",
+      "sourceUrls": [
+        "https://www.busan.com/view/busan/view.php?code=2024122417554988096"
+      ],
+      "note": "Existing corridor audited; return departure classification added in v1.1 supplement"
+    },
+    {
+      "id": "muse-boost-audit-corr-flight-icn-fuk-20270303-daytrip-jeju0630",
+      "sourceAgent": "muse",
+      "namespace": "muse",
+      "recordType": "corridor_audit",
+      "corridorId": "corr-flight-icn-fuk-20270303-daytrip-jeju0630",
+      "sourceScenarioId": "scn-flight-icn-fuk-20270303-daytrip-jeju0630",
+      "origin": "서울(인천 ICN)",
+      "originCode": "ICN",
+      "destinationGateway": "후쿠오카(FUK)",
+      "gatewayCode": "FUK",
+      "clinicCities": [
+        "후쿠오카"
+      ],
+      "transportMode": "flight",
+      "tripType": "day_trip",
+      "nights": 0,
+      "carrier": "Jeju Air (왕복 최저 귀국편 결합)",
+      "outboundDate": "2027-03-03",
+      "returnDate": "2027-03-03",
+      "outboundSegment": {
+        "origin": "서울(인천 ICN)",
+        "destination": "후쿠오카(FUK)",
+        "departureTime": "06:30",
+        "arrivalTime": "07:55",
+        "fare": 293500,
+        "currency": "KRW",
+        "verificationStatus": "listing_observed",
+        "checkedAt": "2026-12-27T08:17:10+09:00",
+        "sourceUrl": "https://www.jejuair.net/"
+      },
+      "localTransitSegment": null,
+      "returnSegment": {
+        "origin": "후쿠오카(FUK)",
+        "destination": "서울(인천 ICN)",
+        "departureTime": null,
+        "arrivalTime": null,
+        "fare": 293500,
+        "currency": "KRW",
+        "verificationStatus": "listing_observed",
+        "checkedAt": "2026-12-27T08:17:10+09:00",
+        "sourceUrl": "https://www.jejuair.net/"
+      },
+      "fareType": "listing_observed_round_trip_combined",
+      "arithmeticFeasible": null,
+      "actuallyBookable": "unverified",
+      "verdict": "pending",
+      "originalVerdict": "pending",
+      "returnDepartureMissingClassification": "official_recheck_possible_date_specific",
+      "blockers": [
+        "귀국편 출발 시각 미확인(검색 목록에 결합 귀국편 시각 없음)"
+      ],
+      "assumptions": [
+        "기존 corridor는 Pickle 원본을 복사해 채택하지 않고 Muse 감사 분류만 기록"
+      ],
+      "checkedAt": "2026-12-29T21:18:29+09:00",
+      "sourceUrl": "https://www.jejuair.net/",
+      "sourceUrls": [
+        "https://www.jejuair.net/"
+      ],
+      "note": "Existing corridor audited; return departure classification added in v1.1 supplement"
+    }
+  ],
+  "corridorAuditCount": 31,
+  "routeCandidateCountInCorridors": 0,
+  "routeCandidatesLocation": "route-candidates.json (18건, corridors.json 중복 수록 제거 v1.2)"
+}
