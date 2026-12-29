@@ -1,0 +1,386 @@
+{
+  "schemaVersion": 1,
+  "datasetId": "archive-chatgpt",
+  "collection": "archive.chatgpt",
+  "generatedAt": "2026-12-29T21:23:43+09:00",
+  "part": 8,
+  "totalParts": 8,
+  "recordType": "object",
+  "recordCount": 16,
+  "records": {
+    "clinics": [],
+    "researchHistory": [
+      {
+        "recordId": "CHATGPT-RH-0041",
+        "entityId": "four_feature_data_boost_audit_20261229_01",
+        "entityName": "4대 기능 데이터 보강 독립 감사 F1-F4",
+        "category": "four_feature_normalized_data_boost_audit",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "sourceUrl": "https://github.com/taebong85/JapanMounjaroPublicData/tree/main/research/4features-v1/chatgpt-normalized",
+        "sourceUrls": [
+          "https://ckk-onlineclinic.tokyo/?page_id=16",
+          "https://ckk-onlineclinic.tokyo/?page_id=26",
+          "https://baba-totalcareclinic.com/jiyu/",
+          "https://marugotoclinic.jp/beauty.html",
+          "https://tenjin.lapis-clinic.com/en/news/medical-diet-price-revision-2026-09/",
+          "https://milc.info/mnj/inbmnj/inbmnj-ko.html",
+          "https://koyomi-clinic.com/blogs/news/overseas-patients-prescription-period-202612",
+          "https://koyomi-clinic.com/blogs/news/mounjaro-order-resume-202612",
+          "https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/2499422G1024_1",
+          "https://www.flypeach.com/kr/others/discover_japan",
+          "https://www.koreaferry.kr/schedule",
+          "https://dwship.co.kr/ko/routes/donghae-sakaiminato",
+          "https://www.daea.com/board/view/schedule?idx=36",
+          "https://www.osakacruise.co.kr/cruiseinfo/schedule/",
+          "https://www.pukwan.co.kr/WEB/003002/webpassenger/mb002"
+        ],
+        "status": "audit_completed_with_pending_unverified_no_adoption",
+        "verificationLevel": "official_first_party_and_normalized_crosswalk_revalidation",
+        "currentValue": {
+          "baselineMainSha": "e3be136f9a78e72d9efa32b39d8593451c89623d",
+          "F1": {
+            "rows": 15,
+            "numericMatches": 15,
+            "exactKeyIncludingCheckedAt": 0,
+            "confirmedSameConditionConflicts": 0
+          },
+          "F2": {
+            "rows": 171,
+            "differentAmountOrScope": 20,
+            "notComparable": 38,
+            "bothUnpriced": 57,
+            "sameNumeric": 50,
+            "quarantined": 6,
+            "priority20Audited": 20
+          },
+          "F3": {
+            "rows": 15,
+            "corridorsReviewed": 11,
+            "actualSeatsConfirmed": 0
+          },
+          "F4": {
+            "existingPriceStageRowsAudited": 10,
+            "gptRows": 8,
+            "checkout": 0,
+            "final": 0,
+            "actual": 0
+          },
+          "gptRowsRechecked": {
+            "F1": 14,
+            "F2": 90,
+            "F3": 12,
+            "F4": 8
+          }
+        },
+        "notes": "독립 감사만 수행. 타 팀 namespace·canonical data·main·앱·APK 수정 및 최종 채택 없음.",
+        "originalSourceUrl": "https://github.com/taebong85/JapanMounjaroPublicData/tree/main/research/4features-v1/chatgpt-normalized",
+        "evidenceTier": "official_primary_sources_plus_normalized_crosswalk_review",
+        "comparisonScope": "F1 15 exact scenario price pairs; F2 20 amount/scope differences; F3 15 trip pairs and 11 corridors; F4 10 existing price-stage rows; GPT namespace F1-F4 revalidation.",
+        "blocker": "No date-specific paid reservation, seat availability, clinical appointment slot, patient-specific prescription approval, or end-to-end cold-chain pickup was evidenced; some official route pages could not be opened."
+      }
+    ],
+    "sourceHistory": [
+      {
+        "sourceRecordId": "CHATGPT-SRC-0054",
+        "entityId": "ckk_online",
+        "entityName": "CKK official price/shipping",
+        "sourceType": "official_clinic_price",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=16",
+        "status": "accessible_official_page_rechecked",
+        "factsVerified": [
+          "7.5mg 12펜 ¥64,500; 10mg 12펜 ¥82,500; 냉장배송 ¥2,000; 진찰료 무료"
+        ],
+        "limitations": [
+          "10mg4+12.5mg8 공식 C 패키지 미게시"
+        ],
+        "originalSourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=16",
+        "evidenceTier": "official_primary_direct",
+        "comparisonScope": "clinic price, branch/visitor policy, consultation, shipping and pickup terms",
+        "blocker": "10mg4+12.5mg8 공식 C 패키지 미게시"
+      },
+      {
+        "sourceRecordId": "CHATGPT-SRC-0055",
+        "entityId": "ckk_online",
+        "entityName": "CKK online consultation FAQ",
+        "sourceType": "official_clinic_faq",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=26",
+        "status": "accessible_official_page_rechecked",
+        "factsVerified": [
+          "공식 온라인 진료 FAQ 확인"
+        ],
+        "limitations": [
+          "한국 체류 중 진단·처방 가능성은 별도 입증 필요"
+        ],
+        "originalSourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=26",
+        "evidenceTier": "official_primary_direct",
+        "comparisonScope": "clinic price, branch/visitor policy, consultation, shipping and pickup terms",
+        "blocker": "한국 체류 중 진단·처방 가능성은 별도 입증 필요"
+      },
+      {
+        "sourceRecordId": "CHATGPT-SRC-0056",
+        "entityId": "baba_totalcare",
+        "entityName": "Baba official price/consultation policy",
+        "sourceType": "official_clinic_price",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "sourceUrl": "https://baba-totalcareclinic.com/jiyu/",
+        "status": "accessible_official_page_rechecked",
+        "factsVerified": [
+          "7.5mg2펜 ¥12,000;10mg2펜 ¥15,000; 초진 ¥2,200; 10mg+ 재고 사전문의; 대면"
+        ],
+        "limitations": [
+          "12펜은 박스가×6 환산, 공식 패키지 아님"
+        ],
+        "originalSourceUrl": "https://baba-totalcareclinic.com/jiyu/",
+        "evidenceTier": "official_primary_direct",
+        "comparisonScope": "clinic price, branch/visitor policy, consultation, shipping and pickup terms",
+        "blocker": "12펜은 박스가×6 환산, 공식 패키지 아님"
+      },
+      {
+        "sourceRecordId": "CHATGPT-SRC-0057",
+        "entityId": "marugoto_beauty",
+        "entityName": "Marugoto official price",
+        "sourceType": "official_clinic_price",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "sourceUrl": "https://marugotoclinic.jp/beauty.html",
+        "status": "accessible_official_page_rechecked",
+        "factsVerified": [
+          "7.5mg12펜 ¥70,500;10mg12펜 ¥92,500;10mg4펜 ¥36,000;12.5mg8펜 ¥78,500"
+        ],
+        "limitations": [
+          "정확한 C 10mg4+12.5mg8 3개월 패키지 미게시"
+        ],
+        "originalSourceUrl": "https://marugotoclinic.jp/beauty.html",
+        "evidenceTier": "official_primary_direct",
+        "comparisonScope": "clinic price, branch/visitor policy, consultation, shipping and pickup terms",
+        "blocker": "정확한 C 10mg4+12.5mg8 3개월 패키지 미게시"
+      },
+      {
+        "sourceRecordId": "CHATGPT-SRC-0058",
+        "entityId": "lpc_tenjin",
+        "entityName": "Lapis Tenjin official price revision",
+        "sourceType": "official_clinic_price",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "sourceUrl": "https://tenjin.lapis-clinic.com/en/news/medical-diet-price-revision-2026-09/",
+        "status": "accessible_official_page_rechecked",
+        "factsVerified": [
+          "7.5mg4펜/4주 ¥27,000;10mg4펜 ¥33,000; 비거주자 초진 ¥4,000"
+        ],
+        "limitations": [
+          "12펜은 산술환산"
+        ],
+        "originalSourceUrl": "https://tenjin.lapis-clinic.com/en/news/medical-diet-price-revision-2026-09/",
+        "evidenceTier": "official_primary_direct",
+        "comparisonScope": "clinic price, branch/visitor policy, consultation, shipping and pickup terms",
+        "blocker": "12펜은 산술환산"
+      },
+      {
+        "sourceRecordId": "CHATGPT-SRC-0059",
+        "entityId": "mil_clinic_osaka",
+        "entityName": "MIL official foreign visitor prices",
+        "sourceType": "official_visitor_price",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "sourceUrl": "https://milc.info/mnj/inbmnj/inbmnj-ko.html",
+        "status": "accessible_official_page_rechecked",
+        "factsVerified": [
+          "12펜 7.5mg ¥88,000;10mg ¥118,000; 의사·재고 조건; 호텔 냉장배송 조건부"
+        ],
+        "limitations": [
+          "실제 처방량과 재고 보장 아님"
+        ],
+        "originalSourceUrl": "https://milc.info/mnj/inbmnj/inbmnj-ko.html",
+        "evidenceTier": "official_primary_direct",
+        "comparisonScope": "clinic price, branch/visitor policy, consultation, shipping and pickup terms",
+        "blocker": "실제 처방량과 재고 보장 아님"
+      },
+      {
+        "sourceRecordId": "CHATGPT-SRC-0060",
+        "entityId": "koyomi_clinic",
+        "entityName": "Koyomi overseas visitor prescription limit",
+        "sourceType": "official_visitor_policy",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "sourceUrl": "https://koyomi-clinic.com/blogs/news/overseas-patients-prescription-period-202612",
+        "status": "accessible_official_notice_rechecked",
+        "factsVerified": [
+          "2026-12-25 해외 방문객 일반 최대 1개월"
+        ],
+        "limitations": [
+          "개별 병원 정책이지 전국 일률 금지 아님"
+        ],
+        "originalSourceUrl": "https://koyomi-clinic.com/blogs/news/overseas-patients-prescription-period-202612",
+        "evidenceTier": "official_primary_direct",
+        "comparisonScope": "visitor prescription-period, order acceptance and delivery destination",
+        "blocker": "개별 병원 정책이지 전국 일률 금지 아님"
+      },
+      {
+        "sourceRecordId": "CHATGPT-SRC-0061",
+        "entityId": "koyomi_clinic",
+        "entityName": "Koyomi order resumption/Tsushima delivery",
+        "sourceType": "official_order_delivery_notice",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "sourceUrl": "https://koyomi-clinic.com/blogs/news/mounjaro-order-resume-202612",
+        "status": "accessible_official_notice_rechecked",
+        "factsVerified": [
+          "12/14 신규 주문 재개; 쓰시마 배송은 계속 중단"
+        ],
+        "limitations": [
+          "주문 재개는 쓰시마 배송 재개가 아님"
+        ],
+        "originalSourceUrl": "https://koyomi-clinic.com/blogs/news/mounjaro-order-resume-202612",
+        "evidenceTier": "official_primary_direct",
+        "comparisonScope": "visitor prescription-period, order acceptance and delivery destination",
+        "blocker": "주문 재개는 쓰시마 배송 재개가 아님"
+      },
+      {
+        "sourceRecordId": "CHATGPT-SRC-0062",
+        "entityId": "mounjaro_pmda_japan",
+        "entityName": "PMDA package insert",
+        "sourceType": "official_regulatory_page",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "sourceUrl": "https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/2499422G1024_1",
+        "status": "accessible_official_page_rechecked",
+        "factsVerified": [
+          "2026-12-23 개정 제12판; 처방약; 2–8°C 보관"
+        ],
+        "limitations": [
+          "개별 병원 처방·재고 자격 입증 아님"
+        ],
+        "originalSourceUrl": "https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/2499422G1024_1",
+        "evidenceTier": "official_primary_direct",
+        "comparisonScope": "regulatory product information and cold storage",
+        "blocker": "개별 병원 처방·재고 자격 입증 아님"
+      },
+      {
+        "sourceRecordId": "CHATGPT-SRC-0063",
+        "entityId": "peach_aviation",
+        "entityName": "Peach official timetable",
+        "sourceType": "official_airline_timetable",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "sourceUrl": "https://www.flypeach.com/kr/others/discover_japan",
+        "status": "accessible_official_timetable_rechecked",
+        "factsVerified": [
+          "ICN-KIX MM712 07:30-09:15; KIX-ICN MM709 18:10-20:15; GMP-KIX/NRT/HND/NGO 일정표 확인"
+        ],
+        "limitations": [
+          "게시 시간표이며 날짜별 좌석·예약 확인 아님"
+        ],
+        "originalSourceUrl": "https://www.flypeach.com/kr/others/discover_japan",
+        "evidenceTier": "official_primary_direct",
+        "comparisonScope": "published route timetable; not date-specific availability",
+        "blocker": "게시 시간표이며 날짜별 좌석·예약 확인 아님"
+      },
+      {
+        "sourceRecordId": "CHATGPT-SRC-0064",
+        "entityId": "new_camellia",
+        "entityName": "Korea Ferry New Camellia schedule",
+        "sourceType": "official_ferry_timetable",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "sourceUrl": "https://www.koreaferry.kr/schedule",
+        "status": "official_search_result_only",
+        "factsVerified": [
+          "공식 검색 결과 시간표 확인"
+        ],
+        "limitations": [
+          "직접 페이지 열기 실패, 좌석·예약 미확인"
+        ],
+        "originalSourceUrl": "https://www.koreaferry.kr/schedule",
+        "evidenceTier": "official_primary_search_result",
+        "comparisonScope": "ferry route timetable, published fare and date/booking status",
+        "blocker": "직접 페이지 열기 실패, 좌석·예약 미확인"
+      },
+      {
+        "sourceRecordId": "CHATGPT-SRC-0065",
+        "entityId": "duwon_eastern_dream",
+        "entityName": "Duwon Donghae-Sakaiminato",
+        "sourceType": "official_ferry_route_fare",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "sourceUrl": "https://dwship.co.kr/ko/routes/donghae-sakaiminato",
+        "status": "accessible_official_page_rechecked",
+        "factsVerified": [
+          "목 동해 17:30; 토 사카이미나토 18:00; 왕복 이코노미 ₩322,620"
+        ],
+        "limitations": [
+          "checkout·좌석 미확인, 서울-동해 이동 추가"
+        ],
+        "originalSourceUrl": "https://dwship.co.kr/ko/routes/donghae-sakaiminato",
+        "evidenceTier": "official_primary_direct",
+        "comparisonScope": "ferry route timetable, published fare and date/booking status",
+        "blocker": "checkout·좌석 미확인, 서울-동해 이동 추가"
+      },
+      {
+        "sourceRecordId": "CHATGPT-SRC-0066",
+        "entityId": "daea_seaflower",
+        "entityName": "Daea Tsushima calendar",
+        "sourceType": "official_ferry_calendar",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "sourceUrl": "https://www.daea.com/board/view/schedule?idx=36",
+        "status": "accessible_but_date_direction_unresolved",
+        "factsVerified": [
+          "공식 월간 시간표 확인"
+        ],
+        "limitations": [
+          "2/16 선박·방향·왕복 가격 미확정"
+        ],
+        "originalSourceUrl": "https://www.daea.com/board/view/schedule?idx=36",
+        "evidenceTier": "official_primary_partial",
+        "comparisonScope": "ferry route timetable, published fare and date/booking status",
+        "blocker": "2/16 선박·방향·왕복 가격 미확정"
+      },
+      {
+        "sourceRecordId": "CHATGPT-SRC-0067",
+        "entityId": "panstar_cruise",
+        "entityName": "PanStar official schedule page",
+        "sourceType": "official_ferry_schedule",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "sourceUrl": "https://www.osakacruise.co.kr/cruiseinfo/schedule/",
+        "status": "accessible_but_target_period_schedule_missing",
+        "factsVerified": [
+          "공식 스케줄 페이지 확인"
+        ],
+        "limitations": [
+          "기존 도크 정비기간과 3/3 재개는 재확인하지 못함"
+        ],
+        "originalSourceUrl": "https://www.osakacruise.co.kr/cruiseinfo/schedule/",
+        "evidenceTier": "official_primary_partial",
+        "comparisonScope": "ferry route timetable, published fare and date/booking status",
+        "blocker": "기존 도크 정비기간과 3/3 재개는 재확인하지 못함"
+      },
+      {
+        "sourceRecordId": "CHATGPT-SRC-0068",
+        "entityId": "pukwan_ferry",
+        "entityName": "Pukwan official schedule/fare page",
+        "sourceType": "official_ferry_schedule_fare",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "sourceUrl": "https://www.pukwan.co.kr/WEB/003002/webpassenger/mb002",
+        "status": "direct_access_failed",
+        "factsVerified": [
+          "공식 원문 직접 접근 실패"
+        ],
+        "limitations": [
+          "2027년 2월 수수료 및 좌석 미확인"
+        ],
+        "originalSourceUrl": "https://www.pukwan.co.kr/WEB/003002/webpassenger/mb002",
+        "evidenceTier": "official_primary_url_access_failed",
+        "comparisonScope": "ferry route timetable, published fare and date/booking status",
+        "blocker": "2027년 2월 수수료 및 좌석 미확인"
+      }
+    ]
+  }
+}

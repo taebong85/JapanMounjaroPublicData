@@ -4,7 +4,7 @@
   "dataset": "JapanMounjaroPublicData",
   "repository": "taebong85/JapanMounjaroPublicData",
   "branch": "main",
-  "generatedAt": "2026-12-29T21:30:47+09:00",
+  "generatedAt": "2026-12-29T22:04:38.651+09:00",
   "chunkRule": {
     "maxBytes": 1048576,
     "strictLessThanMaxBytes": true,
@@ -61,8 +61,8 @@
       "chatgpt": {
         "clinicVerifications": 63,
         "priceHistory": 38,
-        "researchHistory": 40,
-        "sourceHistory": 53,
+        "researchHistory": 41,
+        "sourceHistory": 68,
         "featureSupportClinics": 4,
         "changeEvents": 15,
         "featureSupportSnapshots": 6
@@ -152,7 +152,9 @@
       "data/archive/chatgpt/part-03.json",
       "data/archive/chatgpt/part-04.json",
       "data/archive/chatgpt/part-05.json",
-      "data/archive/chatgpt/part-06.json"
+      "data/archive/chatgpt/part-06.json",
+      "data/archive/chatgpt/part-07.json",
+      "data/archive/chatgpt/part-08.json"
     ],
     "transportDeals": [
       "data/transport-deals/part-01.json"
@@ -191,10 +193,10 @@
       "sourcePath": "archive.chatgpt",
       "recordType": "object",
       "part": 1,
-      "totalParts": 7,
+      "totalParts": 8,
       "recordCount": 14,
       "bytes": 13450,
-      "sha256": "2c6b254976db90df22ed9de703be1b8ec1960dacc82ebb1bc3a4cd001b9919c1"
+      "sha256": "c4273661299b77201cab17c108c98e766ea4fda776989f05b98e0f5c0e22db0f"
     },
     {
       "path": "data/archive/chatgpt/part-02.json",
@@ -203,10 +205,10 @@
       "sourcePath": "archive.chatgpt",
       "recordType": "object",
       "part": 2,
-      "totalParts": 7,
+      "totalParts": 8,
       "recordCount": 11,
       "bytes": 10233,
-      "sha256": "9a4ecafa13ec330f1d3394c3b9403e1580cefd94fa791ef809068fd3f4f21599"
+      "sha256": "42b1f2ad57e519fa3514bd04793df2abc42c5a0b25f0150aea32658c4b5ffe15"
     },
     {
       "path": "data/archive/chatgpt/part-03.json",
@@ -215,10 +217,10 @@
       "sourcePath": "archive.chatgpt",
       "recordType": "object",
       "part": 3,
-      "totalParts": 7,
+      "totalParts": 8,
       "recordCount": 16,
       "bytes": 9997,
-      "sha256": "76da8d7ecd0c0d68616519fff413fd2d6ab946711a366d10565d484703fbd341"
+      "sha256": "26b473fc9fb27ad3dc14e0e7d96f96e8af1e71c2a2314dcdba65910dfee90e53"
     },
     {
       "path": "data/archive/chatgpt/part-04.json",
@@ -227,10 +229,10 @@
       "sourcePath": "archive.chatgpt",
       "recordType": "object",
       "part": 4,
-      "totalParts": 7,
+      "totalParts": 8,
       "recordCount": 110,
       "bytes": 132722,
-      "sha256": "f02f7549afd0328b57515da854532ccefae6cf70c0c303c91e6b9e2f8a7633d8"
+      "sha256": "28155a6bbcc503c3c4acbfbb655bf9838f59162bcf59c2e37c00254fe6fdc8a2"
     },
     {
       "path": "data/archive/chatgpt/part-05.json",
@@ -239,10 +241,10 @@
       "sourcePath": "archive.chatgpt",
       "recordType": "object",
       "part": 5,
-      "totalParts": 7,
+      "totalParts": 8,
       "recordCount": 13,
       "bytes": 17785,
-      "sha256": "7c0038959a3e1770bbabb05282aaabe6f59b5bc00e42879847aa1173def1a514"
+      "sha256": "e197b80bb54a765b9519e085f67cc011207a8ce53fa9e1d874bd9fa8ca13641b"
     },
     {
       "path": "data/archive/chatgpt/part-06.json",
@@ -251,10 +253,10 @@
       "sourcePath": "archive.chatgpt",
       "recordType": "object",
       "part": 6,
-      "totalParts": 7,
+      "totalParts": 8,
       "recordCount": 22,
       "bytes": 41494,
-      "sha256": "af35c3cf9d7a9781e7ac57f2994c19b43c8b1b0e106f7272aa070795ff03191f"
+      "sha256": "6f9fac48ab2b378030002083c76d5c81c71a1a04f689ccc542ba38a79a532178"
     },
     {
       "path": "data/archive/lodgingLodgingBackfill2026_12_24.json",
@@ -735,10 +737,10 @@
       "sourcePath": "archive.chatgpt",
       "recordType": "object",
       "part": 7,
-      "totalParts": 7,
+      "totalParts": 8,
       "recordCount": 14,
       "bytes": 32943,
-      "sha256": "50efff9ea1799d9c27d02897bd37c75ff69631eeb181953d8abbc3f0121d9421"
+      "sha256": "14304822eea6a296b75a0d1cfcf3602659d99bc5cc78cfed96a93f64b074d5e5"
     },
     {
       "path": "data/four-features/ai-observations/part-01.json",
@@ -858,10 +860,22 @@
       "totalParts": 1,
       "bytes": 411949,
       "sha256": "5f777cb6ac24b797ac855a354c0b858d8ebf50a30540438ecaafab332d0a8bd4"
+    },
+    {
+      "path": "data/archive/chatgpt/part-08.json",
+      "collection": "archive.chatgpt",
+      "datasetId": "archive-chatgpt",
+      "sourcePath": "archive.chatgpt",
+      "recordType": "object",
+      "part": 8,
+      "totalParts": 8,
+      "recordCount": 16,
+      "bytes": 17853,
+      "sha256": "0d36585d83236ca95092d776a11412c62bf7aee8a7635a6bdd590a2b2bfbbcaf"
     }
   ],
-  "fileCount": 57,
-  "totalBytes": 17946808,
+  "fileCount": 58,
+  "totalBytes": 17964661,
   "maxFileBytes": 1045162,
   "maxFilePath": "data/clinics/part-02.json",
   "museRecheck": {
@@ -1420,8 +1434,8 @@
     "chatgptHistoryCounts": {
       "clinicVerifications": 63,
       "priceHistory": 38,
-      "researchHistory": 40,
-      "sourceHistory": 53,
+      "researchHistory": 41,
+      "sourceHistory": 68,
       "featureSupportClinics": 4,
       "changeEvents": 15,
       "featureSupportSnapshots": 6
@@ -1645,28 +1659,73 @@
     "manifestFormattingNote": "Muse 17:58 커밋의 단일행 manifest를 총괄 검토 편의를 위해 2-space 서식으로 재정렬(내용 변경은 이번 PR의 메타 갱신·신규 3파일 등록·transportDeals 메타 정정·stats.museHistoryCounts 동기화뿐)."
   },
   "latestGptIndependentCheck": {
-    "checkedAt": "2026-12-28T10:56:02+09:00",
+    "checkedAt": "2026-12-29T21:23:43+09:00",
+    "integratedAt": "2026-12-29T22:04:38.651+09:00",
     "sourceAgent": "chatgpt",
-    "branch": "chatgpt/2026-12-28-hiro-namba-safety-ferry-recheck",
-    "newClinicBranchVerifications": 1,
-    "researchHistoryAppended": 5,
-    "sourceHistoryAppended": 8,
+    "branch": "chatgpt/2026-12-29-four-feature-data-boost-01",
+    "baselineMainSha": "e3be136f9a78e72d9efa32b39d8593451c89623d",
+    "newClinicBranchVerifications": 0,
+    "researchHistoryAppended": 1,
+    "sourceHistoryAppended": 15,
     "priceHistoryAppended": 0,
     "changeEventsAppended": 0,
-    "transportDealsAppended": 1,
+    "transportDealsAppended": 0,
+    "auditCounts": {
+      "F1": {
+        "pairs": 15,
+        "numericMatches": 15,
+        "exactKeyIncludingCheckedAt": 0,
+        "semanticConsistent": 0
+      },
+      "F2": {
+        "crosswalkRows": 171,
+        "differentAmountOrScope": 20,
+        "notComparable": 38,
+        "bothUnpriced": 57,
+        "sameNumeric": 50,
+        "quarantined": 6,
+        "priority20Audited": 20
+      },
+      "F3": {
+        "normalizedPairs": 15,
+        "legacyVsDated": 3,
+        "deliveryDestinationUnverified": 6,
+        "differentItinerary": 4,
+        "branchLocationMismatch": 2
+      },
+      "F4": {
+        "total": 8,
+        "advertisedOnly": 4,
+        "derivedNotOfficialPackage": 2,
+        "unpriced": 2,
+        "checkout": 0,
+        "final": 0,
+        "actualExpense": 0
+      },
+      "GPTRevalidation": {
+        "F1Observations": 14,
+        "F2CostComponents": 90,
+        "F3Scenarios": 12,
+        "F3Verdicts": {
+          "pending": 9,
+          "infeasible": 3
+        },
+        "F3MissingSourceUrl": 12,
+        "F3MissingCheckedAt": 12,
+        "F3BookabilityUnverified": 12,
+        "F4PriceStages": 8
+      }
+    },
+    "privacyNoPersonalBookingPaymentMedicalData": true,
     "notes": [
-      "Hiro Clinic Namba Shinsaibashi is newly verified in GPT archive only; clinic index/ranking not altered pending canonical-provider reconciliation with muse_hiro_hakata.",
-      "Hiro group A/B prices unchanged; 12-pen figures are per-pen×12 arithmetic. Japanese original lists 11 clinics including Namba while English translation lists 10; use Japanese original. Visitor fee ¥3,300 is explicitly listed, but whether it is added to or included in medicine price remains unknown; certificate optional ¥11,000.",
-      "PMDA 2026-12-23 package insert and MHLW 2026-12-01/15 statements verified.",
-      "Tsushima Link third-party listing observed at ¥24,900 before taxes; not added to rankable transportDeals because final checkout, fare direction and seats remain unverified.",
-      "KITA 2026-12-28 KB 13th round JPY/KRW 825.40/100JPY, displayed day-over-day -1.39; separate source observation, not substituted for prior 1KOOK baseline.",
-      "Skyscanner February monthly cheapest-date indicators found, but outbound dates were before 2027-02-15; not eligible for target-window ranking.",
-      "Added one date-specific third-party Tsushima Link round-trip base-fare listing to transportDeals as unverified/listing_observed; TAX and final checkout remain unknown.",
-      "Corrected PMDA revision precision: 2026-12, 12th edition; exact day not stated in PDF.",
-      "Tsushima Link booking page additionally shows optional round-trip premium-seat upgrade ₩10,000/person; recorded as optional, not mandatory and not in base fare."
+      "F1~F4는 기존 Pickle/Muse 원본 및 canonical 데이터의 채택·수정이 아닌 독립 감사 자료로 보존.",
+      "F1은 숫자 일치 15/15이나 exact key 0, semantic consistency 0. Marugoto C는 basis label 동일·구성요소 미검증으로 별도 표기.",
+      "F2는 171개 교차쌍 중 서로 다른 금액/범위 20, 비교불가 38, 양측 미산출 57, 숫자 일치 50, 격리 6.",
+      "F3 15쌍·11 corridor 감사에서 실제 좌석/checkout 0. 예약 가능 상태는 미확인으로 유지.",
+      "F4 기존 가격단계 10건 감사, GPT 조사 데이터 8건, checkout/final/actual 0.",
+      "Pickle/Muse namespace, canonical data, App/UI/loader/APK 변경 및 최종 채택 없음."
     ],
-    "newArchiveFilePrivacyCheck": "pass_no_personal_contacts_private_notes_tokens_or_internal_paths",
-    "noMainWrite": true
+    "ci": "not run"
   },
   "fourFeatures": {
     "aiObservations": {
