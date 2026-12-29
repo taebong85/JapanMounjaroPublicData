@@ -33,7 +33,12 @@
         "picklePriceBasis": "derived_2pen_box_x6",
         "musePriceBasis": "derived_total_from_official_and_listing",
         "comparisonStatus": "numeric_match_only_basis_mismatch",
-        "exactKeyIncludingCheckedAt": false
+        "exactKeyIncludingCheckedAt": false,
+        "sourceAgent": "chatgpt",
+        "auditCheckedAt": "2026-12-29T21:23:43+09:00",
+        "evidenceTier": "official_price_pages_and_team_crosswalk_scope_audit",
+        "comparisonScope": "same clinic/scenario/dose/pens/months and priceBasis",
+        "blocker": "Individual physician approval, live stock and checkout not proven."
       },
       {
         "clinicId": "ckk_online",
@@ -44,7 +49,12 @@
         "picklePriceBasis": "official_12pen_package",
         "musePriceBasis": "derived_total_from_official_and_listing",
         "comparisonStatus": "numeric_match_only_basis_mismatch",
-        "exactKeyIncludingCheckedAt": false
+        "exactKeyIncludingCheckedAt": false,
+        "sourceAgent": "chatgpt",
+        "auditCheckedAt": "2026-12-29T21:23:43+09:00",
+        "evidenceTier": "official_price_pages_and_team_crosswalk_scope_audit",
+        "comparisonScope": "same clinic/scenario/dose/pens/months and priceBasis",
+        "blocker": "Individual physician approval, live stock and checkout not proven."
       },
       {
         "clinicId": "ckk_online",
@@ -55,7 +65,12 @@
         "picklePriceBasis": "official_12pen_package",
         "musePriceBasis": "derived_total_from_official_and_listing",
         "comparisonStatus": "numeric_match_only_basis_mismatch",
-        "exactKeyIncludingCheckedAt": false
+        "exactKeyIncludingCheckedAt": false,
+        "sourceAgent": "chatgpt",
+        "auditCheckedAt": "2026-12-29T21:23:43+09:00",
+        "evidenceTier": "official_price_pages_and_team_crosswalk_scope_audit",
+        "comparisonScope": "same clinic/scenario/dose/pens/months and priceBasis",
+        "blocker": "Individual physician approval, live stock and checkout not proven."
       },
       {
         "clinicId": "ckk_online",
@@ -66,7 +81,12 @@
         "picklePriceBasis": "derived_mixed_components",
         "musePriceBasis": "derived_total_from_official_and_listing",
         "comparisonStatus": "numeric_match_only_basis_mismatch",
-        "exactKeyIncludingCheckedAt": false
+        "exactKeyIncludingCheckedAt": false,
+        "sourceAgent": "chatgpt",
+        "auditCheckedAt": "2026-12-29T21:23:43+09:00",
+        "evidenceTier": "official_price_pages_and_team_crosswalk_scope_audit",
+        "comparisonScope": "same clinic/scenario/dose/pens/months and priceBasis",
+        "blocker": "Individual physician approval, live stock and checkout not proven."
       },
       {
         "clinicId": "lpc_tenjin",
@@ -77,7 +97,12 @@
         "picklePriceBasis": "derived_4pen_x3",
         "musePriceBasis": "derived_total_from_official_and_listing",
         "comparisonStatus": "numeric_match_only_basis_mismatch",
-        "exactKeyIncludingCheckedAt": false
+        "exactKeyIncludingCheckedAt": false,
+        "sourceAgent": "chatgpt",
+        "auditCheckedAt": "2026-12-29T21:23:43+09:00",
+        "evidenceTier": "official_price_pages_and_team_crosswalk_scope_audit",
+        "comparisonScope": "same clinic/scenario/dose/pens/months and priceBasis",
+        "blocker": "Individual physician approval, live stock and checkout not proven."
       },
       {
         "clinicId": "lpc_tenjin",
@@ -88,7 +113,12 @@
         "picklePriceBasis": "derived_4pen_x3",
         "musePriceBasis": "derived_total_from_official_and_listing",
         "comparisonStatus": "numeric_match_only_basis_mismatch",
-        "exactKeyIncludingCheckedAt": false
+        "exactKeyIncludingCheckedAt": false,
+        "sourceAgent": "chatgpt",
+        "auditCheckedAt": "2026-12-29T21:23:43+09:00",
+        "evidenceTier": "official_price_pages_and_team_crosswalk_scope_audit",
+        "comparisonScope": "same clinic/scenario/dose/pens/months and priceBasis",
+        "blocker": "Individual physician approval, live stock and checkout not proven."
       },
       {
         "clinicId": "marugoto_beauty",
@@ -99,7 +129,12 @@
         "picklePriceBasis": "official_12pen_price",
         "musePriceBasis": "derived_total_from_official_and_listing",
         "comparisonStatus": "numeric_match_only_basis_mismatch",
-        "exactKeyIncludingCheckedAt": false
+        "exactKeyIncludingCheckedAt": false,
+        "sourceAgent": "chatgpt",
+        "auditCheckedAt": "2026-12-29T21:23:43+09:00",
+        "evidenceTier": "official_price_pages_and_team_crosswalk_scope_audit",
+        "comparisonScope": "same clinic/scenario/dose/pens/months and priceBasis",
+        "blocker": "Individual physician approval, live stock and checkout not proven."
       },
       {
         "clinicId": "marugoto_beauty",
@@ -110,7 +145,12 @@
         "picklePriceBasis": "official_12pen_price",
         "musePriceBasis": "derived_total_from_official_and_listing",
         "comparisonStatus": "numeric_match_only_basis_mismatch",
-        "exactKeyIncludingCheckedAt": false
+        "exactKeyIncludingCheckedAt": false,
+        "sourceAgent": "chatgpt",
+        "auditCheckedAt": "2026-12-29T21:23:43+09:00",
+        "evidenceTier": "official_price_pages_and_team_crosswalk_scope_audit",
+        "comparisonScope": "same clinic/scenario/dose/pens/months and priceBasis",
+        "blocker": "Individual physician approval, live stock and checkout not proven."
       },
       {
         "clinicId": "marugoto_beauty",
@@ -121,7 +161,12 @@
         "picklePriceBasis": "derived_component_sum",
         "musePriceBasis": "derived_component_sum",
         "comparisonStatus": "numeric_match_only_basis_mismatch",
-        "exactKeyIncludingCheckedAt": false
+        "exactKeyIncludingCheckedAt": false,
+        "sourceAgent": "chatgpt",
+        "auditCheckedAt": "2026-12-29T21:23:43+09:00",
+        "evidenceTier": "official_price_pages_and_team_crosswalk_scope_audit",
+        "comparisonScope": "same clinic/scenario/dose/pens/months and priceBasis",
+        "blocker": "Individual physician approval, live stock and checkout not proven."
       },
       {
         "clinicId": "mill_clinic_osaka",
@@ -132,7 +177,12 @@
         "picklePriceBasis": "official_6box_12pen_visitor_price",
         "musePriceBasis": "derived_total_from_official_and_listing",
         "comparisonStatus": "numeric_match_only_basis_mismatch",
-        "exactKeyIncludingCheckedAt": false
+        "exactKeyIncludingCheckedAt": false,
+        "sourceAgent": "chatgpt",
+        "auditCheckedAt": "2026-12-29T21:23:43+09:00",
+        "evidenceTier": "official_price_pages_and_team_crosswalk_scope_audit",
+        "comparisonScope": "same clinic/scenario/dose/pens/months and priceBasis",
+        "blocker": "Individual physician approval, live stock and checkout not proven."
       },
       {
         "clinicId": "mill_clinic_osaka",
@@ -143,7 +193,12 @@
         "picklePriceBasis": "derived_mixed_visitor_box_prices",
         "musePriceBasis": "derived_total_from_official_and_listing",
         "comparisonStatus": "numeric_match_only_basis_mismatch",
-        "exactKeyIncludingCheckedAt": false
+        "exactKeyIncludingCheckedAt": false,
+        "sourceAgent": "chatgpt",
+        "auditCheckedAt": "2026-12-29T21:23:43+09:00",
+        "evidenceTier": "official_price_pages_and_team_crosswalk_scope_audit",
+        "comparisonScope": "same clinic/scenario/dose/pens/months and priceBasis",
+        "blocker": "Individual physician approval, live stock and checkout not proven."
       },
       {
         "clinicId": "slim_clinic@slim_nagoya",
@@ -154,7 +209,12 @@
         "picklePriceBasis": "derived_4pen_x3",
         "musePriceBasis": "derived_total_from_official_and_listing",
         "comparisonStatus": "numeric_match_only_basis_mismatch",
-        "exactKeyIncludingCheckedAt": false
+        "exactKeyIncludingCheckedAt": false,
+        "sourceAgent": "chatgpt",
+        "auditCheckedAt": "2026-12-29T21:23:43+09:00",
+        "evidenceTier": "official_price_pages_and_team_crosswalk_scope_audit",
+        "comparisonScope": "same clinic/scenario/dose/pens/months and priceBasis",
+        "blocker": "Individual physician approval, live stock and checkout not proven."
       },
       {
         "clinicId": "slim_clinic@slim_nagoya",
@@ -165,7 +225,12 @@
         "picklePriceBasis": "derived_mixed_components",
         "musePriceBasis": "derived_total_from_official_and_listing",
         "comparisonStatus": "numeric_match_only_basis_mismatch",
-        "exactKeyIncludingCheckedAt": false
+        "exactKeyIncludingCheckedAt": false,
+        "sourceAgent": "chatgpt",
+        "auditCheckedAt": "2026-12-29T21:23:43+09:00",
+        "evidenceTier": "official_price_pages_and_team_crosswalk_scope_audit",
+        "comparisonScope": "same clinic/scenario/dose/pens/months and priceBasis",
+        "blocker": "Individual physician approval, live stock and checkout not proven."
       },
       {
         "clinicId": "slim_clinic@slim_osaka",
@@ -176,7 +241,12 @@
         "picklePriceBasis": "derived_4pen_x3",
         "musePriceBasis": "derived_total_from_official_and_listing",
         "comparisonStatus": "numeric_match_only_basis_mismatch",
-        "exactKeyIncludingCheckedAt": false
+        "exactKeyIncludingCheckedAt": false,
+        "sourceAgent": "chatgpt",
+        "auditCheckedAt": "2026-12-29T21:23:43+09:00",
+        "evidenceTier": "official_price_pages_and_team_crosswalk_scope_audit",
+        "comparisonScope": "same clinic/scenario/dose/pens/months and priceBasis",
+        "blocker": "Individual physician approval, live stock and checkout not proven."
       },
       {
         "clinicId": "slim_clinic@slim_osaka",
@@ -187,7 +257,12 @@
         "picklePriceBasis": "derived_mixed_components",
         "musePriceBasis": "derived_total_from_official_and_listing",
         "comparisonStatus": "numeric_match_only_basis_mismatch",
-        "exactKeyIncludingCheckedAt": false
+        "exactKeyIncludingCheckedAt": false,
+        "sourceAgent": "chatgpt",
+        "auditCheckedAt": "2026-12-29T21:23:43+09:00",
+        "evidenceTier": "official_price_pages_and_team_crosswalk_scope_audit",
+        "comparisonScope": "same clinic/scenario/dose/pens/months and priceBasis",
+        "blocker": "Individual physician approval, live stock and checkout not proven."
       }
     ]
   },
@@ -280,7 +355,629 @@
         "verified": 5,
         "unverified": 85
       }
-    }
+    },
+    "priority20": [
+      {
+        "comparisonKey": {
+          "normalizedScenarioKey": "baba_totalcare|A",
+          "costType": "internationalTransport",
+          "currency": "KRW"
+        },
+        "value": {
+          "pickleAmount": 293500,
+          "pickleCurrency": "KRW",
+          "museAmount": 290388,
+          "museCurrency": "KRW"
+        },
+        "status": "different_amount_or_scope_not_confirmed_same_condition_conflict",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "sourceUrl": {
+          "pickle": "https://kr.trip.com/flights/gimpo-to-osaka/tickets-gmp-kix",
+          "muse": null
+        },
+        "originalSourceUrl": {
+          "pickle": "https://kr.trip.com/flights/gimpo-to-osaka/tickets-gmp-kix",
+          "muse": null
+        },
+        "evidenceTier": "crosswalk_provenance_plus_official_route_or_clinic_scope_recheck",
+        "comparisonScope": "same cost type only if actual origin, route, date, branch, price basis and segment match",
+        "blocker": "Route/date/flight/listing URL or return segment mismatch",
+        "notes": {
+          "pickle": "판매처 검색 목록 관측가 — 실제 예약·최종 결제 확인 아님 | 성인 1인 왕복·세금·유류할증료 포함(판매처 표기). 2027-02-15~28 우선. 3/3 Trinity ICN 14:45→FUK 16:20 (그날 최저). 아침 최저 Jin Air 06:55 ₩325,700; 2/17 Trinity 06:55 ₩409,400. 3/3 기준(2월 중순~말 아침편은 32.5만~40.9만).",
+          "muse": "실제 결제 전 운임 후보/이월 관측값. Pickle route/운임과 같은 예약 건으로 취급하지 않음."
+        }
+      },
+      {
+        "comparisonKey": {
+          "normalizedScenarioKey": "baba_totalcare|A",
+          "costType": "koreaLocalTransport",
+          "currency": "KRW"
+        },
+        "value": {
+          "pickleAmount": 12600,
+          "pickleCurrency": "KRW",
+          "museAmount": 11700,
+          "museCurrency": "KRW"
+        },
+        "status": "different_amount_or_scope_not_confirmed_same_condition_conflict",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "sourceUrl": {
+          "pickle": "https://www.airportrailroad.com/train/normal/fare",
+          "muse": null
+        },
+        "originalSourceUrl": {
+          "pickle": "https://www.airportrailroad.com/train/normal/fare",
+          "muse": null
+        },
+        "evidenceTier": "crosswalk_provenance_plus_official_route_or_clinic_scope_recheck",
+        "comparisonScope": "same cost type only if actual origin, route, date, branch, price basis and segment match",
+        "blocker": "Origin and included local transit segments not normalized",
+        "notes": {
+          "pickle": "인천공항1터미널↔서울역 공항철도 일반열차 편도 ₩4,750×2=₩9,500(AREX 공식, 59분) + 서울역 접근 지하철 왕복 ₩1,550×2=₩3,100. 2터미널 이용 시 +₩1,200, 직통열차 왕복 ₩26,000. 자택 위치는 반영하지 않은 서울 도심 기준.",
+          "muse": "국내 출발지↔공항/항만 등 이동비. 실제 사용자 집 출발지가 아닌 서울 기준 등 산정 범위를 확인해야 함."
+        }
+      },
+      {
+        "comparisonKey": {
+          "normalizedScenarioKey": "lpc_tenjin|A",
+          "costType": "internationalTransport",
+          "currency": "KRW"
+        },
+        "value": {
+          "pickleAmount": 293500,
+          "pickleCurrency": "KRW",
+          "museAmount": 290388,
+          "museCurrency": "KRW"
+        },
+        "status": "different_amount_or_scope_not_confirmed_same_condition_conflict",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "sourceUrl": {
+          "pickle": "https://kr.trip.com/flights/gimpo-to-osaka/tickets-gmp-kix",
+          "muse": null
+        },
+        "originalSourceUrl": {
+          "pickle": "https://kr.trip.com/flights/gimpo-to-osaka/tickets-gmp-kix",
+          "muse": null
+        },
+        "evidenceTier": "crosswalk_provenance_plus_official_route_or_clinic_scope_recheck",
+        "comparisonScope": "same cost type only if actual origin, route, date, branch, price basis and segment match",
+        "blocker": "Route/date/flight/listing URL or return segment mismatch",
+        "notes": {
+          "pickle": "판매처 검색 목록 관측가 — 실제 예약·최종 결제 확인 아님 | 성인 1인 왕복·세금·유류할증료 포함(판매처 표기). 2027-02-15~28 우선. 3/3 Trinity ICN 14:45→FUK 16:20 (그날 최저). 아침 최저 Jin Air 06:55 ₩325,700; 2/17 Trinity 06:55 ₩409,400. 3/3 기준(2월 중순~말 아침편은 32.5만~40.9만).",
+          "muse": "실제 결제 전 운임 후보/이월 관측값. Pickle route/운임과 같은 예약 건으로 취급하지 않음."
+        }
+      },
+      {
+        "comparisonKey": {
+          "normalizedScenarioKey": "lpc_tenjin|A",
+          "costType": "koreaLocalTransport",
+          "currency": "KRW"
+        },
+        "value": {
+          "pickleAmount": 12600,
+          "pickleCurrency": "KRW",
+          "museAmount": 11700,
+          "museCurrency": "KRW"
+        },
+        "status": "different_amount_or_scope_not_confirmed_same_condition_conflict",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "sourceUrl": {
+          "pickle": "https://www.airportrailroad.com/train/normal/fare",
+          "muse": null
+        },
+        "originalSourceUrl": {
+          "pickle": "https://www.airportrailroad.com/train/normal/fare",
+          "muse": null
+        },
+        "evidenceTier": "crosswalk_provenance_plus_official_route_or_clinic_scope_recheck",
+        "comparisonScope": "same cost type only if actual origin, route, date, branch, price basis and segment match",
+        "blocker": "Origin and included local transit segments not normalized",
+        "notes": {
+          "pickle": "인천공항1터미널↔서울역 공항철도 일반열차 편도 ₩4,750×2=₩9,500(AREX 공식, 59분) + 서울역 접근 지하철 왕복 ₩1,550×2=₩3,100. 2터미널 이용 시 +₩1,200, 직통열차 왕복 ₩26,000. 자택 위치는 반영하지 않은 서울 도심 기준.",
+          "muse": "국내 출발지↔공항/항만 등 이동비. 실제 사용자 집 출발지가 아닌 서울 기준 등 산정 범위를 확인해야 함."
+        }
+      },
+      {
+        "comparisonKey": {
+          "normalizedScenarioKey": "lpc_tenjin|B",
+          "costType": "internationalTransport",
+          "currency": "KRW"
+        },
+        "value": {
+          "pickleAmount": 293500,
+          "pickleCurrency": "KRW",
+          "museAmount": 290388,
+          "museCurrency": "KRW"
+        },
+        "status": "different_amount_or_scope_not_confirmed_same_condition_conflict",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "sourceUrl": {
+          "pickle": "https://kr.trip.com/flights/gimpo-to-osaka/tickets-gmp-kix",
+          "muse": null
+        },
+        "originalSourceUrl": {
+          "pickle": "https://kr.trip.com/flights/gimpo-to-osaka/tickets-gmp-kix",
+          "muse": null
+        },
+        "evidenceTier": "crosswalk_provenance_plus_official_route_or_clinic_scope_recheck",
+        "comparisonScope": "same cost type only if actual origin, route, date, branch, price basis and segment match",
+        "blocker": "Route/date/flight/listing URL or return segment mismatch",
+        "notes": {
+          "pickle": "판매처 검색 목록 관측가 — 실제 예약·최종 결제 확인 아님 | 성인 1인 왕복·세금·유류할증료 포함(판매처 표기). 2027-02-15~28 우선. 3/3 Trinity ICN 14:45→FUK 16:20 (그날 최저). 아침 최저 Jin Air 06:55 ₩325,700; 2/17 Trinity 06:55 ₩409,400. 3/3 기준(2월 중순~말 아침편은 32.5만~40.9만).",
+          "muse": "실제 결제 전 운임 후보/이월 관측값. Pickle route/운임과 같은 예약 건으로 취급하지 않음."
+        }
+      },
+      {
+        "comparisonKey": {
+          "normalizedScenarioKey": "lpc_tenjin|B",
+          "costType": "koreaLocalTransport",
+          "currency": "KRW"
+        },
+        "value": {
+          "pickleAmount": 12600,
+          "pickleCurrency": "KRW",
+          "museAmount": 11700,
+          "museCurrency": "KRW"
+        },
+        "status": "different_amount_or_scope_not_confirmed_same_condition_conflict",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "sourceUrl": {
+          "pickle": "https://www.airportrailroad.com/train/normal/fare",
+          "muse": null
+        },
+        "originalSourceUrl": {
+          "pickle": "https://www.airportrailroad.com/train/normal/fare",
+          "muse": null
+        },
+        "evidenceTier": "crosswalk_provenance_plus_official_route_or_clinic_scope_recheck",
+        "comparisonScope": "same cost type only if actual origin, route, date, branch, price basis and segment match",
+        "blocker": "Origin and included local transit segments not normalized",
+        "notes": {
+          "pickle": "인천공항1터미널↔서울역 공항철도 일반열차 편도 ₩4,750×2=₩9,500(AREX 공식, 59분) + 서울역 접근 지하철 왕복 ₩1,550×2=₩3,100. 2터미널 이용 시 +₩1,200, 직통열차 왕복 ₩26,000. 자택 위치는 반영하지 않은 서울 도심 기준.",
+          "muse": "국내 출발지↔공항/항만 등 이동비. 실제 사용자 집 출발지가 아닌 서울 기준 등 산정 범위를 확인해야 함."
+        }
+      },
+      {
+        "comparisonKey": {
+          "normalizedScenarioKey": "mill_clinic_osaka|A",
+          "costType": "internationalTransport",
+          "currency": "KRW"
+        },
+        "value": {
+          "pickleAmount": 268200,
+          "pickleCurrency": "KRW",
+          "museAmount": 303200,
+          "museCurrency": "KRW"
+        },
+        "status": "different_amount_or_scope_not_confirmed_same_condition_conflict",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "sourceUrl": {
+          "pickle": "https://kr.trip.com/flights/gimpo-to-osaka/tickets-gmp-kix",
+          "muse": null
+        },
+        "originalSourceUrl": {
+          "pickle": "https://kr.trip.com/flights/gimpo-to-osaka/tickets-gmp-kix",
+          "muse": null
+        },
+        "evidenceTier": "crosswalk_provenance_plus_official_route_or_clinic_scope_recheck",
+        "comparisonScope": "same cost type only if actual origin, route, date, branch, price basis and segment match",
+        "blocker": "Route/date/flight/listing URL or return segment mismatch",
+        "notes": {
+          "pickle": "판매처 검색 목록 관측가 — 실제 예약·최종 결제 확인 아님 | 2027-03-03(수) Peach ICN 07:30→KIX 09:15 / Air Busan KIX 18:00→ICN 20:15, 왕복 ₩268,200(기내 수하물 포함·위탁 별도, 트립닷컴 2026-12-24 10:17 목록 표시). 07:30 출발·09:15 KIX 도착→라피트·지하철로 10:50~11:10 신사이바시 도착→진료·수령→18:00 귀국편. 2/15~28보다 3/3이 저렴(12/24 10:00 기준).",
+          "muse": "실제 결제 전 운임 후보/이월 관측값. Pickle route/운임과 같은 예약 건으로 취급하지 않음."
+        }
+      },
+      {
+        "comparisonKey": {
+          "normalizedScenarioKey": "mill_clinic_osaka|A",
+          "costType": "koreaLocalTransport",
+          "currency": "KRW"
+        },
+        "value": {
+          "pickleAmount": 12600,
+          "pickleCurrency": "KRW",
+          "museAmount": 11700,
+          "museCurrency": "KRW"
+        },
+        "status": "different_amount_or_scope_not_confirmed_same_condition_conflict",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "sourceUrl": {
+          "pickle": "https://www.airportrailroad.com/train/normal/fare",
+          "muse": null
+        },
+        "originalSourceUrl": {
+          "pickle": "https://www.airportrailroad.com/train/normal/fare",
+          "muse": null
+        },
+        "evidenceTier": "crosswalk_provenance_plus_official_route_or_clinic_scope_recheck",
+        "comparisonScope": "same cost type only if actual origin, route, date, branch, price basis and segment match",
+        "blocker": "Origin and included local transit segments not normalized",
+        "notes": {
+          "pickle": "인천공항1터미널↔서울역 공항철도 일반열차 편도 ₩4,750×2=₩9,500(AREX 공식, 59분) + 서울역 접근 지하철 왕복 ₩1,550×2=₩3,100. 2터미널 이용 시 +₩1,200, 직통열차 왕복 ₩26,000. 자택 위치는 반영하지 않은 서울 도심 기준.",
+          "muse": "국내 출발지↔공항/항만 등 이동비. 실제 사용자 집 출발지가 아닌 서울 기준 등 산정 범위를 확인해야 함."
+        }
+      },
+      {
+        "comparisonKey": {
+          "normalizedScenarioKey": "mill_clinic_osaka|C",
+          "costType": "internationalTransport",
+          "currency": "KRW"
+        },
+        "value": {
+          "pickleAmount": 268200,
+          "pickleCurrency": "KRW",
+          "museAmount": 303200,
+          "museCurrency": "KRW"
+        },
+        "status": "different_amount_or_scope_not_confirmed_same_condition_conflict",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "sourceUrl": {
+          "pickle": "https://kr.trip.com/flights/gimpo-to-osaka/tickets-gmp-kix",
+          "muse": null
+        },
+        "originalSourceUrl": {
+          "pickle": "https://kr.trip.com/flights/gimpo-to-osaka/tickets-gmp-kix",
+          "muse": null
+        },
+        "evidenceTier": "crosswalk_provenance_plus_official_route_or_clinic_scope_recheck",
+        "comparisonScope": "same cost type only if actual origin, route, date, branch, price basis and segment match",
+        "blocker": "Route/date/flight/listing URL or return segment mismatch",
+        "notes": {
+          "pickle": "판매처 검색 목록 관측가 — 실제 예약·최종 결제 확인 아님 | 2027-03-03(수) Peach ICN 07:30→KIX 09:15 / Air Busan KIX 18:00→ICN 20:15, 왕복 ₩268,200(기내 수하물 포함·위탁 별도, 트립닷컴 2026-12-24 10:17 목록 표시). 07:30 출발·09:15 KIX 도착→라피트·지하철로 10:50~11:10 신사이바시 도착→진료·수령→18:00 귀국편. 2/15~28보다 3/3이 저렴(12/24 10:00 기준).",
+          "muse": "실제 결제 전 운임 후보/이월 관측값. Pickle route/운임과 같은 예약 건으로 취급하지 않음."
+        }
+      },
+      {
+        "comparisonKey": {
+          "normalizedScenarioKey": "mill_clinic_osaka|C",
+          "costType": "koreaLocalTransport",
+          "currency": "KRW"
+        },
+        "value": {
+          "pickleAmount": 12600,
+          "pickleCurrency": "KRW",
+          "museAmount": 11700,
+          "museCurrency": "KRW"
+        },
+        "status": "different_amount_or_scope_not_confirmed_same_condition_conflict",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "sourceUrl": {
+          "pickle": "https://www.airportrailroad.com/train/normal/fare",
+          "muse": null
+        },
+        "originalSourceUrl": {
+          "pickle": "https://www.airportrailroad.com/train/normal/fare",
+          "muse": null
+        },
+        "evidenceTier": "crosswalk_provenance_plus_official_route_or_clinic_scope_recheck",
+        "comparisonScope": "same cost type only if actual origin, route, date, branch, price basis and segment match",
+        "blocker": "Origin and included local transit segments not normalized",
+        "notes": {
+          "pickle": "인천공항1터미널↔서울역 공항철도 일반열차 편도 ₩4,750×2=₩9,500(AREX 공식, 59분) + 서울역 접근 지하철 왕복 ₩1,550×2=₩3,100. 2터미널 이용 시 +₩1,200, 직통열차 왕복 ₩26,000. 자택 위치는 반영하지 않은 서울 도심 기준.",
+          "muse": "국내 출발지↔공항/항만 등 이동비. 실제 사용자 집 출발지가 아닌 서울 기준 등 산정 범위를 확인해야 함."
+        }
+      },
+      {
+        "comparisonKey": {
+          "normalizedScenarioKey": "slim_clinic@slim_nagoya|B",
+          "costType": "internationalTransport",
+          "currency": "KRW"
+        },
+        "value": {
+          "pickleAmount": 268200,
+          "pickleCurrency": "KRW",
+          "museAmount": 250300,
+          "museCurrency": "KRW"
+        },
+        "status": "different_amount_or_scope_not_confirmed_same_condition_conflict",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "sourceUrl": {
+          "pickle": "https://kr.trip.com/flights/gimpo-to-osaka/tickets-gmp-kix",
+          "muse": null
+        },
+        "originalSourceUrl": {
+          "pickle": "https://kr.trip.com/flights/gimpo-to-osaka/tickets-gmp-kix",
+          "muse": null
+        },
+        "evidenceTier": "crosswalk_provenance_plus_official_route_or_clinic_scope_recheck",
+        "comparisonScope": "same cost type only if actual origin, route, date, branch, price basis and segment match",
+        "blocker": "Route/date/flight/listing URL or return segment mismatch",
+        "notes": {
+          "pickle": "판매처 검색 목록 관측가 — 실제 예약·최종 결제 확인 아님 | 2027-03-03(수) Peach ICN 07:30→KIX 09:15 / Air Busan KIX 18:00→ICN 20:15, 왕복 ₩268,200(기내 수하물 포함·위탁 별도, 트립닷컴 2026-12-24 10:17 목록 표시). 07:30 출발·09:15 KIX 도착→라피트·지하철로 10:50~11:10 신사이바시 도착→진료·수령→18:00 귀국편. 2/15~28보다 3/3이 저렴(12/24 10:00 기준).",
+          "muse": "실제 결제 전 운임 후보/이월 관측값. Pickle route/운임과 같은 예약 건으로 취급하지 않음."
+        }
+      },
+      {
+        "comparisonKey": {
+          "normalizedScenarioKey": "slim_clinic@slim_nagoya|B",
+          "costType": "japanLocalTransport",
+          "currency": "JPY"
+        },
+        "value": {
+          "pickleAmount": 1940,
+          "pickleCurrency": "JPY",
+          "museAmount": 1960,
+          "museCurrency": "JPY"
+        },
+        "status": "different_amount_or_scope_not_confirmed_same_condition_conflict",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "sourceUrl": {
+          "pickle": "https://japan-japan.com/ja/airport-transfers-ja/nankai-rapit-ja/",
+          "muse": null
+        },
+        "originalSourceUrl": {
+          "pickle": "https://japan-japan.com/ja/airport-transfers-ja/nankai-rapit-ja/",
+          "muse": null
+        },
+        "evidenceTier": "crosswalk_provenance_plus_official_route_or_clinic_scope_recheck",
+        "comparisonScope": "same cost type only if actual origin, route, date, branch, price basis and segment match",
+        "blocker": "KIX-Nankai Osaka transport was assigned to Nagoya branch",
+        "notes": {
+          "pickle": "KIX→난바 난카이 공항급행 편도 ¥970(약 45분, 라피트는 ¥1,670/디지털 1,410)×2=¥1,940. 난바·신사이바시·우메다·덴노지까지 도보 또는 지하철(별도 소액).",
+          "muse": "Muse route record의 공항/항만→도시 현지 이동으로 매핑. 병원 정문까지의 추가 이동(별도 localTransfer)과 구분."
+        }
+      },
+      {
+        "comparisonKey": {
+          "normalizedScenarioKey": "slim_clinic@slim_nagoya|B",
+          "costType": "koreaLocalTransport",
+          "currency": "KRW"
+        },
+        "value": {
+          "pickleAmount": 12600,
+          "pickleCurrency": "KRW",
+          "museAmount": 11700,
+          "museCurrency": "KRW"
+        },
+        "status": "different_amount_or_scope_not_confirmed_same_condition_conflict",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "sourceUrl": {
+          "pickle": "https://www.airportrailroad.com/train/normal/fare",
+          "muse": null
+        },
+        "originalSourceUrl": {
+          "pickle": "https://www.airportrailroad.com/train/normal/fare",
+          "muse": null
+        },
+        "evidenceTier": "crosswalk_provenance_plus_official_route_or_clinic_scope_recheck",
+        "comparisonScope": "same cost type only if actual origin, route, date, branch, price basis and segment match",
+        "blocker": "Origin and included local transit segments not normalized",
+        "notes": {
+          "pickle": "인천공항1터미널↔서울역 공항철도 일반열차 편도 ₩4,750×2=₩9,500(AREX 공식, 59분) + 서울역 접근 지하철 왕복 ₩1,550×2=₩3,100. 2터미널 이용 시 +₩1,200, 직통열차 왕복 ₩26,000. 자택 위치는 반영하지 않은 서울 도심 기준.",
+          "muse": "국내 출발지↔공항/항만 등 이동비. 실제 사용자 집 출발지가 아닌 서울 기준 등 산정 범위를 확인해야 함."
+        }
+      },
+      {
+        "comparisonKey": {
+          "normalizedScenarioKey": "slim_clinic@slim_nagoya|C",
+          "costType": "internationalTransport",
+          "currency": "KRW"
+        },
+        "value": {
+          "pickleAmount": 268200,
+          "pickleCurrency": "KRW",
+          "museAmount": 250300,
+          "museCurrency": "KRW"
+        },
+        "status": "different_amount_or_scope_not_confirmed_same_condition_conflict",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "sourceUrl": {
+          "pickle": "https://kr.trip.com/flights/gimpo-to-osaka/tickets-gmp-kix",
+          "muse": null
+        },
+        "originalSourceUrl": {
+          "pickle": "https://kr.trip.com/flights/gimpo-to-osaka/tickets-gmp-kix",
+          "muse": null
+        },
+        "evidenceTier": "crosswalk_provenance_plus_official_route_or_clinic_scope_recheck",
+        "comparisonScope": "same cost type only if actual origin, route, date, branch, price basis and segment match",
+        "blocker": "Route/date/flight/listing URL or return segment mismatch",
+        "notes": {
+          "pickle": "판매처 검색 목록 관측가 — 실제 예약·최종 결제 확인 아님 | 2027-03-03(수) Peach ICN 07:30→KIX 09:15 / Air Busan KIX 18:00→ICN 20:15, 왕복 ₩268,200(기내 수하물 포함·위탁 별도, 트립닷컴 2026-12-24 10:17 목록 표시). 07:30 출발·09:15 KIX 도착→라피트·지하철로 10:50~11:10 신사이바시 도착→진료·수령→18:00 귀국편. 2/15~28보다 3/3이 저렴(12/24 10:00 기준).",
+          "muse": "실제 결제 전 운임 후보/이월 관측값. Pickle route/운임과 같은 예약 건으로 취급하지 않음."
+        }
+      },
+      {
+        "comparisonKey": {
+          "normalizedScenarioKey": "slim_clinic@slim_nagoya|C",
+          "costType": "japanLocalTransport",
+          "currency": "JPY"
+        },
+        "value": {
+          "pickleAmount": 1940,
+          "pickleCurrency": "JPY",
+          "museAmount": 1960,
+          "museCurrency": "JPY"
+        },
+        "status": "different_amount_or_scope_not_confirmed_same_condition_conflict",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "sourceUrl": {
+          "pickle": "https://japan-japan.com/ja/airport-transfers-ja/nankai-rapit-ja/",
+          "muse": null
+        },
+        "originalSourceUrl": {
+          "pickle": "https://japan-japan.com/ja/airport-transfers-ja/nankai-rapit-ja/",
+          "muse": null
+        },
+        "evidenceTier": "crosswalk_provenance_plus_official_route_or_clinic_scope_recheck",
+        "comparisonScope": "same cost type only if actual origin, route, date, branch, price basis and segment match",
+        "blocker": "KIX-Nankai Osaka transport was assigned to Nagoya branch",
+        "notes": {
+          "pickle": "KIX→난바 난카이 공항급행 편도 ¥970(약 45분, 라피트는 ¥1,670/디지털 1,410)×2=¥1,940. 난바·신사이바시·우메다·덴노지까지 도보 또는 지하철(별도 소액).",
+          "muse": "Muse route record의 공항/항만→도시 현지 이동으로 매핑. 병원 정문까지의 추가 이동(별도 localTransfer)과 구분."
+        }
+      },
+      {
+        "comparisonKey": {
+          "normalizedScenarioKey": "slim_clinic@slim_nagoya|C",
+          "costType": "koreaLocalTransport",
+          "currency": "KRW"
+        },
+        "value": {
+          "pickleAmount": 12600,
+          "pickleCurrency": "KRW",
+          "museAmount": 11700,
+          "museCurrency": "KRW"
+        },
+        "status": "different_amount_or_scope_not_confirmed_same_condition_conflict",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "sourceUrl": {
+          "pickle": "https://www.airportrailroad.com/train/normal/fare",
+          "muse": null
+        },
+        "originalSourceUrl": {
+          "pickle": "https://www.airportrailroad.com/train/normal/fare",
+          "muse": null
+        },
+        "evidenceTier": "crosswalk_provenance_plus_official_route_or_clinic_scope_recheck",
+        "comparisonScope": "same cost type only if actual origin, route, date, branch, price basis and segment match",
+        "blocker": "Origin and included local transit segments not normalized",
+        "notes": {
+          "pickle": "인천공항1터미널↔서울역 공항철도 일반열차 편도 ₩4,750×2=₩9,500(AREX 공식, 59분) + 서울역 접근 지하철 왕복 ₩1,550×2=₩3,100. 2터미널 이용 시 +₩1,200, 직통열차 왕복 ₩26,000. 자택 위치는 반영하지 않은 서울 도심 기준.",
+          "muse": "국내 출발지↔공항/항만 등 이동비. 실제 사용자 집 출발지가 아닌 서울 기준 등 산정 범위를 확인해야 함."
+        }
+      },
+      {
+        "comparisonKey": {
+          "normalizedScenarioKey": "slim_clinic@slim_osaka|B",
+          "costType": "internationalTransport",
+          "currency": "KRW"
+        },
+        "value": {
+          "pickleAmount": 268200,
+          "pickleCurrency": "KRW",
+          "museAmount": 303200,
+          "museCurrency": "KRW"
+        },
+        "status": "different_amount_or_scope_not_confirmed_same_condition_conflict",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "sourceUrl": {
+          "pickle": "https://kr.trip.com/flights/gimpo-to-osaka/tickets-gmp-kix",
+          "muse": null
+        },
+        "originalSourceUrl": {
+          "pickle": "https://kr.trip.com/flights/gimpo-to-osaka/tickets-gmp-kix",
+          "muse": null
+        },
+        "evidenceTier": "crosswalk_provenance_plus_official_route_or_clinic_scope_recheck",
+        "comparisonScope": "same cost type only if actual origin, route, date, branch, price basis and segment match",
+        "blocker": "Route/date/flight/listing URL or return segment mismatch",
+        "notes": {
+          "pickle": "판매처 검색 목록 관측가 — 실제 예약·최종 결제 확인 아님 | 2027-03-03(수) Peach ICN 07:30→KIX 09:15 / Air Busan KIX 18:00→ICN 20:15, 왕복 ₩268,200(기내 수하물 포함·위탁 별도, 트립닷컴 2026-12-24 10:17 목록 표시). 07:30 출발·09:15 KIX 도착→라피트·지하철로 10:50~11:10 신사이바시 도착→진료·수령→18:00 귀국편. 2/15~28보다 3/3이 저렴(12/24 10:00 기준).",
+          "muse": "실제 결제 전 운임 후보/이월 관측값. Pickle route/운임과 같은 예약 건으로 취급하지 않음."
+        }
+      },
+      {
+        "comparisonKey": {
+          "normalizedScenarioKey": "slim_clinic@slim_osaka|B",
+          "costType": "koreaLocalTransport",
+          "currency": "KRW"
+        },
+        "value": {
+          "pickleAmount": 12600,
+          "pickleCurrency": "KRW",
+          "museAmount": 11700,
+          "museCurrency": "KRW"
+        },
+        "status": "different_amount_or_scope_not_confirmed_same_condition_conflict",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "sourceUrl": {
+          "pickle": "https://www.airportrailroad.com/train/normal/fare",
+          "muse": null
+        },
+        "originalSourceUrl": {
+          "pickle": "https://www.airportrailroad.com/train/normal/fare",
+          "muse": null
+        },
+        "evidenceTier": "crosswalk_provenance_plus_official_route_or_clinic_scope_recheck",
+        "comparisonScope": "same cost type only if actual origin, route, date, branch, price basis and segment match",
+        "blocker": "Origin and included local transit segments not normalized",
+        "notes": {
+          "pickle": "인천공항1터미널↔서울역 공항철도 일반열차 편도 ₩4,750×2=₩9,500(AREX 공식, 59분) + 서울역 접근 지하철 왕복 ₩1,550×2=₩3,100. 2터미널 이용 시 +₩1,200, 직통열차 왕복 ₩26,000. 자택 위치는 반영하지 않은 서울 도심 기준.",
+          "muse": "국내 출발지↔공항/항만 등 이동비. 실제 사용자 집 출발지가 아닌 서울 기준 등 산정 범위를 확인해야 함."
+        }
+      },
+      {
+        "comparisonKey": {
+          "normalizedScenarioKey": "slim_clinic@slim_osaka|C",
+          "costType": "internationalTransport",
+          "currency": "KRW"
+        },
+        "value": {
+          "pickleAmount": 268200,
+          "pickleCurrency": "KRW",
+          "museAmount": 303200,
+          "museCurrency": "KRW"
+        },
+        "status": "different_amount_or_scope_not_confirmed_same_condition_conflict",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "sourceUrl": {
+          "pickle": "https://kr.trip.com/flights/gimpo-to-osaka/tickets-gmp-kix",
+          "muse": null
+        },
+        "originalSourceUrl": {
+          "pickle": "https://kr.trip.com/flights/gimpo-to-osaka/tickets-gmp-kix",
+          "muse": null
+        },
+        "evidenceTier": "crosswalk_provenance_plus_official_route_or_clinic_scope_recheck",
+        "comparisonScope": "same cost type only if actual origin, route, date, branch, price basis and segment match",
+        "blocker": "Route/date/flight/listing URL or return segment mismatch",
+        "notes": {
+          "pickle": "판매처 검색 목록 관측가 — 실제 예약·최종 결제 확인 아님 | 2027-03-03(수) Peach ICN 07:30→KIX 09:15 / Air Busan KIX 18:00→ICN 20:15, 왕복 ₩268,200(기내 수하물 포함·위탁 별도, 트립닷컴 2026-12-24 10:17 목록 표시). 07:30 출발·09:15 KIX 도착→라피트·지하철로 10:50~11:10 신사이바시 도착→진료·수령→18:00 귀국편. 2/15~28보다 3/3이 저렴(12/24 10:00 기준).",
+          "muse": "실제 결제 전 운임 후보/이월 관측값. Pickle route/운임과 같은 예약 건으로 취급하지 않음."
+        }
+      },
+      {
+        "comparisonKey": {
+          "normalizedScenarioKey": "slim_clinic@slim_osaka|C",
+          "costType": "koreaLocalTransport",
+          "currency": "KRW"
+        },
+        "value": {
+          "pickleAmount": 12600,
+          "pickleCurrency": "KRW",
+          "museAmount": 11700,
+          "museCurrency": "KRW"
+        },
+        "status": "different_amount_or_scope_not_confirmed_same_condition_conflict",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "sourceUrl": {
+          "pickle": "https://www.airportrailroad.com/train/normal/fare",
+          "muse": null
+        },
+        "originalSourceUrl": {
+          "pickle": "https://www.airportrailroad.com/train/normal/fare",
+          "muse": null
+        },
+        "evidenceTier": "crosswalk_provenance_plus_official_route_or_clinic_scope_recheck",
+        "comparisonScope": "same cost type only if actual origin, route, date, branch, price basis and segment match",
+        "blocker": "Origin and included local transit segments not normalized",
+        "notes": {
+          "pickle": "인천공항1터미널↔서울역 공항철도 일반열차 편도 ₩4,750×2=₩9,500(AREX 공식, 59분) + 서울역 접근 지하철 왕복 ₩1,550×2=₩3,100. 2터미널 이용 시 +₩1,200, 직통열차 왕복 ₩26,000. 자택 위치는 반영하지 않은 서울 도심 기준.",
+          "muse": "국내 출발지↔공항/항만 등 이동비. 실제 사용자 집 출발지가 아닌 서울 기준 등 산정 범위를 확인해야 함."
+        }
+      }
+    ]
   },
   "F3": {
     "counts": {
@@ -386,7 +1083,474 @@
       "datePatternsAligned": 2,
       "actualSeatsOrCheckout": 0,
       "endToEndFeasible": 0
-    }
+    },
+    "tripCrosswalk": [
+      {
+        "comparisonKey": {
+          "normalizedScenarioKey": "baba_totalcare|A",
+          "clinicId": "baba_totalcare",
+          "canonicalProviderId": "baba_totalcare",
+          "branchId": null,
+          "scenarioCode": "A"
+        },
+        "value": {
+          "pickleRouteId": "corr-flight-icn-fuk-20270303-daytrip-jeju0630",
+          "pickleClinicCity": "후쿠오카",
+          "pickleGateway": "FUK",
+          "museClinicCity": null,
+          "museDeliveryDestination": null
+        },
+        "status": "same_city_legacy_vs_dated_listing",
+        "reason": "Muse route is 2026-12-25 carry-forward without confirmed return time; Pickle uses a 2027-03-03 dated listing with missing return time. Not the same booked round trip.",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "sourceUrl": {
+          "pickle": "https://www.jejuair.net/",
+          "muse": "https://baba-totalcareclinic.com/jiyu/"
+        },
+        "originalSourceUrl": {
+          "pickle": "https://www.jejuair.net/",
+          "muse": "https://baba-totalcareclinic.com/jiyu/"
+        },
+        "evidenceTier": "official_timetable_or_clinic_delivery_policy_recheck",
+        "comparisonScope": "the route, date, outbound and return legs, branch, delivery endpoint and pickup destination must all match",
+        "blocker": "Muse route is 2026-12-25 carry-forward without confirmed return time; Pickle uses a 2027-03-03 dated listing with missing return time. Not the same booked round trip."
+      },
+      {
+        "comparisonKey": {
+          "normalizedScenarioKey": "ckk_online|A",
+          "clinicId": "ckk_online",
+          "canonicalProviderId": "ckk_online",
+          "branchId": null,
+          "scenarioCode": "A"
+        },
+        "value": {
+          "pickleRouteId": "corr-flight-icn-tyo-20270303-daytrip-eastar0715",
+          "pickleClinicCity": "도쿄",
+          "pickleGateway": "NRT",
+          "museClinicCity": "Tokyo",
+          "museDeliveryDestination": "Tsushima"
+        },
+        "status": "delivery_destination_unverified",
+        "reason": "Muse's candidate destination is Tsushima, not provider location. Pickle city travel evidence does not prove delivery/pickup at Tsushima.",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "sourceUrl": {
+          "pickle": "https://www.eastarjet.com/",
+          "muse": "http://ckk-onlineclinic.tokyo/?page_id=16"
+        },
+        "originalSourceUrl": {
+          "pickle": "https://www.eastarjet.com/",
+          "muse": "http://ckk-onlineclinic.tokyo/?page_id=16"
+        },
+        "evidenceTier": "official_timetable_or_clinic_delivery_policy_recheck",
+        "comparisonScope": "the route, date, outbound and return legs, branch, delivery endpoint and pickup destination must all match",
+        "blocker": "Muse's candidate destination is Tsushima, not provider location. Pickle city travel evidence does not prove delivery/pickup at Tsushima."
+      },
+      {
+        "comparisonKey": {
+          "normalizedScenarioKey": "ckk_online|B",
+          "clinicId": "ckk_online",
+          "canonicalProviderId": "ckk_online",
+          "branchId": null,
+          "scenarioCode": "B"
+        },
+        "value": {
+          "pickleRouteId": "corr-flight-icn-tyo-20270303-daytrip-eastar0715",
+          "pickleClinicCity": "도쿄",
+          "pickleGateway": "NRT",
+          "museClinicCity": "Tokyo",
+          "museDeliveryDestination": "Tsushima"
+        },
+        "status": "delivery_destination_unverified",
+        "reason": "Muse's candidate destination is Tsushima, not provider location. Pickle city travel evidence does not prove delivery/pickup at Tsushima.",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "sourceUrl": {
+          "pickle": "https://www.eastarjet.com/",
+          "muse": "http://ckk-onlineclinic.tokyo/?page_id=16"
+        },
+        "originalSourceUrl": {
+          "pickle": "https://www.eastarjet.com/",
+          "muse": "http://ckk-onlineclinic.tokyo/?page_id=16"
+        },
+        "evidenceTier": "official_timetable_or_clinic_delivery_policy_recheck",
+        "comparisonScope": "the route, date, outbound and return legs, branch, delivery endpoint and pickup destination must all match",
+        "blocker": "Muse's candidate destination is Tsushima, not provider location. Pickle city travel evidence does not prove delivery/pickup at Tsushima."
+      },
+      {
+        "comparisonKey": {
+          "normalizedScenarioKey": "ckk_online|C",
+          "clinicId": "ckk_online",
+          "canonicalProviderId": "ckk_online",
+          "branchId": null,
+          "scenarioCode": "C"
+        },
+        "value": {
+          "pickleRouteId": "corr-flight-icn-tyo-20270303-daytrip-eastar0715",
+          "pickleClinicCity": "도쿄",
+          "pickleGateway": "NRT",
+          "museClinicCity": "Tokyo",
+          "museDeliveryDestination": "Tsushima"
+        },
+        "status": "delivery_destination_unverified",
+        "reason": "Muse's candidate destination is Tsushima, not provider location. Pickle city travel evidence does not prove delivery/pickup at Tsushima.",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "sourceUrl": {
+          "pickle": "https://www.eastarjet.com/",
+          "muse": "http://ckk-onlineclinic.tokyo/?page_id=16"
+        },
+        "originalSourceUrl": {
+          "pickle": "https://www.eastarjet.com/",
+          "muse": "http://ckk-onlineclinic.tokyo/?page_id=16"
+        },
+        "evidenceTier": "official_timetable_or_clinic_delivery_policy_recheck",
+        "comparisonScope": "the route, date, outbound and return legs, branch, delivery endpoint and pickup destination must all match",
+        "blocker": "Muse's candidate destination is Tsushima, not provider location. Pickle city travel evidence does not prove delivery/pickup at Tsushima."
+      },
+      {
+        "comparisonKey": {
+          "normalizedScenarioKey": "lpc_tenjin|A",
+          "clinicId": "lpc_tenjin",
+          "canonicalProviderId": "lpc_tenjin",
+          "branchId": null,
+          "scenarioCode": "A"
+        },
+        "value": {
+          "pickleRouteId": "corr-flight-icn-fuk-20270303-daytrip-jeju0630",
+          "pickleClinicCity": "후쿠오카",
+          "pickleGateway": "FUK",
+          "museClinicCity": null,
+          "museDeliveryDestination": null
+        },
+        "status": "same_city_legacy_vs_dated_listing",
+        "reason": "Muse route is 2026-12-25 carry-forward without confirmed return time; Pickle uses a 2027-03-03 dated listing with missing return time. Not the same booked round trip.",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "sourceUrl": {
+          "pickle": "https://www.jejuair.net/",
+          "muse": "https://tenjin.lapis-clinic.com/ko/column/tirzepatide-news-consultation-policy/"
+        },
+        "originalSourceUrl": {
+          "pickle": "https://www.jejuair.net/",
+          "muse": "https://tenjin.lapis-clinic.com/ko/column/tirzepatide-news-consultation-policy/"
+        },
+        "evidenceTier": "official_timetable_or_clinic_delivery_policy_recheck",
+        "comparisonScope": "the route, date, outbound and return legs, branch, delivery endpoint and pickup destination must all match",
+        "blocker": "Muse route is 2026-12-25 carry-forward without confirmed return time; Pickle uses a 2027-03-03 dated listing with missing return time. Not the same booked round trip."
+      },
+      {
+        "comparisonKey": {
+          "normalizedScenarioKey": "lpc_tenjin|B",
+          "clinicId": "lpc_tenjin",
+          "canonicalProviderId": "lpc_tenjin",
+          "branchId": null,
+          "scenarioCode": "B"
+        },
+        "value": {
+          "pickleRouteId": "corr-flight-icn-fuk-20270303-daytrip-jeju0630",
+          "pickleClinicCity": "후쿠오카",
+          "pickleGateway": "FUK",
+          "museClinicCity": null,
+          "museDeliveryDestination": null
+        },
+        "status": "same_city_legacy_vs_dated_listing",
+        "reason": "Muse route is 2026-12-25 carry-forward without confirmed return time; Pickle uses a 2027-03-03 dated listing with missing return time. Not the same booked round trip.",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "sourceUrl": {
+          "pickle": "https://www.jejuair.net/",
+          "muse": "https://tenjin.lapis-clinic.com/ko/column/tirzepatide-news-consultation-policy/"
+        },
+        "originalSourceUrl": {
+          "pickle": "https://www.jejuair.net/",
+          "muse": "https://tenjin.lapis-clinic.com/ko/column/tirzepatide-news-consultation-policy/"
+        },
+        "evidenceTier": "official_timetable_or_clinic_delivery_policy_recheck",
+        "comparisonScope": "the route, date, outbound and return legs, branch, delivery endpoint and pickup destination must all match",
+        "blocker": "Muse route is 2026-12-25 carry-forward without confirmed return time; Pickle uses a 2027-03-03 dated listing with missing return time. Not the same booked round trip."
+      },
+      {
+        "comparisonKey": {
+          "normalizedScenarioKey": "marugoto_beauty|A",
+          "clinicId": "marugoto_beauty",
+          "canonicalProviderId": "marugoto_beauty",
+          "branchId": null,
+          "scenarioCode": "A"
+        },
+        "value": {
+          "pickleRouteId": "corr-flight-icn-tyo-20270303-daytrip-eastar0715",
+          "pickleClinicCity": "도쿄",
+          "pickleGateway": "NRT",
+          "museClinicCity": "Tokyo",
+          "museDeliveryDestination": "Tsushima"
+        },
+        "status": "delivery_destination_unverified",
+        "reason": "Muse's candidate destination is Tsushima, not provider location. Pickle city travel evidence does not prove delivery/pickup at Tsushima.",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "sourceUrl": {
+          "pickle": "https://www.eastarjet.com/",
+          "muse": "https://marugotoclinic.jp/beauty.html"
+        },
+        "originalSourceUrl": {
+          "pickle": "https://www.eastarjet.com/",
+          "muse": "https://marugotoclinic.jp/beauty.html"
+        },
+        "evidenceTier": "official_timetable_or_clinic_delivery_policy_recheck",
+        "comparisonScope": "the route, date, outbound and return legs, branch, delivery endpoint and pickup destination must all match",
+        "blocker": "Muse's candidate destination is Tsushima, not provider location. Pickle city travel evidence does not prove delivery/pickup at Tsushima."
+      },
+      {
+        "comparisonKey": {
+          "normalizedScenarioKey": "marugoto_beauty|B",
+          "clinicId": "marugoto_beauty",
+          "canonicalProviderId": "marugoto_beauty",
+          "branchId": null,
+          "scenarioCode": "B"
+        },
+        "value": {
+          "pickleRouteId": "corr-flight-icn-tyo-20270303-daytrip-eastar0715",
+          "pickleClinicCity": "도쿄",
+          "pickleGateway": "NRT",
+          "museClinicCity": "Tokyo",
+          "museDeliveryDestination": "Tsushima"
+        },
+        "status": "delivery_destination_unverified",
+        "reason": "Muse's candidate destination is Tsushima, not provider location. Pickle city travel evidence does not prove delivery/pickup at Tsushima.",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "sourceUrl": {
+          "pickle": "https://www.eastarjet.com/",
+          "muse": "https://marugotoclinic.jp/beauty.html"
+        },
+        "originalSourceUrl": {
+          "pickle": "https://www.eastarjet.com/",
+          "muse": "https://marugotoclinic.jp/beauty.html"
+        },
+        "evidenceTier": "official_timetable_or_clinic_delivery_policy_recheck",
+        "comparisonScope": "the route, date, outbound and return legs, branch, delivery endpoint and pickup destination must all match",
+        "blocker": "Muse's candidate destination is Tsushima, not provider location. Pickle city travel evidence does not prove delivery/pickup at Tsushima."
+      },
+      {
+        "comparisonKey": {
+          "normalizedScenarioKey": "marugoto_beauty|C",
+          "clinicId": "marugoto_beauty",
+          "canonicalProviderId": "marugoto_beauty",
+          "branchId": null,
+          "scenarioCode": "C"
+        },
+        "value": {
+          "pickleRouteId": "corr-flight-icn-tyo-20270303-daytrip-eastar0715",
+          "pickleClinicCity": "도쿄",
+          "pickleGateway": "NRT",
+          "museClinicCity": "Tokyo",
+          "museDeliveryDestination": "Tsushima"
+        },
+        "status": "delivery_destination_unverified",
+        "reason": "Muse's candidate destination is Tsushima, not provider location. Pickle city travel evidence does not prove delivery/pickup at Tsushima.",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "sourceUrl": {
+          "pickle": "https://www.eastarjet.com/",
+          "muse": "https://marugotoclinic.jp/beauty.html"
+        },
+        "originalSourceUrl": {
+          "pickle": "https://www.eastarjet.com/",
+          "muse": "https://marugotoclinic.jp/beauty.html"
+        },
+        "evidenceTier": "official_timetable_or_clinic_delivery_policy_recheck",
+        "comparisonScope": "the route, date, outbound and return legs, branch, delivery endpoint and pickup destination must all match",
+        "blocker": "Muse's candidate destination is Tsushima, not provider location. Pickle city travel evidence does not prove delivery/pickup at Tsushima."
+      },
+      {
+        "comparisonKey": {
+          "normalizedScenarioKey": "mill_clinic_osaka|A",
+          "clinicId": "mill_clinic_osaka",
+          "canonicalProviderId": "mill_clinic_osaka",
+          "branchId": null,
+          "scenarioCode": "A"
+        },
+        "value": {
+          "pickleRouteId": "corr-flight-icn-kix-20270303-daytrip-peach0730-airbusan1800",
+          "pickleClinicCity": "오사카",
+          "pickleGateway": "KIX",
+          "museClinicCity": null,
+          "museDeliveryDestination": null
+        },
+        "status": "same_city_different_itinerary",
+        "reason": "Both relate to Osaka/KIX but return times/flight observations and price snapshots differ (e.g. Muse 18:10 vs Pickle 18:00). Separate itinerary records.",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "sourceUrl": {
+          "pickle": "https://www.flypeach.com/",
+          "muse": "https://milc.info/mnj/inbmnj/inbmnj-ja.html"
+        },
+        "originalSourceUrl": {
+          "pickle": "https://www.flypeach.com/",
+          "muse": "https://milc.info/mnj/inbmnj/inbmnj-ja.html"
+        },
+        "evidenceTier": "official_timetable_or_clinic_delivery_policy_recheck",
+        "comparisonScope": "the route, date, outbound and return legs, branch, delivery endpoint and pickup destination must all match",
+        "blocker": "Both relate to Osaka/KIX but return times/flight observations and price snapshots differ (e.g. Muse 18:10 vs Pickle 18:00). Separate itinerary records."
+      },
+      {
+        "comparisonKey": {
+          "normalizedScenarioKey": "mill_clinic_osaka|C",
+          "clinicId": "mill_clinic_osaka",
+          "canonicalProviderId": "mill_clinic_osaka",
+          "branchId": null,
+          "scenarioCode": "C"
+        },
+        "value": {
+          "pickleRouteId": "corr-flight-icn-kix-20270303-daytrip-peach0730-airbusan1800",
+          "pickleClinicCity": "오사카",
+          "pickleGateway": "KIX",
+          "museClinicCity": null,
+          "museDeliveryDestination": null
+        },
+        "status": "same_city_different_itinerary",
+        "reason": "Both relate to Osaka/KIX but return times/flight observations and price snapshots differ (e.g. Muse 18:10 vs Pickle 18:00). Separate itinerary records.",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "sourceUrl": {
+          "pickle": "https://www.flypeach.com/",
+          "muse": "https://milc.info/mnj/inbmnj/inbmnj-ja.html"
+        },
+        "originalSourceUrl": {
+          "pickle": "https://www.flypeach.com/",
+          "muse": "https://milc.info/mnj/inbmnj/inbmnj-ja.html"
+        },
+        "evidenceTier": "official_timetable_or_clinic_delivery_policy_recheck",
+        "comparisonScope": "the route, date, outbound and return legs, branch, delivery endpoint and pickup destination must all match",
+        "blocker": "Both relate to Osaka/KIX but return times/flight observations and price snapshots differ (e.g. Muse 18:10 vs Pickle 18:00). Separate itinerary records."
+      },
+      {
+        "comparisonKey": {
+          "normalizedScenarioKey": "slim_clinic@slim_nagoya|B",
+          "clinicId": "slim_nagoya",
+          "canonicalProviderId": "slim_clinic",
+          "branchId": "slim_nagoya",
+          "scenarioCode": "B"
+        },
+        "value": {
+          "pickleRouteId": "corr-flight-icn-kix-20270303-daytrip-peach0730-airbusan1800",
+          "pickleClinicCity": "오사카",
+          "pickleGateway": "KIX",
+          "museClinicCity": null,
+          "museDeliveryDestination": null
+        },
+        "status": "branch_location_mismatch",
+        "reason": "Pickle chain-level route is Osaka/KIX; Muse branch is Nagoya. Never transfer Osaka route evidence to Nagoya.",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "sourceUrl": {
+          "pickle": "https://www.flypeach.com/",
+          "muse": "https://kr.slim-clinic.beauty/articles/mounjaro-price-when/"
+        },
+        "originalSourceUrl": {
+          "pickle": "https://www.flypeach.com/",
+          "muse": "https://kr.slim-clinic.beauty/articles/mounjaro-price-when/"
+        },
+        "evidenceTier": "official_timetable_or_clinic_delivery_policy_recheck",
+        "comparisonScope": "the route, date, outbound and return legs, branch, delivery endpoint and pickup destination must all match",
+        "blocker": "Pickle chain-level route is Osaka/KIX; Muse branch is Nagoya. Never transfer Osaka route evidence to Nagoya."
+      },
+      {
+        "comparisonKey": {
+          "normalizedScenarioKey": "slim_clinic@slim_nagoya|C",
+          "clinicId": "slim_nagoya",
+          "canonicalProviderId": "slim_clinic",
+          "branchId": "slim_nagoya",
+          "scenarioCode": "C"
+        },
+        "value": {
+          "pickleRouteId": "corr-flight-icn-kix-20270303-daytrip-peach0730-airbusan1800",
+          "pickleClinicCity": "오사카",
+          "pickleGateway": "KIX",
+          "museClinicCity": null,
+          "museDeliveryDestination": null
+        },
+        "status": "branch_location_mismatch",
+        "reason": "Pickle chain-level route is Osaka/KIX; Muse branch is Nagoya. Never transfer Osaka route evidence to Nagoya.",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "sourceUrl": {
+          "pickle": "https://www.flypeach.com/",
+          "muse": "https://kr.slim-clinic.beauty/articles/mounjaro-price-when/"
+        },
+        "originalSourceUrl": {
+          "pickle": "https://www.flypeach.com/",
+          "muse": "https://kr.slim-clinic.beauty/articles/mounjaro-price-when/"
+        },
+        "evidenceTier": "official_timetable_or_clinic_delivery_policy_recheck",
+        "comparisonScope": "the route, date, outbound and return legs, branch, delivery endpoint and pickup destination must all match",
+        "blocker": "Pickle chain-level route is Osaka/KIX; Muse branch is Nagoya. Never transfer Osaka route evidence to Nagoya."
+      },
+      {
+        "comparisonKey": {
+          "normalizedScenarioKey": "slim_clinic@slim_osaka|B",
+          "clinicId": "slim_osaka",
+          "canonicalProviderId": "slim_clinic",
+          "branchId": "slim_osaka",
+          "scenarioCode": "B"
+        },
+        "value": {
+          "pickleRouteId": "corr-flight-icn-kix-20270303-daytrip-peach0730-airbusan1800",
+          "pickleClinicCity": "오사카",
+          "pickleGateway": "KIX",
+          "museClinicCity": null,
+          "museDeliveryDestination": null
+        },
+        "status": "same_city_different_itinerary",
+        "reason": "Both relate to Osaka/KIX but return times/flight observations and price snapshots differ (e.g. Muse 18:10 vs Pickle 18:00). Separate itinerary records.",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "sourceUrl": {
+          "pickle": "https://www.flypeach.com/",
+          "muse": "https://kr.slim-clinic.beauty/articles/mounjaro-price-when/"
+        },
+        "originalSourceUrl": {
+          "pickle": "https://www.flypeach.com/",
+          "muse": "https://kr.slim-clinic.beauty/articles/mounjaro-price-when/"
+        },
+        "evidenceTier": "official_timetable_or_clinic_delivery_policy_recheck",
+        "comparisonScope": "the route, date, outbound and return legs, branch, delivery endpoint and pickup destination must all match",
+        "blocker": "Both relate to Osaka/KIX but return times/flight observations and price snapshots differ (e.g. Muse 18:10 vs Pickle 18:00). Separate itinerary records."
+      },
+      {
+        "comparisonKey": {
+          "normalizedScenarioKey": "slim_clinic@slim_osaka|C",
+          "clinicId": "slim_osaka",
+          "canonicalProviderId": "slim_clinic",
+          "branchId": "slim_osaka",
+          "scenarioCode": "C"
+        },
+        "value": {
+          "pickleRouteId": "corr-flight-icn-kix-20270303-daytrip-peach0730-airbusan1800",
+          "pickleClinicCity": "오사카",
+          "pickleGateway": "KIX",
+          "museClinicCity": null,
+          "museDeliveryDestination": null
+        },
+        "status": "same_city_different_itinerary",
+        "reason": "Both relate to Osaka/KIX but return times/flight observations and price snapshots differ (e.g. Muse 18:10 vs Pickle 18:00). Separate itinerary records.",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "sourceUrl": {
+          "pickle": "https://www.flypeach.com/",
+          "muse": "https://kr.slim-clinic.beauty/articles/mounjaro-price-when/"
+        },
+        "originalSourceUrl": {
+          "pickle": "https://www.flypeach.com/",
+          "muse": "https://kr.slim-clinic.beauty/articles/mounjaro-price-when/"
+        },
+        "evidenceTier": "official_timetable_or_clinic_delivery_policy_recheck",
+        "comparisonScope": "the route, date, outbound and return legs, branch, delivery endpoint and pickup destination must all match",
+        "blocker": "Both relate to Osaka/KIX but return times/flight observations and price snapshots differ (e.g. Muse 18:10 vs Pickle 18:00). Separate itinerary records."
+      }
+    ]
   },
   "F4": {
     "gptStageRows": {
@@ -404,70 +1568,120 @@
         "advertisedPrice": 768915,
         "currency": "KRW",
         "auditStatus": "unverified_total",
-        "finding": "CKK official 12pen medicine ¥64,500 + refrigerated shipping ¥2,000; KRW total/route components not reproduced."
+        "finding": "CKK official 12pen medicine ¥64,500 + refrigerated shipping ¥2,000; KRW total/route components not reproduced.",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "evidenceTier": "official_price_or_operator_timetable_stage_audit",
+        "comparisonScope": "advertised/listed vs official published vs checkout vs final vs actual",
+        "blocker": "CKK official 12pen medicine ¥64,500 + refrigerated shipping ¥2,000; KRW total/route components not reproduced."
       },
       {
         "id": "muse-2026-12-28-0930-ckk_online-planB",
         "advertisedPrice": 917316,
         "currency": "KRW",
         "auditStatus": "unverified_total",
-        "finding": "CKK official 12pen medicine ¥82,500 + refrigerated shipping ¥2,000; KRW total not reproduced."
+        "finding": "CKK official 12pen medicine ¥82,500 + refrigerated shipping ¥2,000; KRW total not reproduced.",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "evidenceTier": "official_price_or_operator_timetable_stage_audit",
+        "comparisonScope": "advertised/listed vs official published vs checkout vs final vs actual",
+        "blocker": "CKK official 12pen medicine ¥82,500 + refrigerated shipping ¥2,000; KRW total not reproduced."
       },
       {
         "id": "muse-2026-12-28-0930-lpc_tenjin-planA",
         "advertisedPrice": 1007158,
         "currency": "KRW",
         "auditStatus": "not_comparable",
-        "finding": "4 pens×3 arithmetic plus nonresident initial consultation ¥4,000; not official 12pen pack."
+        "finding": "4 pens×3 arithmetic plus nonresident initial consultation ¥4,000; not official 12pen pack.",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "evidenceTier": "official_price_or_operator_timetable_stage_audit",
+        "comparisonScope": "advertised/listed vs official published vs checkout vs final vs actual",
+        "blocker": "4 pens×3 arithmetic plus nonresident initial consultation ¥4,000; not official 12pen pack."
       },
       {
         "id": "muse-2026-12-28-0930-mill_clinic_osaka-planA",
         "advertisedPrice": 1056410,
         "currency": "KRW",
         "auditStatus": "unverified_total",
-        "finding": "MIL official foreign visitor 12pen 7.5mg price ¥88,000; total not reproduced."
+        "finding": "MIL official foreign visitor 12pen 7.5mg price ¥88,000; total not reproduced.",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "evidenceTier": "official_price_or_operator_timetable_stage_audit",
+        "comparisonScope": "advertised/listed vs official published vs checkout vs final vs actual",
+        "blocker": "MIL official foreign visitor 12pen 7.5mg price ¥88,000; total not reproduced."
       },
       {
         "id": "muse-2026-12-28-0930-marugoto_beauty-planC",
         "advertisedPrice": 1164651,
         "currency": "KRW",
         "auditStatus": "not_comparable",
-        "finding": "components sum ¥114,500; exact C 10mg4+12.5mg8 three-month pack not published."
+        "finding": "components sum ¥114,500; exact C 10mg4+12.5mg8 three-month pack not published.",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "evidenceTier": "official_price_or_operator_timetable_stage_audit",
+        "comparisonScope": "advertised/listed vs official published vs checkout vs final vs actual",
+        "blocker": "components sum ¥114,500; exact C 10mg4+12.5mg8 three-month pack not published."
       },
       {
         "id": "4F4-0031",
         "advertisedPrice": 372510,
         "currency": "KRW",
         "auditStatus": "schedule_only_booking_unverified",
-        "finding": "Camellia official search-result timetable only; direct page/seat/checkout not confirmed."
+        "finding": "Camellia official search-result timetable only; direct page/seat/checkout not confirmed.",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "evidenceTier": "official_price_or_operator_timetable_stage_audit",
+        "comparisonScope": "advertised/listed vs official published vs checkout vs final vs actual",
+        "blocker": "Camellia official search-result timetable only; direct page/seat/checkout not confirmed."
       },
       {
         "id": "4F4-0032",
         "advertisedPrice": 309812,
         "currency": "KRW",
         "auditStatus": "unverified_current_fare",
-        "finding": "Pukwan 2027 February mandatory fees and seats not confirmed."
+        "finding": "Pukwan 2027 February mandatory fees and seats not confirmed.",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "evidenceTier": "official_price_or_operator_timetable_stage_audit",
+        "comparisonScope": "advertised/listed vs official published vs checkout vs final vs actual",
+        "blocker": "Pukwan 2027 February mandatory fees and seats not confirmed."
       },
       {
         "id": "4F4-0033",
         "advertisedPrice": 156000,
         "currency": "KRW",
         "auditStatus": "promo_unverified",
-        "finding": "Promotional fare; live seats/mandatory fees/checkout not verified."
+        "finding": "Promotional fare; live seats/mandatory fees/checkout not verified.",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "evidenceTier": "official_price_or_operator_timetable_stage_audit",
+        "comparisonScope": "advertised/listed vs official published vs checkout vs final vs actual",
+        "blocker": "Promotional fare; live seats/mandatory fees/checkout not verified."
       },
       {
         "id": "4F4-0035",
         "advertisedPrice": null,
         "currency": "KRW",
         "auditStatus": "pending_roundtrip",
-        "finding": "Tsushima one-way price only; dated return fare and booking unresolved."
+        "finding": "Tsushima one-way price only; dated return fare and booking unresolved.",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "evidenceTier": "official_price_or_operator_timetable_stage_audit",
+        "comparisonScope": "advertised/listed vs official published vs checkout vs final vs actual",
+        "blocker": "Tsushima one-way price only; dated return fare and booking unresolved."
       },
       {
         "id": "4F4-0036",
         "advertisedPrice": 322620,
         "currency": "KRW",
         "auditStatus": "official_fare_published_checkout_unverified",
-        "finding": "Duwon official fare/schedule published; no checkout/seat evidence."
+        "finding": "Duwon official fare/schedule published; no checkout/seat evidence.",
+        "sourceAgent": "chatgpt",
+        "checkedAt": "2026-12-29T21:23:43+09:00",
+        "evidenceTier": "official_price_or_operator_timetable_stage_audit",
+        "comparisonScope": "advertised/listed vs official published vs checkout vs final vs actual",
+        "blocker": "Duwon official fare/schedule published; no checkout/seat evidence."
       }
     ]
   },
@@ -495,9 +1709,9 @@
     "archivePart08Appended": true,
     "manifestUpdated": true,
     "manifestFileCount": 58,
-    "manifestTotalBytes": 17595329,
-    "archiveSha256": "9a7f51727cea48bfd5c12f2775cc5d97dc2acb1b3966b8e565453e470564ab04",
-    "archiveBytes": 12578,
+    "manifestTotalBytes": 17600604,
+    "archiveSha256": "0d36585d83236ca95092d776a11412c62bf7aee8a7635a6bdd590a2b2bfbbcaf",
+    "archiveBytes": 17853,
     "sha256TestVectorPassed": true,
     "duplicatePriceStageRowsAdded": 0,
     "privacyNoPersonalBookingPaymentMedicalData": true,
@@ -511,5 +1725,157 @@
     "appOrLoaderModified": false,
     "apkBuilt": false,
     "finalAdoptionPendingCoordinator": true
-  }
+  },
+  "evidenceSources": [
+    {
+      "sourceAgent": "chatgpt",
+      "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=16",
+      "originalSourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=16",
+      "checkedAt": "2026-12-29T21:23:43+09:00",
+      "evidenceTier": "official_primary_direct",
+      "comparisonScope": "clinic price, branch/visitor policy, consultation, shipping and pickup terms",
+      "blocker": "10mg4+12.5mg8 공식 C 패키지 미게시",
+      "status": "accessible_official_page_rechecked"
+    },
+    {
+      "sourceAgent": "chatgpt",
+      "sourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=26",
+      "originalSourceUrl": "https://ckk-onlineclinic.tokyo/?page_id=26",
+      "checkedAt": "2026-12-29T21:23:43+09:00",
+      "evidenceTier": "official_primary_direct",
+      "comparisonScope": "clinic price, branch/visitor policy, consultation, shipping and pickup terms",
+      "blocker": "한국 체류 중 진단·처방 가능성은 별도 입증 필요",
+      "status": "accessible_official_page_rechecked"
+    },
+    {
+      "sourceAgent": "chatgpt",
+      "sourceUrl": "https://baba-totalcareclinic.com/jiyu/",
+      "originalSourceUrl": "https://baba-totalcareclinic.com/jiyu/",
+      "checkedAt": "2026-12-29T21:23:43+09:00",
+      "evidenceTier": "official_primary_direct",
+      "comparisonScope": "clinic price, branch/visitor policy, consultation, shipping and pickup terms",
+      "blocker": "12펜은 박스가×6 환산, 공식 패키지 아님",
+      "status": "accessible_official_page_rechecked"
+    },
+    {
+      "sourceAgent": "chatgpt",
+      "sourceUrl": "https://marugotoclinic.jp/beauty.html",
+      "originalSourceUrl": "https://marugotoclinic.jp/beauty.html",
+      "checkedAt": "2026-12-29T21:23:43+09:00",
+      "evidenceTier": "official_primary_direct",
+      "comparisonScope": "clinic price, branch/visitor policy, consultation, shipping and pickup terms",
+      "blocker": "정확한 C 10mg4+12.5mg8 3개월 패키지 미게시",
+      "status": "accessible_official_page_rechecked"
+    },
+    {
+      "sourceAgent": "chatgpt",
+      "sourceUrl": "https://tenjin.lapis-clinic.com/en/news/medical-diet-price-revision-2026-09/",
+      "originalSourceUrl": "https://tenjin.lapis-clinic.com/en/news/medical-diet-price-revision-2026-09/",
+      "checkedAt": "2026-12-29T21:23:43+09:00",
+      "evidenceTier": "official_primary_direct",
+      "comparisonScope": "clinic price, branch/visitor policy, consultation, shipping and pickup terms",
+      "blocker": "12펜은 산술환산",
+      "status": "accessible_official_page_rechecked"
+    },
+    {
+      "sourceAgent": "chatgpt",
+      "sourceUrl": "https://milc.info/mnj/inbmnj/inbmnj-ko.html",
+      "originalSourceUrl": "https://milc.info/mnj/inbmnj/inbmnj-ko.html",
+      "checkedAt": "2026-12-29T21:23:43+09:00",
+      "evidenceTier": "official_primary_direct",
+      "comparisonScope": "clinic price, branch/visitor policy, consultation, shipping and pickup terms",
+      "blocker": "실제 처방량과 재고 보장 아님",
+      "status": "accessible_official_page_rechecked"
+    },
+    {
+      "sourceAgent": "chatgpt",
+      "sourceUrl": "https://koyomi-clinic.com/blogs/news/overseas-patients-prescription-period-202612",
+      "originalSourceUrl": "https://koyomi-clinic.com/blogs/news/overseas-patients-prescription-period-202612",
+      "checkedAt": "2026-12-29T21:23:43+09:00",
+      "evidenceTier": "official_primary_direct",
+      "comparisonScope": "visitor prescription-period, order acceptance and delivery destination",
+      "blocker": "개별 병원 정책이지 전국 일률 금지 아님",
+      "status": "accessible_official_notice_rechecked"
+    },
+    {
+      "sourceAgent": "chatgpt",
+      "sourceUrl": "https://koyomi-clinic.com/blogs/news/mounjaro-order-resume-202612",
+      "originalSourceUrl": "https://koyomi-clinic.com/blogs/news/mounjaro-order-resume-202612",
+      "checkedAt": "2026-12-29T21:23:43+09:00",
+      "evidenceTier": "official_primary_direct",
+      "comparisonScope": "visitor prescription-period, order acceptance and delivery destination",
+      "blocker": "주문 재개는 쓰시마 배송 재개가 아님",
+      "status": "accessible_official_notice_rechecked"
+    },
+    {
+      "sourceAgent": "chatgpt",
+      "sourceUrl": "https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/2499422G1024_1",
+      "originalSourceUrl": "https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/2499422G1024_1",
+      "checkedAt": "2026-12-29T21:23:43+09:00",
+      "evidenceTier": "official_primary_direct",
+      "comparisonScope": "regulatory product information and cold storage",
+      "blocker": "개별 병원 처방·재고 자격 입증 아님",
+      "status": "accessible_official_page_rechecked"
+    },
+    {
+      "sourceAgent": "chatgpt",
+      "sourceUrl": "https://www.flypeach.com/kr/others/discover_japan",
+      "originalSourceUrl": "https://www.flypeach.com/kr/others/discover_japan",
+      "checkedAt": "2026-12-29T21:23:43+09:00",
+      "evidenceTier": "official_primary_direct",
+      "comparisonScope": "published route timetable; not date-specific availability",
+      "blocker": "게시 시간표이며 날짜별 좌석·예약 확인 아님",
+      "status": "accessible_official_timetable_rechecked"
+    },
+    {
+      "sourceAgent": "chatgpt",
+      "sourceUrl": "https://www.koreaferry.kr/schedule",
+      "originalSourceUrl": "https://www.koreaferry.kr/schedule",
+      "checkedAt": "2026-12-29T21:23:43+09:00",
+      "evidenceTier": "official_primary_search_result",
+      "comparisonScope": "ferry route timetable, published fare and date/booking status",
+      "blocker": "직접 페이지 열기 실패, 좌석·예약 미확인",
+      "status": "official_search_result_only"
+    },
+    {
+      "sourceAgent": "chatgpt",
+      "sourceUrl": "https://dwship.co.kr/ko/routes/donghae-sakaiminato",
+      "originalSourceUrl": "https://dwship.co.kr/ko/routes/donghae-sakaiminato",
+      "checkedAt": "2026-12-29T21:23:43+09:00",
+      "evidenceTier": "official_primary_direct",
+      "comparisonScope": "ferry route timetable, published fare and date/booking status",
+      "blocker": "checkout·좌석 미확인, 서울-동해 이동 추가",
+      "status": "accessible_official_page_rechecked"
+    },
+    {
+      "sourceAgent": "chatgpt",
+      "sourceUrl": "https://www.daea.com/board/view/schedule?idx=36",
+      "originalSourceUrl": "https://www.daea.com/board/view/schedule?idx=36",
+      "checkedAt": "2026-12-29T21:23:43+09:00",
+      "evidenceTier": "official_primary_partial",
+      "comparisonScope": "ferry route timetable, published fare and date/booking status",
+      "blocker": "2/16 선박·방향·왕복 가격 미확정",
+      "status": "accessible_but_date_direction_unresolved"
+    },
+    {
+      "sourceAgent": "chatgpt",
+      "sourceUrl": "https://www.osakacruise.co.kr/cruiseinfo/schedule/",
+      "originalSourceUrl": "https://www.osakacruise.co.kr/cruiseinfo/schedule/",
+      "checkedAt": "2026-12-29T21:23:43+09:00",
+      "evidenceTier": "official_primary_partial",
+      "comparisonScope": "ferry route timetable, published fare and date/booking status",
+      "blocker": "기존 도크 정비기간과 3/3 재개는 재확인하지 못함",
+      "status": "accessible_but_target_period_schedule_missing"
+    },
+    {
+      "sourceAgent": "chatgpt",
+      "sourceUrl": "https://www.pukwan.co.kr/WEB/003002/webpassenger/mb002",
+      "originalSourceUrl": "https://www.pukwan.co.kr/WEB/003002/webpassenger/mb002",
+      "checkedAt": "2026-12-29T21:23:43+09:00",
+      "evidenceTier": "official_primary_url_access_failed",
+      "comparisonScope": "ferry route timetable, published fare and date/booking status",
+      "blocker": "2027년 2월 수수료 및 좌석 미확인",
+      "status": "direct_access_failed"
+    }
+  ]
 }
