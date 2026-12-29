@@ -8,33 +8,33 @@
     {
       "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-29b/ai-crosscheck.json",
       "bytes": 11901,
-      "sha256": null
+      "sha256": "3d1b39ad71ba7fcf2a6834b0b1f97f7ddf30c0c75e1db8964beb2ab6088e7933"
     },
     {
       "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-29b/cost-completeness.json",
-      "bytes": 30946,
-      "sha256": null
+      "bytes": 30945,
+      "sha256": "4b828b47a773a8f75fa99af33e73c8201f9f36ecd2d725067371e289ed7e209f"
     },
     {
       "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-29b/feasibility-matrix.json",
       "bytes": 11375,
-      "sha256": null
+      "sha256": "7a3e864b941606c6c1b4c97310cd5bd9c9abe46009ef8b9d7ae474db58867945"
     },
     {
       "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-29b/price-stage-verification.json",
-      "bytes": 7901,
-      "sha256": null
+      "bytes": 7902,
+      "sha256": "63cd043ffbce02a405589ce17d564f5f24d17a0f74ed30b9adf33e5f6bd1721b"
     },
     {
       "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-29b/report.md",
-      "bytes": 2425,
-      "sha256": null
+      "bytes": 2455,
+      "sha256": "45a6cf073b53a476f1be9baade2e001c10e77523e38fdda7611a7f88906f8036"
     }
   ],
   "fileCount": 6,
   "payloadFileCount": 5,
-  "payloadTotalBytes": 64548,
-  "totalBytes": 64548,
+  "payloadTotalBytes": 64578,
+  "totalBytes": 64578,
   "recordCounts": {
     "crosscheck": 18,
     "costComponents": 64,
@@ -42,8 +42,8 @@
     "priceStages": 11
   },
   "validation": {
-    "sha256": "not_verified; implementation failed standard test vector",
-    "jsonParse": "PASS_after_GitHub_redownload",
+    "sha256": "PASS_after_GitHub_redownload; standard SHA-256 test vectors abc and empty matched",
+    "jsonParse": "PASS_after_GitHub_redownload; JSON records match manifest recordCounts",
     "privacy": "no personal data or payment evidence",
     "ci": "not_checked"
   }
