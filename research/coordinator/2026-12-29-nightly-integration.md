@@ -80,10 +80,12 @@
 - 데이터 재적용 및 원본 해시 검증: PASS
 - JSON/manifest 재조정: 완료
 - 총괄 PR: [#62](https://github.com/taebong85/JapanMounjaroPublicData/pull/62) OPEN / mergeable 확인됨
-- 총괄 PR CI: 현재 연결된 workflow run 및 commit status 확인 결과 없음(BLOCKED, PASS 아님)
-- PublicData main 병합: 대기
+- 총괄 통합 PR: [#65](https://github.com/taebong85/JapanMounjaroPublicData/pull/65) MERGED — `b66946a0d91e9d2eb807be23b1f4620511e0e203`
+- PR CI: [Run #52662369525](https://github.com/taebong85/JapanMounjaroPublicData/actions/runs/52662369525) SUCCESS
+- PublicData main CI: [Run #52662438470](https://github.com/taebong85/JapanMounjaroPublicData/actions/runs/52662438470) SUCCESS
+- Pickle 20:00 및 GPT 23:58 제출 상태: 통합 완료로 전환. Muse 21:30는 기존 main ancestor로 중복 반영하지 않고 통합 이력 보존.
 - 앱 데이터 동기화/앱 CI: 미실행
 - APK 신규 산출: 미실행
 - 실기기 검증: BLOCKED (사용자 확인 필요)
 
-병합 전까지 팀 제출 상태는 submitted로 유지. main 병합이 성공하기 전 integrated로 표시하지 않는다.
+PR #65와 main CI가 성공했으므로 Pickle 20:00 및 GPT 23:58을 integrated로 기록. 앱 동기화·앱 CI·APK·실기기 검증은 별도 후속 단계이며 아직 완료되지 않음.

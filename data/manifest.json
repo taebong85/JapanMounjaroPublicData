@@ -4,7 +4,7 @@
   "dataset": "JapanMounjaroPublicData",
   "repository": "taebong85/JapanMounjaroPublicData",
   "branch": "main",
-  "generatedAt": "2026-12-30T11:10:03+09:00",
+  "generatedAt": "2026-12-30T11:24:28+09:00",
   "chunkRule": {
     "maxBytes": 1048576,
     "strictLessThanMaxBytes": true,
@@ -1589,10 +1589,10 @@
       ]
     },
     "latestNightlyReconciliation": {
-      "checkedAt": "2026-12-30T11:10:03+09:00",
+      "checkedAt": "2026-12-30T11:24:28+09:00",
       "surveyId": "2026-12-29-night",
-      "integrationBranch": "coordinator/nightly-2026-12-29-integration",
-      "baseMainSha": "2f86daf275c9d280d5b509223ff19a15812e1f76",
+      "integrationBranch": "coordinator/nightly-2026-12-29-integration-v2",
+      "baseMainSha": "cd5c938502345ca40543803c08087490f3f0d62b",
       "sources": {
         "pickle": {
           "pr": 54,
@@ -1631,12 +1631,26 @@
         "gptBytesSha256": "PASS 5/5 files",
         "allAddedPayloadFilesBelow1MiB": true,
         "privacy": "Pickle source automated privacyCheck pass; GPT supplement manual review; no personal/payment data",
-        "schema": "JSON and manifest counts validated; repository CI pending",
-        "appCompatibility": "existing split loader uses data/manifest; GPT supplement remains read-only research namespace"
+        "schema": "PASS; manifest and all split data files validated by GitHub Actions",
+        "appCompatibility": "existing split loader uses data/manifest; GPT supplement remains read-only research namespace",
+        "pullRequestCi": {
+          "runId": 52662369525,
+          "conclusion": "success",
+          "url": "https://github.com/taebong85/JapanMounjaroPublicData/actions/runs/52662369525"
+        },
+        "mainPushCi": {
+          "runId": 52662438470,
+          "conclusion": "success",
+          "url": "https://github.com/taebong85/JapanMounjaroPublicData/actions/runs/52662438470"
+        },
+        "appSync": "pending",
+        "appCi": "pending",
+        "apk": "pending",
+        "deviceTesting": "BLOCKED_user_confirmation_required"
       },
       "decision": "Pickle 20:00 data re-based onto latest main; Muse 21:30 retained as ancestor; GPT 23:58 PMDA safety supplement retained in isolated GPT research namespace. No unverified cost, checkout, booking, stock, prescription, or itinerary claims promoted.",
-      "integrationPr": 62,
-      "prStatus": "open",
+      "integrationPr": 65,
+      "prStatus": "merged",
       "prCreatedAt": "2026-12-30T11:08:00+09:00",
       "screenshot12FileReconciliation": {
         "matched": true,
@@ -1658,7 +1672,10 @@
           }
         ],
         "decision": "The 12 GPT files shown in the uploaded screenshot are two previously merged six-file submissions (PR #47 and PR #51). Do not duplicate them in nightly integration."
-      }
+      },
+      "integrationCommit": "b66946a0d91e9d2eb807be23b1f4620511e0e203",
+      "integrationMainSha": "b66946a0d91e9d2eb807be23b1f4620511e0e203",
+      "mergedAt": "2026-12-30T11:24:28+09:00"
     }
   },
   "freshnessSummary": {
@@ -1951,7 +1968,7 @@
   },
   "teamSubmissions": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-30T11:10:03+09:00",
+    "updatedAt": "2026-12-30T11:24:28+09:00",
     "description": "조사팀별 실제 확인 시각(checkedAt), 제출 시각(submittedAt), main 반영 시각(integratedAt)과 원본 누적 이력 건수. submissionCounts는 회차 보고 건수로 원본 이력과 중복 합산하지 않는다.",
     "agents": {
       "pickle": {
@@ -1959,12 +1976,12 @@
         "surveyId": "2026-12-29-2000",
         "checkedAt": "2026-12-29T20:35:00+09:00",
         "submittedAt": "2026-12-29T20:19:27+09:00",
-        "status": "submitted",
-        "integrationStatus": "총괄 PR #62 검토/CI 대기",
+        "status": "integrated",
+        "integrationStatus": "PublicData main 병합 완료",
         "submissionBranch": "pickle/scheduled-2026-12-29-2000",
         "submissionCommit": "a55331e72a71d0fa05fab4b4912ee144032410f1",
         "submissionPr": 54,
-        "submissionPrStatus": "open_superseded_by_coordinator_integration",
+        "submissionPrStatus": "closed_superseded_by_PR65",
         "historyCounts": {
           "researchHistory": 431,
           "priceHistory": 156,
@@ -1983,9 +2000,9 @@
           "travelScenarios": 43
         },
         "note": "2026-12-29 20:00 정기조사. 총괄 브랜치에서 최신 main 위에 10개 canonical data 파일을 재적용. 항공 검색목록·숙박 검색목록은 listing 관측이며 checkout/final price 아님. 약값/외국인 조건 변동 없음; Slim 증명서 optional 해소. 오늘 08:00 PR #61은 별도 pendingSubmission으로 보존.",
-        "integrationPr": 62,
-        "integratedAt": null,
-        "integrationCommit": null,
+        "integrationPr": 65,
+        "integratedAt": "2026-12-30T11:24:28+09:00",
+        "integrationCommit": "b66946a0d91e9d2eb807be23b1f4620511e0e203",
         "submissionHistory": [
           {
             "surveyId": "2026-12-29-2000",
@@ -2012,6 +2029,13 @@
           "submissionCommit": "c51d871f193de0a96d589416f0820b290e99190c",
           "submissionPr": 61,
           "note": "이번 12/29 야간 통합 범위에 포함하지 않음. 별도 회차로 대기."
+        },
+        "integrationMainSha": "b66946a0d91e9d2eb807be23b1f4620511e0e203",
+        "integrationCi": {
+          "prRunId": 52662369525,
+          "prConclusion": "success",
+          "mainRunId": 52662438470,
+          "mainConclusion": "success"
         }
       },
       "muse": {
@@ -2058,12 +2082,12 @@
         "surveyId": "2026-12-29-2358-safety-supplement",
         "checkedAt": "2026-12-29T23:58:24+09:00",
         "submittedAt": "2026-12-30T00:00:11+09:00",
-        "integratedAt": null,
-        "status": "submitted",
-        "integrationStatus": "총괄 PR #62 검토/CI 대기",
+        "integratedAt": "2026-12-30T11:24:28+09:00",
+        "status": "integrated",
+        "integrationStatus": "PublicData main 병합 완료",
         "submissionPr": 60,
-        "submissionPrStatus": "open_superseded_by_coordinator_integration",
-        "integrationCommit": null,
+        "submissionPrStatus": "closed_superseded_by_PR65",
+        "integrationCommit": "b66946a0d91e9d2eb807be23b1f4620511e0e203",
         "historyCounts": {
           "clinicVerifications": 63,
           "priceHistory": 38,
@@ -2125,7 +2149,14 @@
         ],
         "submissionBranch": "chatgpt/4features-v1.2-supplement-20261229a",
         "submissionCommit": "f3504e225279a96566cda2c464a1ff3cb3876521",
-        "integrationPr": 62
+        "integrationPr": 65,
+        "integrationMainSha": "b66946a0d91e9d2eb807be23b1f4620511e0e203",
+        "integrationCi": {
+          "prRunId": 52662369525,
+          "prConclusion": "success",
+          "mainRunId": 52662438470,
+          "mainConclusion": "success"
+        }
       }
     }
   },
