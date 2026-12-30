@@ -1,0 +1,320 @@
+{
+  "schemaVersion": "1.2.0",
+  "sourceAgent": "chatgpt",
+  "checkedAt": "2026-12-30T12:00:25+09:00",
+  "feature": "F2_cost_completeness",
+  "recordCount": 3,
+  "summary": {
+    "complete": 0,
+    "partial": 3,
+    "unpriced": 0
+  },
+  "records": [
+    {
+      "scenario": "A",
+      "dose": "7.5mg",
+      "pens": 12,
+      "durationMonths": 3,
+      "status": "partial",
+      "requiredCosts": [
+        {
+          "costType": "medicine",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-30T12:00:25+09:00"
+        },
+        {
+          "costType": "consultation",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-30T12:00:25+09:00"
+        },
+        {
+          "costType": "mandatoryClinicFees",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-30T12:00:25+09:00"
+        },
+        {
+          "costType": "internationalRoundTrip",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-30T12:00:25+09:00"
+        },
+        {
+          "costType": "taxFuelPortAndPaymentFees",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-30T12:00:25+09:00"
+        },
+        {
+          "costType": "requiredBaggage",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-30T12:00:25+09:00"
+        },
+        {
+          "costType": "seoulAirportOrPortTransport",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-30T12:00:25+09:00"
+        },
+        {
+          "costType": "japanLocalAndClinicPickupTransport",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-30T12:00:25+09:00"
+        },
+        {
+          "costType": "deliveryColdChainPickup",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-30T12:00:25+09:00"
+        },
+        {
+          "costType": "lodgingAndMandatoryTaxes",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-30T12:00:25+09:00"
+        }
+      ],
+      "totalAmount": null,
+      "totalCurrency": "JPY",
+      "notes": "No same-date, clinic-specific complete cost bundle freshly verified. Do not infer zero or promote to complete."
+    },
+    {
+      "scenario": "B",
+      "dose": "10mg",
+      "pens": 12,
+      "durationMonths": 3,
+      "status": "partial",
+      "requiredCosts": [
+        {
+          "costType": "medicine",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-30T12:00:25+09:00"
+        },
+        {
+          "costType": "consultation",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-30T12:00:25+09:00"
+        },
+        {
+          "costType": "mandatoryClinicFees",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-30T12:00:25+09:00"
+        },
+        {
+          "costType": "internationalRoundTrip",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-30T12:00:25+09:00"
+        },
+        {
+          "costType": "taxFuelPortAndPaymentFees",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-30T12:00:25+09:00"
+        },
+        {
+          "costType": "requiredBaggage",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-30T12:00:25+09:00"
+        },
+        {
+          "costType": "seoulAirportOrPortTransport",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-30T12:00:25+09:00"
+        },
+        {
+          "costType": "japanLocalAndClinicPickupTransport",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-30T12:00:25+09:00"
+        },
+        {
+          "costType": "deliveryColdChainPickup",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-30T12:00:25+09:00"
+        },
+        {
+          "costType": "lodgingAndMandatoryTaxes",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-30T12:00:25+09:00"
+        }
+      ],
+      "totalAmount": null,
+      "totalCurrency": "JPY",
+      "notes": "No same-date, clinic-specific complete cost bundle freshly verified. Do not infer zero or promote to complete."
+    },
+    {
+      "scenario": "C",
+      "dose": "10mg+12.5mg",
+      "pens": 12,
+      "durationMonths": 3,
+      "status": "partial",
+      "requiredCosts": [
+        {
+          "costType": "medicine",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-30T12:00:25+09:00"
+        },
+        {
+          "costType": "consultation",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-30T12:00:25+09:00"
+        },
+        {
+          "costType": "mandatoryClinicFees",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-30T12:00:25+09:00"
+        },
+        {
+          "costType": "internationalRoundTrip",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-30T12:00:25+09:00"
+        },
+        {
+          "costType": "taxFuelPortAndPaymentFees",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-30T12:00:25+09:00"
+        },
+        {
+          "costType": "requiredBaggage",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-30T12:00:25+09:00"
+        },
+        {
+          "costType": "seoulAirportOrPortTransport",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-30T12:00:25+09:00"
+        },
+        {
+          "costType": "japanLocalAndClinicPickupTransport",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-30T12:00:25+09:00"
+        },
+        {
+          "costType": "deliveryColdChainPickup",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-30T12:00:25+09:00"
+        },
+        {
+          "costType": "lodgingAndMandatoryTaxes",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-30T12:00:25+09:00"
+        }
+      ],
+      "totalAmount": null,
+      "totalCurrency": "JPY",
+      "notes": "No same-date, clinic-specific complete cost bundle freshly verified. Do not infer zero or promote to complete."
+    }
+  ]
+}

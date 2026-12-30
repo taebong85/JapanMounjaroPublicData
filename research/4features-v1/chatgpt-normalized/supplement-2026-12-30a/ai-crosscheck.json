@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "1.2.0",
+  "sourceAgent": "chatgpt",
+  "checkedAt": "2026-12-30T12:00:25+09:00",
+  "feature": "F1_ai_crosscheck",
+  "recordCount": 3,
+  "summary": {
+    "consistent": 0,
+    "conflicting": 0,
+    "single_source": 3,
+    "unverified": 0,
+    "not_checked": 0
+  },
+  "records": [
+    {
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-30T12:00:25+09:00",
+      "comparisonKey": {
+        "clinicId": null,
+        "canonicalProviderId": null,
+        "branch": null,
+        "city": null,
+        "feature": "F1",
+        "domain": "policy_or_safety",
+        "fieldName": "foreignVisitorPrescriptionScope",
+        "dose": null,
+        "pens": null,
+        "prescriptionDuration": null,
+        "consultationMode": null,
+        "pickupMode": null,
+        "travelDate": null,
+        "routeId": null,
+        "currency": null,
+        "priceBasis": null,
+        "checkedAt": "2026-12-30T12:00:25+09:00"
+      },
+      "value": {
+        "publishedDate": "2026-11-27",
+        "authority": "MHLW Minister",
+        "statement": "Foreign visitors should receive the quantity needed during their stay; prescribing excessive duration for use after return is inappropriate from a patient-safety perspective.",
+        "scope": "ministerial position, not a blanket statutory ban or clinic-specific eligibility"
+      },
+      "currency": null,
+      "status": "single_source",
+      "sourceUrl": "https://www.mhlw.go.jp/stf/kaiken/daijin/0000194708_00994.html",
+      "evidenceTier": "official_primary",
+      "notes": "Direct MHLW page opened at the matching paragraph. No numeric pen limit or named clinic acceptance is specified."
+    },
+    {
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-30T12:00:25+09:00",
+      "comparisonKey": {
+        "clinicId": null,
+        "canonicalProviderId": null,
+        "branch": null,
+        "city": null,
+        "feature": "F1",
+        "domain": "policy_or_safety",
+        "fieldName": "suspectedImproperPrescriberSupplyReview",
+        "dose": null,
+        "pens": null,
+        "prescriptionDuration": null,
+        "consultationMode": null,
+        "pickupMode": null,
+        "travelDate": null,
+        "routeId": null,
+        "currency": null,
+        "priceBasis": null,
+        "checkedAt": "2026-12-30T12:00:25+09:00"
+      },
+      "value": {
+        "publishedDate": "2026-12-01",
+        "authority": "MHLW Minister",
+        "statement": "The minister said manufacturers had begun efforts including reviewing supply to medical institutions suspected of inappropriate prescribing.",
+        "scope": "supply review for suspected facilities, not a nationwide shipment stop"
+      },
+      "currency": null,
+      "status": "single_source",
+      "sourceUrl": "https://www.mhlw.go.jp/stf/kaiken/daijin/0000194708_00997.html",
+      "evidenceTier": "official_primary",
+      "notes": "Direct MHLW paragraph at the 2026-12-01 press conference. Tanabe/Lilly joint notice dated 2026-11-09 independently describes possible supply review; no claim of nationwide suspension."
+    },
+    {
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-30T12:00:25+09:00",
+      "comparisonKey": {
+        "clinicId": null,
+        "canonicalProviderId": null,
+        "branch": null,
+        "city": null,
+        "feature": "F1",
+        "domain": "policy_or_safety",
+        "fieldName": "tirzepatideLabelRevision",
+        "dose": null,
+        "pens": null,
+        "prescriptionDuration": null,
+        "consultationMode": null,
+        "pickupMode": null,
+        "travelDate": null,
+        "routeId": null,
+        "currency": null,
+        "priceBasis": null,
+        "checkedAt": "2026-12-30T12:00:25+09:00"
+      },
+      "value": {
+        "publishedDate": "2026-12-23",
+        "revision": "PMDA package insert 2026-12, 12th edition",
+        "storage": "2–8°C",
+        "importantPrecautions": [
+          "acute kidney injury",
+          "malnutrition",
+          "ketoacidosis",
+          "Mallory-Weiss syndrome",
+          "NAION; causality not established"
+        ],
+        "seriousAdverseReactions": [
+          "severe decreased appetite",
+          "diarrhea",
+          "vomiting"
+        ]
+      },
+      "currency": null,
+      "status": "single_source",
+      "sourceUrl": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530471_2499422G1024_1_12",
+      "evidenceTier": "official_primary",
+      "notes": "PMDA PDF and Lilly web insert directly checked. Safety update does not prove clinic eligibility, price or stock; NAION causality is not established."
+    }
+  ]
+}

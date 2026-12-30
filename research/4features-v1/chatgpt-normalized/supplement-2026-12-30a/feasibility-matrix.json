@@ -1,0 +1,63 @@
+{
+  "schemaVersion": "1.2.0",
+  "sourceAgent": "chatgpt",
+  "checkedAt": "2026-12-30T12:00:25+09:00",
+  "feature": "F3_trip_feasibility",
+  "recordCount": 3,
+  "summary": {
+    "feasible": 0,
+    "conditional": 0,
+    "pending": 3,
+    "infeasible": 0
+  },
+  "records": [
+    {
+      "scenario": "A",
+      "verdict": "pending",
+      "outbound": null,
+      "return": null,
+      "clinicHours": null,
+      "appointment": null,
+      "visitorPolicy": null,
+      "prescription": null,
+      "stock": null,
+      "pickup": null,
+      "coldChain": null,
+      "checkedAt": "2026-12-30T12:00:25+09:00",
+      "sourceUrl": null,
+      "notes": "No complete dated round-trip booking, clinic slot, visitor eligibility, doctor-approved quantity, dose-specific stock, pickup and cold-chain chain verified."
+    },
+    {
+      "scenario": "B",
+      "verdict": "pending",
+      "outbound": null,
+      "return": null,
+      "clinicHours": null,
+      "appointment": null,
+      "visitorPolicy": null,
+      "prescription": null,
+      "stock": null,
+      "pickup": null,
+      "coldChain": null,
+      "checkedAt": "2026-12-30T12:00:25+09:00",
+      "sourceUrl": null,
+      "notes": "No complete dated round-trip booking, clinic slot, visitor eligibility, doctor-approved quantity, dose-specific stock, pickup and cold-chain chain verified."
+    },
+    {
+      "scenario": "C",
+      "verdict": "pending",
+      "outbound": null,
+      "return": null,
+      "clinicHours": null,
+      "appointment": null,
+      "visitorPolicy": null,
+      "prescription": null,
+      "stock": null,
+      "pickup": null,
+      "coldChain": null,
+      "checkedAt": "2026-12-30T12:00:25+09:00",
+      "sourceUrl": null,
+      "notes": "No complete dated round-trip booking, clinic slot, visitor eligibility, doctor-approved quantity, dose-specific stock, pickup and cold-chain chain verified."
+    }
+  ]
+}
