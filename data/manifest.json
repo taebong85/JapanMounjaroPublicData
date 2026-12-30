@@ -4,7 +4,7 @@
   "dataset": "JapanMounjaroPublicData",
   "repository": "taebong85/JapanMounjaroPublicData",
   "branch": "main",
-  "generatedAt": "2026-12-30T11:08:00+09:00",
+  "generatedAt": "2026-12-30T11:10:03+09:00",
   "chunkRule": {
     "maxBytes": 1048576,
     "strictLessThanMaxBytes": true,
@@ -1589,7 +1589,7 @@
       ]
     },
     "latestNightlyReconciliation": {
-      "checkedAt": "2026-12-30T10:21:00+09:00",
+      "checkedAt": "2026-12-30T11:10:03+09:00",
       "surveyId": "2026-12-29-night",
       "integrationBranch": "coordinator/nightly-2026-12-29-integration",
       "baseMainSha": "2f86daf275c9d280d5b509223ff19a15812e1f76",
@@ -1637,7 +1637,28 @@
       "decision": "Pickle 20:00 data re-based onto latest main; Muse 21:30 retained as ancestor; GPT 23:58 PMDA safety supplement retained in isolated GPT research namespace. No unverified cost, checkout, booking, stock, prescription, or itinerary claims promoted.",
       "integrationPr": 62,
       "prStatus": "open",
-      "prCreatedAt": "2026-12-30T11:08:00+09:00"
+      "prCreatedAt": "2026-12-30T11:08:00+09:00",
+      "screenshot12FileReconciliation": {
+        "matched": true,
+        "totalFiles": 12,
+        "batches": [
+          {
+            "pr": 47,
+            "branch": "chatgpt/4features-v1.2-2026-12-29a",
+            "files": 6,
+            "mergeCommit": "73c39e2b33d9d0eebded6a9c6198f9b00b210934",
+            "status": "already_in_main"
+          },
+          {
+            "pr": 51,
+            "branch": "chatgpt/4features-v1.2-2026-12-29b",
+            "files": 6,
+            "mergeCommit": "d56ee6d6576825c7064b4fe0778c04262e2fbe89",
+            "status": "already_in_main"
+          }
+        ],
+        "decision": "The 12 GPT files shown in the uploaded screenshot are two previously merged six-file submissions (PR #47 and PR #51). Do not duplicate them in nightly integration."
+      }
     }
   },
   "freshnessSummary": {
@@ -1930,7 +1951,7 @@
   },
   "teamSubmissions": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-30T11:08:00+09:00",
+    "updatedAt": "2026-12-30T11:10:03+09:00",
     "description": "조사팀별 실제 확인 시각(checkedAt), 제출 시각(submittedAt), main 반영 시각(integratedAt)과 원본 누적 이력 건수. submissionCounts는 회차 보고 건수로 원본 이력과 중복 합산하지 않는다.",
     "agents": {
       "pickle": {
@@ -2062,13 +2083,44 @@
         "note": "PMDA 2026-12-23 tirzepatide-containing GIP/GLP-1 safety-label revision. Safety/source history only; no clinic price, visitor eligibility, prescription quantity, booking, or travel-feasibility status is changed. NAION causality noted by PMDA as not established.",
         "submissionHistory": [
           {
+            "surveyId": "2026-12-29-0003-gpt-four-feature-refresh",
+            "checkedAt": "2026-12-29T00:03:54+09:00",
+            "submittedAt": "2026-12-29T00:07:03+09:00",
+            "integratedAt": "2026-12-29T07:19:52+09:00",
+            "status": "integrated",
+            "submissionBranch": "chatgpt/4features-v1.2-2026-12-29a",
+            "submissionCommit": "88408065c895e1fbc697c812c4aa4f030e835a41",
+            "submissionPr": 47,
+            "submissionPrStatus": "merged",
+            "integrationCommit": "73c39e2b33d9d0eebded6a9c6198f9b00b210934",
+            "files": 6,
+            "note": "사진에 보이는 GPT 12개 묶음 중 1차 6개 파일. 이미 PublicData main에 병합되어 중복 재적용하지 않음."
+          },
+          {
+            "surveyId": "2026-12-29-1155-gpt-four-feature-verification",
+            "checkedAt": "2026-12-29T11:55:14+09:00",
+            "submittedAt": "2026-12-29T11:56:21+09:00",
+            "integratedAt": "2026-12-29T18:07:25+09:00",
+            "status": "integrated",
+            "submissionBranch": "chatgpt/4features-v1.2-2026-12-29b",
+            "submissionCommit": "83d3b51e8c05125cb09db1ec03d3e325684181d5",
+            "submissionPr": 51,
+            "submissionPrStatus": "merged",
+            "integrationCommit": "d56ee6d6576825c7064b4fe0778c04262e2fbe89",
+            "files": 6,
+            "note": "사진에 보이는 GPT 12개 묶음 중 2차 6개 파일. 이미 PublicData main에 병합되어 중복 재적용하지 않음."
+          },
+          {
             "surveyId": "2026-12-29-2358-safety-supplement",
             "checkedAt": "2026-12-29T23:58:24+09:00",
             "submittedAt": "2026-12-30T00:00:11+09:00",
             "status": "submitted",
             "submissionBranch": "chatgpt/4features-v1.2-supplement-20261229a",
             "submissionCommit": "f3504e225279a96566cda2c464a1ff3cb3876521",
-            "submissionPr": 60
+            "submissionPr": 60,
+            "submissionPrStatus": "open_superseded_by_coordinator_integration",
+            "files": 6,
+            "note": "PMDA 안전성/출처 보완. 기존 canonical costs or trip feasibility not changed."
           }
         ],
         "submissionBranch": "chatgpt/4features-v1.2-supplement-20261229a",
