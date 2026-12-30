@@ -1,0 +1,300 @@
+{
+  "schemaVersion": "1.2.0",
+  "sourceAgent": "chatgpt",
+  "checkedAt": "2026-12-29T23:58:24+09:00",
+  "baseMainSha": "48ecd33dda19779dbba22df61922fe5447ae11b1",
+  "feature": "F2_cost_completeness",
+  "recordCount": 3,
+  "summary": {
+    "complete": 0,
+    "partial": 3,
+    "unpriced": 0
+  },
+  "records": [
+    {
+      "scenario": "A",
+      "dose": "7.5mg",
+      "pens": 12,
+      "durationMonths": 3,
+      "status": "partial",
+      "requiredCosts": [
+        {
+          "costType": "medicine",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T23:58:24+09:00"
+        },
+        {
+          "costType": "consultation",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T23:58:24+09:00"
+        },
+        {
+          "costType": "clinicMandatoryFee",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T23:58:24+09:00"
+        },
+        {
+          "costType": "internationalTransport",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T23:58:24+09:00"
+        },
+        {
+          "costType": "koreaLocalTransport",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T23:58:24+09:00"
+        },
+        {
+          "costType": "japanLocalTransport",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T23:58:24+09:00"
+        },
+        {
+          "costType": "deliveryColdChainPickup",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T23:58:24+09:00"
+        },
+        {
+          "costType": "lodging",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T23:58:24+09:00"
+        },
+        {
+          "costType": "taxAndPaymentFee",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T23:58:24+09:00"
+        }
+      ],
+      "notes": "No date/clinic-specific cost components were freshly verified in this run; preserve prior records, do not promote to complete."
+    },
+    {
+      "scenario": "B",
+      "dose": "10mg",
+      "pens": 12,
+      "durationMonths": 3,
+      "status": "partial",
+      "requiredCosts": [
+        {
+          "costType": "medicine",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T23:58:24+09:00"
+        },
+        {
+          "costType": "consultation",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T23:58:24+09:00"
+        },
+        {
+          "costType": "clinicMandatoryFee",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T23:58:24+09:00"
+        },
+        {
+          "costType": "internationalTransport",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T23:58:24+09:00"
+        },
+        {
+          "costType": "koreaLocalTransport",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T23:58:24+09:00"
+        },
+        {
+          "costType": "japanLocalTransport",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T23:58:24+09:00"
+        },
+        {
+          "costType": "deliveryColdChainPickup",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T23:58:24+09:00"
+        },
+        {
+          "costType": "lodging",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T23:58:24+09:00"
+        },
+        {
+          "costType": "taxAndPaymentFee",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T23:58:24+09:00"
+        }
+      ],
+      "notes": "No date/clinic-specific cost components were freshly verified in this run; preserve prior records, do not promote to complete."
+    },
+    {
+      "scenario": "C",
+      "dose": "10mg+12.5mg",
+      "pens": 12,
+      "durationMonths": 3,
+      "status": "partial",
+      "requiredCosts": [
+        {
+          "costType": "medicine",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T23:58:24+09:00"
+        },
+        {
+          "costType": "consultation",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T23:58:24+09:00"
+        },
+        {
+          "costType": "clinicMandatoryFee",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T23:58:24+09:00"
+        },
+        {
+          "costType": "internationalTransport",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T23:58:24+09:00"
+        },
+        {
+          "costType": "koreaLocalTransport",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T23:58:24+09:00"
+        },
+        {
+          "costType": "japanLocalTransport",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T23:58:24+09:00"
+        },
+        {
+          "costType": "deliveryColdChainPickup",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T23:58:24+09:00"
+        },
+        {
+          "costType": "lodging",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T23:58:24+09:00"
+        },
+        {
+          "costType": "taxAndPaymentFee",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_reverified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-29T23:58:24+09:00"
+        }
+      ],
+      "notes": "No official mixed C bundle price established in this run. No arithmetic blend is labelled official.",
+      "doseMix": [
+        {
+          "dose": "10mg",
+          "pens": 4,
+          "months": 1
+        },
+        {
+          "dose": "12.5mg",
+          "pens": 8,
+          "months": 2
+        }
+      ]
+    }
+  ]
+}
