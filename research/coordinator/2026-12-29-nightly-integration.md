@@ -79,7 +79,8 @@
 ## 4. 진행상태
 - 데이터 재적용 및 원본 해시 검증: PASS
 - JSON/manifest 재조정: 완료
-- 총괄 PR CI: 대기
+- 총괄 PR: [#62](https://github.com/taebong85/JapanMounjaroPublicData/pull/62) OPEN / mergeable 확인됨
+- 총괄 PR CI: 현재 연결된 workflow run 및 commit status 확인 결과 없음(BLOCKED, PASS 아님)
 - PublicData main 병합: 대기
 - 앱 데이터 동기화/앱 CI: 미실행
 - APK 신규 산출: 미실행
