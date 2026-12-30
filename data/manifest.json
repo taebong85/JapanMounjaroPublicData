@@ -4,7 +4,7 @@
   "dataset": "JapanMounjaroPublicData",
   "repository": "taebong85/JapanMounjaroPublicData",
   "branch": "main",
-  "generatedAt": "2026-12-30T13:10:28+09:00",
+  "generatedAt": "2026-12-30T14:13:37.000+09:00",
   "chunkRule": {
     "maxBytes": 1048576,
     "strictLessThanMaxBytes": true,
@@ -38,7 +38,7 @@
       "pickle": {
         "researchHistory": 431,
         "priceHistory": 156,
-        "sourceHistory": 325,
+        "sourceHistory": 327,
         "clinics": 193,
         "routes": 49,
         "sources": 49,
@@ -376,8 +376,8 @@
       "part": 1,
       "totalParts": 3,
       "recordCount": 38,
-      "bytes": 1043234,
-      "sha256": "6f241cdbd6b8ee5d0531853c1b9751ccb339c0071e039c48391a066ef85b13bf"
+      "bytes": 1044307,
+      "sha256": "90140ecda7202b2c726e68bc716db19bd1476d22df01abea96b76254937a45d6"
     },
     {
       "path": "data/clinics/part-02.json",
@@ -389,7 +389,7 @@
       "totalParts": 3,
       "recordCount": 47,
       "bytes": 1045702,
-      "sha256": "0ceac4d528e4c9704d78f4f37a2e96678567eb11b8d6e65d6ea574eba29ce16a"
+      "sha256": "224365805083236921c9020285d486848de2b1c359b3caba956abf125bc4e30e"
     },
     {
       "path": "data/clinics/part-03.json",
@@ -400,8 +400,8 @@
       "part": 3,
       "totalParts": 3,
       "recordCount": 31,
-      "bytes": 641845,
-      "sha256": "815a56342b6690a8c440fad8721eb2fcc446432546bbb081cdb3b54875e0fd73"
+      "bytes": 641634,
+      "sha256": "bf07645d53ea33136a0b42906b8574c98f5a0fa091ba4a924d9e1fc345752cad"
     },
     {
       "path": "data/freshness-summary/part-01.json",
@@ -412,8 +412,8 @@
       "part": 1,
       "totalParts": 1,
       "recordCount": 10,
-      "bytes": 45885,
-      "sha256": "799282c32faf58bf3046a1e284751639ff1b1beddb1e192bd2e4b5ec8c39afe3"
+      "bytes": 47122,
+      "sha256": "30d57892b44f4b8e3c91d7dbae15c07ccd1017a15851fc4edbd7a877b23236d1"
     },
     {
       "path": "data/muse-history/changeEvents/part-01.json",
@@ -527,8 +527,8 @@
       "part": 1,
       "totalParts": 1,
       "recordCount": 237,
-      "bytes": 179872,
-      "sha256": "38926b367356d603fbf173a6351c500fc3aebce44d280111f204ee969b97b1ec"
+      "bytes": 180038,
+      "sha256": "552984f716ceec91218db148272581b90c1f6ece3d18e6ba11938e981f66a896"
     },
     {
       "path": "data/pickle-history/clinics/part-01.json",
@@ -587,8 +587,8 @@
       "part": 1,
       "totalParts": 1,
       "recordCount": 431,
-      "bytes": 486348,
-      "sha256": "e51cf734459cec7801e7ab03f8083219281be64a860a2467f483ac2c2897ab5c"
+      "bytes": 487920,
+      "sha256": "fd437f00550ee645860100649f85149e826b3bf16c4e69606a59aa71db3df8c0"
     },
     {
       "path": "data/pickle-history/routes/part-01.json",
@@ -610,9 +610,9 @@
       "recordType": "array",
       "part": 1,
       "totalParts": 1,
-      "recordCount": 325,
-      "bytes": 182248,
-      "sha256": "c0e80027cefdcd18b962932768d46f945413fd2338755fe604c98eb43e6d9b73"
+      "recordCount": 327,
+      "bytes": 184034,
+      "sha256": "cf5cc48a663af7e450b8c157f9999895905d05096d2538f60547f605a621154d"
     },
     {
       "path": "data/pickle-history/sources/part-01.json",
@@ -666,8 +666,8 @@
       "part": 1,
       "totalParts": 1,
       "recordCount": 73,
-      "bytes": 159198,
-      "sha256": "76b180c02dd50cdf311dc36f0b7e6d8a692aa168bd8fdc5485d8584438cb51db"
+      "bytes": 159299,
+      "sha256": "df9a8b7aa176a7a4da08eeb2b2451bb093078c19723112bbb9625e63afff4312"
     },
     {
       "path": "data/transport-deals/part-01.json",
@@ -678,8 +678,8 @@
       "part": 1,
       "totalParts": 1,
       "recordCount": 40,
-      "bytes": 327757,
-      "sha256": "e279365a78acfee59e69ff98acc9a2b846874bf5cff3e35cc760eb172639b09d"
+      "bytes": 327923,
+      "sha256": "38113402a555b4e35639837bf538040e9828a88599f92587c349b9fb74c4495f"
     },
     {
       "path": "data/travel-prep/part-01.json",
@@ -690,8 +690,8 @@
       "part": 1,
       "totalParts": 1,
       "recordCount": 5,
-      "bytes": 27108,
-      "sha256": "3f0c59f3b61bb6991a2beff3188f32de3de5ca05103a4ddd0a24e9abe2b3a7fa"
+      "bytes": 27042,
+      "sha256": "0c1eca6d67fa60c4cc16cc2a3505c7d17614e5abeff7e30fa52ad16c23650460"
     },
     {
       "path": "data/travel-scenarios/part-01.json",
@@ -702,8 +702,8 @@
       "part": 1,
       "totalParts": 1,
       "recordCount": 43,
-      "bytes": 200431,
-      "sha256": "5f2a5702f06d5fc4b2a215b1942803f884bf2205d04f3969607acb55bee8c325"
+      "bytes": 200409,
+      "sha256": "5d1087dce738668286fff6fa59877c0942cf7a7dfee6a9f057a33ef869e838ba"
     },
     {
       "path": "data/unpriced-clinics/unpriced-clinics.json",
@@ -889,7 +889,7 @@
     }
   ],
   "fileCount": 59,
-  "totalBytes": 18782399,
+  "totalBytes": 18788201,
   "maxFileBytes": 1045702,
   "maxFilePath": "data/clinics/part-02.json",
   "museRecheck": {
@@ -1258,12 +1258,12 @@
     ]
   },
   "lastCheck": {
-    "checkId": "2026-12-29-2000-regular",
-    "checkedAt": "2026-12-29T20:35:00+09:00",
+    "checkId": "2026-12-30-morning",
+    "checkedAt": "2026-12-30T08:35:00+09:00",
     "fxJpyKrw100": 821.7,
-    "branch": "pickle/scheduled-2026-12-29-2000",
-    "baseMain": "2f86daf275c9d280d5b509223ff19a15812e1f76 (2026-12-30 09:33 KST 최신 main; Muse 2026-12-29 21:30 및 2026-12-30 09:30 이력 보존, GPT 2026-12-29 23:58 보완 원본 별도 보존)",
-    "note": "2026-12-29 20:09~20:35 KST 20:00 정기조사(지침 v1.0·v1.1·6features v1.0·4features v1.0 유지). ① 환율 100엔=821.70원(12/29 새 고시 게시, 전일 12/28 824.50원 대비 −2.80원, 1KOOK 기준일시 20:07:33·다하셈·checks.kr 동일). ② 병원 11곳 공식 재확인(바바·그날·슬림·LPC 텐진·베르베레 나고야·밀 오사카·CKK·마루고토·こよみ·에크루 교토·다키모토 교토) — A/B/C 가격·외국인 정책 변동 0. 슬림클리닉 /guide/ 페이지 2026-12-29 갱신: 처방 증명서 \"모든 분 필수\" → \"선택 사항(발급 권장)\"으로 변경, 예약 페이지(\"희망 시\")와 일치 → certificate.policy conflicting→optional 해소(기본 최저가 증명서 미포함 유지). 예약 페이지에 대마도점(TBクリニック, 1/4·5 프리오픈·1/19 정식 오픈) 배너 추가, 리뷰 890+. 그날 X 타임라인 미조회 → 12/25 재고 유지. ③ 항공 11건 트립닷컴 목록 재조회(변동 11건) — 당일치기 최저 조합 Peach 07:30+Air Busan 18:00 ₩270,900(−600 유지), Peach 18:10 조합 ₩278,700(−1,000), Peach 10:35 ₩282,900(−1,000), 1박 ₩269,300(+2,900), ICN↔FUK Jeju 06:30 ₩325,600(+32,400)·Jin Air 06:55 ₩330,800(+24,600)·Trinity 14:45 ₩309,200(−2,100), ICN↔NGO ₩258,100(−1,600), GMP↔KIX 3/3 ₩333,200(+9,500)·1박 ₩302,900(−3,200), GMP↔NGO ₩273,500(+1,500). ④ 선박 변동 0(부관훼리 2월·3월 얼리버드 진행중·2월 유류할증료 미공지, 팬스타 종료일 불일치 유지). 진에어 공식 페이지 HTTP 403 유지. ⑤ 숙박: 3/2→3/3 호텔 그레서리 오사카 남바 재조회 성공 — 더블룸 ₩110,302(−₩736, 무료 취소 2/28 23:59 전, 객실 냉장고 명시·보관 적합성 미확인). 4개 도시 12곳은 08:00/12/28 값 유지. ⑥ 6대 기능 v1.0: freshness 7개 영역 갱신·재고/당일수령/현지교통 보존, travel-scenarios 11건+composite 동기(43 유지), changeEvents 225→237(+12: CE-20261229-013~024), researchHistory 423→431(+8: RH-0422~0429), sourceHistory 325 유지, priceHistory 156 유지. ⑦ 보존: clinics 218·routes 73·transportDeals 40·travelPrep 5·freshness 10·scenarios 43·Muse·GPT·4features 변경 0, 삭제 0. ⑧ 순위(환율 821.70·오늘 항공·당일치기 0박·국내이동 ₩12,600): A ①그날 클리닉 ₩979,809 ②바바 토털케어 ₩989,972 ③베르베레 ₩1,022,391 ④밀 ₩1,022,537 ⑤LPC 텐진 ₩1,065,569 — A 최저 후보 1위 변경(바바→그날, 알림 기준 충족). B ①바바 ₩1,137,878 ②그날 ₩1,177,017 ③LPC 텐진 ₩1,213,475 ④슬림 ₩1,243,574 ⑤다키모토 ₩1,262,145 · C ①바바 ₩1,236,482 ②다키모토 ₩1,410,051 ③mirai ₩1,451,357.",
+    "branch": "pickle/scheduled-2026-12-30-0800",
+    "baseMain": "48ecd33dda19779dbba22df61922fe5447ae11b1 (2026-12-29 22:23 통합 커밋 48ecd33 — PR #57 Pickle 4features 데이터 보강·#56 Muse·#58 GPT 감사·#59 총괄 F2 비용 반영 이후 최신 main 2026-12-30 08:03 확인; 그 위에 작업 브랜치로 제출, main 직접 push·force push 없음. 열린 PR #1·#3·#37(ChatGPT/GPT)·#54(Pickle 12/29 20:00)·#55(총괄 지시서)·#60(GPT)은 건드리지 않음)",
+    "note": "Pickle 오전 제출분을 최신 main의 Muse 13:08 재업로드 및 GPT #68과 보존 통합. 검색 운임은 최종 결제금액이 아님.",
     "previousCheckId": "2026-12-29-0800-regular",
     "previousCheckedAt": "2026-12-29T08:30:00+09:00",
     "changedFiles": [
@@ -1274,6 +1274,7 @@
       "data/manifest.json",
       "data/pickle-history/changeEvents/part-01.json",
       "data/pickle-history/researchHistory/part-01.json",
+      "data/pickle-history/sourceHistory/part-01.json",
       "data/routes/part-01.json",
       "data/transport-deals/part-01.json",
       "data/travel-prep/part-01.json",
@@ -1282,12 +1283,12 @@
     "counts": {
       "pickleResearchHistory": 431,
       "picklePriceHistory": 156,
-      "pickleSourceHistory": 325,
+      "pickleSourceHistory": 327,
       "pickleChangeEvents": 237,
-      "museResearchHistory": 417,
-      "musePriceHistory": 413,
-      "museSourceHistory": 31,
-      "museChangeEvents": 36,
+      "museResearchHistory": 432,
+      "musePriceHistory": 428,
+      "museSourceHistory": 32,
+      "museChangeEvents": 38,
       "chatgpt": [
         63,
         38,
@@ -1303,10 +1304,10 @@
       "clinicReplyRules": 14
     },
     "museHistoryCounts": {
-      "researchHistory": 417,
-      "priceHistory": 413,
-      "sourceHistory": 31,
-      "changeEvents": 36
+      "researchHistory": 432,
+      "priceHistory": 428,
+      "sourceHistory": 32,
+      "changeEvents": 38
     },
     "chatgptHistoryCounts": {
       "clinicVerifications": 63,
@@ -1320,24 +1321,23 @@
     "feature6": {
       "changeEventsAppended": 12,
       "appendedEventIds": [
-        "CE-20261229-013",
-        "CE-20261229-014",
-        "CE-20261229-015",
-        "CE-20261229-016",
-        "CE-20261229-017",
-        "CE-20261229-018",
-        "CE-20261229-019",
-        "CE-20261229-020",
-        "CE-20261229-021",
-        "CE-20261229-022",
-        "CE-20261229-023",
-        "CE-20261229-024"
+        "CE-20261230-001",
+        "CE-20261230-002",
+        "CE-20261230-003",
+        "CE-20261230-004",
+        "CE-20261230-005",
+        "CE-20261230-006",
+        "CE-20261230-007",
+        "CE-20261230-008",
+        "CE-20261230-009",
+        "CE-20261230-010",
+        "CE-20261230-011",
+        "CE-20261230-012"
       ],
       "dedupePolicy": "feature6Policy 참조",
       "baseline": "기존 225건 + 이번 12건"
     },
-    "originalResearchBaseMain": "f40b912ea57e7f29c2a2204ff144a0a903eb71da (original Pickle 20:00 KST research baseline)",
-    "integrationNote": "총괄 야간 통합 브랜치: Pickle 20:00 canonical data 10 files를 최신 main 위에 재적용. Muse 21:30는 기존 main 이력에 이미 포함되어 재복사하지 않음. GPT 23:58 PMDA 안전성 보완은 GPT 전용 research namespace에만 원본 보존. 가격·예약·실결제·원정 가능성의 canonical 판정은 이 보완자료만으로 변경하지 않음."
+    "originalResearchBaseMain": "f40b912ea57e7f29c2a2204ff144a0a903eb71da (original Pickle 20:00 KST research baseline)"
   },
   "chinaRemoval": {
     "appliedAt": "2026-12-25T08:04:01+09:00",
@@ -1397,7 +1397,7 @@
     "pickleHistoryCounts": {
       "researchHistory": 431,
       "priceHistory": 156,
-      "sourceHistory": 325,
+      "sourceHistory": 327,
       "changeEvents": 237
     },
     "museHistoryCounts": {
@@ -1491,8 +1491,8 @@
     "file": "data/transport-deals/part-01.json",
     "collection": "transportDeals",
     "recordCount": 40,
-    "bytes": 327757,
-    "sha256": "e279365a78acfee59e69ff98acc9a2b846874bf5cff3e35cc760eb172639b09d",
+    "bytes": 327923,
+    "sha256": "38113402a555b4e35639837bf538040e9828a88599f92587c349b9fb74c4495f",
     "window": {
       "from": "2027-02-15",
       "to": "2027-03-03",
@@ -1522,7 +1522,7 @@
       "RH-0354",
       "RH-0355"
     ],
-    "latestRecheckCheckedAt": "2026-12-29T20:13:50+09:00",
+    "latestRecheckCheckedAt": "2026-12-30T08:12:25+09:00",
     "metadataCorrection": {
       "correctedAt": "2026-12-27T18:20:13+09:00",
       "previousBlock": {
@@ -1534,7 +1534,7 @@
     },
     "latestCandidateCheckedAt": "2026-12-28T10:56:02+09:00"
   },
-  "reportedGeneratedAt": "2026-12-30T13:10:28+09:00",
+  "reportedGeneratedAt": "2026-12-30T14:13:37.000+09:00",
   "generatedAtPrecision": "second",
   "timestampPolicy": "When an exported clock time is later than the system-verified current time, preserve the originally reported value in reported* and retain only the verified calendar date. Exact times are asserted only when independently checked during this review.",
   "lastCorrection": {
@@ -1571,8 +1571,8 @@
     "file": "data/travel-prep/part-01.json",
     "collection": "travelPrep",
     "recordCount": 5,
-    "bytes": 27108,
-    "sha256": "3f0c59f3b61bb6991a2beff3188f32de3de5ca05103a4ddd0a24e9abe2b3a7fa",
+    "bytes": 27042,
+    "sha256": "0c1eca6d67fa60c4cc16cc2a3505c7d17614e5abeff7e30fa52ad16c23650460",
     "checkedAt": "2026-12-29T20:19:00+09:00",
     "note": "v1.1 냉장 운송·여행 준비 공식 조사(제조사 보관·항공사 기내 반입·한국/일본 세관·후생노동성). 미확인 항목은 각 레코드 unverified[]에 명시."
   },
@@ -1751,17 +1751,48 @@
       "integrationCommit": "b66946a0d91e9d2eb807be23b1f4620511e0e203",
       "integrationMainSha": "b66946a0d91e9d2eb807be23b1f4620511e0e203",
       "mergedAt": "2026-12-30T11:24:28+09:00"
+    },
+    "latestMorningReconciliation": {
+      "checkedAt": "2026-12-30T14:13:37.000+09:00",
+      "surveyId": "2026-12-30-morning",
+      "sources": {
+        "pickle": {
+          "pr": 61,
+          "commit": "c51d871f193de0a96d589416f0820b290e99190c",
+          "checkedAt": "2026-12-30T08:35:00+09:00",
+          "submittedAt": "2026-12-30T08:24:04+09:00"
+        },
+        "muse": {
+          "commit": "2f86daf275c9d280d5b509223ff19a15812e1f76",
+          "reuploadCommit": "1ce792c1ba11221be85735f61eb5b3f162841898",
+          "checkedAt": "2026-12-30T09:26:00+09:00",
+          "submittedAt": "2026-12-30T09:30:00+09:00",
+          "reuploadCheckedAt": "2026-12-30T13:08:00+09:00"
+        },
+        "chatgpt": {
+          "pr": 68,
+          "commit": "44005410f595a52522b2e6d14c1492a14fa479dd",
+          "checkedAt": "2026-12-30T12:00:25+09:00"
+        }
+      },
+      "validation": {
+        "pickleSourceFiles": "11 canonical files reapplied from original Pickle PR; source branch and archive preserved",
+        "muse": "09:30 original and 13:08 reupload already present on main; no duplicate append",
+        "gpt": "PR #68 merged; isolated GPT research namespace preserved",
+        "manifest": "reconciled from current main Muse entries plus Pickle canonical entries; fileCount=59, totalBytes=18788201, maxFileBytes=1045702; CI retry pending",
+        "status": "PR_CI_RETRY_PENDING"
+      }
     }
   },
   "freshnessSummary": {
     "file": "data/freshness-summary/part-01.json",
     "collection": "freshnessSummary",
     "recordCount": 10,
-    "bytes": 45885,
-    "sha256": "799282c32faf58bf3046a1e284751639ff1b1beddb1e192bd2e4b5ec8c39afe3",
-    "generatedAt": "2026-12-29T20:35:00+09:00",
+    "bytes": 47122,
+    "sha256": "30d57892b44f4b8e3c91d7dbae15c07ccd1017a15851fc4edbd7a877b23236d1",
+    "generatedAt": "2026-12-30T08:35:00+09:00",
     "mergedAt": null,
-    "checkedAt": "2026-12-29T20:19:00+09:00",
+    "checkedAt": "2026-12-27T18:03:30+09:00",
     "checkedAtNote": "10개 영역 checkedAt 중 최신값(2026-12-29 20:19 부관훼리 홈). 이번 회차 갱신 7개 영역(약값·외국인 진료·예약·항공·선박·숙박·환율), 재고는 X 미조회로 12/25 유지, 당일수령·현지교통은 12/27 15:44 보존. generatedAt과 혼용하지 않음.",
     "domains": [
       "병원 약값 및 진찰료",
@@ -1781,9 +1812,9 @@
     "file": "data/travel-scenarios/part-01.json",
     "collection": "travelScenarios",
     "recordCount": 43,
-    "bytes": 200431,
-    "sha256": "5f2a5702f06d5fc4b2a215b1942803f884bf2205d04f3969607acb55bee8c325",
-    "generatedAt": "2026-12-29T20:35:00+09:00",
+    "bytes": 200409,
+    "sha256": "5d1087dce738668286fff6fa59877c0942cf7a7dfee6a9f057a33ef869e838ba",
+    "generatedAt": "2026-12-30T08:35:00+09:00",
     "mergedAt": null,
     "window": {
       "from": "2027-02-15",
@@ -2043,27 +2074,24 @@
   },
   "teamSubmissions": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-30T11:30:28+09:00",
+    "updatedAt": "2026-12-30T14:13:37.000+09:00",
     "description": "조사팀별 실제 확인 시각(checkedAt), 제출 시각(submittedAt), main 반영 시각(integratedAt)과 원본 누적 이력 건수. submissionCounts는 회차 보고 건수로 원본 이력과 중복 합산하지 않는다.",
     "agents": {
       "pickle": {
         "label": "Pickle · 피클",
-        "surveyId": "2026-12-29-2000",
-        "checkedAt": "2026-12-29T20:35:00+09:00",
-        "submittedAt": "2026-12-29T20:19:27+09:00",
-        "status": "integrated",
-        "integrationStatus": "PublicData main 병합 완료",
-        "submissionBranch": "pickle/scheduled-2026-12-29-2000",
-        "submissionCommit": "a55331e72a71d0fa05fab4b4912ee144032410f1",
-        "submissionPr": 54,
-        "submissionPrStatus": "closed_superseded_by_PR65",
+        "surveyId": "2026-12-30-morning",
+        "checkedAt": "2026-12-30T08:35:00+09:00",
+        "submittedAt": "2026-12-30T08:24:04+09:00",
+        "status": "submitted",
+        "integrationStatus": "총괄 통합 PR #69 CI 오류 수정·재검증 중",
+        "submissionBranch": "pickle/scheduled-2026-12-30-0800",
+        "submissionCommit": "c51d871f193de0a96d589416f0820b290e99190c",
+        "submissionPr": 61,
+        "submissionPrStatus": "superseded_by_coordinator_integration",
         "historyCounts": {
           "researchHistory": 431,
           "priceHistory": 156,
-          "sourceHistory": 325,
-          "clinics": 193,
-          "routes": 49,
-          "sources": 49,
+          "sourceHistory": 327,
           "changeEvents": 237
         },
         "submissionCounts": {
@@ -2074,10 +2102,10 @@
           "hotelCandidates": 12,
           "travelScenarios": 43
         },
-        "note": "2026-12-29 20:00 정기조사. 총괄 브랜치에서 최신 main 위에 10개 canonical data 파일을 재적용. 항공 검색목록·숙박 검색목록은 listing 관측이며 checkout/final price 아님. 약값/외국인 조건 변동 없음; Slim 증명서 optional 해소. 오늘 08:00 PR #61은 별도 pendingSubmission으로 보존.",
-        "integrationPr": 65,
-        "integratedAt": "2026-12-30T11:24:28+09:00",
-        "integrationCommit": "b66946a0d91e9d2eb807be23b1f4620511e0e203",
+        "note": "2026-12-30 오전 정기조사. 원본 PR #61/commit c51d871f를 보존하고 11개 canonical data 파일을 총괄 통합 브랜치에 재적용. Muse 09:30 원본 및 13:08 재업로드, GPT PR #68 병합분을 최신 main 기준으로 보존. 검색목록 운임·숙박은 listing 관측이며 최종 결제/실지출 아님.",
+        "integrationPr": 69,
+        "integratedAt": null,
+        "integrationCommit": null,
         "submissionHistory": [
           {
             "surveyId": "2026-12-29-2000",
@@ -2103,33 +2131,27 @@
           "submissionBranch": "pickle/scheduled-2026-12-30-0800",
           "submissionCommit": "c51d871f193de0a96d589416f0820b290e99190c",
           "submissionPr": 61,
-          "note": "이번 12/29 야간 통합 범위에 포함하지 않음. 별도 회차로 대기."
+          "note": "2026-12-30 오전 회차 제출 완료. 총괄 PR #69에서 최신 main 기준 통합 검증 중."
         },
-        "integrationMainSha": "b66946a0d91e9d2eb807be23b1f4620511e0e203",
-        "integrationCi": {
-          "prRunId": 52662369525,
-          "prConclusion": "success",
-          "mainRunId": 52662438470,
-          "mainConclusion": "success"
-        }
+        "integrationMainSha": null,
+        "integrationCi": null,
+        "integrationBranch": "coordinator/integrate-2026-12-30-morning-v1"
       },
       "muse": {
         "label": "Muse · 뮤즈",
-        "surveyId": "2026-12-30-0930",
+        "surveyId": "2026-12-30-morning",
         "checkedAt": "2026-12-30T09:26:00+09:00",
         "submittedAt": "2026-12-30T09:30:00+09:00",
         "integratedAt": "2026-12-30T09:33:33+09:00",
         "status": "integrated",
-        "integrationStatus": "main 직접 게시",
+        "integrationStatus": "09:30 원본 및 13:08 재업로드가 PublicData main에 반영됨; 통합 브랜치에서 중복 append 안 함",
         "submissionCommit": "2f86daf275c9d280d5b509223ff19a15812e1f76",
         "integrationCommit": "2f86daf275c9d280d5b509223ff19a15812e1f76",
         "historyCounts": {
-          "researchHistory": 417,
-          "priceHistory": 413,
-          "sourceHistory": 31,
-          "clinics": 36,
-          "routes": 21,
-          "changeEvents": 36
+          "researchHistory": 432,
+          "priceHistory": 428,
+          "sourceHistory": 32,
+          "changeEvents": 38
         },
         "note": "Muse 2026-12-30 09:30도 현재 main에 직접 게시되어 최신 상태로 표시. 2026-12-29 21:30 기록은 submissionHistory에 보존.",
         "submissionHistory": [
@@ -2150,19 +2172,21 @@
           "sourceHistoryAppended": 1,
           "changeEventsAppended": 2,
           "fxJpyKrwPer100": 818.39
-        }
+        },
+        "reuploadCommit": "1ce792c1ba11221be85735f61eb5b3f162841898",
+        "reuploadCheckedAt": "2026-12-30T13:08:00+09:00"
       },
       "chatgpt": {
         "label": "GPT · 독립 조사",
-        "surveyId": "2026-12-29-2358-safety-supplement",
-        "checkedAt": "2026-12-29T23:58:24+09:00",
-        "submittedAt": "2026-12-30T00:00:11+09:00",
-        "integratedAt": "2026-12-30T11:24:28+09:00",
+        "surveyId": "2026-12-30-morning",
+        "checkedAt": "2026-12-30T12:00:25+09:00",
+        "submittedAt": "2026-12-30T12:01:34.000+09:00",
+        "integratedAt": "2026-12-30T13:35:52.000+09:00",
         "status": "integrated",
-        "integrationStatus": "PublicData main 병합 완료",
-        "submissionPr": 60,
-        "submissionPrStatus": "closed_superseded_by_PR65",
-        "integrationCommit": "b66946a0d91e9d2eb807be23b1f4620511e0e203",
+        "integrationStatus": "GPT 전용 namespace PR #68 main 병합 완료",
+        "submissionPr": 68,
+        "submissionPrStatus": "merged",
+        "integrationCommit": "222bd9c618f0048534cbece933062e7df41b8b2c",
         "historyCounts": {
           "clinicVerifications": 63,
           "priceHistory": 38,
@@ -2173,7 +2197,7 @@
           "featureSupportSnapshots": 6
         },
         "submissionCounts": {
-          "f1Observations": 1,
+          "f1Observations": 3,
           "f2Scenarios": 3,
           "f2CostCompletenessRows": 3,
           "f3Scenarios": 3,
@@ -2220,12 +2244,25 @@
             "submissionPrStatus": "open_superseded_by_coordinator_integration",
             "files": 6,
             "note": "PMDA 안전성/출처 보완. 기존 canonical costs or trip feasibility not changed."
+          },
+          {
+            "surveyId": "2026-12-30-morning",
+            "checkedAt": "2026-12-30T12:00:25+09:00",
+            "submittedAt": "2026-12-30T12:01:34.000+09:00",
+            "integratedAt": "2026-12-30T13:35:52.000+09:00",
+            "status": "integrated",
+            "submissionBranch": "chatgpt/4features-v1.2-supplement-20261230a",
+            "submissionCommit": "44005410f595a52522b2e6d14c1492a14fa479dd",
+            "submissionPr": 68,
+            "submissionPrStatus": "merged",
+            "integrationCommit": "222bd9c618f0048534cbece933062e7df41b8b2c",
+            "files": 6
           }
         ],
-        "submissionBranch": "chatgpt/4features-v1.2-supplement-20261229a",
-        "submissionCommit": "f3504e225279a96566cda2c464a1ff3cb3876521",
-        "integrationPr": 65,
-        "integrationMainSha": "b66946a0d91e9d2eb807be23b1f4620511e0e203",
+        "submissionBranch": "chatgpt/4features-v1.2-supplement-20261230a",
+        "submissionCommit": "44005410f595a52522b2e6d14c1492a14fa479dd",
+        "integrationPr": 68,
+        "integrationMainSha": "222bd9c618f0048534cbece933062e7df41b8b2c",
         "integrationCi": {
           "prRunId": 52662369525,
           "prConclusion": "success",
