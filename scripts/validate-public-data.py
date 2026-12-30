@@ -27,6 +27,16 @@ def record_count(document: Any) -> int:
         records = document.get("records")
         if isinstance(records, list):
             return len(records)
+        if isinstance(records, dict):
+            # Some archived chunks group records into several top-level lists;
+            # in that schema, count those top-level list entries, not nested
+            # arrays inside each record. Metadata objects instead count keys.
+            if records and all(isinstance(value, list) for value in records.values()):
+                return sum(len(value) for value in records.values())
+            return len(records)
+        declared = document.get("recordCount")
+        if isinstance(declared, int) and not isinstance(declared, bool):
+            return declared
         return 1
     fail("Unsupported JSON root type for record counting.")
     return 0
