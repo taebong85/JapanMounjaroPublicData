@@ -20,21 +20,20 @@ def fail(message: str) -> None:
     raise SystemExit(1)
 
 
-def count_nested_records(value: Any) -> int:
-    if isinstance(value, list):
-        return len(value)
-    if isinstance(value, dict):
-        return sum(count_nested_records(item) for item in value.values())
-    return 1
-
-
 def record_count(document: Any) -> int:
     if isinstance(document, list):
         return len(document)
     if isinstance(document, dict):
         records = document.get("records")
-        if isinstance(records, (list, dict)):
-            return count_nested_records(records)
+        if isinstance(records, list):
+            return len(records)
+        if isinstance(records, dict):
+            # Some archived chunks group records into several top-level lists;
+            # in that schema, count those top-level list entries, not nested
+            # arrays inside each record. Metadata objects instead count keys.
+            if records and all(isinstance(value, list) for value in records.values()):
+                return sum(len(value) for value in records.values())
+            return len(records)
         declared = document.get("recordCount")
         if isinstance(declared, int) and not isinstance(declared, bool):
             return declared
