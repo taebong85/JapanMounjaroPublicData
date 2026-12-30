@@ -4,7 +4,7 @@
   "dataset": "JapanMounjaroPublicData",
   "repository": "taebong85/JapanMounjaroPublicData",
   "branch": "main",
-  "generatedAt": "2026-12-30T10:21:00+09:00",
+  "generatedAt": "2026-12-30T11:08:00+09:00",
   "chunkRule": {
     "maxBytes": 1048576,
     "strictLessThanMaxBytes": true,
@@ -1634,7 +1634,10 @@
         "schema": "JSON and manifest counts validated; repository CI pending",
         "appCompatibility": "existing split loader uses data/manifest; GPT supplement remains read-only research namespace"
       },
-      "decision": "Pickle 20:00 data re-based onto latest main; Muse 21:30 retained as ancestor; GPT 23:58 PMDA safety supplement retained in isolated GPT research namespace. No unverified cost, checkout, booking, stock, prescription, or itinerary claims promoted."
+      "decision": "Pickle 20:00 data re-based onto latest main; Muse 21:30 retained as ancestor; GPT 23:58 PMDA safety supplement retained in isolated GPT research namespace. No unverified cost, checkout, booking, stock, prescription, or itinerary claims promoted.",
+      "integrationPr": 62,
+      "prStatus": "open",
+      "prCreatedAt": "2026-12-30T11:08:00+09:00"
     }
   },
   "freshnessSummary": {
@@ -1927,7 +1930,7 @@
   },
   "teamSubmissions": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-30T10:21:00+09:00",
+    "updatedAt": "2026-12-30T11:08:00+09:00",
     "description": "조사팀별 실제 확인 시각(checkedAt), 제출 시각(submittedAt), main 반영 시각(integratedAt)과 원본 누적 이력 건수. submissionCounts는 회차 보고 건수로 원본 이력과 중복 합산하지 않는다.",
     "agents": {
       "pickle": {
@@ -1936,7 +1939,7 @@
         "checkedAt": "2026-12-29T20:35:00+09:00",
         "submittedAt": "2026-12-29T20:19:27+09:00",
         "status": "submitted",
-        "integrationStatus": "총괄 통합 PR 검토 대기",
+        "integrationStatus": "총괄 PR #62 검토/CI 대기",
         "submissionBranch": "pickle/scheduled-2026-12-29-2000",
         "submissionCommit": "a55331e72a71d0fa05fab4b4912ee144032410f1",
         "submissionPr": 54,
@@ -1959,7 +1962,7 @@
           "travelScenarios": 43
         },
         "note": "2026-12-29 20:00 정기조사. 총괄 브랜치에서 최신 main 위에 10개 canonical data 파일을 재적용. 항공 검색목록·숙박 검색목록은 listing 관측이며 checkout/final price 아님. 약값/외국인 조건 변동 없음; Slim 증명서 optional 해소. 오늘 08:00 PR #61은 별도 pendingSubmission으로 보존.",
-        "integrationPr": null,
+        "integrationPr": 62,
         "integratedAt": null,
         "integrationCommit": null,
         "submissionHistory": [
@@ -2036,7 +2039,7 @@
         "submittedAt": "2026-12-30T00:00:11+09:00",
         "integratedAt": null,
         "status": "submitted",
-        "integrationStatus": "총괄 통합 PR 검토 대기",
+        "integrationStatus": "총괄 PR #62 검토/CI 대기",
         "submissionPr": 60,
         "submissionPrStatus": "open_superseded_by_coordinator_integration",
         "integrationCommit": null,
@@ -2070,7 +2073,7 @@
         ],
         "submissionBranch": "chatgpt/4features-v1.2-supplement-20261229a",
         "submissionCommit": "f3504e225279a96566cda2c464a1ff3cb3876521",
-        "integrationPr": null
+        "integrationPr": 62
       }
     }
   },
