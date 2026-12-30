@@ -4,7 +4,7 @@
   "dataset": "JapanMounjaroPublicData",
   "repository": "taebong85/JapanMounjaroPublicData",
   "branch": "main",
-  "generatedAt": "2026-12-30T11:30:28+09:00",
+  "generatedAt": "2026-12-30T13:10:28+09:00",
   "chunkRule": {
     "maxBytes": 1048576,
     "strictLessThanMaxBytes": true,
@@ -45,18 +45,18 @@
         "changeEvents": 237
       },
       "muse": {
-        "researchHistory": 417,
-        "priceHistory": 413,
-        "sourceHistory": 31,
+        "researchHistory": 432,
+        "priceHistory": 428,
+        "sourceHistory": 32,
         "clinics": 36,
         "routes": 21,
-        "changeEvents": 36
+        "changeEvents": 38
       },
       "topLevelMuseMirror": {
-        "researchHistory": 417,
-        "priceHistory": 413,
-        "sourceHistory": 31,
-        "changeEvents": 36
+        "researchHistory": 432,
+        "priceHistory": 428,
+        "sourceHistory": 32,
+        "changeEvents": 38
       },
       "chatgpt": {
         "clinicVerifications": 63,
@@ -128,7 +128,8 @@
       "data/muse-history/routes/part-01.json",
       "data/muse-history/sourceHistory/part-01.json",
       "data/muse-history/changeEvents/part-01.json",
-      "data/muse-history/researchHistory/part-02.json"
+      "data/muse-history/researchHistory/part-02.json",
+      "data/muse-history/researchHistory/part-03.json"
     ],
     "archive": [
       "data/archive/chatgpt/part-01.json",
@@ -422,9 +423,9 @@
       "recordType": "array",
       "part": 1,
       "totalParts": 1,
-      "recordCount": 36,
-      "bytes": 25213,
-      "sha256": "46e6cb87c7bd52cb94190afd0bad445bd068204deca6c469e5c3d8bd91057b69",
+      "recordCount": 38,
+      "bytes": 26736,
+      "sha256": "5b8fe37dd032fb0c29f4ab18ef479026ec97af768f2d0da5a082d9a5b923f450",
       "note": "Muse 전용 append-only changeEvents (v1.1 신설)."
     },
     {
@@ -459,9 +460,9 @@
       "recordType": "array",
       "part": 1,
       "totalParts": 1,
-      "recordCount": 413,
-      "bytes": 608619,
-      "sha256": "47a5a7d055648cadcc991d9f15c80050eae9248ed4eca9daefe50aae3cc9d717",
+      "recordCount": 428,
+      "bytes": 688534,
+      "sha256": "71f07e7f9a363cb1fccc3863bf9efcf69b795f3d59325fa6e32cb1ed5aa0af07",
       "mirrors": [
         {
           "sourcePath": "priceHistory"
@@ -476,10 +477,10 @@
       "sourcePath": "archive.muse.researchHistory",
       "recordType": "array",
       "part": 1,
-      "totalParts": 2,
+      "totalParts": 3,
       "recordCount": 354,
       "bytes": 1040641,
-      "sha256": "1e44e9dc8042a8e3db0b57e4228828da0679bb4819a0c283c6c986754027597c",
+      "sha256": "61a958d25b9d85c946aae6bb116cc9c12ef50a24ea1d9bdafaab7f0c78a94470",
       "mirrors": [
         {
           "sourcePath": "researchHistory"
@@ -507,9 +508,9 @@
       "recordType": "array",
       "part": 1,
       "totalParts": 1,
-      "recordCount": 31,
-      "bytes": 55404,
-      "sha256": "59be2da36bab0f9aa5239b1dab25c8cfffddb833d94ebf4d8248bfdf67d32fd3",
+      "recordCount": 32,
+      "bytes": 57170,
+      "sha256": "69dc05fd313470408407d6d81eb45b5b749fc73014f55f8cb85a627c51b3f761",
       "mirrors": [
         {
           "sourcePath": "sourceHistory"
@@ -633,9 +634,9 @@
       "recordType": "array",
       "part": 1,
       "totalParts": 1,
-      "recordCount": 413,
-      "bytes": 608620,
-      "sha256": "adc518652779e74f3fe2b30a22129f56f55776a22995884cfea662f016eacda2",
+      "recordCount": 428,
+      "bytes": 688535,
+      "sha256": "76fb5901a654f4b5073bbeb47a85773c7d7d963545358d79f9988447f6a30807",
       "mirrors": [
         {
           "sourcePath": "archive.muse.priceHistory",
@@ -724,10 +725,10 @@
       "sourcePath": "archive.muse.researchHistory",
       "recordType": "array",
       "part": 2,
-      "totalParts": 2,
-      "recordCount": 63,
-      "bytes": 864590,
-      "sha256": "4348d79c336ebc22e09212367ba95dd2247882d8b4469e2e4a0e4328230bca56",
+      "totalParts": 3,
+      "recordCount": 39,
+      "bytes": 534873,
+      "sha256": "928e666017f8f4eced349d2fef8079b91a60a56b99b2ca9d2eed668302dc8757",
       "note": "Muse researchHistory part-02 (1MiB split 2026-12-28 09:30)."
     },
     {
@@ -872,10 +873,23 @@
       "recordCount": 16,
       "bytes": 17853,
       "sha256": "0d36585d83236ca95092d776a11412c62bf7aee8a7635a6bdd590a2b2bfbbcaf"
+    },
+    {
+      "path": "data/muse-history/researchHistory/part-03.json",
+      "collection": "muse.researchHistory",
+      "datasetId": "muse-history",
+      "sourcePath": "archive.muse.researchHistory",
+      "recordType": "array",
+      "part": 3,
+      "totalParts": 3,
+      "recordCount": 39,
+      "bytes": 538106,
+      "sha256": "b4329dba5e6db67187e9b8664705f4f523d6737b4157f6c85f550b657e49c0f8",
+      "note": "Muse researchHistory part-03 (1MiB split 2026-12-30 13:08)."
     }
   ],
-  "fileCount": 58,
-  "totalBytes": 18410891,
+  "fileCount": 59,
+  "totalBytes": 18782399,
   "maxFileBytes": 1045702,
   "maxFilePath": "data/clinics/part-02.json",
   "museRecheck": {
@@ -1387,10 +1401,10 @@
       "changeEvents": 237
     },
     "museHistoryCounts": {
-      "researchHistory": 417,
-      "priceHistory": 413,
-      "sourceHistory": 31,
-      "changeEvents": 36
+      "researchHistory": 432,
+      "priceHistory": 428,
+      "sourceHistory": 32,
+      "changeEvents": 38
     },
     "archiveCounts": {
       "pickleClinics": 193,
@@ -1520,7 +1534,7 @@
     },
     "latestCandidateCheckedAt": "2026-12-28T10:56:02+09:00"
   },
-  "reportedGeneratedAt": "2026-12-30T09:27:36+09:00",
+  "reportedGeneratedAt": "2026-12-30T13:10:28+09:00",
   "generatedAtPrecision": "second",
   "timestampPolicy": "When an exported clock time is later than the system-verified current time, preserve the originally reported value in reported* and retain only the verified calendar date. Exact times are asserted only when independently checked during this review.",
   "lastCorrection": {
