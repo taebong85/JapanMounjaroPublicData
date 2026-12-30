@@ -74,7 +74,7 @@
 ## 3. 회차·대기열 경계
 - 이번 회차: 2026-12-29 야간, Pickle 20:00 + Muse 21:30 + GPT 23:58 supplement.
 - Pickle 2026-12-30 08:00 PR #61 (commit `c51d871f193de0a96d589416f0820b290e99190c`)은 이번 회차에서 제외하고 별도 pendingSubmission으로 기록.
-- 스크린샷의 “GPT-6 파일 12개 순차 생성” 표시는 GitHub 경로/commit 증거가 확인되지 않아 이번 통합의 제출물로 포함하지 않음. 본 회차에서 포함한 GPT 실제 제출물은 PR #60의 payload 5개와 manifest 1개임.
+- 스크린샷의 “GPT-6 파일 12개 순차 생성”은 기존 GPT 6개 파일 묶음 2개와 일치함: PR #47의 `supplement-2026-12-29a` 6개 파일(merge commit `73c39e2`) 및 PR #51의 `supplement-2026-12-29b` 6개 파일(merge commit `d56ee6d`). 두 PR 모두 이미 main에 병합되어 있으므로 재복사하지 않고 기존 main 자료로 확인함. 이번 야간 회차의 신규 GPT 제출물은 별도 PR #60의 payload 5개와 manifest 1개임.
 
 ## 4. 진행상태
 - 데이터 재적용 및 원본 해시 검증: PASS
