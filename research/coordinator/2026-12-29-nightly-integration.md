@@ -84,8 +84,11 @@
 - PR CI: [Run #52662369525](https://github.com/taebong85/JapanMounjaroPublicData/actions/runs/52662369525) SUCCESS
 - PublicData main CI: [Run #52662438470](https://github.com/taebong85/JapanMounjaroPublicData/actions/runs/52662438470) SUCCESS
 - Pickle 20:00 및 GPT 23:58 제출 상태: 통합 완료로 전환. Muse 21:30는 기존 main ancestor로 중복 반영하지 않고 통합 이력 보존.
-- 앱 데이터 동기화/앱 CI: 미실행
-- APK 신규 산출: 미실행
-- 실기기 검증: BLOCKED (사용자 확인 필요)
+- App main: `39274cdb3179ed92c6e05baf31913337c38436b5`
+- App PR CI #52662812191: SUCCESS — 최신 PublicData main `d3175ea7d2ff74eb5cbd339f627672700ad515d2` checkout, 분할데이터 및 앱 회귀검사 PASS
+- App main CI #52663032238: SUCCESS — Android build, APK signature/package verification, artifact upload, Release publish PASS
+- APK: `app-debug.apk`, 67,077,734 bytes, SHA-256 `b6d62cc993006b3a7db5ab81514adc7509621c0cb02f9b2017682b1ffb028e49`
+- Release: [android-apk-latest](https://github.com/taebong85/JapanMounjaroApp/releases/tag/android-apk-latest)
+- 실기기 설치·화면 검증: BLOCKED (사용자 확인 필요)
 
 PR #65와 main CI가 성공했으므로 Pickle 20:00 및 GPT 23:58을 integrated로 기록. 앱 동기화·앱 CI·APK·실기기 검증은 별도 후속 단계이며 아직 완료되지 않음.

@@ -4,7 +4,7 @@
   "dataset": "JapanMounjaroPublicData",
   "repository": "taebong85/JapanMounjaroPublicData",
   "branch": "main",
-  "generatedAt": "2026-12-30T11:24:28+09:00",
+  "generatedAt": "2026-12-30T11:30:28+09:00",
   "chunkRule": {
     "maxBytes": 1048576,
     "strictLessThanMaxBytes": true,
@@ -1589,7 +1589,7 @@
       ]
     },
     "latestNightlyReconciliation": {
-      "checkedAt": "2026-12-30T11:24:28+09:00",
+      "checkedAt": "2026-12-30T11:30:28+09:00",
       "surveyId": "2026-12-29-night",
       "integrationBranch": "coordinator/nightly-2026-12-29-integration-v2",
       "baseMainSha": "cd5c938502345ca40543803c08087490f3f0d62b",
@@ -1643,10 +1643,71 @@
           "conclusion": "success",
           "url": "https://github.com/taebong85/JapanMounjaroPublicData/actions/runs/52662438470"
         },
-        "appSync": "pending",
-        "appCi": "pending",
-        "apk": "pending",
-        "deviceTesting": "BLOCKED_user_confirmation_required"
+        "appSync": {
+          "status": "success",
+          "appRepository": "taebong85/JapanMounjaroApp",
+          "appMainSha": "39274cdb3179ed92c6e05baf31913337c38436b5",
+          "publicDataMainShaUsed": "d3175ea7d2ff74eb5cbd339f627672700ad515d2",
+          "note": "App runtime remote sync uses https://raw.githubusercontent.com/taebong85/JapanMounjaroPublicData/main/data/manifest.json; workflow checked out current PublicData main and passed split loader verification."
+        },
+        "appCi": {
+          "pullRequest": {
+            "pr": 60,
+            "runId": 52662812191,
+            "conclusion": "success",
+            "url": "https://github.com/taebong85/JapanMounjaroApp/actions/runs/52662812191"
+          },
+          "mainPush": {
+            "runId": 52663032238,
+            "conclusion": "success",
+            "url": "https://github.com/taebong85/JapanMounjaroApp/actions/runs/52663032238"
+          },
+          "buildTests": "PASS",
+          "splitDataValidation": "PASS",
+          "appRegressionTests": [
+            {
+              "name": "test-ai-submission-dashboard.mjs",
+              "result": "PASS"
+            },
+            {
+              "name": "test-home-agent-freshness.mjs",
+              "result": "PASS"
+            },
+            {
+              "name": "test-interpreter-catalog.mjs",
+              "result": "PASS"
+            },
+            {
+              "name": "test-clinic-comparison.mjs",
+              "result": "PASS"
+            },
+            {
+              "name": "test-four-feature-core.mjs",
+              "result": "PASS"
+            }
+          ],
+          "androidBuild": "PASS",
+          "apkSignature": "PASS",
+          "apkPackage": "PASS"
+        },
+        "apk": {
+          "status": "success",
+          "runId": 52663032238,
+          "artifactId": 18204606224,
+          "artifactName": "JapanMounjaroApp-debug-apk",
+          "fileName": "app-debug.apk",
+          "packageName": "com.taebong.japanmounjaro",
+          "bytes": 67077734,
+          "sha256": "b6d62cc993006b3a7db5ab81514adc7509621c0cb02f9b2017682b1ffb028e49",
+          "releaseTag": "android-apk-latest",
+          "releaseUrl": "https://github.com/taebong85/JapanMounjaroApp/releases/tag/android-apk-latest",
+          "assetUrl": "https://github.com/taebong85/JapanMounjaroApp/releases/download/android-apk-latest/app-debug.apk",
+          "githubReleaseDigest": "sha256:b6d62cc993006b3a7db5ab81514adc7509621c0cb02f9b2017682b1ffb028e49",
+          "localDownloadedFileSha256": "b6d62cc993006b3a7db5ab81514adc7509621c0cb02f9b2017682b1ffb028e49",
+          "verifiedBytes": 67077734
+        },
+        "deviceTesting": "BLOCKED_user_confirmation_required",
+        "appBuildMainPushCiUrl": "https://github.com/taebong85/JapanMounjaroApp/actions/runs/52663032238"
       },
       "decision": "Pickle 20:00 data re-based onto latest main; Muse 21:30 retained as ancestor; GPT 23:58 PMDA safety supplement retained in isolated GPT research namespace. No unverified cost, checkout, booking, stock, prescription, or itinerary claims promoted.",
       "integrationPr": 65,
@@ -1968,7 +2029,7 @@
   },
   "teamSubmissions": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-30T11:24:28+09:00",
+    "updatedAt": "2026-12-30T11:30:28+09:00",
     "description": "조사팀별 실제 확인 시각(checkedAt), 제출 시각(submittedAt), main 반영 시각(integratedAt)과 원본 누적 이력 건수. submissionCounts는 회차 보고 건수로 원본 이력과 중복 합산하지 않는다.",
     "agents": {
       "pickle": {
