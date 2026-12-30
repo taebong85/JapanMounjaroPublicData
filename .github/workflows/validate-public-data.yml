@@ -1,0 +1,35 @@
+name: Validate PublicData
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "data/**"
+      - "scripts/validate-public-data.py"
+      - ".github/workflows/validate-public-data.yml"
+  push:
+    branches: [main]
+    paths:
+      - "data/**"
+      - "scripts/validate-public-data.py"
+      - ".github/workflows/validate-public-data.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: public-data-validation-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    name: Validate manifest and split JSON
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Validate UTF-8 JSON, record counts, byte limits, SHA-256 and manifest totals
+        run: python3 scripts/validate-public-data.py
