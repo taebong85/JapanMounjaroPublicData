@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "1.2.0",
+  "sourceAgent": "chatgpt",
+  "checkedAt": "2026-12-30T12:00:25+09:00",
+  "baseMainSha": "129805b5acb9d761446fd21fbb217ac10d713993",
+  "directory": "research/4features-v1/chatgpt-normalized/supplement-2026-12-30a",
+  "fileCount": 5,
+  "totalBytes": 20353,
+  "maxFileBytes": 9643,
+  "files": [
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-30a/ai-crosscheck.json",
+      "bytes": 4463,
+      "sha256": "c96206986cdadfaf8931d241b8dfd4953c7ea5286d9dc9f0cd22423345eb25ba"
+    },
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-30a/cost-completeness.json",
+      "bytes": 9643,
+      "sha256": "328d60cde5f249f7d9d729b430fab7ee505940a024196aa893543fc4cf34e9b6"
+    },
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-30a/feasibility-matrix.json",
+      "bytes": 1885,
+      "sha256": "9761367fdcaf60cdd22ce99c26b7e90c763beccf9015447e6816d15412ac56bf"
+    },
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-30a/price-stage-verification.json",
+      "bytes": 412,
+      "sha256": "bd69125320dc68e91e2a8a983b105a772832486da2857d9f696cf778062d7570"
+    },
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-30a/report.md",
+      "bytes": 3950,
+      "sha256": "4f687b737ac063a9429f1ecd4a39c9863655b33e833cd1040f86870ad03ced43"
+    }
+  ],
+  "recordCounts": {
+    "aiCrosscheck": 3,
+    "costCompleteness": 3,
+    "feasibilityMatrix": 3,
+    "priceStageVerification": 0
+  },
+  "validation": {
+    "jsonParse": "validated_before_submission",
+    "sha256": "computed_by_SHA256_implementation",
+    "allFilesUnder1MiB": true,
+    "privacy": "no personal, booking, payment or clinical records",
+    "ci": "not_run"
+  }
+}

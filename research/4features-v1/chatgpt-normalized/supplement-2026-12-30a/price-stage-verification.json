@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "1.2.0",
+  "sourceAgent": "chatgpt",
+  "checkedAt": "2026-12-30T12:00:25+09:00",
+  "feature": "F4_price_stage_verification",
+  "recordCount": 0,
+  "summary": {
+    "advertisedPrice": 0,
+    "checkoutPrice": 0,
+    "finalPrice": 0,
+    "actualExpense": 0
+  },
+  "records": [],
+  "notes": "No new price-stage observation. finalPrice and actualExpense not asserted without payment evidence."
+}
