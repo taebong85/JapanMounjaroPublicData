@@ -5,13 +5,13 @@
   "baseMainSha": "129805b5acb9d761446fd21fbb217ac10d713993",
   "directory": "research/4features-v1/chatgpt-normalized/supplement-2026-12-30a",
   "fileCount": 5,
-  "totalBytes": 20353,
+  "totalBytes": 20316,
   "maxFileBytes": 9643,
   "files": [
     {
       "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-30a/ai-crosscheck.json",
-      "bytes": 4463,
-      "sha256": "c96206986cdadfaf8931d241b8dfd4953c7ea5286d9dc9f0cd22423345eb25ba"
+      "bytes": 4605,
+      "sha256": "fd222fa8f885e8b3686f985ddeea8ad3a4ce995166f75d4fd6bbcb8dce499c88"
     },
     {
       "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-30a/cost-completeness.json",
@@ -30,8 +30,8 @@
     },
     {
       "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-30a/report.md",
-      "bytes": 3950,
-      "sha256": "4f687b737ac063a9429f1ecd4a39c9863655b33e833cd1040f86870ad03ced43"
+      "bytes": 3771,
+      "sha256": "163b7d67037634b8c0a3ecdc59cddee3f3c935c3822a401dce9b2cb1363c4971"
     }
   ],
   "recordCounts": {
@@ -41,8 +41,8 @@
     "priceStageVerification": 0
   },
   "validation": {
-    "jsonParse": "validated_before_submission",
-    "sha256": "computed_by_SHA256_implementation",
+    "jsonParse": "validated_on_GitHub_readback",
+    "sha256": "SHA-256 standard vector verified; readback hashes recomputed",
     "allFilesUnder1MiB": true,
     "privacy": "no personal, booking, payment or clinical records",
     "ci": "not_run"

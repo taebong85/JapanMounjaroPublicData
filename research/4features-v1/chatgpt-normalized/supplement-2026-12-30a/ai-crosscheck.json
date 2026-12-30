@@ -35,16 +35,16 @@
         "checkedAt": "2026-12-30T12:00:25+09:00"
       },
       "value": {
-        "publishedDate": "2026-12-01",
+        "publishedDate": "2026-11-27",
         "authority": "MHLW Minister",
-        "statement": "Foreign visitors should receive only the quantity needed during their stay; excessive duration for use after return is inappropriate from a patient-safety perspective.",
+        "statement": "Foreign visitors should receive the quantity needed during their stay; prescribing excessive duration for use after return is inappropriate from a patient-safety perspective.",
         "scope": "ministerial position, not a blanket statutory ban or clinic-specific eligibility"
       },
       "currency": null,
       "status": "single_source",
-      "sourceUrl": "https://www.mhlw.go.jp/stf/kaiken/daijin/0000194708_00997.html",
+      "sourceUrl": "https://www.mhlw.go.jp/stf/kaiken/daijin/0000194708_00994.html",
       "evidenceTier": "official_primary",
-      "notes": "Direct MHLW source. Does not establish a numeric pen limit or named clinic acceptance."
+      "notes": "Direct MHLW page opened at the matching paragraph. No numeric pen limit or named clinic acceptance is specified."
     },
     {
       "sourceAgent": "chatgpt",
@@ -56,7 +56,7 @@
         "city": null,
         "feature": "F1",
         "domain": "policy_or_safety",
-        "fieldName": "nationalVisitorPrescriptionFactFinding",
+        "fieldName": "suspectedImproperPrescriberSupplyReview",
         "dose": null,
         "pens": null,
         "prescriptionDuration": null,
@@ -69,16 +69,16 @@
         "checkedAt": "2026-12-30T12:00:25+09:00"
       },
       "value": {
-        "publishedDate": "2026-12-08",
+        "publishedDate": "2026-12-01",
         "authority": "MHLW Minister",
-        "statement": "Facilities prescribing to foreign visitors exist nationwide; fact-finding and consideration of further responses continue.",
-        "scope": "national situation statement, not proof of any specific clinic accepting visitors now"
+        "statement": "The minister said manufacturers had begun efforts including reviewing supply to medical institutions suspected of inappropriate prescribing.",
+        "scope": "supply review for suspected facilities, not a nationwide shipment stop"
       },
       "currency": null,
       "status": "single_source",
-      "sourceUrl": "https://www.mhlw.go.jp/stf/kaiken/daijin/0000194708_01002.html",
+      "sourceUrl": "https://www.mhlw.go.jp/stf/kaiken/daijin/0000194708_00997.html",
       "evidenceTier": "official_primary",
-      "notes": "Does not establish visitor eligibility, quantity or stock at any named clinic."
+      "notes": "Direct MHLW paragraph at the 2026-12-01 press conference. Tanabe/Lilly joint notice dated 2026-11-09 independently describes possible supply review; no claim of nationwide suspension."
     },
     {
       "sourceAgent": "chatgpt",
