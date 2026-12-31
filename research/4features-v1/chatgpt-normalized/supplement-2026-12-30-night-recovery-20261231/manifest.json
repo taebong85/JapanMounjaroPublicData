@@ -57,8 +57,9 @@
     "sha256": "standard SHA-256 implementation checked against standard test vector",
     "allFilesUnder1MiB": true,
     "privacy": "no personal or payment data",
-    "githubReadback": "pending",
-    "ci": "pending_PR"
+    "githubReadback": "passed_sha256_and_utf8_bytes_matched_manifest",
+    "ci": "not_triggered_path_filter_research_only",
+    "appSync": "not_required_no_canonical_or_app_data_changed"
   },
   "submissionReconciliation": {
     "surveyId": "2026-12-30-night",
@@ -72,5 +73,14 @@
     "Provider identity of DMH PDF versus existing dmm_online is unresolved; retain separately.",
     "All total travel costs remain partial; no confirmed lowest-cost rank is asserted.",
     "This branch contains GPT-owned recovery evidence only."
-  ]
+  ],
+  "integration": {
+    "integratedAt": "2026-12-31T19:16:26+09:00",
+    "pullRequest": 81,
+    "mergeCommitSha": "9bb8afa20ac9b05c206d1c374633024ff3c5f26a",
+    "mainAtIntegration": "9bb8afa20ac9b05c206d1c374633024ff3c5f26a",
+    "changedPaths": "GPT-only recovery supplement; six new files",
+    "workflow": "validate-public-data.yml did not trigger because its pull_request/push paths only include data/**, scripts/validate-public-data.py and the workflow file itself",
+    "mergeGate": "manual JSON parse, manifest SHA/UTF-8 byte readback, file size, diff scope and privacy pattern review passed; no CI PASS asserted"
+  }
 }
