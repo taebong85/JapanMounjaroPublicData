@@ -4,7 +4,7 @@
   "dataset": "JapanMounjaroPublicData",
   "repository": "taebong85/JapanMounjaroPublicData",
   "branch": "main",
-  "generatedAt": "2027-01-01T07:27:55+09:00",
+  "generatedAt": "2027-01-01T07:33:52+09:00",
   "chunkRule": {
     "maxBytes": 1048576,
     "strictLessThanMaxBytes": true,
@@ -378,7 +378,7 @@
       "totalParts": 3,
       "recordCount": 37,
       "bytes": 1006634,
-      "sha256": "656a3e39755475963d9c06fe5f92f56ea15c54eca4db966cd0bd91fef7a27947"
+      "sha256": "8c57ee77a89c24684702933977021fd9ab24888eb67baa1e4e44d1af72d0b795"
     },
     {
       "path": "data/clinics/part-02.json",
@@ -390,7 +390,7 @@
       "totalParts": 3,
       "recordCount": 46,
       "bytes": 1035647,
-      "sha256": "ca1f71f25d7df642ef76aa8c525e2125193479a43d0aa5be60e08f6951093fed"
+      "sha256": "632ef08c3e266c0290cff2b8513a65a96bb9634aec7f0d08c701b0f66b8cc97a"
     },
     {
       "path": "data/clinics/part-03.json",
@@ -402,7 +402,7 @@
       "totalParts": 3,
       "recordCount": 33,
       "bytes": 701701,
-      "sha256": "8dc9697803d0f84a16a5653b5939208ac16d7fef68031d7054edf9ea244b6024"
+      "sha256": "dc379e00727e3a2d9b67de6b7f9614b1df72bddda291f10676e64f1823508dbe"
     },
     {
       "path": "data/freshness-summary/part-01.json",
@@ -414,7 +414,7 @@
       "totalParts": 1,
       "recordCount": 10,
       "bytes": 43160,
-      "sha256": "6741cc36ca41f1d8379457106f5b622fd6914e5b5708121d4a77691aa7d67fa3"
+      "sha256": "f5a69935da1e8b67740b2cb34bc9e58372ba32131485688ceca480962737fed3"
     },
     {
       "path": "data/muse-history/changeEvents/part-01.json",
@@ -529,7 +529,7 @@
       "totalParts": 1,
       "recordCount": 270,
       "bytes": 218897,
-      "sha256": "492c4e9949612685526b5a5736700d8afde23f666f4c6a5f0723d7bb467d5dba"
+      "sha256": "ca8d5ab6c81eb6411f0b8940e3a4416656d750488eac56925660aed69e0e728c"
     },
     {
       "path": "data/pickle-history/clinics/part-01.json",
@@ -589,7 +589,7 @@
       "totalParts": 1,
       "recordCount": 455,
       "bytes": 552761,
-      "sha256": "f6c09a0fea298aae81a77312e7fba91b6b9fb7f8970cb72245459e01673d4e93"
+      "sha256": "a3286519b4348f0cd38ee22402c7f08f9e268d56151ee66f965d24c8337c6441"
     },
     {
       "path": "data/pickle-history/routes/part-01.json",
@@ -668,7 +668,7 @@
       "totalParts": 1,
       "recordCount": 73,
       "bytes": 161112,
-      "sha256": "e514fb9a56cced3f49a73e1a2e20c9ceec2f99814b6c1e3f62ef80d6177ab25b"
+      "sha256": "ed626ef20659ad05838d693086bde675cc645811970d3103bbc56ff4122b507f"
     },
     {
       "path": "data/transport-deals/part-01.json",
@@ -680,7 +680,7 @@
       "totalParts": 1,
       "recordCount": 40,
       "bytes": 288973,
-      "sha256": "bdab5716f7196e9dd0f14d0b06cc0a8c75b248820a7aa1c7411e3c3a018d203c"
+      "sha256": "6f4b17c338e61b2b74aa156f50dab059f8950378e2656f316c7ae8137c2a7350"
     },
     {
       "path": "data/travel-prep/part-01.json",
@@ -692,7 +692,7 @@
       "totalParts": 1,
       "recordCount": 5,
       "bytes": 34204,
-      "sha256": "ca7c6f424a19bc8ce63803dbe5cfcbbd64e4729de962f5e04bb0047e4c28f65c"
+      "sha256": "655b21b3aa7bf07a7089558f322cde925c3374073d92a8d9561689512a98ea23"
     },
     {
       "path": "data/travel-scenarios/part-01.json",
@@ -704,7 +704,7 @@
       "totalParts": 1,
       "recordCount": 43,
       "bytes": 202946,
-      "sha256": "8f23a4794d5cc375a419533b1e56ea506dfba6a1aa64f7cc581fa28bafe61e76"
+      "sha256": "a9279c2ceecd4df399fb70f5f9cf48a64a366a51b0e1b471ab05fc3214d8d50e"
     },
     {
       "path": "data/unpriced-clinics/unpriced-clinics.json",
@@ -1485,7 +1485,7 @@
     "collection": "transportDeals",
     "recordCount": 40,
     "bytes": 288973,
-    "sha256": "bdab5716f7196e9dd0f14d0b06cc0a8c75b248820a7aa1c7411e3c3a018d203c",
+    "sha256": "6f4b17c338e61b2b74aa156f50dab059f8950378e2656f316c7ae8137c2a7350",
     "window": {
       "from": "2027-02-15",
       "to": "2027-03-03",
@@ -1527,7 +1527,7 @@
     },
     "latestCandidateCheckedAt": "2026-12-28T10:56:02+09:00"
   },
-  "reportedGeneratedAt": "2027-01-01T07:27:55+09:00",
+  "reportedGeneratedAt": "2027-01-01T07:33:52+09:00",
   "generatedAtPrecision": "second",
   "timestampPolicy": "When an exported clock time is later than the system-verified current time, preserve the originally reported value in reported* and retain only the verified calendar date. Exact times are asserted only when independently checked during this review.",
   "lastCorrection": {
@@ -1658,7 +1658,7 @@
           "conclusion": "success"
         },
         "jsonParse": "validated_before_blob_write; GitHub readback pending",
-        "manifestBytesAndSha256": "data file entries refreshed from GitHub readback; fileCount/totalBytes/maxFileBytes recomputed",
+        "manifestBytesAndSha256": "all 60 data-file entries total 19,990,951 bytes; max file 1,040,641 bytes; 10 updated SHA-256 values verified by runner audit",
         "clinicChunks": "all three below 1MiB",
         "privacy": "manual review; no personal/booking/payment/clinical identifiers",
         "gptOriginalRun": "completed; full report body recovered",
@@ -1667,16 +1667,25 @@
         "prCi": null,
         "mainPushCi": null,
         "githubReadback": {
+          "status": "pass",
           "dataFiles": 10,
           "gptPayloadFiles": 5,
-          "jsonParse": "PASS",
-          "recordCounts": "PASS",
-          "utf8Bytes": "PASS",
-          "sha256": "PASS",
-          "maxDataFileBytes": 1040641
-        }
+          "jsonParse": "pass",
+          "recordCount": "pass",
+          "utf8Bytes": "pass",
+          "sha256": "pass (GitHub Actions runner audit)",
+          "auditRunId": 53049444121
+        },
+        "ci": "pending_final_PR_validation"
       },
-      "status": "pending_coordinator_PR"
+      "status": "pr_open_validation_pending",
+      "pr": {
+        "number": 84,
+        "url": "https://github.com/taebong85/JapanMounjaroPublicData/pull/84",
+        "state": "open",
+        "headBranch": "coordinator/2026-12-31-night-integration-v1",
+        "headCommit": "pending_final_commit"
+      }
     },
     "latestMorningReconciliation": {
       "checkedAt": "2026-12-31T13:35:57.311+09:00",
@@ -2019,7 +2028,7 @@
     "collection": "freshnessSummary",
     "recordCount": 10,
     "bytes": 43160,
-    "sha256": "6741cc36ca41f1d8379457106f5b622fd6914e5b5708121d4a77691aa7d67fa3",
+    "sha256": "f5a69935da1e8b67740b2cb34bc9e58372ba32131485688ceca480962737fed3",
     "generatedAt": "2027-01-01T07:27:55+09:00",
     "mergedAt": null,
     "checkedAt": "2026-12-31T20:17:10+09:00",
@@ -2043,7 +2052,7 @@
     "collection": "travelScenarios",
     "recordCount": 43,
     "bytes": 202946,
-    "sha256": "8f23a4794d5cc375a419533b1e56ea506dfba6a1aa64f7cc581fa28bafe61e76",
+    "sha256": "a9279c2ceecd4df399fb70f5f9cf48a64a366a51b0e1b471ab05fc3214d8d50e",
     "generatedAt": "2027-01-01T07:27:55+09:00",
     "mergedAt": null,
     "window": {
@@ -2325,7 +2334,7 @@
   },
   "teamSubmissions": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-01T07:27:55+09:00",
+    "updatedAt": "2027-01-01T07:33:52+09:00",
     "description": "조사팀별 실제 확인 시각(checkedAt), 제출 시각(submittedAt), main 반영 시각(integratedAt)과 원본 누적 이력 건수. submissionCounts는 회차 보고 건수로 원본 이력과 중복 합산하지 않는다.",
     "agents": {
       "pickle": {
@@ -2334,7 +2343,7 @@
         "checkedAt": "2026-12-31T20:35:00+09:00",
         "submittedAt": "2026-12-31T20:27:21+09:00",
         "status": "submitted_pending_integration",
-        "integrationStatus": "원본 PR #83 제출 확인; 총괄 최신 main 재적용 PR 검증 대기",
+        "integrationStatus": "총괄 PR #84 OPEN; 19개 신규 이력 재적용, SHA/JSON/recordCount/bytes 검증 완료; 최종 CI 대기",
         "submissionBranch": "pickle/scheduled-2026-12-31-2000",
         "submissionCommit": "5113858f1a177f0410b829d966dfa360dae3f312",
         "submissionPr": 83,
@@ -2600,7 +2609,7 @@
         "submittedAt": "2027-01-01T00:01:40.653528+09:00",
         "integratedAt": "2026-12-30T13:35:52.000+09:00",
         "status": "report_received_normalized_pending_integration",
-        "integrationStatus": "00시 완료 run 보고서 회수 및 GPT 전용 보충 파일 정규화; 총괄 PR CI/병합 대기",
+        "integrationStatus": "GPT 00시 완료 run 회수 및 5개 전용 보충 파일 정규화; 총괄 PR #84 OPEN, 최종 CI 대기",
         "submissionPr": null,
         "submissionPrStatus": "merged",
         "integrationCommit": null,

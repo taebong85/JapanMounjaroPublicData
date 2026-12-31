@@ -68,19 +68,6 @@ def main() -> None:
     largest_bytes = -1
     largest_path = ""
 
-    print("SHA_AUDIT_BEGIN")
-    for audit_entry in entries:
-        audit_path = (ROOT / audit_entry["path"]).resolve()
-        if audit_path.is_file():
-            audit_raw = audit_path.read_bytes()
-            print(f"SHA_AUDIT\\t{audit_entry['path']}\\t{len(audit_raw)}\\t{hashlib.sha256(audit_raw).hexdigest()}")
-    print("SHA_AUDIT_END")
-    gpt_audit_dir = ROOT / "research/4features-v1/chatgpt-normalized/supplement-2027-01-01-0000"
-    for audit_path in sorted(gpt_audit_dir.glob("*")):
-        if audit_path.is_file():
-            audit_raw = audit_path.read_bytes()
-            print(f"GPT_SHA_AUDIT\\t{audit_path.relative_to(ROOT)}\\t{len(audit_raw)}\\t{hashlib.sha256(audit_raw).hexdigest()}")
-
     for index, entry in enumerate(entries, start=1):
         if not isinstance(entry, dict):
             fail(f"manifest.files[{index - 1}] is not an object.")
