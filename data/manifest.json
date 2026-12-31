@@ -4,7 +4,7 @@
   "dataset": "JapanMounjaroPublicData",
   "repository": "taebong85/JapanMounjaroPublicData",
   "branch": "main",
-  "generatedAt": "2026-12-31T13:24:21.646+09:00",
+  "generatedAt": "2026-12-31T13:31:32.723+09:00",
   "chunkRule": {
     "maxBytes": 1048576,
     "strictLessThanMaxBytes": true,
@@ -36,13 +36,13 @@
     "routes": 73,
     "history": {
       "pickle": {
-        "researchHistory": 439,
+        "researchHistory": 447,
         "priceHistory": 156,
         "sourceHistory": 329,
         "clinics": 193,
         "routes": 49,
         "sources": 49,
-        "changeEvents": 248
+        "changeEvents": 259
       },
       "muse": {
         "researchHistory": 462,
@@ -376,8 +376,8 @@
       "part": 1,
       "totalParts": 3,
       "recordCount": 38,
-      "bytes": 1046932,
-      "sha256": "482f2225d86a2f9b2aaeec80bf0d36f7bbf546572bce6875757a73cf429d7691"
+      "bytes": 1048393,
+      "sha256": "f9ac376d039e65fea26e8d720829866213684484df2a57628c610589c5f7d344"
     },
     {
       "path": "data/clinics/part-02.json",
@@ -388,8 +388,8 @@
       "part": 2,
       "totalParts": 3,
       "recordCount": 47,
-      "bytes": 1047201,
-      "sha256": "dd310b02e6f7bac36c339f6db9815618bc37166e5b9698d9200ee12d04dac704"
+      "bytes": 1048191,
+      "sha256": "d3fca39186f6236eb5d7ce0c144c9d6262c499cdf6745cae5d88b77d15129118"
     },
     {
       "path": "data/clinics/part-03.json",
@@ -400,8 +400,8 @@
       "part": 3,
       "totalParts": 3,
       "recordCount": 31,
-      "bytes": 641991,
-      "sha256": "c0c8ec5669164469307c6ecd86dd7da354faf9096a6a9ff2404591d3c200e8f8"
+      "bytes": 643263,
+      "sha256": "6f74d121e80143b02b86a9b84f76108201bca752291b37ba36cc62e093c2e2ad"
     },
     {
       "path": "data/freshness-summary/part-01.json",
@@ -412,8 +412,8 @@
       "part": 1,
       "totalParts": 1,
       "recordCount": 10,
-      "bytes": 48311,
-      "sha256": "8dc56efa1ba5e3a6e20ddb7ba69ed9d4834908108129d51251b6fcebc838b783"
+      "bytes": 55668,
+      "sha256": "ee56146e0863de20a7e9a274e5c6d19d237dda618ee1a7da1c903ca1e36e2988"
     },
     {
       "path": "data/muse-history/changeEvents/part-01.json",
@@ -527,8 +527,8 @@
       "part": 1,
       "totalParts": 1,
       "recordCount": 248,
-      "bytes": 193769,
-      "sha256": "b566486c25d82d0f0eff50e2b0484ab6d94c4be4bd61b261f167a8ebb308a5d1"
+      "bytes": 206482,
+      "sha256": "320ad01040d2d8bbdd89fcb714782f8251c72d6cddcc61081654d5f26fa06c83"
     },
     {
       "path": "data/pickle-history/clinics/part-01.json",
@@ -587,8 +587,8 @@
       "part": 1,
       "totalParts": 1,
       "recordCount": 439,
-      "bytes": 508516,
-      "sha256": "e517b63669db2bd29b4b42e4a0610c0fd3a2db78b6dc4722ab98b577fdb70909"
+      "bytes": 531949,
+      "sha256": "53fbc4b09e989f38de005b3e6a0072ada984d523f8fef3188d0d1f73063243d3"
     },
     {
       "path": "data/pickle-history/routes/part-01.json",
@@ -611,8 +611,8 @@
       "part": 1,
       "totalParts": 1,
       "recordCount": 329,
-      "bytes": 185662,
-      "sha256": "187a19351402fe4b1126d962b1d31571f15274a310995ea75691b3f7578f162e"
+      "bytes": 185676,
+      "sha256": "ce20e08bb88971a6e95161b07d28b035458638b8990c15306e73a01e4a180ec1"
     },
     {
       "path": "data/pickle-history/sources/part-01.json",
@@ -666,8 +666,8 @@
       "part": 1,
       "totalParts": 1,
       "recordCount": 73,
-      "bytes": 159821,
-      "sha256": "db4459cb620e5fdaa8478acb5f3c82a26499b3553fdd545653252d42f8e7c037"
+      "bytes": 160506,
+      "sha256": "7ec86930558b156e199209aca64e85a5f51613594097733b6af8fd2b87d78a87"
     },
     {
       "path": "data/transport-deals/part-01.json",
@@ -678,8 +678,8 @@
       "part": 1,
       "totalParts": 1,
       "recordCount": 40,
-      "bytes": 345693,
-      "sha256": "519f449d169a34fdb42d1fab0d76172e7bf55ea1a7597cf48051120275ff5895"
+      "bytes": 278651,
+      "sha256": "b7ddc3769a265c2906cd043a020a813335f1f52d1b06cfbb3aa6bc7f3b9ae109"
     },
     {
       "path": "data/travel-prep/part-01.json",
@@ -690,8 +690,8 @@
       "part": 1,
       "totalParts": 1,
       "recordCount": 5,
-      "bytes": 30489,
-      "sha256": "e68f4a9519d40d1608897d249d6e4d89289f6a2b9b7b479a9e697e09563b0501"
+      "bytes": 30667,
+      "sha256": "241bf52b9d6741f61387dc3000b8cf313dace3e18ee55be8a185eb552ed6e305"
     },
     {
       "path": "data/travel-scenarios/part-01.json",
@@ -702,8 +702,8 @@
       "part": 1,
       "totalParts": 1,
       "recordCount": 43,
-      "bytes": 202429,
-      "sha256": "5a6bec09260f0909ff3eb9ca67f9d8d3c59bd4acaa9707f96aaf5ae282146ab6"
+      "bytes": 202151,
+      "sha256": "f72dc1c3e60f0c682507c269507fbea929a8ea0cc51c35aa30366f9470ed5f18"
     },
     {
       "path": "data/unpriced-clinics/unpriced-clinics.json",
@@ -889,9 +889,9 @@
     }
   ],
   "fileCount": 59,
-  "totalBytes": 19598899,
-  "maxFileBytes": 1047201,
-  "maxFilePath": "data/clinics/part-02.json",
+  "totalBytes": 19579682,
+  "maxFileBytes": 1048393,
+  "maxFilePath": "data/clinics/part-01.json",
   "museRecheck": {
     "note": "Muse recheck split (2026-12-24) merged alongside Pickle split; Pickle manifest fields above are preserved unchanged. Muse files use non-conflicting paths; only data/manifest.json was shared and is now this integrated manifest.",
     "generatedAt": "2026-12-24T20:52:26+09:00",
@@ -1258,37 +1258,37 @@
     ]
   },
   "lastCheck": {
-    "checkId": "2026-12-30-morning",
-    "checkedAt": "2026-12-30T08:35:00+09:00",
+    "checkId": "2026-12-31-0800-regular-coordinator-reconciled",
+    "checkedAt": "2026-12-31T08:35:00+09:00",
     "fxJpyKrw100": 821.7,
-    "branch": "pickle/scheduled-2026-12-30-0800",
-    "baseMain": "48ecd33dda19779dbba22df61922fe5447ae11b1 (2026-12-29 22:23 통합 커밋 48ecd33 — PR #57 Pickle 4features 데이터 보강·#56 Muse·#58 GPT 감사·#59 총괄 F2 비용 반영 이후 최신 main 2026-12-30 08:03 확인; 그 위에 작업 브랜치로 제출, main 직접 push·force push 없음. 열린 PR #1·#3·#37(ChatGPT/GPT)·#54(Pickle 12/29 20:00)·#55(총괄 지시서)·#60(GPT)은 건드리지 않음)",
-    "note": "Pickle 오전 제출분을 최신 main의 Muse 13:08 재업로드 및 GPT #68과 보존 통합. 검색 운임은 최종 결제금액이 아님.",
-    "previousCheckId": "2026-12-29-0800-regular",
-    "previousCheckedAt": "2026-12-29T08:30:00+09:00",
+    "branch": "pickle/scheduled-2026-12-31-0800",
+    "baseMain": "ca6adfccc201cf44fc7f3eb20837435082c07a7d",
+    "note": "12/31 오전 Pickle 자료를 12/30 야간 최신 main 위에 재조정. RH-0438~0445 재사용 8건은 RH-0446~0453으로 분리해 야간 이력 보존. RH-0326~0327 과거 main 값은 오전 브랜치의 역행 덮어쓰기를 거부. Muse 12/31 09:30 commit은 이미 main에 있어 중복 추가하지 않음.",
+    "previousCheckId": "2026-12-30-night",
+    "previousCheckedAt": "2026-12-30T20:35:00+09:00",
     "changedFiles": [
       "data/clinics/part-01.json",
       "data/clinics/part-02.json",
       "data/clinics/part-03.json",
       "data/freshness-summary/part-01.json",
-      "data/manifest.json",
       "data/pickle-history/changeEvents/part-01.json",
       "data/pickle-history/researchHistory/part-01.json",
       "data/pickle-history/sourceHistory/part-01.json",
       "data/routes/part-01.json",
       "data/transport-deals/part-01.json",
       "data/travel-prep/part-01.json",
-      "data/travel-scenarios/part-01.json"
+      "data/travel-scenarios/part-01.json",
+      "data/manifest.json"
     ],
     "counts": {
-      "pickleResearchHistory": 431,
+      "pickleResearchHistory": 447,
       "picklePriceHistory": 156,
-      "pickleSourceHistory": 327,
-      "pickleChangeEvents": 237,
-      "museResearchHistory": 432,
-      "musePriceHistory": 428,
-      "museSourceHistory": 32,
-      "museChangeEvents": 38,
+      "pickleSourceHistory": 329,
+      "pickleChangeEvents": 259,
+      "museResearchHistory": 462,
+      "musePriceHistory": 458,
+      "museSourceHistory": 34,
+      "museChangeEvents": 42,
       "chatgpt": [
         63,
         38,
@@ -1340,7 +1340,21 @@
     "originalResearchBaseMain": "f40b912ea57e7f29c2a2204ff144a0a903eb71da (original Pickle 20:00 KST research baseline)",
     "pickleNightRebasedAt": "2026-12-31T13:24:21.646+09:00",
     "pickleNightSourceCommit": "1a5ff8d2799546d2a90a58004823a5e816be503c",
-    "pickleNightStatus": "reapplied_to_latest_main_pending_ci"
+    "pickleNightStatus": "reapplied_to_latest_main_pending_ci",
+    "integratedAt": "2026-12-31T13:31:32.723+09:00",
+    "pickleHistoryMerge": {
+      "nightResearchHistoryPreserved": 8,
+      "morningResearchHistoryReassigned": 8,
+      "reassignedIds": "RH-0446~RH-0453",
+      "nightChangeEventsPreserved": 11,
+      "morningChangeEventsAppended": 11,
+      "combinedResearchHistory": 447,
+      "combinedChangeEvents": 259,
+      "olderMainConflictsPreserved": [
+        "RH-0326",
+        "RH-0327"
+      ]
+    }
   },
   "chinaRemoval": {
     "appliedAt": "2026-12-25T08:04:01+09:00",
@@ -1398,10 +1412,10 @@
       "병원 약값 미확인": 102
     },
     "pickleHistoryCounts": {
-      "researchHistory": 431,
+      "researchHistory": 447,
       "priceHistory": 156,
-      "sourceHistory": 327,
-      "changeEvents": 237
+      "sourceHistory": 329,
+      "changeEvents": 259
     },
     "museHistoryCounts": {
       "researchHistory": 462,
@@ -1580,7 +1594,7 @@
     "note": "v1.1 냉장 운송·여행 준비 공식 조사(제조사 보관·항공사 기내 반입·한국/일본 세관·후생노동성). 미확인 항목은 각 레코드 unverified[]에 명시."
   },
   "coordinatorIntegration": {
-    "checkedAt": "2026-12-27T16:26:37+09:00",
+    "checkedAt": "2026-12-31T13:31:32.723+09:00",
     "baseCommit": "401b7bf66f142e56171d3d8df88d9ff1588e7b5e",
     "sourcePullRequests": [
       16,
@@ -1606,6 +1620,107 @@
       ]
     },
     "latestNightlyReconciliation": {
+      "checkedAt": "2026-12-31T13:31:32.723+09:00",
+      "surveyId": "2026-12-30-night",
+      "integrationBranch": "coordinator/integrate-2026-12-30-night-v1",
+      "baseMainSha": "9d491e44d5cf8b7c2d042fdf841627c3ffc49fd1",
+      "sources": {
+        "pickle": {
+          "pr": 72,
+          "branch": "pickle/scheduled-2026-12-30-2000",
+          "commit": "1a5ff8d2799546d2a90a58004823a5e816be503c",
+          "status": "integrated_via_coordinator_pr_74"
+        },
+        "muse": {
+          "commit": "ca6adfccc201cf44fc7f3eb20837435082c07a7d",
+          "status": "already_present_in_main_no_duplicate_append"
+        },
+        "chatgpt": {
+          "status": "user_confirmed_submitted_source_reference_pending",
+          "sourceReference": null
+        }
+      },
+      "adopted": {
+        "pickleCanonicalFiles": 11,
+        "museFilesRecopied": 0,
+        "duplicateMuseAppend": 0,
+        "chatgptFilesAppended": 0
+      },
+      "validation": {
+        "pickleOriginalPrCi": {
+          "runId": 52739493438,
+          "conclusion": "success"
+        },
+        "coordinatorPr": 74,
+        "coordinatorPrCi": {
+          "runId": 52901010489,
+          "conclusion": "success"
+        },
+        "mergeCommit": "83e344d62629908d041b1542871b6c8e9be9735c",
+        "mainPushCi": {
+          "runId": 52901280593,
+          "conclusion": "success"
+        }
+      },
+      "status": "partially_integrated_gpt_source_link_pending",
+      "decision": "Pickle와 Muse 반영 완료. GPT 야간 제출은 사용자 확인 상태로 보존하고 정확한 제출 원본이 연결되기 전까지 데이터를 생성하거나 임의로 반영하지 않음.",
+      "integrationPr": 74,
+      "prStatus": "merged",
+      "integrationCommit": "83e344d62629908d041b1542871b6c8e9be9735c"
+    },
+    "latestMorningReconciliation": {
+      "checkedAt": "2026-12-31T13:31:32.723+09:00",
+      "surveyId": "2026-12-31-morning",
+      "integrationBranch": "coordinator/integrate-2026-12-31-morning-v1",
+      "baseMainSha": "83e344d62629908d041b1542871b6c8e9be9735c",
+      "sources": {
+        "pickle": {
+          "pr": 73,
+          "branch": "pickle/scheduled-2026-12-31-0800",
+          "commit": "8ab30791b614b4ca2a6b99dea9ebd72d330763b9",
+          "checkedAt": "2026-12-31T08:35:00+09:00",
+          "status": "source_pr_ci_success_coordinator_reconciled"
+        },
+        "muse": {
+          "commit": "9d491e44d5cf8b7c2d042fdf841627c3ffc49fd1",
+          "checkedAt": "2026-12-31T09:30:00+09:00",
+          "status": "already_present_in_main_no_duplicate_append"
+        },
+        "chatgpt": {
+          "surveyId": "2026-12-31-morning",
+          "status": "report_only_no_normalized_json_branch_or_pr"
+        }
+      },
+      "adopted": {
+        "pickleCanonicalFiles": 11,
+        "pickleChangeEventsAdded": 11,
+        "pickleResearchHistoryAdded": 8,
+        "pickleResearchHistoryReassignedIds": "RH-0446~RH-0453",
+        "pickleSourceHistoryRechecksUpdated": 2,
+        "museFilesRecopied": 0,
+        "duplicateMuseAppend": 0,
+        "chatgptDataFiles": 0
+      },
+      "validation": {
+        "sourcePrCi": {
+          "runId": 52861972381,
+          "conclusion": "success"
+        },
+        "jsonFilesParsed": 11,
+        "manifestBytesAndSha256Recomputed": true,
+        "historyAppendOnly": true,
+        "olderResearchHistoryOverwritesRejected": [
+          "RH-0326",
+          "RH-0327"
+        ],
+        "maxDataFileBytes": 1048393,
+        "allDataFilesBelow1MiB": true,
+        "coordinatorPrStatus": "pending"
+      },
+      "status": "coordinator_pr_pending",
+      "decision": "오전 Pickle 이력 충돌을 수정해 야간 이력과 동시 보존. Muse 이미 반영. GPT 실행 보고서에는 정규 파일/branch/PR 미생성으로 기록되어 보고서만 별도 보존하고 임의 데이터 변환은 하지 않음."
+    },
+    "previousNightlyReconciliation": {
       "checkedAt": "2026-12-30T11:30:28+09:00",
       "surveyId": "2026-12-29-night",
       "integrationBranch": "coordinator/nightly-2026-12-29-integration-v2",
@@ -1755,7 +1870,7 @@
       "integrationMainSha": "b66946a0d91e9d2eb807be23b1f4620511e0e203",
       "mergedAt": "2026-12-30T11:24:28+09:00"
     },
-    "latestMorningReconciliation": {
+    "previousMorningReconciliation": {
       "checkedAt": "2026-12-30T14:15:30+09:00",
       "surveyId": "2026-12-30-morning",
       "sources": {
@@ -2096,25 +2211,25 @@
   },
   "teamSubmissions": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-30T14:15:30+09:00",
+    "updatedAt": "2026-12-31T13:31:32.723+09:00",
     "description": "조사팀별 실제 확인 시각(checkedAt), 제출 시각(submittedAt), main 반영 시각(integratedAt)과 원본 누적 이력 건수. submissionCounts는 회차 보고 건수로 원본 이력과 중복 합산하지 않는다.",
     "agents": {
       "pickle": {
         "label": "Pickle · 피클",
-        "surveyId": "2026-12-30-morning",
-        "checkedAt": "2026-12-30T08:35:00+09:00",
+        "surveyId": "2026-12-31-morning",
+        "checkedAt": "2026-12-31T08:35:00+09:00",
         "submittedAt": "2026-12-30T08:24:04+09:00",
-        "status": "integrated",
-        "integrationStatus": "PublicData main 병합 및 PR CI·main push CI 성공",
-        "submissionBranch": "pickle/scheduled-2026-12-30-0800",
-        "submissionCommit": "c51d871f193de0a96d589416f0820b290e99190c",
-        "submissionPr": 61,
-        "submissionPrStatus": "superseded_by_coordinator_integration",
+        "status": "submitted",
+        "integrationStatus": "총괄 통합 PR 검증 대기",
+        "submissionBranch": "pickle/scheduled-2026-12-31-0800",
+        "submissionCommit": "8ab30791b614b4ca2a6b99dea9ebd72d330763b9",
+        "submissionPr": 73,
+        "submissionPrStatus": "superseded_by_coordinator_reconciliation",
         "historyCounts": {
-          "researchHistory": 431,
+          "researchHistory": 447,
           "priceHistory": 156,
-          "sourceHistory": 327,
-          "changeEvents": 237
+          "sourceHistory": 329,
+          "changeEvents": 259
         },
         "submissionCounts": {
           "clinicChecks": 11,
@@ -2124,7 +2239,7 @@
           "hotelCandidates": 12,
           "travelScenarios": 43
         },
-        "note": "2026-12-30 오전 정기조사 통합 완료. 원본 PR #61/commit c51d871f 및 namespace를 보존하고 11개 canonical data 파일을 총괄 PR #69에서 최신 main 기준 통합. 검색목록 운임·숙박은 listing 관측이며 최종 결제/실지출 아님.",
+        "note": "원본 PR #73 보존. RH ID 재사용 8건은 RH-0446~0453으로 분리, 야간 8건 및 CE 11건 모두 append-only 보존. 총괄 통합 PR 검증 대기.",
         "integrationPr": 69,
         "integratedAt": "2026-12-30T14:14:12+09:00",
         "integrationCommit": "8cad1f4abc5d240a37057da9e922b03a844eddc4",
@@ -2164,20 +2279,74 @@
               "hotelCandidates": 12,
               "travelScenarios": 43
             }
+          },
+          {
+            "surveyId": "2026-12-30-night",
+            "checkedAt": "2026-12-30T20:35:00+09:00",
+            "status": "integrated",
+            "submissionBranch": "pickle/scheduled-2026-12-30-2000",
+            "submissionCommit": "1a5ff8d2799546d2a90a58004823a5e816be503c",
+            "submissionPr": 72,
+            "submissionPrStatus": "superseded_by_coordinator_integration",
+            "integrationPr": 74,
+            "integrationCommit": "83e344d62629908d041b1542871b6c8e9be9735c",
+            "integratedAt": "2026-12-31T13:31:32.723+09:00",
+            "historyCounts": {
+              "researchHistory": 439,
+              "priceHistory": 156,
+              "sourceHistory": 329,
+              "changeEvents": 248
+            },
+            "note": "원본 PR #72 보존. 총괄 PR #74에서 최신 main 기준 재적용, PR CI 및 main push CI success."
+          },
+          {
+            "surveyId": "2026-12-31-morning",
+            "checkedAt": "2026-12-31T08:35:00+09:00",
+            "status": "submitted",
+            "submissionBranch": "pickle/scheduled-2026-12-31-0800",
+            "submissionCommit": "8ab30791b614b4ca2a6b99dea9ebd72d330763b9",
+            "submissionPr": 73,
+            "submissionPrStatus": "superseded_by_coordinator_reconciliation",
+            "historyCounts": {
+              "researchHistory": 447,
+              "priceHistory": 156,
+              "sourceHistory": 329,
+              "changeEvents": 259
+            },
+            "submissionCounts": {
+              "clinicChecks": 11,
+              "priceChanges": 0,
+              "flightObservations": 11,
+              "transportDeals": 40,
+              "hotelCandidates": 12,
+              "travelScenarios": 43
+            },
+            "note": "원본 PR #73 보존. RH ID 재사용 8건은 RH-0446~0453으로 분리, 야간 8건 및 CE 11건 모두 append-only 보존. 총괄 통합 PR 검증 대기."
           }
         ],
         "pendingSubmission": {
-          "surveyId": "2026-12-30-0800",
-          "checkedAt": "2026-12-30T08:35:00+09:00",
-          "submittedAt": "2026-12-30T08:24:04+09:00",
-          "status": "integrated",
-          "submissionBranch": "pickle/scheduled-2026-12-30-0800",
-          "submissionCommit": "c51d871f193de0a96d589416f0820b290e99190c",
-          "submissionPr": 61,
-          "note": "2026-12-30 오전 회차. PR #61 원본은 보존하고 총괄 PR #69에서 최신 main에 재적용·병합 완료. PR CI와 main push CI 모두 success.",
-          "integratedAt": "2026-12-30T14:14:12+09:00",
-          "integrationPr": 69,
-          "integrationCommit": "8cad1f4abc5d240a37057da9e922b03a844eddc4"
+          "surveyId": "2026-12-31-morning",
+          "checkedAt": "2026-12-31T08:35:00+09:00",
+          "status": "submitted",
+          "submissionBranch": "pickle/scheduled-2026-12-31-0800",
+          "submissionCommit": "8ab30791b614b4ca2a6b99dea9ebd72d330763b9",
+          "submissionPr": 73,
+          "submissionPrStatus": "superseded_by_coordinator_reconciliation",
+          "historyCounts": {
+            "researchHistory": 447,
+            "priceHistory": 156,
+            "sourceHistory": 329,
+            "changeEvents": 259
+          },
+          "submissionCounts": {
+            "clinicChecks": 11,
+            "priceChanges": 0,
+            "flightObservations": 11,
+            "transportDeals": 40,
+            "hotelCandidates": 12,
+            "travelScenarios": 43
+          },
+          "note": "원본 PR #73 보존. RH ID 재사용 8건은 RH-0446~0453으로 분리, 야간 8건 및 CE 11건 모두 append-only 보존. 총괄 통합 PR 검증 대기."
         },
         "integrationMainSha": "8cad1f4abc5d240a37057da9e922b03a844eddc4",
         "integrationCi": {
@@ -2190,21 +2359,21 @@
       },
       "muse": {
         "label": "Muse · 뮤즈",
-        "surveyId": "2026-12-30-morning",
-        "checkedAt": "2026-12-30T09:26:00+09:00",
+        "surveyId": "2026-12-31-morning",
+        "checkedAt": "2026-12-31T09:30:00+09:00",
         "submittedAt": "2026-12-30T09:30:00+09:00",
         "integratedAt": "2026-12-30T09:33:33+09:00",
         "status": "integrated",
-        "integrationStatus": "09:30 원본 및 13:08 재업로드가 PublicData main에 반영됨; 통합 브랜치에서 중복 append 안 함",
-        "submissionCommit": "2f86daf275c9d280d5b509223ff19a15812e1f76",
-        "integrationCommit": "2f86daf275c9d280d5b509223ff19a15812e1f76",
+        "integrationStatus": "12/31 오전 Muse 커밋이 이미 main에 반영됨. 총괄에서 Muse 파일 중복 append 안 함.",
+        "submissionCommit": "9d491e44d5cf8b7c2d042fdf841627c3ffc49fd1",
+        "integrationCommit": "9d491e44d5cf8b7c2d042fdf841627c3ffc49fd1",
         "historyCounts": {
-          "researchHistory": 432,
-          "priceHistory": 428,
-          "sourceHistory": 32,
-          "changeEvents": 38
+          "researchHistory": 462,
+          "priceHistory": 458,
+          "sourceHistory": 34,
+          "changeEvents": 42
         },
-        "note": "Muse 2026-12-30 09:30도 현재 main에 직접 게시되어 최신 상태로 표시. 2026-12-29 21:30 기록은 submissionHistory에 보존.",
+        "note": "12/31 오전 Muse 커밋이 이미 main에 반영됨. 총괄에서 Muse 파일 중복 append 안 함.",
         "submissionHistory": [
           {
             "surveyId": "2026-12-29-2130",
@@ -2215,26 +2384,53 @@
             "submissionCommit": "154391203c2b4bb977e51ae64d0ad05bcea86f70",
             "integrationCommit": "154391203c2b4bb977e51ae64d0ad05bcea86f70",
             "note": "main ancestor commit; not re-applied to avoid duplicate Muse history."
+          },
+          {
+            "surveyId": "2026-12-30-night",
+            "checkedAt": "2026-12-30T21:30:00+09:00",
+            "status": "integrated",
+            "submissionCommit": "ca6adfccc201cf44fc7f3eb20837435082c07a7d",
+            "integrationCommit": "ca6adfccc201cf44fc7f3eb20837435082c07a7d",
+            "note": "Muse 야간 데이터는 main 조상 커밋으로 이미 반영되어 재추가하지 않음."
+          },
+          {
+            "surveyId": "2026-12-31-morning",
+            "checkedAt": "2026-12-31T09:30:00+09:00",
+            "status": "integrated",
+            "submissionCommit": "9d491e44d5cf8b7c2d042fdf841627c3ffc49fd1",
+            "integrationCommit": "9d491e44d5cf8b7c2d042fdf841627c3ffc49fd1",
+            "historyCounts": {
+              "researchHistory": 462,
+              "priceHistory": 458,
+              "sourceHistory": 34,
+              "changeEvents": 42
+            },
+            "submissionCounts": {
+              "researchHistoryAppended": 15,
+              "priceHistoryAppended": 15,
+              "sourceHistoryAppended": 1,
+              "changeEventsAppended": 2
+            },
+            "note": "12/31 오전 Muse 커밋이 이미 main에 반영됨. 총괄에서 Muse 파일 중복 append 안 함."
           }
         ],
         "submissionCounts": {
           "researchHistoryAppended": 15,
           "priceHistoryAppended": 15,
           "sourceHistoryAppended": 1,
-          "changeEventsAppended": 2,
-          "fxJpyKrwPer100": 818.39
+          "changeEventsAppended": 2
         },
         "reuploadCommit": "1ce792c1ba11221be85735f61eb5b3f162841898",
         "reuploadCheckedAt": "2026-12-30T13:08:00+09:00"
       },
       "chatgpt": {
         "label": "GPT · 독립 조사",
-        "surveyId": "2026-12-30-morning",
+        "surveyId": "2026-12-31-morning",
         "checkedAt": "2026-12-30T12:00:25+09:00",
         "submittedAt": "2026-12-30T12:01:34.000+09:00",
         "integratedAt": "2026-12-30T13:35:52.000+09:00",
-        "status": "integrated",
-        "integrationStatus": "GPT 전용 namespace PR #68 main 병합 완료",
+        "status": "report_only",
+        "integrationStatus": "12/31 오전 GPT 실행 보고서에 신규 F1~F4 JSON 6개 미작성, 신규 branch/PR 미생성으로 기록됨. 보고서 관찰을 정규 데이터로 임의 편입하지 않음.",
         "submissionPr": 68,
         "submissionPrStatus": "merged",
         "integrationCommit": "222bd9c618f0048534cbece933062e7df41b8b2c",
@@ -2308,6 +2504,20 @@
             "submissionPrStatus": "merged",
             "integrationCommit": "222bd9c618f0048534cbece933062e7df41b8b2c",
             "files": 6
+          },
+          {
+            "surveyId": "2026-12-30-night",
+            "status": "submitted",
+            "submissionStatus": "user_confirmed",
+            "confirmedByUser": true,
+            "sourceReferenceStatus": "exact_branch_commit_or_pr_link_not_yet_recovered",
+            "note": "사용자가 Pickle·Muse·GPT 모두 제출했다고 확인. manifest의 구버전 상태만으로 미제출 처리하지 않음. 임의 SHA/PR을 만들지 않고 원본 참조 연결 대기."
+          },
+          {
+            "surveyId": "2026-12-31-morning",
+            "status": "report_only",
+            "reportStatus": "research_report_generated_no_normalized_json_branch_or_pr",
+            "note": "12/31 오전 GPT 실행 보고서에 신규 F1~F4 JSON 6개 미작성, 신규 branch/PR 미생성으로 기록됨. 보고서 관찰을 정규 데이터로 임의 편입하지 않음."
           }
         ],
         "submissionBranch": "chatgpt/4features-v1.2-supplement-20261230a",
@@ -2319,6 +2529,14 @@
           "prConclusion": "success",
           "mainRunId": 52662438470,
           "mainConclusion": "success"
+        },
+        "latestUserConfirmedSubmission": {
+          "surveyId": "2026-12-30-night",
+          "status": "submitted",
+          "submissionStatus": "user_confirmed",
+          "confirmedByUser": true,
+          "sourceReferenceStatus": "exact_branch_commit_or_pr_link_not_yet_recovered",
+          "note": "사용자가 Pickle·Muse·GPT 모두 제출했다고 확인. manifest의 구버전 상태만으로 미제출 처리하지 않음. 임의 SHA/PR을 만들지 않고 원본 참조 연결 대기."
         }
       }
     }
