@@ -4,7 +4,7 @@
   "dataset": "JapanMounjaroPublicData",
   "repository": "taebong85/JapanMounjaroPublicData",
   "branch": "main",
-  "generatedAt": "2026-12-31T13:41:00.695+09:00",
+  "generatedAt": "2026-12-31T21:30:38+09:00",
   "chunkRule": {
     "maxBytes": 1048576,
     "strictLessThanMaxBytes": true,
@@ -45,18 +45,18 @@
         "changeEvents": 259
       },
       "muse": {
-        "researchHistory": 462,
-        "priceHistory": 458,
-        "sourceHistory": 34,
+        "researchHistory": 477,
+        "priceHistory": 473,
+        "sourceHistory": 35,
         "clinics": 36,
         "routes": 21,
-        "changeEvents": 42
+        "changeEvents": 44
       },
       "topLevelMuseMirror": {
-        "researchHistory": 462,
-        "priceHistory": 458,
-        "sourceHistory": 34,
-        "changeEvents": 42
+        "researchHistory": 477,
+        "priceHistory": 473,
+        "sourceHistory": 35,
+        "changeEvents": 44
       },
       "chatgpt": {
         "clinicVerifications": 63,
@@ -129,7 +129,8 @@
       "data/muse-history/sourceHistory/part-01.json",
       "data/muse-history/changeEvents/part-01.json",
       "data/muse-history/researchHistory/part-02.json",
-      "data/muse-history/researchHistory/part-03.json"
+      "data/muse-history/researchHistory/part-03.json",
+      "data/muse-history/researchHistory/part-04.json"
     ],
     "archive": [
       "data/archive/chatgpt/part-01.json",
@@ -423,9 +424,9 @@
       "recordType": "array",
       "part": 1,
       "totalParts": 1,
-      "recordCount": 42,
-      "bytes": 29866,
-      "sha256": "ab8ef2c08c5e4a2ccc1a66bffc1d324f69e5a36c9fef70b6e1cbf55b431754ad",
+      "recordCount": 44,
+      "bytes": 31415,
+      "sha256": "c633323460af81b6c23efe95bd33477a5fa703bcf18e5cfe896d928275b4925f",
       "note": "Muse 전용 append-only changeEvents (v1.1 신설)."
     },
     {
@@ -460,9 +461,9 @@
       "recordType": "array",
       "part": 1,
       "totalParts": 1,
-      "recordCount": 458,
-      "bytes": 849202,
-      "sha256": "8753c6862fa52604467f70a85d53639f13f1243f1b6d10baf33803cb898dd8c8",
+      "recordCount": 473,
+      "bytes": 929013,
+      "sha256": "1132ca47531f6ddbf297e6ba66dd7695f32b808ebcf934716584ae7afd5dd55a",
       "mirrors": [
         {
           "sourcePath": "priceHistory"
@@ -477,10 +478,10 @@
       "sourcePath": "archive.muse.researchHistory",
       "recordType": "array",
       "part": 1,
-      "totalParts": 3,
+      "totalParts": 4,
       "recordCount": 354,
       "bytes": 1040641,
-      "sha256": "61a958d25b9d85c946aae6bb116cc9c12ef50a24ea1d9bdafaab7f0c78a94470",
+      "sha256": "2bb2473956dd35b573d3466c7c0d284038d4a4be64c66a4b1c96be5e67852b6f",
       "mirrors": [
         {
           "sourcePath": "researchHistory"
@@ -508,9 +509,9 @@
       "recordType": "array",
       "part": 1,
       "totalParts": 1,
-      "recordCount": 34,
-      "bytes": 60597,
-      "sha256": "4dd2c5bc721b9b9e8c9afaa914861a8729e583cf2c545ba88a6fdea85b387bba",
+      "recordCount": 35,
+      "bytes": 62341,
+      "sha256": "2121800b0e231f507f2af4bb3d6f8a363344499397b92b8a7dff63f28358eaf9",
       "mirrors": [
         {
           "sourcePath": "sourceHistory"
@@ -634,9 +635,9 @@
       "recordType": "array",
       "part": 1,
       "totalParts": 1,
-      "recordCount": 458,
-      "bytes": 849203,
-      "sha256": "78df88c62acc86064728502b04741f9c335e3a556c56c419fe8962062f6cbd2a",
+      "recordCount": 473,
+      "bytes": 929014,
+      "sha256": "1f1f87a5268022c008b0f5842bc18812078b34b6074b1c4858dd62169956b703",
       "mirrors": [
         {
           "sourcePath": "archive.muse.priceHistory",
@@ -725,10 +726,10 @@
       "sourcePath": "archive.muse.researchHistory",
       "recordType": "array",
       "part": 2,
-      "totalParts": 3,
+      "totalParts": 4,
       "recordCount": 39,
       "bytes": 534873,
-      "sha256": "928e666017f8f4eced349d2fef8079b91a60a56b99b2ca9d2eed668302dc8757",
+      "sha256": "1c7eddbc9f3cd1994b5faea1892a75d3e73d4610e4578c8aeaab3d72c7fa1322",
       "note": "Muse researchHistory part-02 (1MiB split 2026-12-28 09:30)."
     },
     {
@@ -881,15 +882,28 @@
       "sourcePath": "archive.muse.researchHistory",
       "recordType": "array",
       "part": 3,
-      "totalParts": 3,
-      "recordCount": 69,
-      "bytes": 955527,
-      "sha256": "6faea42693002061055ea6a1176e198491d0450ce5cbbe83d362f5f67588c63d",
+      "totalParts": 4,
+      "recordCount": 42,
+      "bytes": 580469,
+      "sha256": "db51ed955d53aea3beed378bb364e2e683cd9b0da83e3fcf58ee0d26c93247f8",
       "note": "Muse researchHistory part-03 (1MiB split 2026-12-30 13:08)."
+    },
+    {
+      "path": "data/muse-history/researchHistory/part-04.json",
+      "collection": "muse.researchHistory",
+      "datasetId": "muse-history",
+      "sourcePath": "archive.muse.researchHistory",
+      "recordType": "array",
+      "part": 4,
+      "totalParts": 4,
+      "recordCount": 42,
+      "bytes": 583298,
+      "sha256": "929e1b32f8880af6f379962a3c5d471376494c5a3290ca2ecf188df417e7c29a",
+      "note": "Muse researchHistory part-04 (1MiB split 2026-12-31 21:30)."
     }
   ],
-  "fileCount": 59,
-  "totalBytes": 19579682,
+  "fileCount": 60,
+  "totalBytes": 19950837,
   "maxFileBytes": 1048393,
   "maxFilePath": "data/clinics/part-01.json",
   "museRecheck": {
@@ -1428,10 +1442,10 @@
       "changeEvents": 259
     },
     "museHistoryCounts": {
-      "researchHistory": 462,
-      "priceHistory": 458,
-      "sourceHistory": 34,
-      "changeEvents": 42
+      "researchHistory": 477,
+      "priceHistory": 473,
+      "sourceHistory": 35,
+      "changeEvents": 44
     },
     "archiveCounts": {
       "pickleClinics": 193,
@@ -1561,7 +1575,7 @@
     },
     "latestCandidateCheckedAt": "2026-12-28T10:56:02+09:00"
   },
-  "reportedGeneratedAt": "2026-12-31T09:27:49+09:00",
+  "reportedGeneratedAt": "2026-12-31T21:30:38+09:00",
   "generatedAtPrecision": "second",
   "timestampPolicy": "When an exported clock time is later than the system-verified current time, preserve the originally reported value in reported* and retain only the verified calendar date. Exact times are asserted only when independently checked during this review.",
   "lastCorrection": {
