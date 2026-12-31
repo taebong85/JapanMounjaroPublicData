@@ -1,0 +1,276 @@
+{
+  "schemaVersion": "1.2.0",
+  "sourceAgent": "chatgpt",
+  "checkedAt": "2026-12-31T18:05:16+09:00",
+  "feature": "F1_ai_crosscheck",
+  "recordCount": 6,
+  "summary": {
+    "consistent": 1,
+    "conflicting": 0,
+    "single_source": 5,
+    "unverified": 0,
+    "not_checked": 0
+  },
+  "records": [
+    {
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-31T18:05:16+09:00",
+      "comparisonKey": {
+        "clinicId": "muse_kajiyama_kyoto",
+        "canonicalProviderId": null,
+        "branch": null,
+        "city": "Kyoto",
+        "feature": "F1",
+        "domain": "clinic_policy",
+        "fieldName": "foreignVisitorPrescriptionScope",
+        "dose": null,
+        "pens": null,
+        "prescriptionDuration": null,
+        "consultationMode": "in_person",
+        "pickupMode": null,
+        "travelDate": null,
+        "routeId": null,
+        "currency": null,
+        "priceBasis": null,
+        "checkedAt": "2026-12-31T18:05:16+09:00"
+      },
+      "value": {
+        "foreignVisitorEligibility": "international visitors are accepted subject to in-person clinical evaluation",
+        "consultationMode": "in_person_required",
+        "onlineConsultationForInternationalVisitors": false,
+        "boxContentsPens": 2,
+        "sixPlusPriceTier": true,
+        "maximumPurchaseBoxesPerVisit": 12,
+        "doseAndQuantityDecision": "physician determines dose and quantity after reviewing treatment history and health condition; specific dose/quantity not guaranteed",
+        "specialOrderDoses": [
+          "12.5mg",
+          "15mg"
+        ],
+        "routineStockForSpecialOrderDoses": false,
+        "firstConsultationFeeYen": 2200,
+        "englishMedicationCertificate": {
+          "feeYen": 0,
+          "condition": "free when total payment is at least ¥40,000; otherwise ¥3,300"
+        },
+        "tableTaxIncluded": true
+      },
+      "currency": "JPY",
+      "status": "single_source",
+      "sourceUrl": "https://www.kajiyama-clinic.com/news/1434",
+      "evidenceTier": "official_primary",
+      "sourcePublishedAt": "2026-02-02",
+      "notes": "공식 방문객 안내 및 요금표 직접 재확인. 12펜 산술 환산은 가격표의 6박스 이상 단가 × 6박스이며 처방·재고·결제 보장이 아님."
+    },
+    {
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-31T18:05:16+09:00",
+      "comparisonKey": {
+        "clinicId": "muse_ikegawa_ehime",
+        "canonicalProviderId": null,
+        "branch": null,
+        "city": "Ehime / nationwide online",
+        "feature": "F1",
+        "domain": "clinic_policy",
+        "fieldName": "foreignVisitorOnlineConsultationEligibility",
+        "dose": null,
+        "pens": null,
+        "prescriptionDuration": null,
+        "consultationMode": "online",
+        "pickupMode": null,
+        "travelDate": null,
+        "routeId": null,
+        "currency": null,
+        "priceBasis": null,
+        "checkedAt": "2026-12-31T18:05:16+09:00"
+      },
+      "value": {
+        "foreignVisitorOnlineConsultation": true,
+        "consultationMayBeAttendedFromOverseas": true,
+        "medicineDeliveryInternationally": false,
+        "japaneseDomesticDeliveryAddressRequired": true,
+        "hotelDelivery": true,
+        "hotelPrerequisites": [
+          "hotel agrees to receive the parcel on the patient's behalf",
+          "hotel can refrigerate cool-delivery injectable medicine"
+        ],
+        "physicianDeterminesPrescription": true,
+        "firstEnglishConsultationFeeYen": 5500,
+        "coolDeliveryFeeRangeYen": [
+          1000,
+          2500
+        ],
+        "bookingFeeYen": 1000,
+        "bookingFeeCredit": "applied to final bill; not an additional cost"
+      },
+      "currency": "JPY",
+      "status": "consistent",
+      "sourceUrl": "https://www.ikegawa-clinic.com/en/flow/",
+      "evidenceTier": "official_primary",
+      "crossTeamEvidence": {
+        "sourceAgent": "muse",
+        "recordId": "muse_ikegawa_ehime",
+        "priorCheckedAt": "2026-12-24",
+        "matchedField": "foreignVisitorStatus / online consultation for foreign visitors"
+      },
+      "notes": "외국인 방문객 온라인 상담 가능 여부는 기존 Muse 관찰과 일치. 해외에서 상담 접속 가능하더라도 약품은 일본 국내 주소로만 배송되며, 호텔의 냉장 수령 동의가 별도 조건."
+    },
+    {
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-31T18:05:16+09:00",
+      "comparisonKey": {
+        "clinicId": null,
+        "canonicalProviderId": null,
+        "branch": null,
+        "city": "Tokyo",
+        "feature": "F1",
+        "domain": "clinic_policy",
+        "fieldName": "newPatientMounjaroPrescriptionAvailability",
+        "dose": null,
+        "pens": null,
+        "prescriptionDuration": null,
+        "consultationMode": "in_person",
+        "pickupMode": null,
+        "travelDate": null,
+        "routeId": null,
+        "currency": null,
+        "priceBasis": null,
+        "checkedAt": "2026-12-31T18:05:16+09:00"
+      },
+      "value": {
+        "newPatientPrescriptionStatus": "temporarily_suspended",
+        "suspensionPublishedDate": "2026-12-10",
+        "reason": "unstable stock due to increased demand",
+        "resumptionDate": null,
+        "resumptionStatus": "not_announced"
+      },
+      "currency": null,
+      "status": "single_source",
+      "sourceUrl": "https://lipolab.tokyo/news/news-2026-12-10-2/",
+      "evidenceTier": "official_primary",
+      "sourcePublishedAt": "2026-12-10",
+      "notes": "기존 보고의 외국인 방문객 처방 안내보다 이후 게시된 2026-12-10 신규 환자 처방 일시중단 공지를 우선 적용. 신규 환자의 접수 재개 시점은 미확인."
+    },
+    {
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-31T18:05:16+09:00",
+      "comparisonKey": {
+        "clinicId": null,
+        "canonicalProviderId": null,
+        "branch": null,
+        "city": "Osaka",
+        "feature": "F1",
+        "domain": "clinic_policy",
+        "fieldName": "MounjaroWeightLossPrescriptionEligibility",
+        "dose": null,
+        "pens": null,
+        "prescriptionDuration": null,
+        "consultationMode": "in_person",
+        "pickupMode": null,
+        "travelDate": null,
+        "routeId": null,
+        "currency": null,
+        "priceBasis": null,
+        "checkedAt": "2026-12-31T18:05:16+09:00"
+      },
+      "value": {
+        "weightLossOrCosmeticPrescription": false,
+        "continuationPrescriptionOnly": true,
+        "requiredConditions": [
+          "type 2 diabetes diagnosis in home country",
+          "existing prescription from a home-country physician",
+          "unavoidable travel circumstance such as lost medication or loss of efficacy due to overcooling/freezing",
+          "official document showing the home-country physician's name, such as prescription or pharmacy medication bag/label"
+        ],
+        "quantityLimit": "minimum quantity required for the remaining stay/travel period",
+        "stockCondition": "response depends on pharmacy stock"
+      },
+      "currency": null,
+      "status": "single_source",
+      "sourceUrl": "https://umeda.nice-medical.jp/news/jK2jQ0Re",
+      "evidenceTier": "official_primary",
+      "sourcePublishedAt": "2026-11-30",
+      "notes": "일반 외국인 진료 가능과 마운자로 처방 가능을 구분. 이 공지는 체중감량 목적 신규 처방 경로를 제공하지 않음."
+    },
+    {
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-31T18:05:16+09:00",
+      "comparisonKey": {
+        "clinicId": null,
+        "canonicalProviderId": null,
+        "branch": null,
+        "city": "Asakura, Fukuoka",
+        "feature": "F1",
+        "domain": "clinic_policy",
+        "fieldName": "shortStayVisitorWeightLossPrescriptionEligibility",
+        "dose": null,
+        "pens": null,
+        "prescriptionDuration": null,
+        "consultationMode": "in_person",
+        "pickupMode": null,
+        "travelDate": null,
+        "routeId": null,
+        "currency": null,
+        "priceBasis": null,
+        "checkedAt": "2026-12-31T18:05:16+09:00"
+      },
+      "value": {
+        "shortStayVisitorMounjaroForWeightManagement": false,
+        "japaneseResidentsWithOngoingFollowUp": "physician may consider after consultation",
+        "ongoingCareRequirements": [
+          "regular follow-up",
+          "side-effect monitoring",
+          "dose adjustment",
+          "regular blood and urine tests"
+        ]
+      },
+      "currency": null,
+      "status": "single_source",
+      "sourceUrl": "https://amagi-daiichi-clinic.com/diet/",
+      "evidenceTier": "official_primary",
+      "notes": "병원 공식 다국어 안내 직접 확인. 일본 단기 여행객의 체중관리 목적 처방을 명시적으로 시행하지 않는다고 공지."
+    },
+    {
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-31T18:05:16+09:00",
+      "comparisonKey": {
+        "clinicId": null,
+        "canonicalProviderId": null,
+        "branch": null,
+        "city": "Japan nationwide",
+        "feature": "F1",
+        "domain": "policy_or_safety",
+        "fieldName": "foreignVisitorPrescriptionQuantityAndSafetyPolicy",
+        "dose": null,
+        "pens": null,
+        "prescriptionDuration": null,
+        "consultationMode": null,
+        "pickupMode": null,
+        "travelDate": null,
+        "routeId": null,
+        "currency": null,
+        "priceBasis": null,
+        "checkedAt": "2026-12-31T18:05:16+09:00"
+      },
+      "value": {
+        "publishedDate": "2026-12-08",
+        "authority": "MHLW Minister",
+        "statement": "Foreign visitors should generally be prescribed the quantity needed during their stay in Japan and should consult their regular physician after returning home.",
+        "rationale": "A single consultation provides limited information about treatment history and makes post-prescription response difficult if a patient's condition changes.",
+        "supplyStatement": "At the time of the press conference, the minister said domestic supply for diabetes patients had not been affected.",
+        "manufacturerAction": "efforts include reviewing supply to institutions suspected of inappropriate prescribing",
+        "interpretation": "ministerial policy position and safety guidance; not a numeric pen limit or a blanket statutory ban"
+      },
+      "currency": null,
+      "status": "single_source",
+      "sourceUrl": "https://www.mhlw.go.jp/stf/kaiken/daijin/0000194708_01002.html",
+      "evidenceTier": "official_primary",
+      "sourcePublishedAt": "2026-12-08",
+      "notes": "후생노동성 2026-12-08 장관 기자회견 원문 확인. 특정 병원 허용·불허, 개별 처방량 또는 숫자 상한으로 확대 해석하지 않음."
+    }
+  ],
+  "dataQualityNotes": [
+    "원본 자동조사 보고서는 F1 관찰 합계를 5건이라고 기재했으나 본문에는 클리닉 5곳과 후생노동성 1건을 열거함. 본 보충파일은 1차 출처 재확인으로 확인한 6개 관찰을 각각 보존하고 건수 불일치를 명시함.",
+    "Ikegawa의 방문객 온라인 상담 가능성은 기존 Muse 관찰과 같은 범위에서 일치. 호텔 냉장 수령·일본 국내 배송 조건은 별도 세부 필드로 보존함.",
+    "Lipo Lab의 2026-12-10 신규 환자 처방 일시중단 공지가 과거의 일반 외국인 처방 안내보다 최신이므로 현재 신규 환자 상태에는 중단 공지를 적용."
+  ]
+}

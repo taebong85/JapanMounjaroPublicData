@@ -1,0 +1,783 @@
+{
+  "schemaVersion": "1.2.0",
+  "sourceAgent": "chatgpt",
+  "checkedAt": "2026-12-31T18:05:16+09:00",
+  "feature": "F2_cost_completeness",
+  "recordCount": 6,
+  "summary": {
+    "complete": 0,
+    "partial": 6,
+    "unpriced": 0
+  },
+  "records": [
+    {
+      "scenario": "A",
+      "clinicId": "muse_kajiyama_kyoto",
+      "clinicName": "梶山内科クリニック",
+      "dose": "7.5mg",
+      "pens": 12,
+      "durationMonths": 3,
+      "status": "partial",
+      "requiredCosts": [
+        {
+          "costType": "medicine",
+          "required": true,
+          "amount": 105000,
+          "currency": "JPY",
+          "status": "official_6plus_box_unit_price_arithmetic",
+          "priceBasis": "6+ boxes; 2 pens/box",
+          "sourceUrl": "https://www.kajiyama-clinic.com/news/1434",
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "¥17,500 × 6 boxes; one box contains 2 pens"
+        },
+        {
+          "costType": "consultation",
+          "required": true,
+          "amount": 2200,
+          "currency": "JPY",
+          "status": "official_first_consultation_fee",
+          "sourceUrl": "https://www.kajiyama-clinic.com/news/1434",
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "초진료 ¥2,200. 추가 필수 검사비 여부는 외국인 방문객 안내에서 확인되지 않음."
+        },
+        {
+          "costType": "mandatoryClinicFees",
+          "required": true,
+          "amount": null,
+          "currency": null,
+          "status": "not_verified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "이번 GPT 보고서 및 재검증에서 동일 시나리오의 필수 비용액을 확정하지 못함. 0원으로 간주하지 않음."
+        },
+        {
+          "costType": "internationalRoundTrip",
+          "required": true,
+          "amount": null,
+          "currency": null,
+          "status": "not_verified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "이번 GPT 보고서 및 재검증에서 동일 시나리오의 필수 비용액을 확정하지 못함. 0원으로 간주하지 않음."
+        },
+        {
+          "costType": "taxFuelPortAndPaymentFees",
+          "required": true,
+          "amount": null,
+          "currency": null,
+          "status": "not_verified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "이번 GPT 보고서 및 재검증에서 동일 시나리오의 필수 비용액을 확정하지 못함. 0원으로 간주하지 않음."
+        },
+        {
+          "costType": "requiredBaggage",
+          "required": true,
+          "amount": null,
+          "currency": null,
+          "status": "not_verified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "이번 GPT 보고서 및 재검증에서 동일 시나리오의 필수 비용액을 확정하지 못함. 0원으로 간주하지 않음."
+        },
+        {
+          "costType": "seoulAirportOrPortTransport",
+          "required": true,
+          "amount": null,
+          "currency": "KRW",
+          "status": "not_verified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "이번 GPT 보고서 및 재검증에서 동일 시나리오의 필수 비용액을 확정하지 못함. 0원으로 간주하지 않음."
+        },
+        {
+          "costType": "japanLocalAndClinicPickupTransport",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_verified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "이번 GPT 보고서 및 재검증에서 동일 시나리오의 필수 비용액을 확정하지 못함. 0원으로 간주하지 않음."
+        },
+        {
+          "costType": "deliveryColdChainPickup",
+          "required": true,
+          "amount": null,
+          "currency": null,
+          "status": "not_verified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "이번 GPT 보고서 및 재검증에서 동일 시나리오의 필수 비용액을 확정하지 못함. 0원으로 간주하지 않음."
+        },
+        {
+          "costType": "lodgingAndMandatoryTaxes",
+          "required": true,
+          "amount": null,
+          "currency": null,
+          "status": "not_verified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "이번 GPT 보고서 및 재검증에서 동일 시나리오의 필수 비용액을 확정하지 못함. 0원으로 간주하지 않음."
+        }
+      ],
+      "optionalCosts": [
+        {
+          "costType": "englishMedicationCertificate",
+          "required": false,
+          "amount": 0,
+          "currency": "JPY",
+          "status": "free_when_total_payment_at_least_40000_yen",
+          "sourceUrl": "https://www.kajiyama-clinic.com/news/1434",
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "A/B/C 환산 약값만으로 ¥40,000 이상이므로 안내 규칙상 무료 조건에 해당. 선택 증명서이며 필수 총액에 가산하지 않음."
+        }
+      ],
+      "totalAmount": null,
+      "totalCurrency": "JPY",
+      "notes": "약값은 공식 게시 단가의 수량/기간 산술 환산이며 특정 수량의 처방·재고·최종 결제 보장이 아님. 교통·수하물·세금·현지 이동·숙박 등 필수 비용이 미확인이라 totalAmount=null 및 partial 유지."
+    },
+    {
+      "scenario": "B",
+      "clinicId": "muse_kajiyama_kyoto",
+      "clinicName": "梶山内科クリニック",
+      "dose": "10mg",
+      "pens": 12,
+      "durationMonths": 3,
+      "status": "partial",
+      "requiredCosts": [
+        {
+          "costType": "medicine",
+          "required": true,
+          "amount": 126000,
+          "currency": "JPY",
+          "status": "official_6plus_box_unit_price_arithmetic",
+          "priceBasis": "6+ boxes; 2 pens/box",
+          "sourceUrl": "https://www.kajiyama-clinic.com/news/1434",
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "¥21,000 × 6 boxes; one box contains 2 pens"
+        },
+        {
+          "costType": "consultation",
+          "required": true,
+          "amount": 2200,
+          "currency": "JPY",
+          "status": "official_first_consultation_fee",
+          "sourceUrl": "https://www.kajiyama-clinic.com/news/1434",
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "초진료 ¥2,200. 추가 필수 검사비 여부는 외국인 방문객 안내에서 확인되지 않음."
+        },
+        {
+          "costType": "mandatoryClinicFees",
+          "required": true,
+          "amount": null,
+          "currency": null,
+          "status": "not_verified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "이번 GPT 보고서 및 재검증에서 동일 시나리오의 필수 비용액을 확정하지 못함. 0원으로 간주하지 않음."
+        },
+        {
+          "costType": "internationalRoundTrip",
+          "required": true,
+          "amount": null,
+          "currency": null,
+          "status": "not_verified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "이번 GPT 보고서 및 재검증에서 동일 시나리오의 필수 비용액을 확정하지 못함. 0원으로 간주하지 않음."
+        },
+        {
+          "costType": "taxFuelPortAndPaymentFees",
+          "required": true,
+          "amount": null,
+          "currency": null,
+          "status": "not_verified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "이번 GPT 보고서 및 재검증에서 동일 시나리오의 필수 비용액을 확정하지 못함. 0원으로 간주하지 않음."
+        },
+        {
+          "costType": "requiredBaggage",
+          "required": true,
+          "amount": null,
+          "currency": null,
+          "status": "not_verified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "이번 GPT 보고서 및 재검증에서 동일 시나리오의 필수 비용액을 확정하지 못함. 0원으로 간주하지 않음."
+        },
+        {
+          "costType": "seoulAirportOrPortTransport",
+          "required": true,
+          "amount": null,
+          "currency": "KRW",
+          "status": "not_verified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "이번 GPT 보고서 및 재검증에서 동일 시나리오의 필수 비용액을 확정하지 못함. 0원으로 간주하지 않음."
+        },
+        {
+          "costType": "japanLocalAndClinicPickupTransport",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_verified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "이번 GPT 보고서 및 재검증에서 동일 시나리오의 필수 비용액을 확정하지 못함. 0원으로 간주하지 않음."
+        },
+        {
+          "costType": "deliveryColdChainPickup",
+          "required": true,
+          "amount": null,
+          "currency": null,
+          "status": "not_verified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "이번 GPT 보고서 및 재검증에서 동일 시나리오의 필수 비용액을 확정하지 못함. 0원으로 간주하지 않음."
+        },
+        {
+          "costType": "lodgingAndMandatoryTaxes",
+          "required": true,
+          "amount": null,
+          "currency": null,
+          "status": "not_verified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "이번 GPT 보고서 및 재검증에서 동일 시나리오의 필수 비용액을 확정하지 못함. 0원으로 간주하지 않음."
+        }
+      ],
+      "optionalCosts": [
+        {
+          "costType": "englishMedicationCertificate",
+          "required": false,
+          "amount": 0,
+          "currency": "JPY",
+          "status": "free_when_total_payment_at_least_40000_yen",
+          "sourceUrl": "https://www.kajiyama-clinic.com/news/1434",
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "A/B/C 환산 약값만으로 ¥40,000 이상이므로 안내 규칙상 무료 조건에 해당. 선택 증명서이며 필수 총액에 가산하지 않음."
+        }
+      ],
+      "totalAmount": null,
+      "totalCurrency": "JPY",
+      "notes": "약값은 공식 게시 단가의 수량/기간 산술 환산이며 특정 수량의 처방·재고·최종 결제 보장이 아님. 교통·수하물·세금·현지 이동·숙박 등 필수 비용이 미확인이라 totalAmount=null 및 partial 유지."
+    },
+    {
+      "scenario": "C",
+      "clinicId": "muse_kajiyama_kyoto",
+      "clinicName": "梶山内科クリニック",
+      "dose": "10mg 1 month + 12.5mg 2 months",
+      "pens": 12,
+      "durationMonths": 3,
+      "status": "partial",
+      "requiredCosts": [
+        {
+          "costType": "medicine",
+          "required": true,
+          "amount": 142000,
+          "currency": "JPY",
+          "status": "official_6plus_box_unit_price_arithmetic",
+          "priceBasis": "6+ boxes; 2 pens/box",
+          "sourceUrl": "https://www.kajiyama-clinic.com/news/1434",
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "(¥21,000 × 2 boxes) + (¥25,000 × 4 boxes); mixed-dose calculation, not a posted 12-pen bundle"
+        },
+        {
+          "costType": "consultation",
+          "required": true,
+          "amount": 2200,
+          "currency": "JPY",
+          "status": "official_first_consultation_fee",
+          "sourceUrl": "https://www.kajiyama-clinic.com/news/1434",
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "초진료 ¥2,200. 추가 필수 검사비 여부는 외국인 방문객 안내에서 확인되지 않음."
+        },
+        {
+          "costType": "mandatoryClinicFees",
+          "required": true,
+          "amount": null,
+          "currency": null,
+          "status": "not_verified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "이번 GPT 보고서 및 재검증에서 동일 시나리오의 필수 비용액을 확정하지 못함. 0원으로 간주하지 않음."
+        },
+        {
+          "costType": "internationalRoundTrip",
+          "required": true,
+          "amount": null,
+          "currency": null,
+          "status": "not_verified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "이번 GPT 보고서 및 재검증에서 동일 시나리오의 필수 비용액을 확정하지 못함. 0원으로 간주하지 않음."
+        },
+        {
+          "costType": "taxFuelPortAndPaymentFees",
+          "required": true,
+          "amount": null,
+          "currency": null,
+          "status": "not_verified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "이번 GPT 보고서 및 재검증에서 동일 시나리오의 필수 비용액을 확정하지 못함. 0원으로 간주하지 않음."
+        },
+        {
+          "costType": "requiredBaggage",
+          "required": true,
+          "amount": null,
+          "currency": null,
+          "status": "not_verified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "이번 GPT 보고서 및 재검증에서 동일 시나리오의 필수 비용액을 확정하지 못함. 0원으로 간주하지 않음."
+        },
+        {
+          "costType": "seoulAirportOrPortTransport",
+          "required": true,
+          "amount": null,
+          "currency": "KRW",
+          "status": "not_verified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "이번 GPT 보고서 및 재검증에서 동일 시나리오의 필수 비용액을 확정하지 못함. 0원으로 간주하지 않음."
+        },
+        {
+          "costType": "japanLocalAndClinicPickupTransport",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_verified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "이번 GPT 보고서 및 재검증에서 동일 시나리오의 필수 비용액을 확정하지 못함. 0원으로 간주하지 않음."
+        },
+        {
+          "costType": "deliveryColdChainPickup",
+          "required": true,
+          "amount": null,
+          "currency": null,
+          "status": "not_verified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "이번 GPT 보고서 및 재검증에서 동일 시나리오의 필수 비용액을 확정하지 못함. 0원으로 간주하지 않음."
+        },
+        {
+          "costType": "lodgingAndMandatoryTaxes",
+          "required": true,
+          "amount": null,
+          "currency": null,
+          "status": "not_verified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "이번 GPT 보고서 및 재검증에서 동일 시나리오의 필수 비용액을 확정하지 못함. 0원으로 간주하지 않음."
+        }
+      ],
+      "optionalCosts": [
+        {
+          "costType": "englishMedicationCertificate",
+          "required": false,
+          "amount": 0,
+          "currency": "JPY",
+          "status": "free_when_total_payment_at_least_40000_yen",
+          "sourceUrl": "https://www.kajiyama-clinic.com/news/1434",
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "A/B/C 환산 약값만으로 ¥40,000 이상이므로 안내 규칙상 무료 조건에 해당. 선택 증명서이며 필수 총액에 가산하지 않음."
+        }
+      ],
+      "totalAmount": null,
+      "totalCurrency": "JPY",
+      "notes": "약값은 공식 게시 단가의 수량/기간 산술 환산이며 특정 수량의 처방·재고·최종 결제 보장이 아님. 교통·수하물·세금·현지 이동·숙박 등 필수 비용이 미확인이라 totalAmount=null 및 partial 유지."
+    },
+    {
+      "scenario": "A",
+      "clinicId": "muse_ikegawa_ehime",
+      "clinicName": "Ikegawa Clinic",
+      "dose": "7.5mg",
+      "pens": 12,
+      "durationMonths": 3,
+      "status": "partial",
+      "requiredCosts": [
+        {
+          "costType": "medicine",
+          "required": true,
+          "amount": 112500,
+          "currency": "JPY",
+          "status": "official_monthly_price_arithmetic",
+          "priceBasis": "monthly price; 4 pens/month",
+          "sourceUrl": "https://ikegawa-clinic.com/en/price/",
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "¥37,500/month × 3 months; monthly price covers 4 weekly pens"
+        },
+        {
+          "costType": "consultation",
+          "required": true,
+          "amount": 5500,
+          "currency": "JPY",
+          "status": "official_first_consultation_fee",
+          "sourceUrl": "https://www.ikegawa-clinic.com/en/flow/",
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "영어 초진 ¥5,500. ¥1,000 예약금은 최종 청구액에 충당되어 추가 비용으로 중복 가산하지 않음."
+        },
+        {
+          "costType": "mandatoryClinicFees",
+          "required": true,
+          "amount": null,
+          "currency": null,
+          "status": "not_verified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "이번 GPT 보고서 및 재검증에서 동일 시나리오의 필수 비용액을 확정하지 못함. 0원으로 간주하지 않음."
+        },
+        {
+          "costType": "internationalRoundTrip",
+          "required": true,
+          "amount": null,
+          "currency": null,
+          "status": "not_verified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "이번 GPT 보고서 및 재검증에서 동일 시나리오의 필수 비용액을 확정하지 못함. 0원으로 간주하지 않음."
+        },
+        {
+          "costType": "taxFuelPortAndPaymentFees",
+          "required": true,
+          "amount": null,
+          "currency": null,
+          "status": "not_verified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "이번 GPT 보고서 및 재검증에서 동일 시나리오의 필수 비용액을 확정하지 못함. 0원으로 간주하지 않음."
+        },
+        {
+          "costType": "requiredBaggage",
+          "required": true,
+          "amount": null,
+          "currency": null,
+          "status": "not_verified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "이번 GPT 보고서 및 재검증에서 동일 시나리오의 필수 비용액을 확정하지 못함. 0원으로 간주하지 않음."
+        },
+        {
+          "costType": "seoulAirportOrPortTransport",
+          "required": true,
+          "amount": null,
+          "currency": "KRW",
+          "status": "not_verified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "이번 GPT 보고서 및 재검증에서 동일 시나리오의 필수 비용액을 확정하지 못함. 0원으로 간주하지 않음."
+        },
+        {
+          "costType": "japanLocalAndClinicPickupTransport",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_verified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "이번 GPT 보고서 및 재검증에서 동일 시나리오의 필수 비용액을 확정하지 못함. 0원으로 간주하지 않음."
+        },
+        {
+          "costType": "deliveryColdChainPickup",
+          "required": true,
+          "amount": null,
+          "rangeMin": 1000,
+          "rangeMax": 2500,
+          "currency": "JPY",
+          "status": "official_range_not_city_specific",
+          "sourceUrl": "https://www.ikegawa-clinic.com/en/flow/",
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "쿨배송료 공식 범위. 배송 지역별 실제액과 호텔의 냉장 수령 동의는 별도 확인 필요."
+        },
+        {
+          "costType": "lodgingAndMandatoryTaxes",
+          "required": true,
+          "amount": null,
+          "currency": null,
+          "status": "not_verified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "이번 GPT 보고서 및 재검증에서 동일 시나리오의 필수 비용액을 확정하지 못함. 0원으로 간주하지 않음."
+        }
+      ],
+      "optionalCosts": [
+        {
+          "costType": "englishMedicalCertificate",
+          "required": false,
+          "amount": 3300,
+          "currency": "JPY",
+          "status": "optional_official_fee",
+          "sourceUrl": "https://ikegawa-clinic.com/en/price/",
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "요청 시 발급되는 선택 영문 의료증명서. 필수 비용이 아니므로 기본 합계에서 제외."
+        }
+      ],
+      "totalAmount": null,
+      "totalCurrency": "JPY",
+      "notes": "약값은 공식 게시 단가의 수량/기간 산술 환산이며 특정 수량의 처방·재고·최종 결제 보장이 아님. 교통·수하물·세금·현지 이동·숙박 등 필수 비용이 미확인이라 totalAmount=null 및 partial 유지."
+    },
+    {
+      "scenario": "B",
+      "clinicId": "muse_ikegawa_ehime",
+      "clinicName": "Ikegawa Clinic",
+      "dose": "10mg",
+      "pens": 12,
+      "durationMonths": 3,
+      "status": "partial",
+      "requiredCosts": [
+        {
+          "costType": "medicine",
+          "required": true,
+          "amount": 126000,
+          "currency": "JPY",
+          "status": "official_monthly_price_arithmetic",
+          "priceBasis": "monthly price; 4 pens/month",
+          "sourceUrl": "https://ikegawa-clinic.com/en/price/",
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "¥42,000/month × 3 months; monthly price covers 4 weekly pens"
+        },
+        {
+          "costType": "consultation",
+          "required": true,
+          "amount": 5500,
+          "currency": "JPY",
+          "status": "official_first_consultation_fee",
+          "sourceUrl": "https://www.ikegawa-clinic.com/en/flow/",
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "영어 초진 ¥5,500. ¥1,000 예약금은 최종 청구액에 충당되어 추가 비용으로 중복 가산하지 않음."
+        },
+        {
+          "costType": "mandatoryClinicFees",
+          "required": true,
+          "amount": null,
+          "currency": null,
+          "status": "not_verified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "이번 GPT 보고서 및 재검증에서 동일 시나리오의 필수 비용액을 확정하지 못함. 0원으로 간주하지 않음."
+        },
+        {
+          "costType": "internationalRoundTrip",
+          "required": true,
+          "amount": null,
+          "currency": null,
+          "status": "not_verified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "이번 GPT 보고서 및 재검증에서 동일 시나리오의 필수 비용액을 확정하지 못함. 0원으로 간주하지 않음."
+        },
+        {
+          "costType": "taxFuelPortAndPaymentFees",
+          "required": true,
+          "amount": null,
+          "currency": null,
+          "status": "not_verified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "이번 GPT 보고서 및 재검증에서 동일 시나리오의 필수 비용액을 확정하지 못함. 0원으로 간주하지 않음."
+        },
+        {
+          "costType": "requiredBaggage",
+          "required": true,
+          "amount": null,
+          "currency": null,
+          "status": "not_verified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "이번 GPT 보고서 및 재검증에서 동일 시나리오의 필수 비용액을 확정하지 못함. 0원으로 간주하지 않음."
+        },
+        {
+          "costType": "seoulAirportOrPortTransport",
+          "required": true,
+          "amount": null,
+          "currency": "KRW",
+          "status": "not_verified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "이번 GPT 보고서 및 재검증에서 동일 시나리오의 필수 비용액을 확정하지 못함. 0원으로 간주하지 않음."
+        },
+        {
+          "costType": "japanLocalAndClinicPickupTransport",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_verified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "이번 GPT 보고서 및 재검증에서 동일 시나리오의 필수 비용액을 확정하지 못함. 0원으로 간주하지 않음."
+        },
+        {
+          "costType": "deliveryColdChainPickup",
+          "required": true,
+          "amount": null,
+          "rangeMin": 1000,
+          "rangeMax": 2500,
+          "currency": "JPY",
+          "status": "official_range_not_city_specific",
+          "sourceUrl": "https://www.ikegawa-clinic.com/en/flow/",
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "쿨배송료 공식 범위. 배송 지역별 실제액과 호텔의 냉장 수령 동의는 별도 확인 필요."
+        },
+        {
+          "costType": "lodgingAndMandatoryTaxes",
+          "required": true,
+          "amount": null,
+          "currency": null,
+          "status": "not_verified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "이번 GPT 보고서 및 재검증에서 동일 시나리오의 필수 비용액을 확정하지 못함. 0원으로 간주하지 않음."
+        }
+      ],
+      "optionalCosts": [
+        {
+          "costType": "englishMedicalCertificate",
+          "required": false,
+          "amount": 3300,
+          "currency": "JPY",
+          "status": "optional_official_fee",
+          "sourceUrl": "https://ikegawa-clinic.com/en/price/",
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "요청 시 발급되는 선택 영문 의료증명서. 필수 비용이 아니므로 기본 합계에서 제외."
+        }
+      ],
+      "totalAmount": null,
+      "totalCurrency": "JPY",
+      "notes": "약값은 공식 게시 단가의 수량/기간 산술 환산이며 특정 수량의 처방·재고·최종 결제 보장이 아님. 교통·수하물·세금·현지 이동·숙박 등 필수 비용이 미확인이라 totalAmount=null 및 partial 유지."
+    },
+    {
+      "scenario": "C",
+      "clinicId": "muse_ikegawa_ehime",
+      "clinicName": "Ikegawa Clinic",
+      "dose": "10mg 1 month + 12.5mg 2 months",
+      "pens": 12,
+      "durationMonths": 3,
+      "status": "partial",
+      "requiredCosts": [
+        {
+          "costType": "medicine",
+          "required": true,
+          "amount": 152000,
+          "currency": "JPY",
+          "status": "official_monthly_price_arithmetic",
+          "priceBasis": "monthly price; 4 pens/month",
+          "sourceUrl": "https://ikegawa-clinic.com/en/price/",
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "¥42,000 + (¥55,000 × 2); mixed-dose calculation, not a posted 12-pen bundle"
+        },
+        {
+          "costType": "consultation",
+          "required": true,
+          "amount": 5500,
+          "currency": "JPY",
+          "status": "official_first_consultation_fee",
+          "sourceUrl": "https://www.ikegawa-clinic.com/en/flow/",
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "영어 초진 ¥5,500. ¥1,000 예약금은 최종 청구액에 충당되어 추가 비용으로 중복 가산하지 않음."
+        },
+        {
+          "costType": "mandatoryClinicFees",
+          "required": true,
+          "amount": null,
+          "currency": null,
+          "status": "not_verified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "이번 GPT 보고서 및 재검증에서 동일 시나리오의 필수 비용액을 확정하지 못함. 0원으로 간주하지 않음."
+        },
+        {
+          "costType": "internationalRoundTrip",
+          "required": true,
+          "amount": null,
+          "currency": null,
+          "status": "not_verified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "이번 GPT 보고서 및 재검증에서 동일 시나리오의 필수 비용액을 확정하지 못함. 0원으로 간주하지 않음."
+        },
+        {
+          "costType": "taxFuelPortAndPaymentFees",
+          "required": true,
+          "amount": null,
+          "currency": null,
+          "status": "not_verified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "이번 GPT 보고서 및 재검증에서 동일 시나리오의 필수 비용액을 확정하지 못함. 0원으로 간주하지 않음."
+        },
+        {
+          "costType": "requiredBaggage",
+          "required": true,
+          "amount": null,
+          "currency": null,
+          "status": "not_verified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "이번 GPT 보고서 및 재검증에서 동일 시나리오의 필수 비용액을 확정하지 못함. 0원으로 간주하지 않음."
+        },
+        {
+          "costType": "seoulAirportOrPortTransport",
+          "required": true,
+          "amount": null,
+          "currency": "KRW",
+          "status": "not_verified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "이번 GPT 보고서 및 재검증에서 동일 시나리오의 필수 비용액을 확정하지 못함. 0원으로 간주하지 않음."
+        },
+        {
+          "costType": "japanLocalAndClinicPickupTransport",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_verified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "이번 GPT 보고서 및 재검증에서 동일 시나리오의 필수 비용액을 확정하지 못함. 0원으로 간주하지 않음."
+        },
+        {
+          "costType": "deliveryColdChainPickup",
+          "required": true,
+          "amount": null,
+          "rangeMin": 1000,
+          "rangeMax": 2500,
+          "currency": "JPY",
+          "status": "official_range_not_city_specific",
+          "sourceUrl": "https://www.ikegawa-clinic.com/en/flow/",
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "쿨배송료 공식 범위. 배송 지역별 실제액과 호텔의 냉장 수령 동의는 별도 확인 필요."
+        },
+        {
+          "costType": "lodgingAndMandatoryTaxes",
+          "required": true,
+          "amount": null,
+          "currency": null,
+          "status": "not_verified_this_run",
+          "sourceUrl": null,
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "이번 GPT 보고서 및 재검증에서 동일 시나리오의 필수 비용액을 확정하지 못함. 0원으로 간주하지 않음."
+        }
+      ],
+      "optionalCosts": [
+        {
+          "costType": "englishMedicalCertificate",
+          "required": false,
+          "amount": 3300,
+          "currency": "JPY",
+          "status": "optional_official_fee",
+          "sourceUrl": "https://ikegawa-clinic.com/en/price/",
+          "checkedAt": "2026-12-31T18:05:16+09:00",
+          "notes": "요청 시 발급되는 선택 영문 의료증명서. 필수 비용이 아니므로 기본 합계에서 제외."
+        }
+      ],
+      "totalAmount": null,
+      "totalCurrency": "JPY",
+      "notes": "약값은 공식 게시 단가의 수량/기간 산술 환산이며 특정 수량의 처방·재고·최종 결제 보장이 아님. 교통·수하물·세금·현지 이동·숙박 등 필수 비용이 미확인이라 totalAmount=null 및 partial 유지."
+    }
+  ],
+  "notes": "Two clinic candidates are shown separately. Only official medicine-price arithmetic and first consultation fees are populated; Ikegawa cool-shipping fee is a published range. All full trip totals remain null/partial because mandatory transport, travel taxes, baggage, local transfers and lodging were not verified on a single matching itinerary."
+}
