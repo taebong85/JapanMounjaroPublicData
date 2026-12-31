@@ -14,7 +14,7 @@
   "baseMainSha": "6b689a23eb7ac87f78879131f2c22918c22bb5c5",
   "directory": "research/4features-v1/chatgpt-normalized/supplement-2026-12-31a",
   "fileCount": 5,
-  "totalBytes": 67381,
+  "totalBytes": 67919,
   "maxFileBytes": 33914,
   "files": [
     {
@@ -39,8 +39,8 @@
     },
     {
       "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-31a/report.md",
-      "bytes": 9178,
-      "sha256": "17dc25117ff6c71941cea306defea937dd58141e53ac71ef6c51128f6af20d73"
+      "bytes": 9716,
+      "sha256": "d1c655c603fae54c795ab97c81d7ea625ac5209c9c8f07941606e04fd9fde724"
     }
   ],
   "recordCounts": {
@@ -70,5 +70,22 @@
     "Only GPT-owned normalized research files were added; no canonical app-facing prices or team namespaces were modified.",
     "All scenario total costs remain partial; no total-cost rank is implied.",
     "F1 source report declared five records but narrative listed five clinics plus one MHLW observation; six observations are retained and the discrepancy is recorded."
-  ]
+  ],
+  "generatedAt": "2026-12-31T18:07:44+09:00",
+  "timeline": {
+    "surveyDate": "2026-12-31",
+    "teamSubmittedAt": "2026-12-31T11:58:52.188+09:00",
+    "teamRunCompletedAt": "2026-12-31T11:58:57.523+09:00",
+    "officialSourceRecheckedAt": "2026-12-31T18:05:16+09:00",
+    "supplementBundleGeneratedAt": "2026-12-31T18:07:44+09:00",
+    "publicDataMainIntegratedAt": "2026-12-31T18:09:33+09:00",
+    "appSyncAt": null,
+    "appSyncStatus": "not_required_research_only_no_canonical_app_data_changed",
+    "timestampBasis": {
+      "teamSubmittedAt": "GPT automation latest_result.created_at converted from UTC to Asia/Seoul",
+      "teamRunCompletedAt": "GPT automation last_run.completed_at converted from UTC to Asia/Seoul",
+      "supplementBundleGeneratedAt": "GitHub commit timestamp converted from UTC to Asia/Seoul",
+      "publicDataMainIntegratedAt": "GitHub PR #79 merged_at converted from UTC to Asia/Seoul"
+    }
+  }
 }
