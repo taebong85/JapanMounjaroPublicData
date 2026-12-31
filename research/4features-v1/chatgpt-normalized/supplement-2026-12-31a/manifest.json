@@ -14,7 +14,7 @@
   "baseMainSha": "6b689a23eb7ac87f78879131f2c22918c22bb5c5",
   "directory": "research/4features-v1/chatgpt-normalized/supplement-2026-12-31a",
   "fileCount": 5,
-  "totalBytes": 67919,
+  "totalBytes": 67381,
   "maxFileBytes": 33914,
   "files": [
     {
@@ -39,8 +39,8 @@
     },
     {
       "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-31a/report.md",
-      "bytes": 9716,
-      "sha256": "d1c655c603fae54c795ab97c81d7ea625ac5209c9c8f07941606e04fd9fde724"
+      "bytes": 9178,
+      "sha256": "17dc25117ff6c71941cea306defea937dd58141e53ac71ef6c51128f6af20d73"
     }
   ],
   "recordCounts": {
