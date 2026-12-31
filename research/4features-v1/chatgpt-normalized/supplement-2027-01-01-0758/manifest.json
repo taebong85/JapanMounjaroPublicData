@@ -1,0 +1,105 @@
+{
+  "schemaVersion": "1.2.0",
+  "sourceAgent": "chatgpt",
+  "surveyDate": "2027-01-01",
+  "checkedAt": "2027-01-01T08:01:57.190+09:00",
+  "submittedAt": "2027-01-01T08:01:57.190+09:00",
+  "baseMainSha": "95a21bb89f4c86bb5bc0563b5413d9182f814092",
+  "directory": "research/4features-v1/chatgpt-normalized/supplement-2027-01-01-0758/",
+  "fileCount": 5,
+  "totalBytes": 59092,
+  "maxFileBytes": 26172,
+  "files": [
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2027-01-01-0758/ai-crosscheck.json",
+      "bytes": 7760,
+      "sha256": "9ec57a728e8b2f4d0df52874b90c29d601cb8ba065bf9a28ca0149e7daa19f40",
+      "recordCount": 4
+    },
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2027-01-01-0758/cost-completeness.json",
+      "bytes": 26172,
+      "sha256": "8a754b8b5c42025b9212dbde1dfb4cf5e166d26054c99fdb3ce76fd4ea5e7422",
+      "recordCount": 3
+    },
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2027-01-01-0758/feasibility-matrix.json",
+      "bytes": 12716,
+      "sha256": "6ef7e6e5227a4932772583c0aba86b3651d3fa75db57d3d8843cfe2000cae18e",
+      "recordCount": 3
+    },
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2027-01-01-0758/price-stage-verification.json",
+      "bytes": 6590,
+      "sha256": "d7f35e3e8b4358de0b5c15d3374b0ff2fab0febd8a5d95cf3ed3691072f3652a",
+      "recordCount": 3
+    },
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2027-01-01-0758/report.md",
+      "bytes": 5854,
+      "sha256": "e92d0b19bbb00fe9b61aeb4c2a82ada731350c10303e835fd89c527e3f5c7b46",
+      "recordCount": null
+    }
+  ],
+  "recordCounts": {
+    "aiCrosscheck": 4,
+    "costCompleteness": 3,
+    "feasibilityMatrix": 3,
+    "priceStageVerification": 3
+  },
+  "summary": {
+    "F1": {
+      "consistent": 0,
+      "conflicting": 0,
+      "single_source": 4,
+      "unverified": 0,
+      "not_checked": 0
+    },
+    "F2": {
+      "complete": 0,
+      "partial": 3,
+      "unpriced": 0
+    },
+    "F3": {
+      "feasible": 0,
+      "conditional": 0,
+      "pending": 3,
+      "infeasible": 0
+    },
+    "F4": {
+      "advertisedScenarios": 3,
+      "derivedScenarioAmounts": 3,
+      "checkout": 0,
+      "final": 0,
+      "actualExpense": 0
+    }
+  },
+  "validation": {
+    "standardSha256Vector": "PASS: SHA-256('abc') matches ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+    "jsonParse": "PASS: all four JSON payloads parsed",
+    "recordCount": "PASS: F1 4; F2 3; F3 3; F4 3",
+    "arithmetic": "PASS: A 112500; B 126000; C 152000; subtotals recomputed",
+    "totalCostGuard": "PASS: all scenarios partial; totalAmount null",
+    "feasibilityGuard": "PASS: no feasible verdict without outbound and return",
+    "priceStageGuard": "PASS: checkoutPrice/finalPrice/actualExpense remain null",
+    "mixedCGuard": "PASS: no official mixed C package price asserted",
+    "allFilesUnder1MiB": true,
+    "sha256": "PASS: standard SHA-256 implementation verified against standard test vector",
+    "githubReadback": "PASS: five payload files re-downloaded from new branch; exact text, UTF-8 byte size and SHA-256 matched",
+    "privacy": "PASS: no passport image, personal contact, booking/payment identifier, invoice, medical record, API key or token included",
+    "ci": "PENDING: PR Actions result must be checked; no PASS asserted"
+  },
+  "preservation": {
+    "existingMainDataModified": false,
+    "pickleNamespaceModified": false,
+    "museNamespaceModified": false,
+    "canonicalDataModified": false,
+    "appRepositoryModified": false,
+    "existingGPTArchiveModified": false,
+    "appendOnlyNewFolder": true
+  },
+  "notes": [
+    "Prior coordinator-normalized supplement-2027-01-01-0000 remains unchanged; this folder is a new direct-source recheck.",
+    "No main write, PR merge or app integration performed."
+  ]
+}
