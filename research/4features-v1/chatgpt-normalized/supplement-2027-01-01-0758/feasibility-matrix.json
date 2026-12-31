@@ -1,0 +1,314 @@
+{
+  "schemaVersion": "1.2.0",
+  "sourceAgent": "chatgpt",
+  "checkedAt": "2027-01-01T08:01:57.190+09:00",
+  "feature": "F3_travel_feasibility",
+  "recordCount": 3,
+  "summary": {
+    "feasible": 0,
+    "conditional": 0,
+    "pending": 3,
+    "infeasible": 0,
+    "actuallyBookable": {
+      "unverified": 3
+    }
+  },
+  "records": [
+    {
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2027-01-01T08:01:57.190+09:00",
+      "comparisonKey": {
+        "clinicId": "ikegawa_clinic",
+        "canonicalProviderId": "ikegawa_clinic",
+        "branch": "Toon clinic / nationwide English online care",
+        "city": "Toon, Ehime / nationwide Japan delivery",
+        "feature": "F3",
+        "domain": "trip_feasibility",
+        "fieldName": "end_to_end_trip_and_prescription_feasibility",
+        "dose": "7.5mg",
+        "pens": 12,
+        "prescriptionDuration": "3 months",
+        "consultationMode": "online",
+        "pickupMode": "hotel_cool_delivery",
+        "travelDate": "2027-02-15/2027-03-03",
+        "routeId": null,
+        "currency": "JPY",
+        "priceBasis": null,
+        "checkedAt": "2027-01-01T08:01:57.190+09:00"
+      },
+      "scenario": "A",
+      "clinicId": "ikegawa_clinic",
+      "clinicName": "Ikegawa Clinic",
+      "dose": "7.5mg",
+      "pens": 12,
+      "durationMonths": 3,
+      "verdict": "pending",
+      "actuallyBookable": "unverified",
+      "outbound": null,
+      "return": null,
+      "clinicHours": {
+        "onlineConsultation": "24-hour online reservation; appointment-specific video slot unverified",
+        "selfPayInPerson": "Friday 15:00-17:00; first Saturday monthly 10:30-12:00 (last check-in 12:00)",
+        "generalOutpatient": "Monday-Saturday 09:00-12:30; Monday-Friday 14:00-18:00",
+        "closure": "Sunday, national holidays, December 30-January 3, Thursday and Saturday afternoons"
+      },
+      "appointment": {
+        "status": "not_verified_for_2027-02-15_to_2027-03-03",
+        "bookingMethod": "online reservation; FAQ allows specific time requests when no slot is shown",
+        "confirmedSlot": null
+      },
+      "visitorPolicy": {
+        "status": "conditional",
+        "scope": "foreign visitors temporarily staying in Japan; policy excludes Japan residents",
+        "mounjaroFirstVisitWithoutHomeCountryDocument": true,
+        "onlineConsultationCanBeJoinedFromOverseas": true,
+        "physicianMayDecline": true
+      },
+      "prescription": {
+        "status": "conditional",
+        "upToThreeMonthsPossible": true,
+        "conditions": [
+          "stable condition",
+          "able to access medical care promptly when needed",
+          "physician confirms conditions"
+        ],
+        "actualQuantityDeterminedByPhysician": true,
+        "twelvePensGuaranteed": false,
+        "mixedDoseCSeparatelyApproved": false
+      },
+      "stock": {
+        "status": "unconfirmed",
+        "doseSpecificStock": null,
+        "checkedForTravelDates": false,
+        "stockHold": null
+      },
+      "pickup": {
+        "mode": "japanese_domestic_cool_delivery",
+        "hotelDeliveryAllowed": true,
+        "hotelAdvanceConsentRequired": true,
+        "hotelRefrigerationRequired": true,
+        "japaneseAddressRequired": true,
+        "japanReachablePhoneRequired": true,
+        "internationalShipping": false,
+        "dispatch": "usually next business day or later after payment confirmation",
+        "carrierTransit": "Yamato Transport typically 1-3 days from shipment"
+      },
+      "coldChain": {
+        "status": "cool_delivery_officially_described_hotel_handoff_unverified",
+        "service": "refrigerated cool delivery",
+        "hotelMustRefrigerate": true,
+        "temperatureTelemetryOrCustodyLog": "not specified on checked pages",
+        "destinationSpecificShippingFeeJPY": {
+          "min": 1000,
+          "max": 2500
+        }
+      },
+      "sourceUrl": "https://www.ikegawa-clinic.com/en/our-approach/",
+      "evidenceTier": "official_primary",
+      "additionalSourceUrls": [
+        "https://www.ikegawa-clinic.com/en/flow/",
+        "https://ikegawa-clinic.com/en/price/"
+      ],
+      "notes": "왕복 운항·실예약가, 날짜별 진료 슬롯, 12펜 승인, 용량별 재고, 호텔 수령동의와 전체 시간표 미확인. feasible 판정 금지."
+    },
+    {
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2027-01-01T08:01:57.190+09:00",
+      "comparisonKey": {
+        "clinicId": "ikegawa_clinic",
+        "canonicalProviderId": "ikegawa_clinic",
+        "branch": "Toon clinic / nationwide English online care",
+        "city": "Toon, Ehime / nationwide Japan delivery",
+        "feature": "F3",
+        "domain": "trip_feasibility",
+        "fieldName": "end_to_end_trip_and_prescription_feasibility",
+        "dose": "10mg",
+        "pens": 12,
+        "prescriptionDuration": "3 months",
+        "consultationMode": "online",
+        "pickupMode": "hotel_cool_delivery",
+        "travelDate": "2027-02-15/2027-03-03",
+        "routeId": null,
+        "currency": "JPY",
+        "priceBasis": null,
+        "checkedAt": "2027-01-01T08:01:57.190+09:00"
+      },
+      "scenario": "B",
+      "clinicId": "ikegawa_clinic",
+      "clinicName": "Ikegawa Clinic",
+      "dose": "10mg",
+      "pens": 12,
+      "durationMonths": 3,
+      "verdict": "pending",
+      "actuallyBookable": "unverified",
+      "outbound": null,
+      "return": null,
+      "clinicHours": {
+        "onlineConsultation": "24-hour online reservation; appointment-specific video slot unverified",
+        "selfPayInPerson": "Friday 15:00-17:00; first Saturday monthly 10:30-12:00 (last check-in 12:00)",
+        "generalOutpatient": "Monday-Saturday 09:00-12:30; Monday-Friday 14:00-18:00",
+        "closure": "Sunday, national holidays, December 30-January 3, Thursday and Saturday afternoons"
+      },
+      "appointment": {
+        "status": "not_verified_for_2027-02-15_to_2027-03-03",
+        "bookingMethod": "online reservation; FAQ allows specific time requests when no slot is shown",
+        "confirmedSlot": null
+      },
+      "visitorPolicy": {
+        "status": "conditional",
+        "scope": "foreign visitors temporarily staying in Japan; policy excludes Japan residents",
+        "mounjaroFirstVisitWithoutHomeCountryDocument": true,
+        "onlineConsultationCanBeJoinedFromOverseas": true,
+        "physicianMayDecline": true
+      },
+      "prescription": {
+        "status": "conditional",
+        "upToThreeMonthsPossible": true,
+        "conditions": [
+          "stable condition",
+          "able to access medical care promptly when needed",
+          "physician confirms conditions"
+        ],
+        "actualQuantityDeterminedByPhysician": true,
+        "twelvePensGuaranteed": false,
+        "mixedDoseCSeparatelyApproved": false
+      },
+      "stock": {
+        "status": "unconfirmed",
+        "doseSpecificStock": null,
+        "checkedForTravelDates": false,
+        "stockHold": null
+      },
+      "pickup": {
+        "mode": "japanese_domestic_cool_delivery",
+        "hotelDeliveryAllowed": true,
+        "hotelAdvanceConsentRequired": true,
+        "hotelRefrigerationRequired": true,
+        "japaneseAddressRequired": true,
+        "japanReachablePhoneRequired": true,
+        "internationalShipping": false,
+        "dispatch": "usually next business day or later after payment confirmation",
+        "carrierTransit": "Yamato Transport typically 1-3 days from shipment"
+      },
+      "coldChain": {
+        "status": "cool_delivery_officially_described_hotel_handoff_unverified",
+        "service": "refrigerated cool delivery",
+        "hotelMustRefrigerate": true,
+        "temperatureTelemetryOrCustodyLog": "not specified on checked pages",
+        "destinationSpecificShippingFeeJPY": {
+          "min": 1000,
+          "max": 2500
+        }
+      },
+      "sourceUrl": "https://www.ikegawa-clinic.com/en/our-approach/",
+      "evidenceTier": "official_primary",
+      "additionalSourceUrls": [
+        "https://www.ikegawa-clinic.com/en/flow/",
+        "https://ikegawa-clinic.com/en/price/"
+      ],
+      "notes": "왕복 운항·실예약가, 날짜별 진료 슬롯, 12펜 승인, 용량별 재고, 호텔 수령동의와 전체 시간표 미확인. feasible 판정 금지."
+    },
+    {
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2027-01-01T08:01:57.190+09:00",
+      "comparisonKey": {
+        "clinicId": "ikegawa_clinic",
+        "canonicalProviderId": "ikegawa_clinic",
+        "branch": "Toon clinic / nationwide English online care",
+        "city": "Toon, Ehime / nationwide Japan delivery",
+        "feature": "F3",
+        "domain": "trip_feasibility",
+        "fieldName": "end_to_end_trip_and_prescription_feasibility",
+        "dose": "10mg 1 month + 12.5mg 2 months",
+        "pens": 12,
+        "prescriptionDuration": "3 months",
+        "consultationMode": "online",
+        "pickupMode": "hotel_cool_delivery",
+        "travelDate": "2027-02-15/2027-03-03",
+        "routeId": null,
+        "currency": "JPY",
+        "priceBasis": null,
+        "checkedAt": "2027-01-01T08:01:57.190+09:00"
+      },
+      "scenario": "C",
+      "clinicId": "ikegawa_clinic",
+      "clinicName": "Ikegawa Clinic",
+      "dose": "10mg 1 month + 12.5mg 2 months",
+      "pens": 12,
+      "durationMonths": 3,
+      "verdict": "pending",
+      "actuallyBookable": "unverified",
+      "outbound": null,
+      "return": null,
+      "clinicHours": {
+        "onlineConsultation": "24-hour online reservation; appointment-specific video slot unverified",
+        "selfPayInPerson": "Friday 15:00-17:00; first Saturday monthly 10:30-12:00 (last check-in 12:00)",
+        "generalOutpatient": "Monday-Saturday 09:00-12:30; Monday-Friday 14:00-18:00",
+        "closure": "Sunday, national holidays, December 30-January 3, Thursday and Saturday afternoons"
+      },
+      "appointment": {
+        "status": "not_verified_for_2027-02-15_to_2027-03-03",
+        "bookingMethod": "online reservation; FAQ allows specific time requests when no slot is shown",
+        "confirmedSlot": null
+      },
+      "visitorPolicy": {
+        "status": "conditional",
+        "scope": "foreign visitors temporarily staying in Japan; policy excludes Japan residents",
+        "mounjaroFirstVisitWithoutHomeCountryDocument": true,
+        "onlineConsultationCanBeJoinedFromOverseas": true,
+        "physicianMayDecline": true
+      },
+      "prescription": {
+        "status": "conditional",
+        "upToThreeMonthsPossible": true,
+        "conditions": [
+          "stable condition",
+          "able to access medical care promptly when needed",
+          "physician confirms conditions"
+        ],
+        "actualQuantityDeterminedByPhysician": true,
+        "twelvePensGuaranteed": false,
+        "mixedDoseCSeparatelyApproved": false
+      },
+      "stock": {
+        "status": "unconfirmed",
+        "doseSpecificStock": null,
+        "checkedForTravelDates": false,
+        "stockHold": null
+      },
+      "pickup": {
+        "mode": "japanese_domestic_cool_delivery",
+        "hotelDeliveryAllowed": true,
+        "hotelAdvanceConsentRequired": true,
+        "hotelRefrigerationRequired": true,
+        "japaneseAddressRequired": true,
+        "japanReachablePhoneRequired": true,
+        "internationalShipping": false,
+        "dispatch": "usually next business day or later after payment confirmation",
+        "carrierTransit": "Yamato Transport typically 1-3 days from shipment"
+      },
+      "coldChain": {
+        "status": "cool_delivery_officially_described_hotel_handoff_unverified",
+        "service": "refrigerated cool delivery",
+        "hotelMustRefrigerate": true,
+        "temperatureTelemetryOrCustodyLog": "not specified on checked pages",
+        "destinationSpecificShippingFeeJPY": {
+          "min": 1000,
+          "max": 2500
+        }
+      },
+      "sourceUrl": "https://www.ikegawa-clinic.com/en/our-approach/",
+      "evidenceTier": "official_primary",
+      "additionalSourceUrls": [
+        "https://www.ikegawa-clinic.com/en/flow/",
+        "https://ikegawa-clinic.com/en/price/"
+      ],
+      "notes": "왕복 운항·실예약가, 날짜별 진료 슬롯, 12펜 승인, 용량별 재고, 호텔 수령동의와 전체 시간표 미확인. feasible 판정 금지."
+    }
+  ],
+  "dataQualityNotes": [
+    "해외 온라인 상담 참석 가능은 공식 FAQ에 명시되어 있으나, 방문객 정책은 일본 단기 체류자 대상이고 약은 일본 국내 주소로만 발송한다.",
+    "운항편·왕복 예약가·예약 슬롯·용량별 재고·의사 승인 수량은 확인되지 않았다.",
+    "호텔의 실제 수령 동의/냉장 보관 여부는 직접 확인되지 않았다."
+  ]
+}
