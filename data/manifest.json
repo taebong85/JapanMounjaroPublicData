@@ -4,7 +4,7 @@
   "dataset": "JapanMounjaroPublicData",
   "repository": "taebong85/JapanMounjaroPublicData",
   "branch": "main",
-  "generatedAt": "2027-01-01T07:33:52+09:00",
+  "generatedAt": "2027-01-01T07:38:23+09:00",
   "chunkRule": {
     "maxBytes": 1048576,
     "strictLessThanMaxBytes": true,
@@ -1273,7 +1273,7 @@
   },
   "lastCheck": {
     "checkId": "2026-12-31-night-coordinator-reconciliation",
-    "checkedAt": "2027-01-01T07:27:55+09:00",
+    "checkedAt": "2027-01-01T07:38:23+09:00",
     "baseMain": "63aa67821d2f37d0aa003c065ca2e9ef4d321a49",
     "branch": "coordinator/2026-12-31-night-integration-v1",
     "sourceCommits": {
@@ -1281,7 +1281,7 @@
       "muse": "63aa67821d2f37d0aa003c065ca2e9ef4d321a49",
       "chatgpt": null
     },
-    "note": "Pickle 20:00 data reconciled onto latest 21:30 Muse main; Muse already present and not duplicated; GPT 00:00 completed run body recovered and normalized in isolated GPT research namespace. PR and CI pending.",
+    "note": "2026-12-31 night integration completed. PR #84 merged onto 2026-12-31 21:30 Muse main. Pickle 8 research and 11 change events appended; Muse data not duplicated; GPT completed run report normalized under dedicated namespace with sourceRun provenance and no synthetic source SHA.",
     "changedFiles": [
       "data/clinics/part-01.json",
       "data/clinics/part-02.json",
@@ -1330,6 +1330,27 @@
       "recordCounts": "PASS",
       "bytes": "PASS",
       "sha256": "PASS"
+    },
+    "coordinatorPr": 84,
+    "prStatus": "merged",
+    "integrationCommit": "eae561bcf9e5a6ff7c27349b9ca1ca5582270862",
+    "mergedAt": "2027-01-01T07:37:20+09:00",
+    "validation": {
+      "pullRequestCi": {
+        "runId": 53049540707,
+        "conclusion": "success",
+        "event": "pull_request",
+        "headSha": "f0164bc7bc5733bfc86af711688517264b5e2db7",
+        "url": "https://github.com/taebong85/JapanMounjaroPublicData/actions/runs/53049540707"
+      },
+      "mainPushCi": {
+        "runId": 53049615105,
+        "conclusion": "success",
+        "event": "push",
+        "commitSha": "eae561bcf9e5a6ff7c27349b9ca1ca5582270862",
+        "url": "https://github.com/taebong85/JapanMounjaroPublicData/actions/runs/53049615105"
+      },
+      "status": "success"
     }
   },
   "chinaRemoval": {
@@ -1527,7 +1548,7 @@
     },
     "latestCandidateCheckedAt": "2026-12-28T10:56:02+09:00"
   },
-  "reportedGeneratedAt": "2027-01-01T07:33:52+09:00",
+  "reportedGeneratedAt": "2027-01-01T07:38:23+09:00",
   "generatedAtPrecision": "second",
   "timestampPolicy": "When an exported clock time is later than the system-verified current time, preserve the originally reported value in reported* and retain only the verified calendar date. Exact times are asserted only when independently checked during this review.",
   "lastCorrection": {
@@ -1570,7 +1591,7 @@
     "note": "v1.1 냉장 운송·여행 준비 공식 조사(제조사 보관·항공사 기내 반입·한국/일본 세관·후생노동성). 미확인 항목은 각 레코드 unverified[]에 명시."
   },
   "coordinatorIntegration": {
-    "checkedAt": "2027-01-01T07:27:55+09:00",
+    "checkedAt": "2027-01-01T07:38:23+09:00",
     "baseCommit": "401b7bf66f142e56171d3d8df88d9ff1588e7b5e",
     "sourcePullRequests": [
       16,
@@ -1596,7 +1617,7 @@
       ]
     },
     "latestNightlyReconciliation": {
-      "checkedAt": "2027-01-01T07:27:55+09:00",
+      "checkedAt": "2027-01-01T07:38:23+09:00",
       "surveyId": "2026-12-31-night",
       "integrationBranch": "coordinator/2026-12-31-night-integration-v1",
       "baseMainSha": "63aa67821d2f37d0aa003c065ca2e9ef4d321a49",
@@ -1607,15 +1628,33 @@
           "commit": "5113858f1a177f0410b829d966dfa360dae3f312",
           "checkedAt": "2026-12-31T20:35:00+09:00",
           "submittedAt": "2026-12-31T20:27:21+09:00",
-          "status": "source_confirmed_reapplied_on_latest_main_pending_PR_CI"
+          "status": "integrated",
+          "integrationPr": 84,
+          "integrationCommit": "eae561bcf9e5a6ff7c27349b9ca1ca5582270862",
+          "sourcePr": 83,
+          "sourcePrStatus": "closed_superseded",
+          "historyCounts": {
+            "researchHistory": 455,
+            "priceHistory": 156,
+            "sourceHistory": 329,
+            "changeEvents": 270
+          }
         },
         "muse": {
           "commit": "63aa67821d2f37d0aa003c065ca2e9ef4d321a49",
           "checkedAt": "2026-12-31T21:30:00+09:00",
-          "status": "already_in_main_no_duplicate_append"
+          "status": "integrated",
+          "integrationCommit": "63aa67821d2f37d0aa003c065ca2e9ef4d321a49",
+          "sourcePr": null,
+          "historyCounts": {
+            "researchHistory": 477,
+            "priceHistory": 473,
+            "sourceHistory": 35,
+            "changeEvents": 44
+          }
         },
         "chatgpt": {
-          "status": "completed_run_report_recovered_and_normalized",
+          "status": "completed_run_report_normalized",
           "sourceRun": {
             "automationId": "6b2dc17008c88191a4013fab16e05f70",
             "runId": "e365b82c-1bd0-8325-9ff5-dacf10be3c51",
@@ -1624,7 +1663,20 @@
             "completedAt": "2027-01-01T00:01:54.580064+09:00"
           },
           "sourceCommit": null,
-          "normalizedDirectory": "research/4features-v1/chatgpt-normalized/supplement-2027-01-01-0000"
+          "normalizedDirectory": "research/4features-v1/chatgpt-normalized/supplement-2027-01-01-0000",
+          "commit": null,
+          "pr": null,
+          "normalizedByCoordinator": true,
+          "integrationPr": 84,
+          "integrationCommit": "eae561bcf9e5a6ff7c27349b9ca1ca5582270862",
+          "payloadFiles": 4,
+          "reportFiles": 1,
+          "recordCounts": {
+            "aiCrosscheck": 1,
+            "costCompleteness": 3,
+            "feasibilityMatrix": 3,
+            "priceStageVerification": 3
+          }
         }
       },
       "adopted": {
@@ -1663,9 +1715,24 @@
         "privacy": "manual review; no personal/booking/payment/clinical identifiers",
         "gptOriginalRun": "completed; full report body recovered",
         "gptSourceCommit": "not available; sourceRun provenance used",
-        "coordinatorPr": null,
-        "prCi": null,
-        "mainPushCi": null,
+        "coordinatorPr": {
+          "number": 84,
+          "url": "https://github.com/taebong85/JapanMounjaroPublicData/pull/84",
+          "state": "merged",
+          "headCommit": "f0164bc7bc5733bfc86af711688517264b5e2db7",
+          "mergeCommit": "eae561bcf9e5a6ff7c27349b9ca1ca5582270862"
+        },
+        "prCi": {
+          "runId": 53049540707,
+          "conclusion": "success"
+        },
+        "mainPushCi": {
+          "runId": 53049615105,
+          "conclusion": "success",
+          "event": "push",
+          "commitSha": "eae561bcf9e5a6ff7c27349b9ca1ca5582270862",
+          "url": "https://github.com/taebong85/JapanMounjaroPublicData/actions/runs/53049615105"
+        },
         "githubReadback": {
           "status": "pass",
           "dataFiles": 10,
@@ -1676,16 +1743,30 @@
           "sha256": "pass (GitHub Actions runner audit)",
           "auditRunId": 53049444121
         },
-        "ci": "pending_final_PR_validation"
+        "ci": "success",
+        "status": "merged",
+        "pullRequestCi": {
+          "runId": 53049540707,
+          "conclusion": "success",
+          "event": "pull_request",
+          "headSha": "f0164bc7bc5733bfc86af711688517264b5e2db7",
+          "url": "https://github.com/taebong85/JapanMounjaroPublicData/actions/runs/53049540707"
+        },
+        "mainPushCiRun": 53049615105,
+        "manifestReadback": "PASS"
       },
-      "status": "pr_open_validation_pending",
+      "status": "integrated",
       "pr": {
         "number": 84,
         "url": "https://github.com/taebong85/JapanMounjaroPublicData/pull/84",
         "state": "open",
         "headBranch": "coordinator/2026-12-31-night-integration-v1",
         "headCommit": "pending_final_commit"
-      }
+      },
+      "prStatus": "merged",
+      "integrationPr": 84,
+      "integrationCommit": "eae561bcf9e5a6ff7c27349b9ca1ca5582270862",
+      "mergedAt": "2027-01-01T07:37:20+09:00"
     },
     "latestMorningReconciliation": {
       "checkedAt": "2026-12-31T13:35:57.311+09:00",
@@ -2212,7 +2293,12 @@
     ],
     "manifestPath": "research/4features-v1/chatgpt-normalized/supplement-2027-01-01-0000/manifest.json",
     "manifestBlobSha": "55b606024fad04a122ff9b3baf969fa33c4b055d",
-    "readbackValidation": "PASS all five payload files; bytes and SHA-256 match"
+    "readbackValidation": "PASS all five payload files; bytes and SHA-256 match",
+    "integrationStatus": "integrated_research_supplement",
+    "integrationPr": 84,
+    "integrationCommit": "eae561bcf9e5a6ff7c27349b9ca1ca5582270862",
+    "integratedAt": "2027-01-01T07:37:20+09:00",
+    "canonicalDataChanged": false
   },
   "fourFeatures": {
     "aiObservations": {
@@ -2334,7 +2420,7 @@
   },
   "teamSubmissions": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-01T07:33:52+09:00",
+    "updatedAt": "2027-01-01T07:38:23+09:00",
     "description": "조사팀별 실제 확인 시각(checkedAt), 제출 시각(submittedAt), main 반영 시각(integratedAt)과 원본 누적 이력 건수. submissionCounts는 회차 보고 건수로 원본 이력과 중복 합산하지 않는다.",
     "agents": {
       "pickle": {
@@ -2342,12 +2428,12 @@
         "surveyId": "2026-12-31-night",
         "checkedAt": "2026-12-31T20:35:00+09:00",
         "submittedAt": "2026-12-31T20:27:21+09:00",
-        "status": "submitted_pending_integration",
-        "integrationStatus": "총괄 PR #84 OPEN; 19개 신규 이력 재적용, SHA/JSON/recordCount/bytes 검증 완료; 최종 CI 대기",
+        "status": "integrated",
+        "integrationStatus": "통합 PR #84 병합 및 PublicData PR CI/main push CI 성공",
         "submissionBranch": "pickle/scheduled-2026-12-31-2000",
         "submissionCommit": "5113858f1a177f0410b829d966dfa360dae3f312",
         "submissionPr": 83,
-        "submissionPrStatus": "open_pending_coordinator_reconciliation",
+        "submissionPrStatus": "closed_superseded",
         "historyCounts": {
           "researchHistory": 455,
           "priceHistory": 156,
@@ -2363,8 +2449,8 @@
           "travelScenariosUpdated": 12
         },
         "note": "원본 PR #73 보존. RH ID 재사용 8건은 RH-0446~0453으로 분리, 야간 8건 및 CE 11건 모두 append-only 보존. 총괄 통합 PR 검증 대기.",
-        "integrationPr": null,
-        "integratedAt": null,
+        "integrationPr": 84,
+        "integratedAt": "2027-01-01T07:37:20+09:00",
         "integrationCommit": null,
         "submissionHistory": [
           {
@@ -2454,11 +2540,11 @@
             "surveyId": "2026-12-31-night",
             "checkedAt": "2026-12-31T20:35:00+09:00",
             "submittedAt": "2026-12-31T20:27:21+09:00",
-            "status": "submitted_pending_integration",
+            "status": "integrated",
             "submissionBranch": "pickle/scheduled-2026-12-31-2000",
             "submissionCommit": "5113858f1a177f0410b829d966dfa360dae3f312",
             "submissionPr": 83,
-            "submissionPrStatus": "open_pending_coordinator_reconciliation",
+            "submissionPrStatus": "closed_superseded",
             "historyCounts": {
               "researchHistory": 455,
               "priceHistory": 156,
@@ -2473,35 +2559,14 @@
               "hotelCandidates": 12,
               "travelScenariosUpdated": 12
             },
-            "note": "원본 PR #83 OPEN. 총괄 브랜치에서 최신 main 기준 재적용. RH-0454~0461 8건 및 CE-20261231-012~022 11건 append-only. 기존 병원 218개와 Muse 최신 자료 보존."
+            "note": "원본 PR #83의 11개 변경 경로를 총괄 PR #84에서 최신 main 기준 재적용. PR #84 merge 및 PR/main CI 성공. #83은 모든 경로가 대체되어 superseded로 닫음.",
+            "integratedAt": "2027-01-01T07:37:20+09:00",
+            "integrationCommit": "eae561bcf9e5a6ff7c27349b9ca1ca5582270862",
+            "integrationPr": 84
           }
         ],
-        "pendingSubmission": {
-          "surveyId": "2026-12-31-night",
-          "checkedAt": "2026-12-31T20:35:00+09:00",
-          "submittedAt": "2026-12-31T20:27:21+09:00",
-          "status": "submitted_pending_integration",
-          "submissionBranch": "pickle/scheduled-2026-12-31-2000",
-          "submissionCommit": "5113858f1a177f0410b829d966dfa360dae3f312",
-          "submissionPr": 83,
-          "submissionPrStatus": "open_pending_coordinator_reconciliation",
-          "historyCounts": {
-            "researchHistory": 455,
-            "priceHistory": 156,
-            "sourceHistory": 329,
-            "changeEvents": 270
-          },
-          "submissionCounts": {
-            "clinicChecks": 11,
-            "priceChanges": 0,
-            "flightObservations": 11,
-            "transportDealsUpdated": 11,
-            "hotelCandidates": 12,
-            "travelScenariosUpdated": 12
-          },
-          "note": "원본 PR #83 OPEN. 총괄 브랜치에서 최신 main 기준 재적용. RH-0454~0461 8건 및 CE-20261231-012~022 11건 append-only. 기존 병원 218개와 Muse 최신 자료 보존."
-        },
-        "integrationMainSha": "14de2922315608d0ba19ed06bde464deef8ab3b9",
+        "pendingSubmission": null,
+        "integrationMainSha": "eae561bcf9e5a6ff7c27349b9ca1ca5582270862",
         "integrationCi": {
           "prRunId": 52902319716,
           "prConclusion": "success",
@@ -2515,9 +2580,9 @@
         "surveyId": "2026-12-31-night",
         "checkedAt": "2026-12-31T21:30:00+09:00",
         "submittedAt": "2026-12-31T21:30:38+09:00",
-        "integratedAt": "2026-12-31T21:30:38+09:00",
+        "integratedAt": "2027-01-01T07:37:20+09:00",
         "status": "integrated",
-        "integrationStatus": "12/31 21:30 main 조상 커밋 확인; Muse 데이터 재복사 안 함",
+        "integrationStatus": "기준 main에 이미 포함; 중복 append 없음",
         "submissionCommit": "63aa67821d2f37d0aa003c065ca2e9ef4d321a49",
         "integrationCommit": "63aa67821d2f37d0aa003c065ca2e9ef4d321a49",
         "historyCounts": {
@@ -2590,7 +2655,7 @@
               "sourceHistoryAppended": 1,
               "changeEventsAppended": 2
             },
-            "note": "21:30 Muse 커밋이 현재 main 조상으로 이미 반영. 총괄 PR에서 Muse 자료 재복사 0, 중복 append 0."
+            "note": "21:30 Muse 커밋 자체가 기준 main에 이미 포함. 총괄 PR #84에서 Muse 레코드 재복사 0건."
           }
         ],
         "submissionCounts": {
@@ -2600,16 +2665,18 @@
           "changeEventsAppended": 2
         },
         "reuploadCommit": "1ce792c1ba11221be85735f61eb5b3f162841898",
-        "reuploadCheckedAt": "2026-12-30T13:08:00+09:00"
+        "reuploadCheckedAt": "2026-12-30T13:08:00+09:00",
+        "integrationPr": 84,
+        "integrationMainSha": "eae561bcf9e5a6ff7c27349b9ca1ca5582270862"
       },
       "chatgpt": {
         "label": "GPT · 독립 조사",
         "surveyId": "2026-12-31-night",
         "checkedAt": "2027-01-01T00:01:40.653528+09:00",
         "submittedAt": "2027-01-01T00:01:40.653528+09:00",
-        "integratedAt": "2026-12-30T13:35:52.000+09:00",
-        "status": "report_received_normalized_pending_integration",
-        "integrationStatus": "GPT 00시 완료 run 회수 및 5개 전용 보충 파일 정규화; 총괄 PR #84 OPEN, 최종 CI 대기",
+        "integratedAt": "2027-01-01T07:37:20+09:00",
+        "status": "report_received_normalized_integrated",
+        "integrationStatus": "완료된 GPT run 보고서 원문을 전용 GPT 보충자료로 정규화해 PR #84로 병합",
         "submissionPr": null,
         "submissionPrStatus": "merged",
         "integrationCommit": null,
@@ -2705,7 +2772,7 @@
             "checkedAt": "2027-01-01T00:01:40.653528+09:00",
             "submittedAt": "2027-01-01T00:01:40.653528+09:00",
             "completedAt": "2027-01-01T00:01:54.580064+09:00",
-            "status": "report_received_normalized_pending_integration",
+            "status": "report_received_normalized_integrated",
             "submissionStatus": "automation_run_completed_report_received",
             "sourceRun": {
               "automationId": "6b2dc17008c88191a4013fab16e05f70",
@@ -2734,13 +2801,19 @@
               "normalizedJsonFiles": 4,
               "reportFiles": 1
             },
-            "note": "완료된 GPT 야간 run 본문 회수 후 전용 namespace 보충자료로 정규화. 원본 branch/commit/PR은 없으며 sourceRun provenance 사용. Canonical App 데이터는 변경하지 않음."
+            "note": "Completed automation run e365b82c 보고서 본문 회수 후 전용 namespace 보충 4 JSON+1 report 정규화 및 PR #84 병합. 원본 source commit은 존재하지 않아 null 유지.",
+            "integratedAt": "2027-01-01T07:37:20+09:00",
+            "integrationCommit": "eae561bcf9e5a6ff7c27349b9ca1ca5582270862",
+            "integrationPr": 84,
+            "sourceCommit": null,
+            "sourcePr": null,
+            "sourceBranch": null
           }
         ],
         "submissionBranch": null,
         "submissionCommit": null,
-        "integrationPr": null,
-        "integrationMainSha": null,
+        "integrationPr": 84,
+        "integrationMainSha": "eae561bcf9e5a6ff7c27349b9ca1ca5582270862",
         "integrationCi": null,
         "latestUserConfirmedSubmission": {
           "surveyId": "2026-12-30-night",
