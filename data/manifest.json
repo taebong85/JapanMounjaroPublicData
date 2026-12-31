@@ -4,7 +4,7 @@
   "dataset": "JapanMounjaroPublicData",
   "repository": "taebong85/JapanMounjaroPublicData",
   "branch": "main",
-  "generatedAt": "2026-12-31T09:27:49+09:00",
+  "generatedAt": "2026-12-31T13:24:21.646+09:00",
   "chunkRule": {
     "maxBytes": 1048576,
     "strictLessThanMaxBytes": true,
@@ -36,13 +36,13 @@
     "routes": 73,
     "history": {
       "pickle": {
-        "researchHistory": 431,
+        "researchHistory": 439,
         "priceHistory": 156,
-        "sourceHistory": 327,
+        "sourceHistory": 329,
         "clinics": 193,
         "routes": 49,
         "sources": 49,
-        "changeEvents": 237
+        "changeEvents": 248
       },
       "muse": {
         "researchHistory": 462,
@@ -376,8 +376,8 @@
       "part": 1,
       "totalParts": 3,
       "recordCount": 38,
-      "bytes": 1044307,
-      "sha256": "90140ecda7202b2c726e68bc716db19bd1476d22df01abea96b76254937a45d6"
+      "bytes": 1046932,
+      "sha256": "482f2225d86a2f9b2aaeec80bf0d36f7bbf546572bce6875757a73cf429d7691"
     },
     {
       "path": "data/clinics/part-02.json",
@@ -388,8 +388,8 @@
       "part": 2,
       "totalParts": 3,
       "recordCount": 47,
-      "bytes": 1045702,
-      "sha256": "224365805083236921c9020285d486848de2b1c359b3caba956abf125bc4e30e"
+      "bytes": 1047201,
+      "sha256": "dd310b02e6f7bac36c339f6db9815618bc37166e5b9698d9200ee12d04dac704"
     },
     {
       "path": "data/clinics/part-03.json",
@@ -400,8 +400,8 @@
       "part": 3,
       "totalParts": 3,
       "recordCount": 31,
-      "bytes": 641634,
-      "sha256": "bf07645d53ea33136a0b42906b8574c98f5a0fa091ba4a924d9e1fc345752cad"
+      "bytes": 641991,
+      "sha256": "c0c8ec5669164469307c6ecd86dd7da354faf9096a6a9ff2404591d3c200e8f8"
     },
     {
       "path": "data/freshness-summary/part-01.json",
@@ -412,8 +412,8 @@
       "part": 1,
       "totalParts": 1,
       "recordCount": 10,
-      "bytes": 47122,
-      "sha256": "30d57892b44f4b8e3c91d7dbae15c07ccd1017a15851fc4edbd7a877b23236d1"
+      "bytes": 48311,
+      "sha256": "8dc56efa1ba5e3a6e20ddb7ba69ed9d4834908108129d51251b6fcebc838b783"
     },
     {
       "path": "data/muse-history/changeEvents/part-01.json",
@@ -526,9 +526,9 @@
       "recordType": "array",
       "part": 1,
       "totalParts": 1,
-      "recordCount": 237,
-      "bytes": 180038,
-      "sha256": "552984f716ceec91218db148272581b90c1f6ece3d18e6ba11938e981f66a896"
+      "recordCount": 248,
+      "bytes": 193769,
+      "sha256": "b566486c25d82d0f0eff50e2b0484ab6d94c4be4bd61b261f167a8ebb308a5d1"
     },
     {
       "path": "data/pickle-history/clinics/part-01.json",
@@ -586,9 +586,9 @@
       "recordType": "array",
       "part": 1,
       "totalParts": 1,
-      "recordCount": 431,
-      "bytes": 487920,
-      "sha256": "fd437f00550ee645860100649f85149e826b3bf16c4e69606a59aa71db3df8c0"
+      "recordCount": 439,
+      "bytes": 508516,
+      "sha256": "e517b63669db2bd29b4b42e4a0610c0fd3a2db78b6dc4722ab98b577fdb70909"
     },
     {
       "path": "data/pickle-history/routes/part-01.json",
@@ -610,9 +610,9 @@
       "recordType": "array",
       "part": 1,
       "totalParts": 1,
-      "recordCount": 327,
-      "bytes": 184034,
-      "sha256": "cf5cc48a663af7e450b8c157f9999895905d05096d2538f60547f605a621154d"
+      "recordCount": 329,
+      "bytes": 185662,
+      "sha256": "187a19351402fe4b1126d962b1d31571f15274a310995ea75691b3f7578f162e"
     },
     {
       "path": "data/pickle-history/sources/part-01.json",
@@ -666,8 +666,8 @@
       "part": 1,
       "totalParts": 1,
       "recordCount": 73,
-      "bytes": 159299,
-      "sha256": "df9a8b7aa176a7a4da08eeb2b2451bb093078c19723112bbb9625e63afff4312"
+      "bytes": 159821,
+      "sha256": "db4459cb620e5fdaa8478acb5f3c82a26499b3553fdd545653252d42f8e7c037"
     },
     {
       "path": "data/transport-deals/part-01.json",
@@ -678,8 +678,8 @@
       "part": 1,
       "totalParts": 1,
       "recordCount": 40,
-      "bytes": 327923,
-      "sha256": "38113402a555b4e35639837bf538040e9828a88599f92587c349b9fb74c4495f"
+      "bytes": 345693,
+      "sha256": "519f449d169a34fdb42d1fab0d76172e7bf55ea1a7597cf48051120275ff5895"
     },
     {
       "path": "data/travel-prep/part-01.json",
@@ -690,8 +690,8 @@
       "part": 1,
       "totalParts": 1,
       "recordCount": 5,
-      "bytes": 27042,
-      "sha256": "0c1eca6d67fa60c4cc16cc2a3505c7d17614e5abeff7e30fa52ad16c23650460"
+      "bytes": 30489,
+      "sha256": "e68f4a9519d40d1608897d249d6e4d89289f6a2b9b7b479a9e697e09563b0501"
     },
     {
       "path": "data/travel-scenarios/part-01.json",
@@ -702,8 +702,8 @@
       "part": 1,
       "totalParts": 1,
       "recordCount": 43,
-      "bytes": 200409,
-      "sha256": "5d1087dce738668286fff6fa59877c0942cf7a7dfee6a9f057a33ef869e838ba"
+      "bytes": 202429,
+      "sha256": "5a6bec09260f0909ff3eb9ca67f9d8d3c59bd4acaa9707f96aaf5ae282146ab6"
     },
     {
       "path": "data/unpriced-clinics/unpriced-clinics.json",
@@ -889,8 +889,8 @@
     }
   ],
   "fileCount": 59,
-  "totalBytes": 19533515,
-  "maxFileBytes": 1045702,
+  "totalBytes": 19598899,
+  "maxFileBytes": 1047201,
   "maxFilePath": "data/clinics/part-02.json",
   "museRecheck": {
     "note": "Muse recheck split (2026-12-24) merged alongside Pickle split; Pickle manifest fields above are preserved unchanged. Muse files use non-conflicting paths; only data/manifest.json was shared and is now this integrated manifest.",
@@ -1337,7 +1337,10 @@
       "dedupePolicy": "feature6Policy 참조",
       "baseline": "기존 225건 + 이번 12건"
     },
-    "originalResearchBaseMain": "f40b912ea57e7f29c2a2204ff144a0a903eb71da (original Pickle 20:00 KST research baseline)"
+    "originalResearchBaseMain": "f40b912ea57e7f29c2a2204ff144a0a903eb71da (original Pickle 20:00 KST research baseline)",
+    "pickleNightRebasedAt": "2026-12-31T13:24:21.646+09:00",
+    "pickleNightSourceCommit": "1a5ff8d2799546d2a90a58004823a5e816be503c",
+    "pickleNightStatus": "reapplied_to_latest_main_pending_ci"
   },
   "chinaRemoval": {
     "appliedAt": "2026-12-25T08:04:01+09:00",
