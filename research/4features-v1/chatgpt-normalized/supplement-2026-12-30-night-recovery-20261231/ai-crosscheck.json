@@ -1,0 +1,274 @@
+{
+  "schemaVersion": "1.2.0",
+  "sourceAgent": "chatgpt",
+  "checkedAt": "2026-12-31T19:13:26+09:00",
+  "sourceRun": {
+    "automationId": "6b2dc17008c88191a4013fab16e05f70",
+    "recoveryOfRunId": "e5f71a5e-49a8-8333-86a7-2426d90fcc05",
+    "originalRunCompletedAt": "2026-12-30T23:57:04+09:00",
+    "originalReportBodyRetrieval": "not_available_in_automation_history_tool",
+    "recoveryType": "independent_reaudit"
+  },
+  "feature": "F1_ai_crosscheck",
+  "recordCount": 5,
+  "summary": {
+    "consistent": 0,
+    "conflicting": 0,
+    "single_source": 4,
+    "unverified": 1,
+    "not_checked": 0
+  },
+  "records": [
+    {
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-31T19:13:26+09:00",
+      "comparisonKey": {
+        "clinicId": null,
+        "canonicalProviderId": null,
+        "branch": null,
+        "city": "Japan nationwide / online",
+        "feature": "F1",
+        "domain": "clinic_policy",
+        "fieldName": "foreignVisitorOnlineConsultationAndHotelDeliveryEligibility",
+        "dose": null,
+        "pens": null,
+        "prescriptionDuration": null,
+        "consultationMode": "online",
+        "pickupMode": "japanese_domestic_cool_delivery",
+        "travelDate": null,
+        "routeId": null,
+        "currency": "JPY",
+        "priceBasis": null,
+        "checkedAt": "2026-12-31T19:13:26+09:00"
+      },
+      "value": {
+        "providerLabel": "DMH Clinic (PDF branded DMH; domain hosted under clinic.dmm.com)",
+        "foreignVisitorEligibility": "short-term tourists may consult while physically staying in Japan",
+        "consultationMode": "online_only",
+        "consultationOutsideJapan": false,
+        "japaneseAddressOrPhoneRequired": false,
+        "hotelAddressAllowed": true,
+        "maximumTreatmentSupplyMonths": 3,
+        "doctorApprovalRequired": true,
+        "prescriptionGuaranteed": false,
+        "consultationFeeYen": 0,
+        "deliveryFeeYen": 550,
+        "hotelDeliveryRequirements": [
+          "patient must obtain hotel consent before shipment",
+          "booking name and patient name should match or hotel must confirm",
+          "hotel must be able to refrigerate cold-delivered medicine",
+          "delivery may be delayed",
+          "failed hotel receipt generally not refundable"
+        ],
+        "internationalShipment": false
+      },
+      "currency": "JPY",
+      "status": "single_source",
+      "sourceUrl": "https://clinic.dmm.com/uploads/pdf/20261119/diet.pdf",
+      "evidenceTier": "official_primary",
+      "sourcePublishedAt": "2026-11-19",
+      "notes": "PDF는 DMH Clinic 브랜딩을 사용하며 기존 PublicData의 dmm_online(Pickle)과 동일 canonical provider임을 입증하지 못했다. 따라서 사업자 매핑은 보류하고 별도 관찰로 보존. 진료·배송은 일본 체류 중에만 허용."
+    },
+    {
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-31T19:13:26+09:00",
+      "comparisonKey": {
+        "clinicId": null,
+        "canonicalProviderId": null,
+        "branch": "Umeda / Shinsaibashi",
+        "city": "Osaka",
+        "feature": "F1",
+        "domain": "clinic_policy",
+        "fieldName": "touristWalkInPrescriptionEligibility",
+        "dose": "7.5mg",
+        "pens": null,
+        "prescriptionDuration": "3 months published at Umeda",
+        "consultationMode": "in_person",
+        "pickupMode": "clinic",
+        "travelDate": null,
+        "routeId": null,
+        "currency": "JPY",
+        "priceBasis": "published_supply_price",
+        "checkedAt": "2026-12-31T19:13:26+09:00"
+      },
+      "value": {
+        "provider": "Revios Men's Clinic",
+        "foreignVisitorEligibility": "tourists may walk in; passport requested; doctor decides whether treatment is appropriate",
+        "consultationMode": "in_person_required",
+        "walkInAllowed": true,
+        "appointmentForVisitors": "non-residents cannot book Saturday or weekdays from 17:00, but walk-in during clinic hours is accepted",
+        "languageSupport": [
+          "English",
+          "Chinese",
+          "Korean",
+          "Spanish",
+          "Portuguese"
+        ],
+        "firstAndFollowupConsultationFeeYen": 0,
+        "availableDoses": {
+          "Umeda": [
+            "2.5mg",
+            "5mg",
+            "7.5mg"
+          ],
+          "Shinsaibashi": [
+            "2.5mg",
+            "5mg"
+          ]
+        },
+        "threeMonthSupplyPublishedAtUmeda": {
+          "dose": "7.5mg",
+          "priceInclTaxYen": 106480,
+          "pensExplicitlyStated": false
+        },
+        "bloodTestMayBeRequired": {
+          "priceInclTaxYen": 5280,
+          "doctorDetermined": true
+        }
+      },
+      "currency": "JPY",
+      "status": "single_source",
+      "sourceUrl": "https://revios.jp/en/mounjaro/mj-05/",
+      "evidenceTier": "official_primary",
+      "sourcePublishedAt": "2026-12-09",
+      "notes": "가격 페이지 기준 2026-12. 3개월 공급가를 12펜 패키지로 단정하지 않는다(펜 수 명시 없음). 10mg·12.5mg 가격은 게시되지 않음."
+    },
+    {
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-31T19:13:26+09:00",
+      "comparisonKey": {
+        "clinicId": null,
+        "canonicalProviderId": null,
+        "branch": "Ginza",
+        "city": "Tokyo",
+        "feature": "F1",
+        "domain": "clinic_policy",
+        "fieldName": "visitorEligibilityAndSameDayPickupStock",
+        "dose": "7.5mg / 10mg / 12.5mg",
+        "pens": 12,
+        "prescriptionDuration": "3 months",
+        "consultationMode": "in_person",
+        "pickupMode": "clinic_only",
+        "travelDate": "2026-12-31",
+        "routeId": null,
+        "currency": "JPY",
+        "priceBasis": "published_12_week_package_and_dynamic_stock",
+        "checkedAt": "2026-12-31T19:13:26+09:00"
+      },
+      "value": {
+        "provider": "Japan Net Clinic / Ginza",
+        "visitorEligibility": "English/Korean site and overseas contact details are available, but the page does not expressly guarantee prescription eligibility for every non-resident visitor",
+        "consultationMode": "first consultation in person",
+        "walkInAllowed": true,
+        "clinicHours": "10:00-19:30 through 2027-01-05; 10:00-20:40 from 2027-01-06; open Wednesdays and New Year",
+        "pickup": "Ginza clinic pickup only; no delivery",
+        "stockObservedAt": "2026-12-31T19:12:00+09:00",
+        "stockPens": {
+          "2.5mg": 924,
+          "5mg": 672,
+          "7.5mg": 468,
+          "10mg": 124,
+          "12.5mg": 88,
+          "15mg": 22
+        },
+        "stockIncludesConfirmedIncoming": true,
+        "visitReservationReservesStock": false,
+        "doctorDeterminesPrescriptionAndDose": true,
+        "foreignPersonalImportLimitMentionedOnSite": 12
+      },
+      "currency": "JPY",
+      "status": "unverified",
+      "sourceUrl": "https://japannetclinic.com/en/mounjaro/",
+      "evidenceTier": "official_primary",
+      "sourcePublishedAt": null,
+      "notes": "실시간 재고 숫자는 페이지 자체 시각 19:12 JST의 표시값이며 예약·처방·재고 확보 보장이 아니다. 외국인 비거주자 적격은 안내 페이지만으로 단정하지 않음. 가격표는 페이지에 2026-11-08 확인으로 표기돼 최신 재가격은 미확인."
+    },
+    {
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-31T19:13:26+09:00",
+      "comparisonKey": {
+        "clinicId": "muse_hiro_hakata",
+        "canonicalProviderId": "hiro_clinic_nationwide",
+        "branch": "Hakata / nationwide branches",
+        "city": "Fukuoka / nationwide",
+        "feature": "F1",
+        "domain": "clinic_policy",
+        "fieldName": "foreignVisitorFeesAndPickupConditions",
+        "dose": "7.5mg / 10mg",
+        "pens": 12,
+        "prescriptionDuration": "about 3 months",
+        "consultationMode": "online_or_in_person",
+        "pickupMode": "clinic_or_hotel_delivery",
+        "travelDate": null,
+        "routeId": null,
+        "currency": "JPY",
+        "priceBasis": "per_pen_official_list",
+        "checkedAt": "2026-12-31T19:13:26+09:00"
+      },
+      "value": {
+        "foreignVisitorConsultationFeeYen": 3300,
+        "sameFeeForFirstAndFollowup": true,
+        "maximumPrescriptionPens": 12,
+        "physicianApprovalRequired": true,
+        "clinicPickupFeeYen": 0,
+        "domesticCoolDeliveryYen": 1650,
+        "hokkaidoOkinawaCoolDeliveryYen": 2200,
+        "hotelDeliveryAllowedOnlyWithPriorHotelConsent": true,
+        "parcelOfficeHoldAvailable": false,
+        "englishTravelMedicalCertificateFeeYen": 11000,
+        "certificateOptional": true,
+        "stock": "daily variable; no stock hold before appointment"
+      },
+      "currency": "JPY",
+      "status": "single_source",
+      "sourceUrl": "https://www.hiro-clinic.or.jp/diet/ko/mounjaro/",
+      "evidenceTier": "official_primary",
+      "sourcePublishedAt": null,
+      "notes": "동일 운영자의 한국어 공식 안내에 외국인 진찰료 ¥3,300과 일본어 원문 정본 안내가 함께 있음. 기존 muse_hiro_hakata canonical record와 같은 provider로 교차참조; 온라인/대면 모두 실제 방문객 진료 위치 및 약 수령 조건을 별도 확인해야 함."
+    },
+    {
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2026-12-31T19:13:26+09:00",
+      "comparisonKey": {
+        "clinicId": null,
+        "canonicalProviderId": null,
+        "branch": "Tenjin",
+        "city": "Fukuoka",
+        "feature": "F1",
+        "domain": "clinic_policy",
+        "fieldName": "foreignTouristPrescriptionSuspension",
+        "dose": null,
+        "pens": null,
+        "prescriptionDuration": null,
+        "consultationMode": "in_person",
+        "pickupMode": null,
+        "travelDate": "2026-12-09 onward",
+        "routeId": null,
+        "currency": null,
+        "priceBasis": null,
+        "checkedAt": "2026-12-31T19:13:26+09:00"
+      },
+      "value": {
+        "provider": "Medical Beauty Clinic Fukuoka (Tenjin)",
+        "foreignTouristMounjaroPrescriptionAndSales": "temporarily_suspended",
+        "newVisitorAppointments": "stopped",
+        "publishedDate": "2026-12-09",
+        "reason": "unstable domestic supply and wholesaler shipment suspension",
+        "resumptionDate": null,
+        "resumptionStatus": "not_announced"
+      },
+      "currency": null,
+      "status": "single_source",
+      "sourceUrl": "https://www.mbcf.jp/%E3%80%90%E9%87%8D%E8%A6%81%E3%80%91%E6%B5%B7%E5%A4%96%E6%97%85%E8%A1%8C%E8%80%85%E3%81%B8%E3%81%AE%E3%83%9E%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%AD%E5%87%A6%E6%96%B9%E4%B8%80%E6%99%82%E5%81%9C%E6%AD%A2/",
+      "evidenceTier": "official_primary",
+      "sourcePublishedAt": "2026-12-09",
+      "notes": "외국인 여행객에 대한 처방·판매 및 신규 예약 접수의 일시 중단을 공지. 재입고·재개 시점 미정. 일반 일본 거주자 진료정책으로 확대하지 않음."
+    }
+  ],
+  "dataQualityNotes": [
+    "기존 2026-12-30 야간 GPT run은 완료 및 사용자 제출 확인 상태로 유지한다. 원문 body는 조회 가능한 자동화 history에 노출되지 않아 이번 자료는 회차 복구용 독립 재조사이며 checkedAt은 실제 재확인 시각이다.",
+    "DMH Clinic PDF는 DMH 명칭으로 표기되나 기존 Pickle dmm_online과 canonical identity가 같은지 증명되지 않아 병합하지 않았다.",
+    "Japan Net Clinic 가격표는 사이트에 2026-11-08 가격 확인일이 명시되어 있고 stock count는 2026-12-31 19:12 JST 표시값이다. 최신 가격 확정으로 해석하지 않는다.",
+    "Hiro Clinic의 방문객 진찰료 ¥3,300과 per-pen prices는 기존 muse_hiro_hakata 레코드와 교차참조하되 canonical clinic record를 수정하지 않았다."
+  ]
+}
