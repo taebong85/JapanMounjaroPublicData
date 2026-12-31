@@ -1720,7 +1720,9 @@
           "url": "https://github.com/taebong85/JapanMounjaroPublicData/pull/84",
           "state": "merged",
           "headCommit": "f0164bc7bc5733bfc86af711688517264b5e2db7",
-          "mergeCommit": "eae561bcf9e5a6ff7c27349b9ca1ca5582270862"
+          "mergeCommit": "eae561bcf9e5a6ff7c27349b9ca1ca5582270862",
+          "merged": true,
+          "mergedAt": "2027-01-01T07:37:20+09:00"
         },
         "prCi": {
           "runId": 53049540707,
@@ -1753,15 +1755,20 @@
           "url": "https://github.com/taebong85/JapanMounjaroPublicData/actions/runs/53049540707"
         },
         "mainPushCiRun": 53049615105,
-        "manifestReadback": "PASS"
+        "manifestReadback": "PASS",
+        "coordinatorPrStatus": "merged",
+        "mainSha": "eae561bcf9e5a6ff7c27349b9ca1ca5582270862"
       },
       "status": "integrated",
       "pr": {
         "number": 84,
         "url": "https://github.com/taebong85/JapanMounjaroPublicData/pull/84",
-        "state": "open",
+        "state": "closed",
         "headBranch": "coordinator/2026-12-31-night-integration-v1",
-        "headCommit": "pending_final_commit"
+        "headCommit": "f0164bc7bc5733bfc86af711688517264b5e2db7",
+        "merged": true,
+        "mergeCommit": "eae561bcf9e5a6ff7c27349b9ca1ca5582270862",
+        "mergedAt": "2027-01-01T07:37:20+09:00"
       },
       "prStatus": "merged",
       "integrationPr": 84,
@@ -2448,10 +2455,10 @@
           "hotelCandidates": 12,
           "travelScenariosUpdated": 12
         },
-        "note": "원본 PR #73 보존. RH ID 재사용 8건은 RH-0446~0453으로 분리, 야간 8건 및 CE 11건 모두 append-only 보존. 총괄 통합 PR 검증 대기.",
+        "note": "원본 PR #83의 11개 변경 경로는 총괄 PR #84에 재적용되어 병합·검증 완료. PR #83은 superseded로 닫았고 원본 branch/commit 및 append-only 이력은 보존.",
         "integrationPr": 84,
         "integratedAt": "2027-01-01T07:37:20+09:00",
-        "integrationCommit": null,
+        "integrationCommit": "eae561bcf9e5a6ff7c27349b9ca1ca5582270862",
         "submissionHistory": [
           {
             "surveyId": "2026-12-29-2000",
@@ -2676,10 +2683,10 @@
         "submittedAt": "2027-01-01T00:01:40.653528+09:00",
         "integratedAt": "2027-01-01T07:37:20+09:00",
         "status": "report_received_normalized_integrated",
-        "integrationStatus": "완료된 GPT run 보고서 원문을 전용 GPT 보충자료로 정규화해 PR #84로 병합",
+        "integrationStatus": "완료된 GPT run 보고서 원문을 전용 GPT 보충자료로 정규화해 PR #84 병합, PR CI 및 main push CI 성공",
         "submissionPr": null,
         "submissionPrStatus": "merged",
-        "integrationCommit": null,
+        "integrationCommit": "eae561bcf9e5a6ff7c27349b9ca1ca5582270862",
         "historyCounts": {
           "clinicVerifications": 63,
           "priceHistory": 38,
@@ -2825,7 +2832,7 @@
         },
         "latestAttempt": {
           "surveyId": "2026-12-31-night",
-          "status": "report_received_normalized_pending_integration",
+          "status": "report_received_normalized_integrated",
           "checkedAt": "2027-01-01T00:01:40.653528+09:00",
           "submittedAt": "2027-01-01T00:01:40.653528+09:00",
           "normalizedJsonFiles": 4,
@@ -2838,7 +2845,14 @@
             "startedAt": "2027-01-01T00:00:47.620482+09:00",
             "completedAt": "2027-01-01T00:01:54.580064+09:00"
           },
-          "note": "원본 automation run completed 및 보고서 본문 회수 확인. 임의 commit SHA 없이 provenance 기반 정규화."
+          "note": "자동화 run completed 보고서 원문을 전용 GPT namespace의 4 JSON+1 report로 정규화해 PR #84에 병합 완료. 원본 source commit은 없어 null 유지.",
+          "integratedAt": "2027-01-01T07:37:20+09:00",
+          "integrationPr": 84,
+          "integrationCommit": "eae561bcf9e5a6ff7c27349b9ca1ca5582270862",
+          "sourceCommit": null,
+          "sourcePr": null,
+          "sourceBranch": null,
+          "normalizedByCoordinator": true
         },
         "sourceRun": {
           "automationId": "6b2dc17008c88191a4013fab16e05f70",
