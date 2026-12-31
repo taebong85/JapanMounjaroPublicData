@@ -4,7 +4,7 @@
   "dataset": "JapanMounjaroPublicData",
   "repository": "taebong85/JapanMounjaroPublicData",
   "branch": "main",
-  "generatedAt": "2026-12-31T13:38:49.449+09:00",
+  "generatedAt": "2026-12-31T13:41:00.695+09:00",
   "chunkRule": {
     "maxBytes": 1048576,
     "strictLessThanMaxBytes": true,
@@ -1604,7 +1604,7 @@
     "note": "v1.1 냉장 운송·여행 준비 공식 조사(제조사 보관·항공사 기내 반입·한국/일본 세관·후생노동성). 미확인 항목은 각 레코드 unverified[]에 명시."
   },
   "coordinatorIntegration": {
-    "checkedAt": "2026-12-31T13:38:49.449+09:00",
+    "checkedAt": "2026-12-31T13:41:00.695+09:00",
     "baseCommit": "401b7bf66f142e56171d3d8df88d9ff1588e7b5e",
     "sourcePullRequests": [
       16,
@@ -1643,7 +1643,9 @@
         },
         "muse": {
           "commit": "ca6adfccc201cf44fc7f3eb20837435082c07a7d",
-          "status": "already_present_in_main_no_duplicate_append"
+          "status": "already_present_in_main_no_duplicate_append",
+          "submittedAt": "2026-12-30T21:50:36+09:00",
+          "integratedAt": "2026-12-30T21:50:36+09:00"
         },
         "chatgpt": {
           "status": "user_confirmed_submitted_reference_pending",
@@ -1704,7 +1706,8 @@
           "commit": "9d491e44d5cf8b7c2d042fdf841627c3ffc49fd1",
           "checkedAt": "2026-12-31T09:30:00+09:00",
           "status": "already_present_in_main_no_duplicate_append",
-          "submittedAt": "2026-12-31T09:53:25+09:00"
+          "submittedAt": "2026-12-31T09:53:25+09:00",
+          "integratedAt": "2026-12-31T09:53:25+09:00"
         },
         "chatgpt": {
           "surveyId": "2026-12-31-morning",
@@ -2250,7 +2253,7 @@
   },
   "teamSubmissions": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-31T13:38:49.449+09:00",
+    "updatedAt": "2026-12-31T13:41:00.695+09:00",
     "description": "조사팀별 실제 확인 시각(checkedAt), 제출 시각(submittedAt), main 반영 시각(integratedAt)과 원본 누적 이력 건수. submissionCounts는 회차 보고 건수로 원본 이력과 중복 합산하지 않는다.",
     "agents": {
       "pickle": {
@@ -2409,9 +2412,9 @@
         "surveyId": "2026-12-31-morning",
         "checkedAt": "2026-12-31T09:30:00+09:00",
         "submittedAt": "2026-12-31T09:53:25+09:00",
-        "integratedAt": "2026-12-30T09:33:33+09:00",
+        "integratedAt": "2026-12-31T09:53:25+09:00",
         "status": "integrated",
-        "integrationStatus": "12/31 오전 Muse 커밋이 이미 main에 반영됨. 총괄에서 Muse 파일 중복 append 안 함.",
+        "integrationStatus": "12/31 오전 Muse 커밋 main 반영 확인. 12/30 야간 커밋도 이미 main 조상으로 확인.",
         "submissionCommit": "9d491e44d5cf8b7c2d042fdf841627c3ffc49fd1",
         "integrationCommit": "9d491e44d5cf8b7c2d042fdf841627c3ffc49fd1",
         "historyCounts": {
@@ -2438,7 +2441,9 @@
             "status": "integrated",
             "submissionCommit": "ca6adfccc201cf44fc7f3eb20837435082c07a7d",
             "integrationCommit": "ca6adfccc201cf44fc7f3eb20837435082c07a7d",
-            "note": "Muse 야간 데이터는 main 조상 커밋으로 이미 반영되어 재추가하지 않음."
+            "note": "Muse 야간 데이터는 main 조상 커밋으로 이미 반영되어 재추가하지 않음.",
+            "integratedAt": "2026-12-30T21:50:36+09:00",
+            "submittedAt": "2026-12-30T21:50:36+09:00"
           },
           {
             "surveyId": "2026-12-31-morning",
@@ -2459,7 +2464,8 @@
               "changeEventsAppended": 2
             },
             "note": "12/31 오전 Muse 커밋이 이미 main에 반영됨. 총괄에서 Muse 파일 중복 append 안 함.",
-            "submittedAt": "2026-12-31T09:53:25+09:00"
+            "submittedAt": "2026-12-31T09:53:25+09:00",
+            "integratedAt": "2026-12-31T09:53:25+09:00"
           }
         ],
         "submissionCounts": {
