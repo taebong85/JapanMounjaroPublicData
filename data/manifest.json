@@ -378,7 +378,7 @@
       "totalParts": 3,
       "recordCount": 37,
       "bytes": 1006634,
-      "sha256": "8c57ee77a89c24684702933977021fd9ab24888eb67baa1e4e44d1af72d0b795"
+      "sha256": "656a3e39755475963d9c06fe5f92f56ea15c54eca4db966cd0bd91fef7a27947"
     },
     {
       "path": "data/clinics/part-02.json",
@@ -390,7 +390,7 @@
       "totalParts": 3,
       "recordCount": 46,
       "bytes": 1035647,
-      "sha256": "632ef08c3e266c0290cff2b8513a65a96bb9634aec7f0d08c701b0f66b8cc97a"
+      "sha256": "ca1f71f25d7df642ef76aa8c525e2125193479a43d0aa5be60e08f6951093fed"
     },
     {
       "path": "data/clinics/part-03.json",
@@ -402,7 +402,7 @@
       "totalParts": 3,
       "recordCount": 33,
       "bytes": 701701,
-      "sha256": "dc379e00727e3a2d9b67de6b7f9614b1df72bddda291f10676e64f1823508dbe"
+      "sha256": "8dc9697803d0f84a16a5653b5939208ac16d7fef68031d7054edf9ea244b6024"
     },
     {
       "path": "data/freshness-summary/part-01.json",
@@ -414,7 +414,7 @@
       "totalParts": 1,
       "recordCount": 10,
       "bytes": 43160,
-      "sha256": "d11012cb6b0b07cbfa02505f9f406a9b99a524daad1011e39c8c7c8059d3e18f"
+      "sha256": "6741cc36ca41f1d8379457106f5b622fd6914e5b5708121d4a77691aa7d67fa3"
     },
     {
       "path": "data/muse-history/changeEvents/part-01.json",
@@ -529,7 +529,7 @@
       "totalParts": 1,
       "recordCount": 270,
       "bytes": 218897,
-      "sha256": "ca8d5ab6c81eb6411f0b8940e3a4416656d750488eac56925660aed69e0e728c"
+      "sha256": "492c4e9949612685526b5a5736700d8afde23f666f4c6a5f0723d7bb467d5dba"
     },
     {
       "path": "data/pickle-history/clinics/part-01.json",
@@ -589,7 +589,7 @@
       "totalParts": 1,
       "recordCount": 455,
       "bytes": 552761,
-      "sha256": "ae03e4513c1cd602cd395ccd7bc27cdd44bf9b8759c386c6c805654ebc648572"
+      "sha256": "f6c09a0fea298aae81a77312e7fba91b6b9fb7f8970cb72245459e01673d4e93"
     },
     {
       "path": "data/pickle-history/routes/part-01.json",
@@ -668,7 +668,7 @@
       "totalParts": 1,
       "recordCount": 73,
       "bytes": 161112,
-      "sha256": "0676a9eb789e287f5b168a1953e0777cc1ebb559c8d5288c879799fd8221db8e"
+      "sha256": "e514fb9a56cced3f49a73e1a2e20c9ceec2f99814b6c1e3f62ef80d6177ab25b"
     },
     {
       "path": "data/transport-deals/part-01.json",
@@ -680,7 +680,7 @@
       "totalParts": 1,
       "recordCount": 40,
       "bytes": 288973,
-      "sha256": "eabcd8089c2d5998cbfbb540877bb7a0107ddbc03e42e9a84ef908afc21e0629"
+      "sha256": "bdab5716f7196e9dd0f14d0b06cc0a8c75b248820a7aa1c7411e3c3a018d203c"
     },
     {
       "path": "data/travel-prep/part-01.json",
@@ -692,7 +692,7 @@
       "totalParts": 1,
       "recordCount": 5,
       "bytes": 34204,
-      "sha256": "ea1013c1861e24534180b2e561f9f7c65ec4ae65799d32d4421c88edd6e8d9e6"
+      "sha256": "ca7c6f424a19bc8ce63803dbe5cfcbbd64e4729de962f5e04bb0047e4c28f65c"
     },
     {
       "path": "data/travel-scenarios/part-01.json",
@@ -704,7 +704,7 @@
       "totalParts": 1,
       "recordCount": 43,
       "bytes": 202946,
-      "sha256": "eb5ed2658ffa82557d6c55b1c65060ad10139a2aff5b82751decbac0144a7fea"
+      "sha256": "8f23a4794d5cc375a419533b1e56ea506dfba6a1aa64f7cc581fa28bafe61e76"
     },
     {
       "path": "data/unpriced-clinics/unpriced-clinics.json",
@@ -1322,7 +1322,15 @@
       "RH-0326",
       "RH-0327"
     ],
-    "ci": "pending_coordinator_PR"
+    "ci": "pending_coordinator_PR",
+    "githubReadbackValidation": {
+      "dataFiles": 10,
+      "gptPayloadFiles": 5,
+      "jsonParse": "PASS",
+      "recordCounts": "PASS",
+      "bytes": "PASS",
+      "sha256": "PASS"
+    }
   },
   "chinaRemoval": {
     "appliedAt": "2026-12-25T08:04:01+09:00",
@@ -1477,7 +1485,7 @@
     "collection": "transportDeals",
     "recordCount": 40,
     "bytes": 288973,
-    "sha256": "eabcd8089c2d5998cbfbb540877bb7a0107ddbc03e42e9a84ef908afc21e0629",
+    "sha256": "bdab5716f7196e9dd0f14d0b06cc0a8c75b248820a7aa1c7411e3c3a018d203c",
     "window": {
       "from": "2027-02-15",
       "to": "2027-03-03",
@@ -1650,14 +1658,23 @@
           "conclusion": "success"
         },
         "jsonParse": "validated_before_blob_write; GitHub readback pending",
-        "manifestBytesAndSha256": "pending",
+        "manifestBytesAndSha256": "data file entries refreshed from GitHub readback; fileCount/totalBytes/maxFileBytes recomputed",
         "clinicChunks": "all three below 1MiB",
         "privacy": "manual review; no personal/booking/payment/clinical identifiers",
         "gptOriginalRun": "completed; full report body recovered",
         "gptSourceCommit": "not available; sourceRun provenance used",
         "coordinatorPr": null,
         "prCi": null,
-        "mainPushCi": null
+        "mainPushCi": null,
+        "githubReadback": {
+          "dataFiles": 10,
+          "gptPayloadFiles": 5,
+          "jsonParse": "PASS",
+          "recordCounts": "PASS",
+          "utf8Bytes": "PASS",
+          "sha256": "PASS",
+          "maxDataFileBytes": 1040641
+        }
       },
       "status": "pending_coordinator_PR"
     },
@@ -2002,7 +2019,7 @@
     "collection": "freshnessSummary",
     "recordCount": 10,
     "bytes": 43160,
-    "sha256": "d11012cb6b0b07cbfa02505f9f406a9b99a524daad1011e39c8c7c8059d3e18f",
+    "sha256": "6741cc36ca41f1d8379457106f5b622fd6914e5b5708121d4a77691aa7d67fa3",
     "generatedAt": "2027-01-01T07:27:55+09:00",
     "mergedAt": null,
     "checkedAt": "2026-12-31T20:17:10+09:00",
@@ -2026,7 +2043,7 @@
     "collection": "travelScenarios",
     "recordCount": 43,
     "bytes": 202946,
-    "sha256": "eb5ed2658ffa82557d6c55b1c65060ad10139a2aff5b82751decbac0144a7fea",
+    "sha256": "8f23a4794d5cc375a419533b1e56ea506dfba6a1aa64f7cc581fa28bafe61e76",
     "generatedAt": "2027-01-01T07:27:55+09:00",
     "mergedAt": null,
     "window": {
@@ -2151,7 +2168,42 @@
     "coordinatorRecheckedDate": "2027-01-01",
     "usageBoundary": "GPT research supplement only; no canonical clinic total, lowest-cost ranking, prescription eligibility, stock or travel-feasibility promotion.",
     "privacyNoPersonalBookingPaymentMedicalData": true,
-    "ci": "pending_coordinator_PR"
+    "ci": "pending_coordinator_PR",
+    "files": [
+      {
+        "path": "research/4features-v1/chatgpt-normalized/supplement-2027-01-01-0000/ai-crosscheck.json",
+        "bytes": 3880,
+        "sha256": "436e1de881a7e4e815299af2d4ea87b36bbec9f21a3d0430d7e1f0e8ccea5dd3",
+        "recordCount": 1
+      },
+      {
+        "path": "research/4features-v1/chatgpt-normalized/supplement-2027-01-01-0000/cost-completeness.json",
+        "bytes": 13830,
+        "sha256": "ac029f31e1d847fd0c35306bfb2a13c886d909beebd241aae58b9b56f6300c89",
+        "recordCount": 3
+      },
+      {
+        "path": "research/4features-v1/chatgpt-normalized/supplement-2027-01-01-0000/feasibility-matrix.json",
+        "bytes": 5375,
+        "sha256": "55aefd3623b608b347fff4e659bed4cdc13cb30a5a393d78c8cb0667904eaae1",
+        "recordCount": 3
+      },
+      {
+        "path": "research/4features-v1/chatgpt-normalized/supplement-2027-01-01-0000/price-stage-verification.json",
+        "bytes": 3446,
+        "sha256": "49d34301565da68a18d0792a9fe1a552b325d732144761e199c2af9f44f36414",
+        "recordCount": 3
+      },
+      {
+        "path": "research/4features-v1/chatgpt-normalized/supplement-2027-01-01-0000/report.md",
+        "bytes": 3451,
+        "sha256": "89cb49eab162eb6c22f2bc530f64f7f0f7f119e2be00363a604a04a97260968f",
+        "recordCount": null
+      }
+    ],
+    "manifestPath": "research/4features-v1/chatgpt-normalized/supplement-2027-01-01-0000/manifest.json",
+    "manifestBlobSha": "55b606024fad04a122ff9b3baf969fa33c4b055d",
+    "readbackValidation": "PASS all five payload files; bytes and SHA-256 match"
   },
   "fourFeatures": {
     "aiObservations": {
