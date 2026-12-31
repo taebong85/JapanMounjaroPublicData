@@ -1,0 +1,91 @@
+{
+  "schemaVersion": "1.2.0",
+  "sourceAgent": "chatgpt",
+  "surveyDate": "2026-12-31",
+  "checkedAt": "2027-01-01T00:01:40.653528+09:00",
+  "submittedAt": "2027-01-01T00:01:40.653528+09:00",
+  "completedAt": "2027-01-01T00:01:54.580064+09:00",
+  "sourceRun": {
+    "automationId": "6b2dc17008c88191a4013fab16e05f70",
+    "runId": "e365b82c-1bd0-8325-9ff5-dacf10be3c51",
+    "scheduledFor": "2026-12-31T23:59:00+09:00",
+    "startedAt": "2027-01-01T00:00:47.620482+09:00",
+    "completedAt": "2027-01-01T00:01:54.580064+09:00",
+    "reportDelivery": "automation_result",
+    "createdFilesByOriginalRun": false
+  },
+  "normalization": {
+    "normalizedBy": "project_coordinator",
+    "recoveryType": "coordinator_normalization_from_recovered_completed_run",
+    "baseMainSha": "63aa67821d2f37d0aa003c065ca2e9ef4d321a49"
+  },
+  "directory": "research/4features-v1/chatgpt-normalized/supplement-2027-01-01-0000/",
+  "fileCount": 5,
+  "totalBytes": 29982,
+  "maxFileBytes": 13830,
+  "files": [
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2027-01-01-0000/ai-crosscheck.json",
+      "bytes": 3880,
+      "sha256": "67cc01864078198df12bf37e7d1b26824b0396d740af1713b43802eaca78d178",
+      "recordCount": 1
+    },
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2027-01-01-0000/cost-completeness.json",
+      "bytes": 13830,
+      "sha256": "5dc3036c0f7c10f9f0eb6a0697f2443f306e250d073bd647d00774a0a2291c41",
+      "recordCount": 3
+    },
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2027-01-01-0000/feasibility-matrix.json",
+      "bytes": 5375,
+      "sha256": "ece313430abb2662d0430893773c75b6ef0da44229ce0b9ccc62ce9aa2d1d0c5",
+      "recordCount": 3
+    },
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2027-01-01-0000/price-stage-verification.json",
+      "bytes": 3446,
+      "sha256": "f59b30f1799d37240c0b90a75ad3025bc9e990575cef3289269aa99503d0d297",
+      "recordCount": 3
+    },
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2027-01-01-0000/report.md",
+      "bytes": 3451,
+      "sha256": "06f6d52d90625341fadb1e8a4e2cb5672a6758d0810d529dd8df199fbf8339ea",
+      "recordCount": null
+    }
+  ],
+  "recordCounts": {
+    "aiCrosscheck": 1,
+    "costCompleteness": 3,
+    "feasibilityMatrix": 3,
+    "priceStageVerification": 3
+  },
+  "validation": {
+    "jsonParse": "PASS: all four JSON payloads parsed on GitHub readback",
+    "sha256": "PASS: GitHub Actions runner independently computed SHA-256 for all five payload files",
+    "allFilesUnder1MiB": true,
+    "privacy": "reviewed; no passport images, personal contact, booking/payment identifiers, invoices or medical records",
+    "githubReadback": "PASS: all five payload files, UTF-8 bytes and SHA-256 match GitHub runner audit",
+    "ci": "pending final PR validation"
+  },
+  "submissionReconciliation": {
+    "surveyId": "2026-12-31-night",
+    "status": "automation_run_completed_report_received_normalized_by_coordinator",
+    "originalSubmissionStatus": "completed_run_with_full_report_body",
+    "sourceCommit": null,
+    "branch": null,
+    "pr": null,
+    "duplicatePolicy": "separate GPT research namespace; no canonical team or main research-history counters overwritten",
+    "canonicalDataChanged": false
+  },
+  "notes": [
+    "The original run is confirmed completed and the report body was retrieved in this execution. It is not an independent re-audit.",
+    "surveyDate remains 2026-12-31 night even though the report was created and run completed shortly after midnight on 2027-01-01 KST.",
+    "No synthetic source commit or original-team PR was created; sourceRun provenance is used.",
+    "All A/B/C total trip-cost scenarios remain partial; no confirmed lowest-cost rank.",
+    "All requested dose/pen quantities remain subject to physician assessment; up-to-three-month supply is conditional and not guaranteed.",
+    "Official price page, visitor policy, online consultation and flow/FAQ pages were rechecked on 2027-01-01."
+  ],
+  "generatedAt": "2027-01-01T07:33:52+09:00"
+}
