@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "1.2.0",
+  "sourceAgent": "chatgpt",
+  "checkedAt": "2026-12-31T18:05:16+09:00",
+  "sourceRun": {
+    "automationId": "6b2dc17008c88191a4013fab16e05f70",
+    "runId": "b66884b6-fb9c-832b-8475-e7fc4a40a801",
+    "completedAt": "2026-12-31T11:58:57+09:00",
+    "reportDelivery": "automation_result",
+    "createdFilesByOriginalRun": false,
+    "normalizedBy": "project_coordinator"
+  },
+  "sourceReportBaseMainSha": "9d491e44d5cf8b7c2d042fdf841627c3ffc49fd1",
+  "baseMainSha": "6b689a23eb7ac87f78879131f2c22918c22bb5c5",
+  "directory": "research/4features-v1/chatgpt-normalized/supplement-2026-12-31a",
+  "fileCount": 5,
+  "totalBytes": 67381,
+  "maxFileBytes": 33914,
+  "files": [
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-31a/ai-crosscheck.json",
+      "bytes": 11510,
+      "sha256": "3a70b6fab1186c86d6538b85e2cad12ed184407ff89b6f5e087af341347bf1e7"
+    },
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-31a/cost-completeness.json",
+      "bytes": 33914,
+      "sha256": "b2118cfedf4e96df971fa08d038707eb434c2574fceb3b581ae6737cfe7735ce"
+    },
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-31a/feasibility-matrix.json",
+      "bytes": 7912,
+      "sha256": "e31c3cddeeca8910567119b2af4cd45bad00cd5f3ca486a5f7ac50cf6ac498cc"
+    },
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-31a/price-stage-verification.json",
+      "bytes": 4867,
+      "sha256": "e9829b8a38cf76a447329f2cff8da74f8f62e19f05cb57099abe5dcd998c7099"
+    },
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-31a/report.md",
+      "bytes": 9178,
+      "sha256": "17dc25117ff6c71941cea306defea937dd58141e53ac71ef6c51128f6af20d73"
+    }
+  ],
+  "recordCounts": {
+    "aiCrosscheck": 6,
+    "costCompleteness": 6,
+    "feasibilityMatrix": 6,
+    "priceStageVerification": 6
+  },
+  "validation": {
+    "jsonParse": "validated_before_GitHub_write",
+    "sha256": "standard SHA-256 test vector verified; UTF-8 bytes hashed",
+    "allFilesUnder1MiB": true,
+    "privacy": "no personal, booking, payment or clinical records included",
+    "githubReadback": "pending",
+    "ci": "pending_PR"
+  },
+  "submissionReconciliation": {
+    "surveyId": "2026-12-31-morning",
+    "status": "report_received_and_normalized",
+    "originalTeamGitSubmission": "not_created_by_original_automation_run",
+    "coordinatorSupplement": "this_PR",
+    "previousNightSurveyId": "2026-12-30-night",
+    "previousNightStatus": "user_confirmed_submission",
+    "previousNightSourceReference": "exact GPT report/branch/commit/PR reference not recovered in currently available source; do not mark as not submitted and do not fabricate data"
+  },
+  "notes": [
+    "Only GPT-owned normalized research files were added; no canonical app-facing prices or team namespaces were modified.",
+    "All scenario total costs remain partial; no total-cost rank is implied.",
+    "F1 source report declared five records but narrative listed five clinics plus one MHLW observation; six observations are retained and the discrepancy is recorded."
+  ]
+}
