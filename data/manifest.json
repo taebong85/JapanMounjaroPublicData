@@ -4,7 +4,7 @@
   "dataset": "JapanMounjaroPublicData",
   "repository": "taebong85/JapanMounjaroPublicData",
   "branch": "main",
-  "generatedAt": "2026-12-31T13:35:57.311+09:00",
+  "generatedAt": "2026-12-31T13:38:49.449+09:00",
   "chunkRule": {
     "maxBytes": 1048576,
     "strictLessThanMaxBytes": true,
@@ -1361,7 +1361,10 @@
     "coordinatorPrCiConclusion": "success",
     "mainPushCiRunId": 52902374062,
     "mainPushCiConclusion": "success",
-    "pickleMorningStatus": "integrated"
+    "pickleMorningStatus": "integrated",
+    "updatedAt": "2026-12-31T13:38:49.449+09:00",
+    "baseMainBeforeMetadata": "c5f22452587bb3afadacd5ad70f5d6e371e4731f",
+    "metadataOnlyFollowup": true
   },
   "chinaRemoval": {
     "appliedAt": "2026-12-25T08:04:01+09:00",
@@ -1601,7 +1604,7 @@
     "note": "v1.1 냉장 운송·여행 준비 공식 조사(제조사 보관·항공사 기내 반입·한국/일본 세관·후생노동성). 미확인 항목은 각 레코드 unverified[]에 명시."
   },
   "coordinatorIntegration": {
-    "checkedAt": "2026-12-31T13:35:57.311+09:00",
+    "checkedAt": "2026-12-31T13:38:49.449+09:00",
     "baseCommit": "401b7bf66f142e56171d3d8df88d9ff1588e7b5e",
     "sourcePullRequests": [
       16,
@@ -1644,7 +1647,10 @@
         },
         "chatgpt": {
           "status": "user_confirmed_submitted_reference_pending",
-          "sourceReference": null
+          "submissionStatus": "user_confirmed",
+          "confirmedByUser": true,
+          "sourceReference": null,
+          "note": "사용자가 2026-12-30 야간 GPT 제출 완료를 확인. 원본 branch/commit/PR ref는 별도 연결 대기."
         }
       },
       "adopted": {
@@ -1668,7 +1674,11 @@
           "runId": 52901280593,
           "conclusion": "success"
         },
-        "mainSha": "83e344d62629908d041b1542871b6c8e9be9735c"
+        "mainSha": "83e344d62629908d041b1542871b6c8e9be9735c",
+        "pullRequestCi": {
+          "runId": 52901010489,
+          "conclusion": "success"
+        }
       },
       "status": "partially_integrated_user_confirmed_gpt_reference_pending",
       "decision": "Pickle와 Muse 반영 완료. GPT 야간 제출은 사용자 확인 상태로 보존하고 정확한 제출 원본이 연결되기 전까지 데이터를 생성하거나 임의로 반영하지 않음.",
@@ -1687,12 +1697,14 @@
           "branch": "pickle/scheduled-2026-12-31-0800",
           "commit": "8ab30791b614b4ca2a6b99dea9ebd72d330763b9",
           "checkedAt": "2026-12-31T08:35:00+09:00",
-          "status": "source_pr_ci_success_coordinator_reconciled"
+          "status": "source_pr_ci_success_coordinator_reconciled",
+          "submittedAt": "2026-12-31T08:27:17+09:00"
         },
         "muse": {
           "commit": "9d491e44d5cf8b7c2d042fdf841627c3ffc49fd1",
           "checkedAt": "2026-12-31T09:30:00+09:00",
-          "status": "already_present_in_main_no_duplicate_append"
+          "status": "already_present_in_main_no_duplicate_append",
+          "submittedAt": "2026-12-31T09:53:25+09:00"
         },
         "chatgpt": {
           "surveyId": "2026-12-31-morning",
@@ -1733,7 +1745,12 @@
           "runId": 52902374062,
           "conclusion": "success"
         },
-        "mainSha": "14de2922315608d0ba19ed06bde464deef8ab3b9"
+        "mainSha": "14de2922315608d0ba19ed06bde464deef8ab3b9",
+        "status": "merged",
+        "pullRequestCi": {
+          "runId": 52902319716,
+          "conclusion": "success"
+        }
       },
       "status": "integrated",
       "decision": "오전 Pickle 이력 충돌을 수정해 야간 이력과 동시 보존. Muse 이미 반영. GPT 실행 보고서에는 정규 파일/branch/PR 미생성으로 기록되어 보고서만 별도 보존하고 임의 데이터 변환은 하지 않음.",
@@ -2233,14 +2250,14 @@
   },
   "teamSubmissions": {
     "schemaVersion": 1,
-    "updatedAt": "2026-12-31T13:35:57.311+09:00",
+    "updatedAt": "2026-12-31T13:38:49.449+09:00",
     "description": "조사팀별 실제 확인 시각(checkedAt), 제출 시각(submittedAt), main 반영 시각(integratedAt)과 원본 누적 이력 건수. submissionCounts는 회차 보고 건수로 원본 이력과 중복 합산하지 않는다.",
     "agents": {
       "pickle": {
         "label": "Pickle · 피클",
         "surveyId": "2026-12-31-morning",
         "checkedAt": "2026-12-31T08:35:00+09:00",
-        "submittedAt": "2026-12-30T08:24:04+09:00",
+        "submittedAt": "2026-12-31T08:27:17+09:00",
         "status": "integrated",
         "integrationStatus": "총괄 PR #75 병합 및 PublicData PR CI·main push CI 성공",
         "submissionBranch": "pickle/scheduled-2026-12-31-0800",
@@ -2346,7 +2363,8 @@
             "note": "원본 PR #73 보존. RH ID 재사용 8건은 RH-0446~0453으로 분리, 야간 8건 및 CE 11건 모두 append-only 보존. 총괄 통합 PR 검증 대기.",
             "integratedAt": "2026-12-31T13:35:57.311+09:00",
             "integrationPr": 75,
-            "integrationCommit": "14de2922315608d0ba19ed06bde464deef8ab3b9"
+            "integrationCommit": "14de2922315608d0ba19ed06bde464deef8ab3b9",
+            "submittedAt": "2026-12-31T08:27:17+09:00"
           }
         ],
         "pendingSubmission": {
@@ -2374,9 +2392,10 @@
           "note": "원본 PR #73 유지. 총괄 PR #75에서 충돌 병합 후 PR CI 및 main push CI success.",
           "integratedAt": "2026-12-31T13:35:57.311+09:00",
           "integrationPr": 75,
-          "integrationCommit": "14de2922315608d0ba19ed06bde464deef8ab3b9"
+          "integrationCommit": "14de2922315608d0ba19ed06bde464deef8ab3b9",
+          "submittedAt": "2026-12-31T08:27:17+09:00"
         },
-        "integrationMainSha": "8cad1f4abc5d240a37057da9e922b03a844eddc4",
+        "integrationMainSha": "14de2922315608d0ba19ed06bde464deef8ab3b9",
         "integrationCi": {
           "prRunId": 52902319716,
           "prConclusion": "success",
@@ -2389,7 +2408,7 @@
         "label": "Muse · 뮤즈",
         "surveyId": "2026-12-31-morning",
         "checkedAt": "2026-12-31T09:30:00+09:00",
-        "submittedAt": "2026-12-30T09:30:00+09:00",
+        "submittedAt": "2026-12-31T09:53:25+09:00",
         "integratedAt": "2026-12-30T09:33:33+09:00",
         "status": "integrated",
         "integrationStatus": "12/31 오전 Muse 커밋이 이미 main에 반영됨. 총괄에서 Muse 파일 중복 append 안 함.",
@@ -2439,7 +2458,8 @@
               "sourceHistoryAppended": 1,
               "changeEventsAppended": 2
             },
-            "note": "12/31 오전 Muse 커밋이 이미 main에 반영됨. 총괄에서 Muse 파일 중복 append 안 함."
+            "note": "12/31 오전 Muse 커밋이 이미 main에 반영됨. 총괄에서 Muse 파일 중복 append 안 함.",
+            "submittedAt": "2026-12-31T09:53:25+09:00"
           }
         ],
         "submissionCounts": {
@@ -2458,7 +2478,7 @@
         "submittedAt": "2026-12-30T12:01:34.000+09:00",
         "integratedAt": "2026-12-30T13:35:52.000+09:00",
         "status": "report_only",
-        "integrationStatus": "12/31 오전 GPT 실행 보고서에 신규 F1~F4 JSON 6개 미작성, 신규 branch/PR 미생성으로 기록됨. 보고서 관찰을 정규 데이터로 임의 편입하지 않음.",
+        "integrationStatus": "기존 GPT 정규 데이터는 이전 회차까지 main 반영. 2026-12-30 야간 제출은 사용자 확인·원본 참조 연결 대기, 2026-12-31 오전은 보고서만 생성.",
         "submissionPr": 68,
         "submissionPrStatus": "merged",
         "integrationCommit": "222bd9c618f0048534cbece933062e7df41b8b2c",
@@ -2565,6 +2585,16 @@
           "confirmedByUser": true,
           "sourceReferenceStatus": "exact_branch_commit_or_pr_link_not_yet_recovered",
           "note": "사용자가 Pickle·Muse·GPT 모두 제출했다고 확인. manifest의 구버전 상태만으로 미제출 처리하지 않음. 임의 SHA/PR을 만들지 않고 원본 참조 연결 대기."
+        },
+        "latestAttempt": {
+          "surveyId": "2026-12-31-morning",
+          "status": "report_only",
+          "checkedAt": null,
+          "submittedAt": null,
+          "normalizedJsonFiles": 0,
+          "branch": null,
+          "pr": null,
+          "note": "GPT 오전 실행 보고서는 생성됐으나 정규 F1~F4 JSON, 제출 branch, PR이 생성되지 않아 보고서만 보존."
         }
       }
     }
