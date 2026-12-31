@@ -528,7 +528,7 @@
       "totalParts": 1,
       "recordCount": 248,
       "bytes": 206482,
-      "sha256": "320ad01040d2d8bbdd89fcb714782f8251c72d6cddcc61081654d5f26fa06c83"
+      "sha256": "8d24af33bdebe6c9dfe92a2575cfefc0085765ba773ded7977562e2c060afde0"
     },
     {
       "path": "data/pickle-history/clinics/part-01.json",
