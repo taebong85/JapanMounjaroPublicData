@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "1.2.0",
+  "sourceAgent": "chatgpt",
+  "checkedAt": "2026-12-31T19:13:26+09:00",
+  "surveyDate": "2026-12-30",
+  "recoveryOfRunId": "e5f71a5e-49a8-8333-86a7-2426d90fcc05",
+  "recoveryType": "independent_reaudit",
+  "originalSubmissionStatus": "user_confirmed_and_automation_run_completed",
+  "originalSubmissionAt": "2026-12-30T23:59:00+09:00",
+  "originalRunCompletedAt": "2026-12-30T23:57:04+09:00",
+  "originalRunReportBody": "not_retrievable_from_available_automation_history_result",
+  "baseMainSha": "878e25012f87ad3a778b773ca7017aca772668dd",
+  "directory": "research/4features-v1/chatgpt-normalized/supplement-2026-12-30-night-recovery-20261231",
+  "fileCount": 5,
+  "totalBytes": 55605,
+  "maxFileBytes": 19964,
+  "files": [
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-30-night-recovery-20261231/ai-crosscheck.json",
+      "bytes": 11766,
+      "sha256": "9847467fe97e2b9f0d43d5be34c1f5c24688a4cc2857893d608e62ff8b05a05f",
+      "recordCount": 5
+    },
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-30-night-recovery-20261231/cost-completeness.json",
+      "bytes": 19964,
+      "sha256": "0ae911335f4723f264e3268f2255fddca3b3f895f1516aa7b8dd1b6cb4ee2fae",
+      "recordCount": 4
+    },
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-30-night-recovery-20261231/feasibility-matrix.json",
+      "bytes": 10070,
+      "sha256": "9cd5c2e1237a2aedb0ce99a3c290500a0cb0e2dcd01629542b5aba28de425cd4",
+      "recordCount": 9
+    },
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-30-night-recovery-20261231/price-stage-verification.json",
+      "bytes": 6931,
+      "sha256": "8d384875b4677cabf9403451299caa934bbbe16cddbaf327fbcad8ccb2b7865b",
+      "recordCount": 8
+    },
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2026-12-30-night-recovery-20261231/report.md",
+      "bytes": 6874,
+      "sha256": "cdc0a94651a65b9637c70328ed42e76dd0d77adbc9e9c28ac558e419ebc9d7f7",
+      "recordCount": null
+    }
+  ],
+  "recordCounts": {
+    "aiCrosscheck": 5,
+    "costCompleteness": 4,
+    "feasibilityMatrix": 9,
+    "priceStageVerification": 8
+  },
+  "validation": {
+    "jsonParse": "validated_before_GitHub_write",
+    "sha256": "standard SHA-256 implementation checked against standard test vector",
+    "allFilesUnder1MiB": true,
+    "privacy": "no personal or payment data",
+    "githubReadback": "pending",
+    "ci": "pending_PR"
+  },
+  "submissionReconciliation": {
+    "surveyId": "2026-12-30-night",
+    "status": "user_confirmed_submission_recovered_by_independent_reaudit",
+    "replacementBundle": "this supplement",
+    "duplicatePolicy": "does_not_duplicate_2026-12-31-morning supplement PR #79",
+    "canonicalDataChanged": false
+  },
+  "notes": [
+    "Recovery supplement is an independent re-audit performed on 2026-12-31; do not backdate checkedAt.",
+    "Provider identity of DMH PDF versus existing dmm_online is unresolved; retain separately.",
+    "All total travel costs remain partial; no confirmed lowest-cost rank is asserted.",
+    "This branch contains GPT-owned recovery evidence only."
+  ]
+}
