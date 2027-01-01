@@ -2438,7 +2438,7 @@
         "checkedAt": null,
         "submittedAt": "2027-01-01T08:31:22+09:00",
         "status": "coordinator_pr_pending",
-        "integrationStatus": "통합 PR #84 병합 및 PublicData PR CI/main push CI 성공",
+        "integrationStatus": "coordinator PR #89; pending CI and merge",
         "submissionBranch": "pickle/scheduled-2027-01-01-0800",
         "submissionCommit": "b8daf9e9b2cbf57f3c4f3820de248c5e7be5c385",
         "submissionPr": 88,
@@ -2461,7 +2461,7 @@
           "travelScenariosUpdated": 3
         },
         "note": "Source PR #88 base was behind current main because Muse's 2027-01-01 09:30 commit was already on main. Coordinator reapplies its 11 non-manifest changed payload files from the source commit and combines the manifest with the current Muse state; no source files are edited in place.",
-        "integrationPr": 84,
+        "integrationPr": 89,
         "integratedAt": "2027-01-01T07:37:20+09:00",
         "integrationCommit": "eae561bcf9e5a6ff7c27349b9ca1ca5582270862",
         "submissionHistory": [
@@ -2603,7 +2603,9 @@
               "hotelCandidates": 1,
               "travelScenariosUpdated": 3
             },
-            "note": "Source PR #88 base was behind current main because Muse's 2027-01-01 09:30 commit was already on main. Coordinator reapplies its 11 non-manifest changed payload files from the source commit and combines the manifest with the current Muse state; no source files are edited in place."
+            "note": "Source PR #88 base was behind current main because Muse's 2027-01-01 09:30 commit was already on main. Coordinator reapplies its 11 non-manifest changed payload files from the source commit and combines the manifest with the current Muse state; no source files are edited in place.",
+            "integrationPr": 89,
+            "integrationStatus": "coordinator PR #89; pending CI and merge"
           }
         ],
         "pendingSubmission": null,
@@ -2742,7 +2744,7 @@
         "submittedAt": null,
         "integratedAt": "2027-01-01T07:37:20+09:00",
         "status": "coordinator_independent_reaudit_pr_pending",
-        "integrationStatus": "완료된 GPT run 보고서 원문을 전용 GPT 보충자료로 정규화해 PR #84 병합, PR CI 및 main push CI 성공",
+        "integrationStatus": "coordinator PR #89; pending CI and merge",
         "submissionPr": null,
         "submissionPrStatus": "merged",
         "integrationCommit": "eae561bcf9e5a6ff7c27349b9ca1ca5582270862",
@@ -2902,12 +2904,14 @@
               "feasibilityMatrix": 3,
               "priceStageVerification": 3
             },
-            "note": "Original scheduled GPT run completed but its report says F1–F4 incomplete and no new files/branch/commit/PR. Coordinator independently rechecked official Ikegawa Clinic and Lilly Japan sources and normalized the recoverable evidence; no synthetic source commit/PR was assigned."
+            "note": "Original scheduled GPT run completed but its report says F1–F4 incomplete and no new files/branch/commit/PR. Coordinator independently rechecked official Ikegawa Clinic and Lilly Japan sources and normalized the recoverable evidence; no synthetic source commit/PR was assigned.",
+            "integrationPr": 89,
+            "integrationStatus": "coordinator PR #89; pending CI and merge"
           }
         ],
         "submissionBranch": null,
         "submissionCommit": null,
-        "integrationPr": 84,
+        "integrationPr": 89,
         "integrationMainSha": "eae561bcf9e5a6ff7c27349b9ca1ca5582270862",
         "integrationCi": null,
         "latestUserConfirmedSubmission": {
