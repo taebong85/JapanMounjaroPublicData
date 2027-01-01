@@ -4,7 +4,7 @@
   "dataset": "JapanMounjaroPublicData",
   "repository": "taebong85/JapanMounjaroPublicData",
   "branch": "main",
-  "generatedAt": "2027-01-01T12:43:47+09:00",
+  "generatedAt": "2027-01-01T12:45:04+09:00",
   "chunkRule": {
     "maxBytes": 1048576,
     "strictLessThanMaxBytes": true,
@@ -1550,7 +1550,7 @@
     },
     "latestCandidateCheckedAt": "2026-12-28T10:56:02+09:00"
   },
-  "reportedGeneratedAt": "2027-01-01T12:43:47+09:00",
+  "reportedGeneratedAt": "2027-01-01T12:45:04+09:00",
   "generatedAtPrecision": "second",
   "timestampPolicy": "When an exported clock time is later than the system-verified current time, preserve the originally reported value in reported* and retain only the verified calendar date. Exact times are asserted only when independently checked during this review.",
   "lastCorrection": {
@@ -2591,7 +2591,7 @@
   },
   "teamSubmissions": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-01T12:43:47+09:00",
+    "updatedAt": "2027-01-01T12:45:04+09:00",
     "description": "조사팀별 실제 확인 시각(checkedAt), 제출 시각(submittedAt), main 반영 시각(integratedAt)과 원본 누적 이력 건수. submissionCounts는 회차 보고 건수로 원본 이력과 중복 합산하지 않는다.",
     "agents": {
       "pickle": {
@@ -2910,7 +2910,7 @@
         "submittedAt": null,
         "integratedAt": "2027-01-01T12:42:53+09:00",
         "status": "report_only_coordinator_recovery_integrated",
-        "integrationStatus": "coordinator PR #89; pending CI and merge",
+        "integrationStatus": "Coordinator PR #89 merged with PR CI and main-push CI success; independent re-audit supplement integrated in GPT namespace (not promoted to canonical cost totals).",
         "submissionPr": null,
         "submissionPrStatus": "merged",
         "integrationCommit": "dfcc910d6a510967a9c7a1a9c2ccd1957eb669a3",
@@ -3072,7 +3072,7 @@
             },
             "note": "원 GPT 오전 실행은 F1–F4 불완료 및 원본 정규 파일/PR 미생성으로 기록. 총괄 독립 재검증 보충자료를 별도 namespace에 병합했으며, canonical clinic totals/lowest-cost ranking은 변경하지 않음.",
             "integrationPr": 89,
-            "integrationStatus": "coordinator PR #89; pending CI and merge",
+            "integrationStatus": "Coordinator PR #89 merged with PR CI and main-push CI success; independent re-audit supplement integrated in GPT namespace (not promoted to canonical cost totals).",
             "integratedAt": "2027-01-01T12:42:53+09:00",
             "integrationCommit": "dfcc910d6a510967a9c7a1a9c2ccd1957eb669a3",
             "coordinatorRecovery": {
@@ -3108,7 +3108,12 @@
         "submissionCommit": null,
         "integrationPr": 89,
         "integrationMainSha": "eae561bcf9e5a6ff7c27349b9ca1ca5582270862",
-        "integrationCi": null,
+        "integrationCi": {
+          "prRunId": 53083776070,
+          "prConclusion": "success",
+          "mainPushRunId": 53083820255,
+          "mainPushConclusion": "success"
+        },
         "latestUserConfirmedSubmission": {
           "surveyId": "2026-12-30-night",
           "status": "submitted",
