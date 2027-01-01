@@ -66,5 +66,6 @@ BAO CLINIC은 신규 발견이 아니다. `data/archive/chatgpt/part-04.json`의
 - JSON parse, 필수값/상태 검토, 중복 및 개인정보 검토, 파일 크기와 SHA-256 검증은 제출 전 확인한다.
 - 개인 결제정보·영수증·예약번호 없음.
 - canonical data, Pickle/Muse namespace, main, App/UI/loader/APK 변경 없음.
-- 다음 작업: 다른 독립 병원 1곳의 A/B/C 비용 검증. BAO 여행 운임·현지교통·숙박은 별도 F2 보강 작업으로 queued.
+- 다음 작업 대기열 1순위: BAO 동일 후보의 왕복 항공/선박, 필수 세금·유류·수하물, 서울 자택↔출발지, 후쿠오카 현지 이동, 1박 숙박비를 같은 여행조건으로 검증.
+- 2순위: 다른 독립 병원 1곳의 A/B/C 공식 약가 및 필수 진료·배송비 검증.
 
