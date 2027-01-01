@@ -2416,19 +2416,20 @@
     "manifestFormattingNote": "Muse 17:58 커밋의 단일행 manifest를 총괄 검토 편의를 위해 2-space 서식으로 재정렬(내용 변경은 이번 PR의 메타 갱신·신규 3파일 등록·transportDeals 메타 정정·stats.museHistoryCounts 동기화뿐)."
   },
   "latestGptIndependentCheck": {
-    "checkedAt": "2027-01-01T00:01:40.653528+09:00",
-    "surveyDate": "2026-12-31",
+    "checkedAt": "2027-01-02T00:40:00+09:00",
+    "surveyDate": "2027-01-01",
     "sourceAgent": "chatgpt",
     "sourceRun": {
       "automationId": "6b2dc17008c88191a4013fab16e05f70",
-      "runId": "e365b82c-1bd0-8325-9ff5-dacf10be3c51",
-      "scheduledFor": "2026-12-31T23:59:00+09:00",
-      "startedAt": "2027-01-01T00:00:47.620482+09:00",
-      "completedAt": "2027-01-01T00:01:54.580064+09:00"
+      "runId": "ecb266aa-353c-832b-abe1-c528de62f648",
+      "scheduledFor": "2027-01-01T23:59:00+09:00",
+      "startedAt": "2027-01-01T23:57:17.188813+09:00",
+      "completedAt": "2027-01-01T23:57:47.739673+09:00"
     },
-    "recoveryType": "coordinator_normalization_from_recovered_completed_run",
+    "recoveryType": "coordinator_report_normalization",
+    "status": "report_normalized_partial",
     "normalizedByCoordinator": true,
-    "directory": "research/4features-v1/chatgpt-normalized/supplement-2027-01-01-0000",
+    "directory": "research/4features-v1/chatgpt-normalized/supplement-2027-01-01-night-recovery",
     "fileCount": 5,
     "recordCounts": {
       "aiCrosscheck": 1,
@@ -2438,9 +2439,8 @@
     },
     "findings": {
       "F1": {
-        "singleSource": 1,
-        "conflicting": 0,
-        "consistent": 0
+        "officialSources": 2,
+        "manufacturerLabelFactsVerified": true
       },
       "F2": {
         "scenarios": 3,
@@ -2460,55 +2460,17 @@
       }
     },
     "officialSources": [
-      "https://ikegawa-clinic.com/en/price/",
-      "https://www.ikegawa-clinic.com/en/flow/",
-      "https://ikegawa-clinic.com/2026-10-12/",
-      "https://ikegawa-clinic.com/en/online/"
+      "https://medical.lilly.com/jp/mounjaro/mounjaro-package-insert",
+      "https://jp.lilly.com/diabetes_consumer/usage-mounjaro"
     ],
-    "coordinatorRecheckedDate": "2027-01-01",
-    "usageBoundary": "GPT research supplement only; no canonical clinic total, lowest-cost ranking, prescription eligibility, stock or travel-feasibility promotion.",
+    "usageBoundary": "GPT report normalization; no clinic prescribing eligibility, stock, 12-pen prescription, travel feasibility, canonical clinic total or lowest-cost ranking promotion.",
     "privacyNoPersonalBookingPaymentMedicalData": true,
-    "ci": "pending_coordinator_PR",
-    "files": [
-      {
-        "path": "research/4features-v1/chatgpt-normalized/supplement-2027-01-01-0000/ai-crosscheck.json",
-        "bytes": 3880,
-        "sha256": "436e1de881a7e4e815299af2d4ea87b36bbec9f21a3d0430d7e1f0e8ccea5dd3",
-        "recordCount": 1
-      },
-      {
-        "path": "research/4features-v1/chatgpt-normalized/supplement-2027-01-01-0000/cost-completeness.json",
-        "bytes": 13830,
-        "sha256": "ac029f31e1d847fd0c35306bfb2a13c886d909beebd241aae58b9b56f6300c89",
-        "recordCount": 3
-      },
-      {
-        "path": "research/4features-v1/chatgpt-normalized/supplement-2027-01-01-0000/feasibility-matrix.json",
-        "bytes": 5375,
-        "sha256": "55aefd3623b608b347fff4e659bed4cdc13cb30a5a393d78c8cb0667904eaae1",
-        "recordCount": 3
-      },
-      {
-        "path": "research/4features-v1/chatgpt-normalized/supplement-2027-01-01-0000/price-stage-verification.json",
-        "bytes": 3446,
-        "sha256": "49d34301565da68a18d0792a9fe1a552b325d732144761e199c2af9f44f36414",
-        "recordCount": 3
-      },
-      {
-        "path": "research/4features-v1/chatgpt-normalized/supplement-2027-01-01-0000/report.md",
-        "bytes": 3451,
-        "sha256": "89cb49eab162eb6c22f2bc530f64f7f0f7f119e2be00363a604a04a97260968f",
-        "recordCount": null
-      }
-    ],
-    "manifestPath": "research/4features-v1/chatgpt-normalized/supplement-2027-01-01-0000/manifest.json",
-    "manifestBlobSha": "55b606024fad04a122ff9b3baf969fa33c4b055d",
-    "readbackValidation": "PASS all five payload files; bytes and SHA-256 match",
-    "integrationStatus": "integrated_research_supplement",
-    "integrationPr": 84,
-    "integrationCommit": "eae561bcf9e5a6ff7c27349b9ca1ca5582270862",
-    "integratedAt": "2027-01-01T07:37:20+09:00",
-    "canonicalDataChanged": false
+    "originalSourceBranch": null,
+    "originalSourceCommit": null,
+    "originalSourcePr": null,
+    "coordinatorBranch": "coordinator/recover-2027-01-01-night-gpt",
+    "coordinatorCommit": "f52e364448bd68aa01008e6e9498a044d726d2d0",
+    "integrationStatus": "PR pending; no main integration or CI claim"
   },
   "fourFeatures": {
     "aiObservations": {
@@ -2630,7 +2592,7 @@
   },
   "teamSubmissions": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-01T12:45:04+09:00",
+    "updatedAt": "2027-01-02T00:40:00+09:00",
     "description": "조사팀별 실제 확인 시각(checkedAt), 제출 시각(submittedAt), main 반영 시각(integratedAt)과 원본 누적 이력 건수. submissionCounts는 회차 보고 건수로 원본 이력과 중복 합산하지 않는다.",
     "agents": {
       "pickle": {
@@ -2944,11 +2906,11 @@
       },
       "chatgpt": {
         "label": "GPT · 독립 조사",
-        "surveyId": "2027-01-01-morning",
-        "checkedAt": "2027-01-01T12:39:50+09:00",
+        "surveyId": "2027-01-01-night",
+        "checkedAt": "2027-01-02T00:40:00+09:00",
         "submittedAt": null,
         "integratedAt": "2027-01-01T12:42:53+09:00",
-        "status": "report_only_coordinator_recovery_integrated",
+        "status": "report_normalized_partial_pending_integration",
         "integrationStatus": "Coordinator PR #89 merged with PR CI and main-push CI success; independent re-audit supplement integrated in GPT namespace (not promoted to canonical cost totals).",
         "submissionPr": null,
         "submissionPrStatus": "merged",
@@ -2965,13 +2927,12 @@
         "submissionCounts": {
           "f1Observations": 1,
           "f2Scenarios": 3,
-          "f2CostCompletenessRows": 3,
           "f3Scenarios": 3,
           "f4PriceStages": 3,
           "normalizedJsonFiles": 4,
           "reportFiles": 1
         },
-        "note": "원 GPT 오전 실행은 F1–F4 불완료 및 원본 정규 파일/PR 미생성으로 기록. 총괄 독립 재검증 보충자료를 별도 namespace에 병합했으며, canonical clinic totals/lowest-cost ranking은 변경하지 않음.",
+        "note": "GPT run report was normalized into its own namespace. Manufacturer-label facts rechecked against official Lilly sources. F2 cost totals, F3 actual booking/eligibility, and F4 checkout/final/actual prices remain unverified; no canonical clinic totals or rankings changed.",
         "submissionHistory": [
           {
             "surveyId": "2026-12-29-0003-gpt-four-feature-refresh",
@@ -3141,6 +3102,45 @@
                 "priceStageVerification": 3
               }
             }
+          },
+          {
+            "surveyId": "2027-01-01-night",
+            "surveyDate": "2027-01-01",
+            "checkedAt": "2027-01-02T00:40:00+09:00",
+            "submittedAt": null,
+            "completedAt": "2027-01-01T23:57:47.739673+09:00",
+            "status": "report_normalized_partial_pending_integration",
+            "submissionStatus": "automation_run_completed_report_received_f1_evidence_f2_f4_incomplete",
+            "sourceRun": {
+              "automationId": "6b2dc17008c88191a4013fab16e05f70",
+              "runId": "ecb266aa-353c-832b-abe1-c528de62f648",
+              "scheduledFor": "2027-01-01T23:59:00+09:00",
+              "startedAt": "2027-01-01T23:57:17.188813+09:00",
+              "completedAt": "2027-01-01T23:57:47.739673+09:00"
+            },
+            "submissionBranch": null,
+            "submissionCommit": null,
+            "submissionPr": null,
+            "coordinatorBranch": "coordinator/recover-2027-01-01-night-gpt",
+            "coordinatorCommit": "f52e364448bd68aa01008e6e9498a044d726d2d0",
+            "normalizedByCoordinator": true,
+            "recoveryType": "coordinator_report_normalization",
+            "normalizedDirectory": "research/4features-v1/chatgpt-normalized/supplement-2027-01-01-night-recovery",
+            "recordCounts": {
+              "aiCrosscheck": 1,
+              "costCompleteness": 3,
+              "feasibilityMatrix": 3,
+              "priceStageVerification": 3
+            },
+            "submissionCounts": {
+              "f1Observations": 1,
+              "f2Scenarios": 3,
+              "f3Scenarios": 3,
+              "f4PriceStages": 3,
+              "normalizedJsonFiles": 4,
+              "reportFiles": 1
+            },
+            "note": "GPT run report was normalized into its own namespace. Manufacturer-label facts rechecked against official Lilly sources. F2 cost totals, F3 actual booking/eligibility, and F4 checkout/final/actual prices remain unverified; no canonical clinic totals or rankings changed."
           }
         ],
         "submissionBranch": null,
@@ -3162,28 +3162,43 @@
           "note": "사용자가 Pickle·Muse·GPT 모두 제출했다고 확인. manifest의 구버전 상태만으로 미제출 처리하지 않음. 임의 SHA/PR을 만들지 않고 원본 참조 연결 대기."
         },
         "latestAttempt": {
-          "surveyId": "2026-12-31-night",
-          "status": "report_received_normalized_integrated",
-          "checkedAt": "2027-01-01T00:01:40.653528+09:00",
-          "submittedAt": "2027-01-01T00:01:40.653528+09:00",
-          "normalizedJsonFiles": 4,
-          "branch": null,
-          "pr": null,
+          "surveyId": "2027-01-01-night",
+          "surveyDate": "2027-01-01",
+          "checkedAt": "2027-01-02T00:40:00+09:00",
+          "submittedAt": null,
+          "completedAt": "2027-01-01T23:57:47.739673+09:00",
+          "status": "report_normalized_partial_pending_integration",
+          "submissionStatus": "automation_run_completed_report_received_f1_evidence_f2_f4_incomplete",
           "sourceRun": {
             "automationId": "6b2dc17008c88191a4013fab16e05f70",
-            "runId": "e365b82c-1bd0-8325-9ff5-dacf10be3c51",
-            "scheduledFor": "2026-12-31T23:59:00+09:00",
-            "startedAt": "2027-01-01T00:00:47.620482+09:00",
-            "completedAt": "2027-01-01T00:01:54.580064+09:00"
+            "runId": "ecb266aa-353c-832b-abe1-c528de62f648",
+            "scheduledFor": "2027-01-01T23:59:00+09:00",
+            "startedAt": "2027-01-01T23:57:17.188813+09:00",
+            "completedAt": "2027-01-01T23:57:47.739673+09:00"
           },
-          "note": "자동화 run completed 보고서 원문을 전용 GPT namespace의 4 JSON+1 report로 정규화해 PR #84에 병합 완료. 원본 source commit은 없어 null 유지.",
-          "integratedAt": "2027-01-01T07:37:20+09:00",
-          "integrationPr": 84,
-          "integrationCommit": "eae561bcf9e5a6ff7c27349b9ca1ca5582270862",
-          "sourceCommit": null,
-          "sourcePr": null,
-          "sourceBranch": null,
-          "normalizedByCoordinator": true
+          "submissionBranch": null,
+          "submissionCommit": null,
+          "submissionPr": null,
+          "coordinatorBranch": "coordinator/recover-2027-01-01-night-gpt",
+          "coordinatorCommit": "f52e364448bd68aa01008e6e9498a044d726d2d0",
+          "normalizedByCoordinator": true,
+          "recoveryType": "coordinator_report_normalization",
+          "normalizedDirectory": "research/4features-v1/chatgpt-normalized/supplement-2027-01-01-night-recovery",
+          "recordCounts": {
+            "aiCrosscheck": 1,
+            "costCompleteness": 3,
+            "feasibilityMatrix": 3,
+            "priceStageVerification": 3
+          },
+          "submissionCounts": {
+            "f1Observations": 1,
+            "f2Scenarios": 3,
+            "f3Scenarios": 3,
+            "f4PriceStages": 3,
+            "normalizedJsonFiles": 4,
+            "reportFiles": 1
+          },
+          "note": "GPT run report was normalized into its own namespace. Manufacturer-label facts rechecked against official Lilly sources. F2 cost totals, F3 actual booking/eligibility, and F4 checkout/final/actual prices remain unverified; no canonical clinic totals or rankings changed."
         },
         "sourceRun": {
           "automationId": "6b2dc17008c88191a4013fab16e05f70",
@@ -3194,7 +3209,7 @@
           "reportResult": "completed_report_received_no_normalized_payload"
         },
         "normalizedByCoordinator": true,
-        "normalizedDirectory": "research/4features-v1/chatgpt-normalized/supplement-2027-01-01-morning-recovery",
+        "normalizedDirectory": "research/4features-v1/chatgpt-normalized/supplement-2027-01-01-night-recovery",
         "recordCounts": {
           "aiCrosscheck": 2,
           "costCompleteness": 3,
@@ -3202,7 +3217,7 @@
           "priceStageVerification": 3
         },
         "submissionStatus": "run_completed_report_received_original_F1_F4_incomplete",
-        "recoveryType": "independent_reaudit",
+        "recoveryType": "coordinator_report_normalization",
         "coordinatorRecovery": {
           "status": "independent_reaudit_integrated",
           "recoveryType": "independent_reaudit",
@@ -3229,7 +3244,9 @@
             "feasibilityMatrix": 3,
             "priceStageVerification": 3
           }
-        }
+        },
+        "coordinatorBranch": "coordinator/recover-2027-01-01-night-gpt",
+        "coordinatorCommit": "f52e364448bd68aa01008e6e9498a044d726d2d0"
       }
     }
   },
