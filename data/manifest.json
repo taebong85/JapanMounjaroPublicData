@@ -4,7 +4,7 @@
   "dataset": "JapanMounjaroPublicData",
   "repository": "taebong85/JapanMounjaroPublicData",
   "branch": "main",
-  "generatedAt": "2027-01-02T00:53:35+09:00",
+  "generatedAt": "2027-01-02T00:56:55+09:00",
   "chunkRule": {
     "maxBytes": 1048576,
     "strictLessThanMaxBytes": true,
@@ -2619,7 +2619,7 @@
   },
   "teamSubmissions": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-02T00:53:35+09:00",
+    "updatedAt": "2027-01-02T00:56:55+09:00",
     "description": "조사팀별 실제 확인 시각(checkedAt), 제출 시각(submittedAt), main 반영 시각(integratedAt)과 원본 누적 이력 건수. submissionCounts는 회차 보고 건수로 원본 이력과 중복 합산하지 않는다.",
     "agents": {
       "pickle": {
@@ -2918,23 +2918,23 @@
       },
       "muse": {
         "label": "Muse · 뮤즈",
-        "surveyId": "2027-01-01-morning",
-        "checkedAt": null,
+        "surveyId": "2027-01-01-night",
+        "checkedAt": "2027-01-01T21:30:00+09:00",
         "submittedAt": null,
-        "integratedAt": "2027-01-01T09:29:52+09:00",
+        "integratedAt": "2027-01-01T22:24:51+09:00",
         "status": "integrated",
-        "integrationStatus": "already integrated on main; duplicate Muse append 0",
-        "submissionCommit": "60a1ef4e78f483776cd3e16834b4babafcdfc4b2",
-        "integrationCommit": "60a1ef4e78f483776cd3e16834b4babafcdfc4b2",
+        "integrationStatus": "Source commit already on main ancestry; no duplicate copy. Main push CI 53144723221 success.",
+        "submissionCommit": "a7a1ed8004b1d712b49966fd20a8cb57e74d32f6",
+        "integrationCommit": "a7a1ed8004b1d712b49966fd20a8cb57e74d32f6",
         "historyCounts": {
-          "researchHistory": 492,
-          "priceHistory": 488,
-          "sourceHistory": 36,
+          "researchHistory": 507,
+          "priceHistory": 503,
+          "sourceHistory": 37,
           "clinics": 36,
           "routes": 21,
-          "changeEvents": 46
+          "changeEvents": 48
         },
-        "note": "2027-01-01 09:30 KST Muse report; commit is already an ancestor of current main. No Muse histories were recopied by the coordinator. Exact checkedAt/submittedAt were not asserted from the Git commit timestamp.",
+        "note": "Muse's Jan 1 21:30 KST source commit is directly on the main ancestry (parent 229ee27). Verified its diff: manifest plus Muse changeEvents, priceHistory part-02, researchHistory part-04, sourceHistory and legacy price mirror files. All new records checkedAt 21:30 KST. Data was already present; coordinator did not duplicate or reappend it. Exact submittedAt is not recorded, so remains null.",
         "submissionHistory": [
           {
             "surveyId": "2026-12-29-2130",
@@ -3024,18 +3024,100 @@
             "note": "Muse 09:30 KST commit was already on PublicData main before coordinator PR #89. No duplicate copy was made.",
             "integratedAt": "2027-01-01T09:29:52+09:00",
             "integrationPr": null
+          },
+          {
+            "surveyId": "2027-01-01-night",
+            "checkedAt": "2027-01-01T21:30:00+09:00",
+            "submittedAt": null,
+            "commitTimestamp": "2027-01-01T22:24:51+09:00",
+            "integratedAt": "2027-01-01T22:24:51+09:00",
+            "coordinatorVerifiedAt": "2027-01-02T00:56:55+09:00",
+            "status": "integrated",
+            "submissionCommit": "a7a1ed8004b1d712b49966fd20a8cb57e74d32f6",
+            "submissionBranch": "main",
+            "submissionPr": null,
+            "integrationCommit": "a7a1ed8004b1d712b49966fd20a8cb57e74d32f6",
+            "integrationMainSha": "b81e89b2307c241ae8b8359d0b45f926748ede67",
+            "integrationPr": null,
+            "integrationMethod": "source_commit_already_on_main_ancestor",
+            "historyCounts": {
+              "researchHistory": 507,
+              "priceHistory": 503,
+              "sourceHistory": 37,
+              "clinics": 36,
+              "routes": 21,
+              "changeEvents": 48
+            },
+            "submissionCounts": {
+              "researchHistoryAppended": 15,
+              "priceHistoryAppended": 15,
+              "sourceHistoryAppended": 1,
+              "changeEventsAppended": 2,
+              "clinicRecordsUpdated": 0,
+              "routesUpdated": 0
+            },
+            "integrationCi": {
+              "mainPushRunId": 53144723221,
+              "mainPushConclusion": "success"
+            },
+            "note": "Muse's Jan 1 21:30 KST source commit is directly on the main ancestry (parent 229ee27). Verified its diff: manifest plus Muse changeEvents, priceHistory part-02, researchHistory part-04, sourceHistory and legacy price mirror files. All new records checkedAt 21:30 KST. Data was already present; coordinator did not duplicate or reappend it. Exact submittedAt is not recorded, so remains null."
           }
         ],
         "submissionCounts": {
           "researchHistoryAppended": 15,
           "priceHistoryAppended": 15,
           "sourceHistoryAppended": 1,
-          "changeEventsAppended": 2
+          "changeEventsAppended": 2,
+          "clinicRecordsUpdated": 0,
+          "routesUpdated": 0
         },
         "reuploadCommit": "1ce792c1ba11221be85735f61eb5b3f162841898",
         "reuploadCheckedAt": "2026-12-30T13:08:00+09:00",
         "integrationPr": null,
-        "integrationMainSha": "eae561bcf9e5a6ff7c27349b9ca1ca5582270862"
+        "integrationMainSha": "b81e89b2307c241ae8b8359d0b45f926748ede67",
+        "submissionBranch": "main",
+        "submissionPr": null,
+        "integrationCi": {
+          "mainPushRunId": 53144723221,
+          "mainPushConclusion": "success"
+        },
+        "latestAttempt": {
+          "surveyId": "2027-01-01-night",
+          "checkedAt": "2027-01-01T21:30:00+09:00",
+          "submittedAt": null,
+          "commitTimestamp": "2027-01-01T22:24:51+09:00",
+          "integratedAt": "2027-01-01T22:24:51+09:00",
+          "coordinatorVerifiedAt": "2027-01-02T00:56:55+09:00",
+          "status": "integrated",
+          "submissionCommit": "a7a1ed8004b1d712b49966fd20a8cb57e74d32f6",
+          "submissionBranch": "main",
+          "submissionPr": null,
+          "integrationCommit": "a7a1ed8004b1d712b49966fd20a8cb57e74d32f6",
+          "integrationMainSha": "b81e89b2307c241ae8b8359d0b45f926748ede67",
+          "integrationPr": null,
+          "integrationMethod": "source_commit_already_on_main_ancestor",
+          "historyCounts": {
+            "researchHistory": 507,
+            "priceHistory": 503,
+            "sourceHistory": 37,
+            "clinics": 36,
+            "routes": 21,
+            "changeEvents": 48
+          },
+          "submissionCounts": {
+            "researchHistoryAppended": 15,
+            "priceHistoryAppended": 15,
+            "sourceHistoryAppended": 1,
+            "changeEventsAppended": 2,
+            "clinicRecordsUpdated": 0,
+            "routesUpdated": 0
+          },
+          "integrationCi": {
+            "mainPushRunId": 53144723221,
+            "mainPushConclusion": "success"
+          },
+          "note": "Muse's Jan 1 21:30 KST source commit is directly on the main ancestry (parent 229ee27). Verified its diff: manifest plus Muse changeEvents, priceHistory part-02, researchHistory part-04, sourceHistory and legacy price mirror files. All new records checkedAt 21:30 KST. Data was already present; coordinator did not duplicate or reappend it. Exact submittedAt is not recorded, so remains null."
+        }
       },
       "chatgpt": {
         "label": "GPT · 독립 조사",
