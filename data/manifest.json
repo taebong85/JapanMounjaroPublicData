@@ -4,7 +4,7 @@
   "dataset": "JapanMounjaroPublicData",
   "repository": "taebong85/JapanMounjaroPublicData",
   "branch": "main",
-  "generatedAt": "2027-01-02T02:52:00+09:00",
+  "generatedAt": "2027-01-02T03:12:00+09:00",
   "chunkRule": {
     "maxBytes": 1048576,
     "strictLessThanMaxBytes": true,
@@ -36,7 +36,7 @@
     "routes": 73,
     "history": {
       "pickle": {
-        "researchHistory": 471,
+        "researchHistory": 476,
         "priceHistory": 156,
         "sourceHistory": 331,
         "clinics": 193,
@@ -590,9 +590,9 @@
       "recordType": "array",
       "part": 1,
       "totalParts": 1,
-      "recordCount": 471,
-      "bytes": 599229,
-      "sha256": "acbeb7394eeab2e852ceaf18bae7be9062f1192c42470517439cca3e269f1119"
+      "recordCount": 476,
+      "bytes": 610990,
+      "sha256": "1feba2389428c351df2cdda18cbf9e1628f8f7db08520647c316b12214f08516"
     },
     {
       "path": "data/pickle-history/routes/part-01.json",
@@ -956,7 +956,7 @@
     }
   ],
   "fileCount": 63,
-  "totalBytes": 21237206,
+  "totalBytes": 21248967,
   "maxFileBytes": 1040641,
   "maxFilePath": "data/muse-history/researchHistory/part-01.json",
   "museRecheck": {
@@ -3527,5 +3527,22 @@
       "privacy": "manual review; no personal/payment identifiers",
       "ci": "not_run"
     }
+  },
+  "v2RoundSubmission": {
+    "roundId": "v2-2027-01-02-round-01",
+    "submittedAt": "2027-01-02T03:05:00+09:00",
+    "sourceAgent": "pickle:v2-round-2027-01-02-0250",
+    "baseMainSha": "c7f1aed3185f53efd5e9cf07b58b7b7b4cb40ef9",
+    "branch": "pickle/v2-round-2027-01-02-0250",
+    "researchDirectory": "research/4features-v1/pickle/v2-2027-01-02-round-01/",
+    "changedFiles": [
+      "research/4features-v1/pickle/manifest.json",
+      "research/4features-v1/pickle/v2-2027-01-02-round-01/* (신규 6개)",
+      "data/pickle-history/researchHistory/part-01.json",
+      "data/manifest.json"
+    ],
+    "researchHistoryAppended": 5,
+    "researchHistoryRecordCountAfter": 476,
+    "note": "v2 지침 첫 회차. append-only(기존 레코드 변경·삭제 0). clinics·transport-deals 등 v1 핵심 컬렉션은 이번 회차에서 수정하지 않음."
   }
 }
