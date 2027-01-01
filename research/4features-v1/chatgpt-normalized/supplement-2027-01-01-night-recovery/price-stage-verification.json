@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "datasetId": "chatgpt-price-stage-verification",
+  "collection": "priceStageVerification",
+  "generatedAt": "2027-01-02T00:40:00+09:00",
+  "surveyDate": "2027-01-01",
+  "sourceAgent": "chatgpt",
+  "recoveryType": "coordinator_normalized_completed_report",
+  "checkedAt": "2027-01-02T00:40:00+09:00",
+  "sourceRun": {
+    "automationId": "6b2dc17008c88191a4013fab16e05f70",
+    "runId": "ecb266aa-353c-832b-abe1-c528de62f648"
+  },
+  "records": [
+    {
+      "id": "GPT-20270101-NIGHT-F4-A",
+      "scenario": "A",
+      "advertisedPrice": {
+        "amount": null,
+        "currency": null,
+        "status": "not_checked"
+      },
+      "searchListingPrice": {
+        "amount": null,
+        "currency": null,
+        "status": "not_checked"
+      },
+      "checkoutPrice": {
+        "amount": null,
+        "currency": null,
+        "status": "not_checked"
+      },
+      "finalPayablePrice": {
+        "amount": null,
+        "currency": null,
+        "status": "not_checked"
+      },
+      "actualExpense": {
+        "amount": null,
+        "currency": null,
+        "status": "not_collected"
+      },
+      "priceVerified": false,
+      "actuallyBookable": "unverified",
+      "evidenceUrls": [],
+      "notes": "The GPT run recorded no new checkout, final-payable, or actual-expense evidence for this scenario."
+    },
+    {
+      "id": "GPT-20270101-NIGHT-F4-B",
+      "scenario": "B",
+      "advertisedPrice": {
+        "amount": null,
+        "currency": null,
+        "status": "not_checked"
+      },
+      "searchListingPrice": {
+        "amount": null,
+        "currency": null,
+        "status": "not_checked"
+      },
+      "checkoutPrice": {
+        "amount": null,
+        "currency": null,
+        "status": "not_checked"
+      },
+      "finalPayablePrice": {
+        "amount": null,
+        "currency": null,
+        "status": "not_checked"
+      },
+      "actualExpense": {
+        "amount": null,
+        "currency": null,
+        "status": "not_collected"
+      },
+      "priceVerified": false,
+      "actuallyBookable": "unverified",
+      "evidenceUrls": [],
+      "notes": "The GPT run recorded no new checkout, final-payable, or actual-expense evidence for this scenario."
+    },
+    {
+      "id": "GPT-20270101-NIGHT-F4-C",
+      "scenario": "C",
+      "advertisedPrice": {
+        "amount": null,
+        "currency": null,
+        "status": "not_checked"
+      },
+      "searchListingPrice": {
+        "amount": null,
+        "currency": null,
+        "status": "not_checked"
+      },
+      "checkoutPrice": {
+        "amount": null,
+        "currency": null,
+        "status": "not_checked"
+      },
+      "finalPayablePrice": {
+        "amount": null,
+        "currency": null,
+        "status": "not_checked"
+      },
+      "actualExpense": {
+        "amount": null,
+        "currency": null,
+        "status": "not_collected"
+      },
+      "priceVerified": false,
+      "actuallyBookable": "unverified",
+      "evidenceUrls": [],
+      "notes": "The GPT run recorded no new checkout, final-payable, or actual-expense evidence for this scenario."
+    }
+  ],
+  "verifiedCheckoutCount": 0,
+  "verifiedFinalPayableCount": 0,
+  "publicActualExpenseCount": 0,
+  "privacyNoPersonalPaymentData": true
+}

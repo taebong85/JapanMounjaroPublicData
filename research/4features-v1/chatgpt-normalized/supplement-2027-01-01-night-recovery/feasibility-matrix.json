@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "datasetId": "chatgpt-feasibility-matrix",
+  "collection": "feasibilityMatrix",
+  "generatedAt": "2027-01-02T00:40:00+09:00",
+  "surveyDate": "2027-01-01",
+  "sourceAgent": "chatgpt",
+  "recoveryType": "coordinator_normalized_completed_report",
+  "checkedAt": "2027-01-02T00:40:00+09:00",
+  "sourceRun": {
+    "automationId": "6b2dc17008c88191a4013fab16e05f70",
+    "runId": "ecb266aa-353c-832b-abe1-c528de62f648"
+  },
+  "records": [
+    {
+      "id": "GPT-20270101-NIGHT-F3-A",
+      "scenario": "A",
+      "status": "pending",
+      "prescriptionEligibility": "unverified",
+      "foreignShortStayEligibility": "unverified",
+      "doseAndPenQuantityApproval": "unverified",
+      "clinicStock": "unverified",
+      "bookingConfirmed": false,
+      "actuallyBookable": "unverified",
+      "pickupConfirmed": false,
+      "coldChain": "manufacturer_storage_rule_verified_but_travel_chain_unverified",
+      "verifiedTravelRouteOrBooking": 0
+    },
+    {
+      "id": "GPT-20270101-NIGHT-F3-B",
+      "scenario": "B",
+      "status": "pending",
+      "prescriptionEligibility": "unverified",
+      "foreignShortStayEligibility": "unverified",
+      "doseAndPenQuantityApproval": "unverified",
+      "clinicStock": "unverified",
+      "bookingConfirmed": false,
+      "actuallyBookable": "unverified",
+      "pickupConfirmed": false,
+      "coldChain": "manufacturer_storage_rule_verified_but_travel_chain_unverified",
+      "verifiedTravelRouteOrBooking": 0
+    },
+    {
+      "id": "GPT-20270101-NIGHT-F3-C",
+      "scenario": "C",
+      "status": "pending",
+      "prescriptionEligibility": "unverified",
+      "foreignShortStayEligibility": "unverified",
+      "doseAndPenQuantityApproval": "unverified",
+      "clinicStock": "unverified",
+      "bookingConfirmed": false,
+      "actuallyBookable": "unverified",
+      "pickupConfirmed": false,
+      "coldChain": "manufacturer_storage_rule_verified_but_travel_chain_unverified",
+      "verifiedTravelRouteOrBooking": 0
+    }
+  ],
+  "commonConstraints": [
+    {
+      "key": "manufacturer_refrigerated_storage",
+      "status": "verified",
+      "value": "2–8°C, protected from light; do not freeze",
+      "sourceUrl": "https://medical.lilly.com/jp/mounjaro/mounjaro-package-insert"
+    },
+    {
+      "key": "manufacturer_room_temperature_exception",
+      "status": "verified",
+      "value": "Up to 21 days at 30°C or below, protected from light",
+      "sourceUrl": "https://jp.lilly.com/diabetes_consumer/usage-mounjaro"
+    },
+    {
+      "key": "actual_transport_temperature_control",
+      "status": "unverified",
+      "value": null
+    },
+    {
+      "key": "hotel_or_pickup_refrigerator_suitability",
+      "status": "unverified",
+      "value": null
+    }
+  ],
+  "note": "Manufacturer storage conditions do not establish actual travel-chain compliance, clinic pickup, prescribing, stock, or booking."
+}

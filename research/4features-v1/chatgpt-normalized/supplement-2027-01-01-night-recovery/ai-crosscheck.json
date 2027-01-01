@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "datasetId": "chatgpt-ai-crosscheck",
+  "collection": "aiCrosscheck",
+  "generatedAt": "2027-01-02T00:40:00+09:00",
+  "surveyDate": "2027-01-01",
+  "sourceAgent": "chatgpt",
+  "recoveryType": "coordinator_normalized_completed_report",
+  "checkedAt": "2027-01-02T00:40:00+09:00",
+  "sourceRun": {
+    "automationId": "6b2dc17008c88191a4013fab16e05f70",
+    "runId": "ecb266aa-353c-832b-abe1-c528de62f648",
+    "scheduledFor": "2027-01-01T23:59:00+09:00",
+    "startedAt": "2027-01-01T23:57:17.188813+09:00",
+    "completedAt": "2027-01-01T23:57:47.739673+09:00"
+  },
+  "records": [
+    {
+      "id": "GPT-20270101-NIGHT-F1-001",
+      "comparisonKey": "medicine:tirzepatide:mounjaro:jp:manufacturer-label",
+      "entity": "Mounjaro (tirzepatide), Japan manufacturer label",
+      "status": "consistent",
+      "confidence": "official_primary_source",
+      "verifiedFacts": {
+        "approvedStrengthsMg": [
+          2.5,
+          5,
+          7.5,
+          10,
+          12.5,
+          15
+        ],
+        "approvedIndication": "Type 2 diabetes mellitus",
+        "standardAdultDosing": "Once weekly; start 2.5mg for 4 weeks then 5mg maintenance; if needed increase by 2.5mg at intervals of at least 4 weeks; maximum 15mg weekly",
+        "storage": "2–8°C, protected from light; do not freeze",
+        "roomTemperatureAlternative": "Up to 21 days at 30°C or below, protected from light",
+        "refrigeratedShelfLife": "24 months"
+      },
+      "interpretation": "Manufacturer-approved strengths and labeled use/storage conditions are confirmed. This is not evidence of a clinic prescribing 12 pens, stock availability, individual suitability, foreign-visitor eligibility, or practical travel cold-chain fulfillment.",
+      "sources": [
+        "https://medical.lilly.com/jp/mounjaro/mounjaro-package-insert",
+        "https://jp.lilly.com/diabetes_consumer/usage-mounjaro"
+      ],
+      "limitation": "F1 only; no cross-team conflict was adjudicated beyond the overlapping storage facts.",
+      "canonicalPromotion": false
+    }
+  ]
+}

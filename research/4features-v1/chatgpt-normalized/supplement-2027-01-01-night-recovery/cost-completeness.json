@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "datasetId": "chatgpt-cost-completeness",
+  "collection": "costCompleteness",
+  "generatedAt": "2027-01-02T00:40:00+09:00",
+  "surveyDate": "2027-01-01",
+  "sourceAgent": "chatgpt",
+  "recoveryType": "coordinator_normalized_completed_report",
+  "checkedAt": "2027-01-02T00:40:00+09:00",
+  "sourceRun": {
+    "automationId": "6b2dc17008c88191a4013fab16e05f70",
+    "runId": "ecb266aa-353c-832b-abe1-c528de62f648"
+  },
+  "records": [
+    {
+      "id": "GPT-20270101-NIGHT-F2-A",
+      "scenario": "A",
+      "prescriptionPlan": "7.5mg × 3 months / 12 pens",
+      "status": "partial_unpriced",
+      "totalCostJpy": null,
+      "totalCostKrw": null,
+      "lowestCostRankEligible": false,
+      "missingRequiredComponents": [
+        "clinic medicine price for exact 12-pen prescription",
+        "consultation and mandatory fees",
+        "round-trip airfare/ferry plus taxes and baggage",
+        "Seoul-origin transport",
+        "Japan local transit",
+        "cold-chain delivery/pickup",
+        "lodging where required"
+      ],
+      "newVerifiedCostComponents": 0,
+      "notes": "The run reported no new complete candidate and did not calculate a trip-total."
+    },
+    {
+      "id": "GPT-20270101-NIGHT-F2-B",
+      "scenario": "B",
+      "prescriptionPlan": "10mg × 3 months / 12 pens",
+      "status": "partial_unpriced",
+      "totalCostJpy": null,
+      "totalCostKrw": null,
+      "lowestCostRankEligible": false,
+      "missingRequiredComponents": [
+        "clinic medicine price for exact 12-pen prescription",
+        "consultation and mandatory fees",
+        "round-trip airfare/ferry plus taxes and baggage",
+        "Seoul-origin transport",
+        "Japan local transit",
+        "cold-chain delivery/pickup",
+        "lodging where required"
+      ],
+      "newVerifiedCostComponents": 0,
+      "notes": "The run reported no new complete candidate and did not calculate a trip-total."
+    },
+    {
+      "id": "GPT-20270101-NIGHT-F2-C",
+      "scenario": "C",
+      "prescriptionPlan": "10mg × 1 month / 4 pens + 12.5mg × 2 months / 8 pens",
+      "status": "partial_unpriced",
+      "totalCostJpy": null,
+      "totalCostKrw": null,
+      "lowestCostRankEligible": false,
+      "missingRequiredComponents": [
+        "clinic medicine price for each exact dose/pen quantity",
+        "consultation and mandatory fees",
+        "round-trip airfare/ferry plus taxes and baggage",
+        "Seoul-origin transport",
+        "Japan local transit",
+        "cold-chain delivery/pickup",
+        "lodging where required"
+      ],
+      "newVerifiedCostComponents": 0,
+      "notes": "The run reported no new complete candidate and did not calculate a trip-total."
+    }
+  ],
+  "canonicalClinicTotalsChanged": false,
+  "note": "No amount is inferred from the medicine strength approval or copied into a clinic price field."
+}
