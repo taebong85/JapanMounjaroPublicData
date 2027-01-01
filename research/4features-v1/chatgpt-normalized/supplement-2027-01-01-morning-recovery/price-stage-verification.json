@@ -1,0 +1,111 @@
+{
+  "schemaVersion": "1.2.0",
+  "sourceAgent": "chatgpt",
+  "checkedAt": "2027-01-01T12:39:50+09:00",
+  "recoveryType": "independent_reaudit",
+  "sourceRun": {
+    "automationId": "6b2dc17008c88191a4013fab16e05f70",
+    "runId": "5275f3f8-9c70-8331-8327-f02bd76dba11",
+    "scheduledFor": "2027-01-01T11:59:00+09:00",
+    "startedAt": "2027-01-01T11:57:53.759946+09:00",
+    "completedAt": "2027-01-01T11:58:18.798677+09:00",
+    "reportResult": "completed_report_received_no_normalized_payload"
+  },
+  "feature": "F4_price_stage_verification",
+  "recordCount": 3,
+  "summary": {
+    "advertisedOnly": 3,
+    "derivedArithmetic": 3,
+    "checkout": 0,
+    "final": 0,
+    "actualExpense": 0
+  },
+  "records": [
+    {
+      "scenario": "A",
+      "clinicId": "ikegawa_clinic",
+      "clinicName": "Ikegawa Clinic",
+      "dose": "7.5mg",
+      "priceUnit": "monthly_four_dose_set",
+      "pensPerUnit": 4,
+      "advertisedPrice": 37500,
+      "currency": "JPY",
+      "taxIncluded": true,
+      "derivedScenarioPrice": 112500,
+      "derivedScenarioPens": 12,
+      "derivedScenarioDurationMonths": 3,
+      "priceBasis": "¥37,500 × 3 months; arithmetic only",
+      "checkoutPrice": null,
+      "finalPrice": null,
+      "actualExpense": null,
+      "status": "advertised_only_with_derived_arithmetic",
+      "sourceUrl": "https://ikegawa-clinic.com/en/price/",
+      "evidenceTier": "official_primary",
+      "checkedAt": "2027-01-01T12:39:50+09:00",
+      "notes": "No three-month 12-pen package price or doctor-approved quantity shown."
+    },
+    {
+      "scenario": "B",
+      "clinicId": "ikegawa_clinic",
+      "clinicName": "Ikegawa Clinic",
+      "dose": "10mg",
+      "priceUnit": "monthly_four_dose_set",
+      "pensPerUnit": 4,
+      "advertisedPrice": 42000,
+      "currency": "JPY",
+      "taxIncluded": true,
+      "derivedScenarioPrice": 126000,
+      "derivedScenarioPens": 12,
+      "derivedScenarioDurationMonths": 3,
+      "priceBasis": "¥42,000 × 3 months; arithmetic only",
+      "checkoutPrice": null,
+      "finalPrice": null,
+      "actualExpense": null,
+      "status": "advertised_only_with_derived_arithmetic",
+      "sourceUrl": "https://ikegawa-clinic.com/en/price/",
+      "evidenceTier": "official_primary",
+      "checkedAt": "2027-01-01T12:39:50+09:00",
+      "notes": "No three-month 12-pen package price or doctor-approved quantity shown."
+    },
+    {
+      "scenario": "C",
+      "clinicId": "ikegawa_clinic",
+      "clinicName": "Ikegawa Clinic",
+      "dose": "10mg 1 month + 12.5mg 2 months",
+      "priceUnit": "mixed_monthly_four_dose_sets",
+      "pensPerUnit": 12,
+      "advertisedPrice": null,
+      "advertisedPriceComponents": [
+        {
+          "dose": "10mg",
+          "monthlyFourDosePrice": 42000,
+          "months": 1
+        },
+        {
+          "dose": "12.5mg",
+          "monthlyFourDosePrice": 55000,
+          "months": 2
+        }
+      ],
+      "currency": "JPY",
+      "taxIncluded": true,
+      "derivedScenarioPrice": 152000,
+      "derivedScenarioPens": 12,
+      "derivedScenarioDurationMonths": 3,
+      "priceBasis": "¥42,000 + ¥55,000 × 2 months; arithmetic only",
+      "checkoutPrice": null,
+      "finalPrice": null,
+      "actualExpense": null,
+      "status": "advertised_components_with_derived_arithmetic",
+      "sourceUrl": "https://ikegawa-clinic.com/en/price/",
+      "evidenceTier": "official_primary",
+      "checkedAt": "2027-01-01T12:39:50+09:00",
+      "notes": "No mixed 12-pen package price or doctor-approved quantity shown."
+    }
+  ],
+  "notes": [
+    "Advertised monthly price, arithmetic derivation, checkout price, final payment and actual expense are separate stages.",
+    "No checkout, final payment or actual expense was observed; A/B/C are not confirmed total costs.",
+    "Official clinic page says the monthly unit is 4 doses and physician decides actual dose and quantity."
+  ]
+}

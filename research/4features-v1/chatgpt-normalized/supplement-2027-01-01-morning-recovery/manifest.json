@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "1.2.0",
+  "sourceAgent": "chatgpt",
+  "surveyDate": "2027-01-01",
+  "checkedAt": "2027-01-01T12:39:50+09:00",
+  "sourceRun": {
+    "automationId": "6b2dc17008c88191a4013fab16e05f70",
+    "runId": "5275f3f8-9c70-8331-8327-f02bd76dba11",
+    "scheduledFor": "2027-01-01T11:59:00+09:00",
+    "startedAt": "2027-01-01T11:57:53.759946+09:00",
+    "completedAt": "2027-01-01T11:58:18.798677+09:00",
+    "reportResult": "completed_report_received_no_normalized_payload"
+  },
+  "normalization": {
+    "normalizedBy": "project_coordinator",
+    "recoveryType": "independent_reaudit",
+    "baseMainSha": "60a1ef4e78f483776cd3e16834b4babafcdfc4b2"
+  },
+  "directory": "research/4features-v1/chatgpt-normalized/supplement-2027-01-01-morning-recovery/",
+  "fileCount": 5,
+  "totalBytes": 32566,
+  "maxFileBytes": 14189,
+  "files": [
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2027-01-01-morning-recovery/ai-crosscheck.json",
+      "bytes": 5513,
+      "sha256": "371200a610568035bbdd63e27ce671f779bbaa7e4f966f51496328b4d721b2d8",
+      "recordCount": 2
+    },
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2027-01-01-morning-recovery/cost-completeness.json",
+      "bytes": 14189,
+      "sha256": "53bd832f6dd322492dfa1df76c534de5364b4f1a5d4c826a946f1961ef0f7051",
+      "recordCount": 3
+    },
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2027-01-01-morning-recovery/feasibility-matrix.json",
+      "bytes": 5585,
+      "sha256": "c5f589e2b5d0964fb0e5c282f2d8724e6b23527459d64b4b4f5c89aee6101e31",
+      "recordCount": 3
+    },
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2027-01-01-morning-recovery/price-stage-verification.json",
+      "bytes": 3897,
+      "sha256": "b7477a2c2f5875575b6caf8f8f9042f643aee2ab32b66ca2f401c295eebba5f4",
+      "recordCount": 3
+    },
+    {
+      "path": "research/4features-v1/chatgpt-normalized/supplement-2027-01-01-morning-recovery/report.md",
+      "bytes": 3382,
+      "sha256": "fb823e68566d208a9431167e0f3894b2747b78381ea9a04ec343b4ebedbb2351",
+      "recordCount": null
+    }
+  ],
+  "recordCounts": {
+    "aiCrosscheck": 2,
+    "costCompleteness": 3,
+    "feasibilityMatrix": 3,
+    "priceStageVerification": 3
+  },
+  "validation": {
+    "jsonParse": "PASS: four JSON payloads parsed before upload",
+    "sha256": "computed with SHA-256 and recorded per file",
+    "allFilesUnder1MiB": true,
+    "privacy": "no personal identifiers or private transaction/medical data included",
+    "ci": "pending PR validation"
+  },
+  "notes": [
+    "This recovery is a coordinator independent re-audit; the original GPT run completed but reported F1–F4 incomplete and no new payload/branch/commit/PR.",
+    "No original source commit or PR was invented.",
+    "Official advertised monthly 4-dose prices are kept separate from derived 12-dose arithmetic; all scenarios remain partial and non-rankable."
+  ]
+}
