@@ -1,0 +1,426 @@
+{
+  "schemaVersion": "1.2.0",
+  "sourceAgent": "chatgpt",
+  "checkedAt": "2027-01-01T12:39:50+09:00",
+  "recoveryType": "independent_reaudit",
+  "sourceRun": {
+    "automationId": "6b2dc17008c88191a4013fab16e05f70",
+    "runId": "5275f3f8-9c70-8331-8327-f02bd76dba11",
+    "scheduledFor": "2027-01-01T11:59:00+09:00",
+    "startedAt": "2027-01-01T11:57:53.759946+09:00",
+    "completedAt": "2027-01-01T11:58:18.798677+09:00",
+    "reportResult": "completed_report_received_no_normalized_payload"
+  },
+  "feature": "F2_cost_completeness",
+  "recordCount": 3,
+  "summary": {
+    "complete": 0,
+    "partial": 3,
+    "unpriced": 0
+  },
+  "records": [
+    {
+      "scenario": "A",
+      "clinicId": "ikegawa_clinic",
+      "clinicName": "Ikegawa Clinic",
+      "dose": "7.5mg",
+      "pens": 12,
+      "durationMonths": 3,
+      "status": "partial",
+      "requiredCosts": [
+        {
+          "costType": "medicine",
+          "required": true,
+          "amount": 112500,
+          "currency": "JPY",
+          "status": "derived_arithmetic_from_official_monthly_four_dose_price",
+          "sourceUrl": "https://ikegawa-clinic.com/en/price/",
+          "checkedAt": "2027-01-01T12:39:50+09:00",
+          "notes": "¥37,500 × 3 monthly 4-dose sets. Arithmetic only; not a 12-pen package price or guarantee that the physician will prescribe 12 pens."
+        },
+        {
+          "costType": "firstConsultation",
+          "required": true,
+          "amount": 5500,
+          "currency": "JPY",
+          "status": "official_published_fee",
+          "sourceUrl": "https://ikegawa-clinic.com/en/price/",
+          "checkedAt": "2027-01-01T12:39:50+09:00"
+        },
+        {
+          "costType": "coolDelivery",
+          "required": true,
+          "amount": {
+            "min": 1000,
+            "max": 2500
+          },
+          "currency": "JPY",
+          "status": "official_range_destination_dependent",
+          "sourceUrl": "https://www.ikegawa-clinic.com/en/flow/",
+          "checkedAt": "2027-01-01T12:39:50+09:00",
+          "notes": "Hotel must agree to receive and refrigerate; exact destination fee unknown."
+        },
+        {
+          "costType": "mandatoryClinicFees",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_verified",
+          "sourceUrl": null,
+          "checkedAt": "2027-01-01T12:39:50+09:00"
+        },
+        {
+          "costType": "internationalRoundTrip",
+          "required": true,
+          "amount": null,
+          "currency": "KRW",
+          "status": "not_verified",
+          "sourceUrl": null,
+          "checkedAt": "2027-01-01T12:39:50+09:00"
+        },
+        {
+          "costType": "taxFuelPortAndPaymentFees",
+          "required": true,
+          "amount": null,
+          "currency": "KRW",
+          "status": "not_verified",
+          "sourceUrl": null,
+          "checkedAt": "2027-01-01T12:39:50+09:00"
+        },
+        {
+          "costType": "requiredBaggage",
+          "required": true,
+          "amount": null,
+          "currency": "KRW",
+          "status": "not_verified",
+          "sourceUrl": null,
+          "checkedAt": "2027-01-01T12:39:50+09:00"
+        },
+        {
+          "costType": "seoulAirportOrPortTransport",
+          "required": true,
+          "amount": null,
+          "currency": "KRW",
+          "status": "not_verified",
+          "sourceUrl": null,
+          "checkedAt": "2027-01-01T12:39:50+09:00"
+        },
+        {
+          "costType": "japanLocalAndClinicPickupTransport",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_verified",
+          "sourceUrl": null,
+          "checkedAt": "2027-01-01T12:39:50+09:00"
+        },
+        {
+          "costType": "lodgingAndMandatoryTaxes",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_verified",
+          "sourceUrl": null,
+          "checkedAt": "2027-01-01T12:39:50+09:00"
+        }
+      ],
+      "optionalCosts": [
+        {
+          "costType": "englishMedicalCertificate",
+          "required": false,
+          "amount": 3300,
+          "currency": "JPY",
+          "status": "optional_official_fee_excluded_from_baseline",
+          "sourceUrl": "https://ikegawa-clinic.com/en/price/",
+          "checkedAt": "2027-01-01T12:39:50+09:00"
+        },
+        {
+          "costType": "bookingFee",
+          "required": false,
+          "amount": 1000,
+          "currency": "JPY",
+          "status": "credited_against_final_bill_not_incremental",
+          "sourceUrl": "https://ikegawa-clinic.com/en/online/",
+          "checkedAt": "2027-01-01T12:39:50+09:00"
+        }
+      ],
+      "totalAmount": null,
+      "totalCurrency": "JPY",
+      "medicineAndFirstConsultationSubtotal": {
+        "amount": 118000,
+        "currency": "JPY",
+        "basis": "derived medicine amount + published first consultation fee; excludes delivery, travel and unknown mandatory costs"
+      }
+    },
+    {
+      "scenario": "B",
+      "clinicId": "ikegawa_clinic",
+      "clinicName": "Ikegawa Clinic",
+      "dose": "10mg",
+      "pens": 12,
+      "durationMonths": 3,
+      "status": "partial",
+      "requiredCosts": [
+        {
+          "costType": "medicine",
+          "required": true,
+          "amount": 126000,
+          "currency": "JPY",
+          "status": "derived_arithmetic_from_official_monthly_four_dose_price",
+          "sourceUrl": "https://ikegawa-clinic.com/en/price/",
+          "checkedAt": "2027-01-01T12:39:50+09:00",
+          "notes": "¥42,000 × 3 monthly 4-dose sets; not an advertised 12-pen package or prescription guarantee."
+        },
+        {
+          "costType": "firstConsultation",
+          "required": true,
+          "amount": 5500,
+          "currency": "JPY",
+          "status": "official_published_fee",
+          "sourceUrl": "https://ikegawa-clinic.com/en/price/",
+          "checkedAt": "2027-01-01T12:39:50+09:00"
+        },
+        {
+          "costType": "coolDelivery",
+          "required": true,
+          "amount": {
+            "min": 1000,
+            "max": 2500
+          },
+          "currency": "JPY",
+          "status": "official_range_destination_dependent",
+          "sourceUrl": "https://www.ikegawa-clinic.com/en/flow/",
+          "checkedAt": "2027-01-01T12:39:50+09:00"
+        },
+        {
+          "costType": "mandatoryClinicFees",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_verified",
+          "sourceUrl": null,
+          "checkedAt": "2027-01-01T12:39:50+09:00"
+        },
+        {
+          "costType": "internationalRoundTrip",
+          "required": true,
+          "amount": null,
+          "currency": "KRW",
+          "status": "not_verified",
+          "sourceUrl": null,
+          "checkedAt": "2027-01-01T12:39:50+09:00"
+        },
+        {
+          "costType": "taxFuelPortAndPaymentFees",
+          "required": true,
+          "amount": null,
+          "currency": "KRW",
+          "status": "not_verified",
+          "sourceUrl": null,
+          "checkedAt": "2027-01-01T12:39:50+09:00"
+        },
+        {
+          "costType": "requiredBaggage",
+          "required": true,
+          "amount": null,
+          "currency": "KRW",
+          "status": "not_verified",
+          "sourceUrl": null,
+          "checkedAt": "2027-01-01T12:39:50+09:00"
+        },
+        {
+          "costType": "seoulAirportOrPortTransport",
+          "required": true,
+          "amount": null,
+          "currency": "KRW",
+          "status": "not_verified",
+          "sourceUrl": null,
+          "checkedAt": "2027-01-01T12:39:50+09:00"
+        },
+        {
+          "costType": "japanLocalAndClinicPickupTransport",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_verified",
+          "sourceUrl": null,
+          "checkedAt": "2027-01-01T12:39:50+09:00"
+        },
+        {
+          "costType": "lodgingAndMandatoryTaxes",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_verified",
+          "sourceUrl": null,
+          "checkedAt": "2027-01-01T12:39:50+09:00"
+        }
+      ],
+      "optionalCosts": [
+        {
+          "costType": "englishMedicalCertificate",
+          "required": false,
+          "amount": 3300,
+          "currency": "JPY",
+          "status": "optional_official_fee_excluded_from_baseline",
+          "sourceUrl": "https://ikegawa-clinic.com/en/price/",
+          "checkedAt": "2027-01-01T12:39:50+09:00"
+        },
+        {
+          "costType": "bookingFee",
+          "required": false,
+          "amount": 1000,
+          "currency": "JPY",
+          "status": "credited_against_final_bill_not_incremental",
+          "sourceUrl": "https://ikegawa-clinic.com/en/online/",
+          "checkedAt": "2027-01-01T12:39:50+09:00"
+        }
+      ],
+      "totalAmount": null,
+      "totalCurrency": "JPY",
+      "medicineAndFirstConsultationSubtotal": {
+        "amount": 131500,
+        "currency": "JPY",
+        "basis": "derived medicine amount + published first consultation fee; excludes delivery, travel and unknown mandatory costs"
+      }
+    },
+    {
+      "scenario": "C",
+      "clinicId": "ikegawa_clinic",
+      "clinicName": "Ikegawa Clinic",
+      "dose": "10mg 1 month + 12.5mg 2 months",
+      "pens": 12,
+      "durationMonths": 3,
+      "status": "partial",
+      "requiredCosts": [
+        {
+          "costType": "medicine",
+          "required": true,
+          "amount": 152000,
+          "currency": "JPY",
+          "status": "derived_arithmetic_from_official_monthly_four_dose_price",
+          "sourceUrl": "https://ikegawa-clinic.com/en/price/",
+          "checkedAt": "2027-01-01T12:39:50+09:00",
+          "notes": "¥42,000 + ¥55,000 × 2 monthly 4-dose sets; arithmetic only."
+        },
+        {
+          "costType": "firstConsultation",
+          "required": true,
+          "amount": 5500,
+          "currency": "JPY",
+          "status": "official_published_fee",
+          "sourceUrl": "https://ikegawa-clinic.com/en/price/",
+          "checkedAt": "2027-01-01T12:39:50+09:00"
+        },
+        {
+          "costType": "coolDelivery",
+          "required": true,
+          "amount": {
+            "min": 1000,
+            "max": 2500
+          },
+          "currency": "JPY",
+          "status": "official_range_destination_dependent",
+          "sourceUrl": "https://www.ikegawa-clinic.com/en/flow/",
+          "checkedAt": "2027-01-01T12:39:50+09:00"
+        },
+        {
+          "costType": "mandatoryClinicFees",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_verified",
+          "sourceUrl": null,
+          "checkedAt": "2027-01-01T12:39:50+09:00"
+        },
+        {
+          "costType": "internationalRoundTrip",
+          "required": true,
+          "amount": null,
+          "currency": "KRW",
+          "status": "not_verified",
+          "sourceUrl": null,
+          "checkedAt": "2027-01-01T12:39:50+09:00"
+        },
+        {
+          "costType": "taxFuelPortAndPaymentFees",
+          "required": true,
+          "amount": null,
+          "currency": "KRW",
+          "status": "not_verified",
+          "sourceUrl": null,
+          "checkedAt": "2027-01-01T12:39:50+09:00"
+        },
+        {
+          "costType": "requiredBaggage",
+          "required": true,
+          "amount": null,
+          "currency": "KRW",
+          "status": "not_verified",
+          "sourceUrl": null,
+          "checkedAt": "2027-01-01T12:39:50+09:00"
+        },
+        {
+          "costType": "seoulAirportOrPortTransport",
+          "required": true,
+          "amount": null,
+          "currency": "KRW",
+          "status": "not_verified",
+          "sourceUrl": null,
+          "checkedAt": "2027-01-01T12:39:50+09:00"
+        },
+        {
+          "costType": "japanLocalAndClinicPickupTransport",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_verified",
+          "sourceUrl": null,
+          "checkedAt": "2027-01-01T12:39:50+09:00"
+        },
+        {
+          "costType": "lodgingAndMandatoryTaxes",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_verified",
+          "sourceUrl": null,
+          "checkedAt": "2027-01-01T12:39:50+09:00"
+        }
+      ],
+      "optionalCosts": [
+        {
+          "costType": "englishMedicalCertificate",
+          "required": false,
+          "amount": 3300,
+          "currency": "JPY",
+          "status": "optional_official_fee_excluded_from_baseline",
+          "sourceUrl": "https://ikegawa-clinic.com/en/price/",
+          "checkedAt": "2027-01-01T12:39:50+09:00"
+        },
+        {
+          "costType": "bookingFee",
+          "required": false,
+          "amount": 1000,
+          "currency": "JPY",
+          "status": "credited_against_final_bill_not_incremental",
+          "sourceUrl": "https://ikegawa-clinic.com/en/online/",
+          "checkedAt": "2027-01-01T12:39:50+09:00"
+        }
+      ],
+      "totalAmount": null,
+      "totalCurrency": "JPY",
+      "medicineAndFirstConsultationSubtotal": {
+        "amount": 157500,
+        "currency": "JPY",
+        "basis": "derived medicine amount + published first consultation fee; excludes delivery, travel and unknown mandatory costs"
+      }
+    }
+  ],
+  "notes": [
+    "Official monthly unit is 4 doses; A/B/C three-month medicine amounts are arithmetic derivations, not advertised 12-pen packages.",
+    "A–C remain partial because route, taxes, mandatory baggage, local transport, lodging, exact delivery and additional mandatory clinic costs are not all verified.",
+    "These rows must not be included in a confirmed lowest-total-cost ranking. The PublicData manifest still reports zero clinics with fully completed total cost.",
+    "Optional English certificate is excluded from the mandatory baseline. The online booking fee is credited to the final bill and is not counted twice."
+  ]
+}

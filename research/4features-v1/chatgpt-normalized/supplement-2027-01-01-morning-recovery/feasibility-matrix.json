@@ -1,0 +1,110 @@
+{
+  "schemaVersion": "1.2.0",
+  "sourceAgent": "chatgpt",
+  "checkedAt": "2027-01-01T12:39:50+09:00",
+  "recoveryType": "independent_reaudit",
+  "sourceRun": {
+    "automationId": "6b2dc17008c88191a4013fab16e05f70",
+    "runId": "5275f3f8-9c70-8331-8327-f02bd76dba11",
+    "scheduledFor": "2027-01-01T11:59:00+09:00",
+    "startedAt": "2027-01-01T11:57:53.759946+09:00",
+    "completedAt": "2027-01-01T11:58:18.798677+09:00",
+    "reportResult": "completed_report_received_no_normalized_payload"
+  },
+  "feature": "F3_travel_feasibility",
+  "recordCount": 3,
+  "summary": {
+    "feasible": 0,
+    "conditional": 0,
+    "pending": 3,
+    "infeasible": 0,
+    "actuallyBookable": {
+      "unverified": 3
+    }
+  },
+  "records": [
+    {
+      "scenario": "A",
+      "clinicId": "ikegawa_clinic",
+      "clinicName": "Ikegawa Clinic",
+      "dose": "7.5mg",
+      "pens": 12,
+      "verdict": "pending",
+      "outbound": null,
+      "return": null,
+      "clinicHours": null,
+      "appointment": null,
+      "visitorPolicy": "Temporary international visitors staying in Japan may request online consultation; prescription decision and quantity remain physician-determined.",
+      "prescription": "A three-month supply is conditional. No 12-pen prescription is guaranteed.",
+      "stock": "February 2027 dose-specific stock and stock hold not verified.",
+      "pickup": "Domestic cool delivery; hotel must agree to receive and refrigerate.",
+      "coldChain": "Manufacturer storage is 2–8°C protected from light; room temperature up to 30°C for no more than 21 days if protected from light. Actual hotel refrigerator and travel chain not validated.",
+      "checkedAt": "2027-01-01T12:39:50+09:00",
+      "sourceUrl": "https://www.ikegawa-clinic.com/en/flow/",
+      "additionalSourceUrls": [
+        "https://medical.lilly.com/jp/answers/171808",
+        "https://medical.lilly.com/jp/answers/172188"
+      ],
+      "actuallyBookable": "unverified",
+      "prescriptionGuaranteed": false,
+      "notes": "No date-specific February appointment, physician-approved 12 pens, stock hold, hotel written acceptance, measured refrigerator temperature, aligned itinerary or checkout evidence verified."
+    },
+    {
+      "scenario": "B",
+      "clinicId": "ikegawa_clinic",
+      "clinicName": "Ikegawa Clinic",
+      "dose": "10mg",
+      "pens": 12,
+      "verdict": "pending",
+      "outbound": null,
+      "return": null,
+      "clinicHours": null,
+      "appointment": null,
+      "visitorPolicy": "Temporary international visitors staying in Japan may request online consultation; prescription decision and quantity remain physician-determined.",
+      "prescription": "A three-month supply is conditional. No 12-pen prescription is guaranteed.",
+      "stock": "February 2027 dose-specific stock and stock hold not verified.",
+      "pickup": "Domestic cool delivery; hotel must agree to receive and refrigerate.",
+      "coldChain": "Manufacturer storage is 2–8°C protected from light; room temperature up to 30°C for no more than 21 days if protected from light. Actual hotel refrigerator and travel chain not validated.",
+      "checkedAt": "2027-01-01T12:39:50+09:00",
+      "sourceUrl": "https://www.ikegawa-clinic.com/en/flow/",
+      "additionalSourceUrls": [
+        "https://medical.lilly.com/jp/answers/171808",
+        "https://medical.lilly.com/jp/answers/172188"
+      ],
+      "actuallyBookable": "unverified",
+      "prescriptionGuaranteed": false,
+      "notes": "No date-specific February appointment, physician-approved 12 pens, stock hold, hotel written acceptance, measured refrigerator temperature, aligned itinerary or checkout evidence verified."
+    },
+    {
+      "scenario": "C",
+      "clinicId": "ikegawa_clinic",
+      "clinicName": "Ikegawa Clinic",
+      "dose": "10mg + 12.5mg",
+      "pens": 12,
+      "verdict": "pending",
+      "outbound": null,
+      "return": null,
+      "clinicHours": null,
+      "appointment": null,
+      "visitorPolicy": "Temporary international visitors staying in Japan may request online consultation; prescription decision and quantity remain physician-determined.",
+      "prescription": "A three-month supply is conditional. No 12-pen prescription is guaranteed.",
+      "stock": "February 2027 dose-specific stock and stock hold not verified.",
+      "pickup": "Domestic cool delivery; hotel must agree to receive and refrigerate.",
+      "coldChain": "Manufacturer storage is 2–8°C protected from light; room temperature up to 30°C for no more than 21 days if protected from light. Actual hotel refrigerator and travel chain not validated.",
+      "checkedAt": "2027-01-01T12:39:50+09:00",
+      "sourceUrl": "https://www.ikegawa-clinic.com/en/flow/",
+      "additionalSourceUrls": [
+        "https://medical.lilly.com/jp/answers/171808",
+        "https://medical.lilly.com/jp/answers/172188"
+      ],
+      "actuallyBookable": "unverified",
+      "prescriptionGuaranteed": false,
+      "notes": "No date-specific February appointment, physician-approved 12 pens, stock hold, hotel written acceptance, measured refrigerator temperature, aligned itinerary or checkout evidence verified."
+    }
+  ],
+  "notes": [
+    "All A/B/C are pending; route and appointment alignment remain unverified.",
+    "An online consultation from overseas does not mean the medication can be shipped outside Japan.",
+    "Hotel delivery needs prior consent and refrigeration. Manufacturer's 2–8°C storage requirements mean that a room refrigerator's suitability must be confirmed; no measured evidence is available."
+  ]
+}

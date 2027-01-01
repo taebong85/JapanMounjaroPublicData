@@ -1,0 +1,127 @@
+{
+  "schemaVersion": "1.2.0",
+  "sourceAgent": "chatgpt",
+  "checkedAt": "2027-01-01T12:39:50+09:00",
+  "recoveryType": "independent_reaudit",
+  "sourceRun": {
+    "automationId": "6b2dc17008c88191a4013fab16e05f70",
+    "runId": "5275f3f8-9c70-8331-8327-f02bd76dba11",
+    "scheduledFor": "2027-01-01T11:59:00+09:00",
+    "startedAt": "2027-01-01T11:57:53.759946+09:00",
+    "completedAt": "2027-01-01T11:58:18.798677+09:00",
+    "reportResult": "completed_report_received_no_normalized_payload"
+  },
+  "feature": "F1_ai_crosscheck",
+  "recordCount": 2,
+  "summary": {
+    "consistent": 0,
+    "conflicting": 0,
+    "single_source": 2,
+    "unverified": 0,
+    "not_checked": 0
+  },
+  "records": [
+    {
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2027-01-01T12:39:50+09:00",
+      "comparisonKey": {
+        "clinicId": "ikegawa_clinic",
+        "canonicalProviderId": "ikegawa_clinic",
+        "branch": "English online consultation",
+        "city": "Japan-wide online / domestic delivery",
+        "feature": "F1",
+        "domain": "foreign_visitor_and_delivery_policy",
+        "fieldName": "visitorEligibility_prescriptionAndHotelCoolDelivery",
+        "dose": null,
+        "pens": null,
+        "prescriptionDuration": null,
+        "consultationMode": "online",
+        "pickupMode": "domestic_cool_delivery",
+        "travelDate": "2027-02-15~2027-03-03",
+        "routeId": null,
+        "currency": "JPY",
+        "priceBasis": null,
+        "checkedAt": "2027-01-01T12:39:50+09:00"
+      },
+      "value": {
+        "foreignVisitorEligibility": "Temporary international visitors staying in Japan may book English online consultation. For Mounjaro, a home-country prescription record is not required for first consultation, but the physician decides whether to prescribe and the quantity.",
+        "consultationCanBeJoinedFromOverseas": true,
+        "medicineFulfillmentOutsideJapan": false,
+        "internationalShipment": false,
+        "hotelDeliveryAllowed": true,
+        "hotelDeliveryRequirements": [
+          "Hotel must agree to receive the package",
+          "Hotel must refrigerate the parcel on arrival"
+        ],
+        "coolDeliveryFeeYen": {
+          "min": 1000,
+          "max": 2500
+        },
+        "firstEnglishConsultationFeeYen": 5500,
+        "followupFeeYen": 2200,
+        "bookingFeeYen": 1000,
+        "bookingFeeCreditedAgainstFinalBill": true,
+        "maximumSupplyMonths": "up to 3 months conditionally",
+        "prescriptionGuaranteed": false
+      },
+      "currency": "JPY",
+      "status": "single_source",
+      "sourceUrl": "https://www.ikegawa-clinic.com/en/flow/",
+      "additionalSourceUrls": [
+        "https://ikegawa-clinic.com/en/online/",
+        "https://ikegawa-clinic.com/en/price/"
+      ],
+      "evidenceTier": "official_primary",
+      "sourcePublishedAt": null,
+      "notes": "Official clinic policy. This establishes eligibility to request consultation, not a guaranteed prescription, quantity, February appointment, stock hold, or hotel acceptance."
+    },
+    {
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2027-01-01T12:39:50+09:00",
+      "comparisonKey": {
+        "clinicId": null,
+        "canonicalProviderId": "lilly_japan",
+        "branch": "Japan manufacturer information",
+        "city": "Japan-wide",
+        "feature": "F1",
+        "domain": "medicine_cold_chain",
+        "fieldName": "approved_storage_and_transport_limits",
+        "dose": null,
+        "pens": 12,
+        "prescriptionDuration": "21 days at room temperature maximum",
+        "consultationMode": null,
+        "pickupMode": null,
+        "travelDate": "2027-02-15~2027-03-03",
+        "routeId": null,
+        "currency": null,
+        "priceBasis": null,
+        "checkedAt": "2027-01-01T12:39:50+09:00"
+      },
+      "value": {
+        "refrigeratedStorageCelsius": "2–8°C",
+        "protectFromLight": true,
+        "avoidFreezing": true,
+        "frozenProductUseAllowed": false,
+        "roomTemperatureStorageMaximumDays": 21,
+        "roomTemperatureMaximumCelsius": 30,
+        "manufacturerSpecificTransportMethodRecommended": false,
+        "notes": "For room-temperature storage, keep protected from light and in original box; manufacturer does not endorse one specific transport method."
+      },
+      "status": "single_source",
+      "sourceUrl": "https://medical.lilly.com/jp/answers/171808",
+      "additionalSourceUrls": [
+        "https://medical.lilly.com/jp/answers/172188",
+        "https://medical.lilly.com/jp/mounjaro/mounjaro-package-insert"
+      ],
+      "evidenceTier": "official_manufacturer_primary",
+      "sourcePublishedAt": "2026-09",
+      "notes": "Hotel refrigerator wording alone does not verify that a specific refrigerator maintains the required temperature or that the full trip cold chain is safe."
+    }
+  ],
+  "dataQualityNotes": [
+    "This is a coordinator independent re-audit because the scheduled GPT run completed but reported F1–F4 incomplete and created no normalized files, branch, commit or PR.",
+    "No original GPT source commit or PR exists; none is fabricated. Provenance is preserved using the automation run ID.",
+    "Clinic visitor consultation policy and Lilly storage instructions are kept as separate source domains; they are not treated as proof of a booked appointment or a validated travel cold chain.",
+    "No personal identifiers, passport images, contact details, booking/payment identifiers, medical records, API keys or tokens are included."
+  ]
+}
