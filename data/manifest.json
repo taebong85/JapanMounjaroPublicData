@@ -4,7 +4,7 @@
   "dataset": "JapanMounjaroPublicData",
   "repository": "taebong85/JapanMounjaroPublicData",
   "branch": "main",
-  "generatedAt": "2027-01-02T00:50:46+09:00",
+  "generatedAt": "2027-01-02T00:52:10+09:00",
   "chunkRule": {
     "maxBytes": 1048576,
     "strictLessThanMaxBytes": true,
@@ -1398,7 +1398,18 @@
       "checkedAt": "2027-01-01T08:40:00+09:00",
       "coordinatorPr": null,
       "integrationCommit": null
-    }
+    },
+    "integratedAt": "2027-01-02T00:52:10+09:00",
+    "integrationPr": 94,
+    "integrationCommit": "f64d9b89419681a6ff2270304eab296b3cc3d814",
+    "integrationMainSha": "f64d9b89419681a6ff2270304eab296b3cc3d814",
+    "integrationCi": {
+      "prRunId": 53161599750,
+      "prConclusion": "success",
+      "mainPushRunId": 53161638009,
+      "mainPushConclusion": "success"
+    },
+    "originalSubmissionPrStatus": "closed_superseded"
   },
   "chinaRemoval": {
     "appliedAt": "2026-12-25T08:04:01+09:00",
@@ -2598,7 +2609,7 @@
   },
   "teamSubmissions": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-02T00:50:46+09:00",
+    "updatedAt": "2027-01-02T00:52:10+09:00",
     "description": "조사팀별 실제 확인 시각(checkedAt), 제출 시각(submittedAt), main 반영 시각(integratedAt)과 원본 누적 이력 건수. submissionCounts는 회차 보고 건수로 원본 이력과 중복 합산하지 않는다.",
     "agents": {
       "pickle": {
@@ -2606,12 +2617,12 @@
         "surveyId": "2027-01-01-night",
         "checkedAt": null,
         "submittedAt": "2027-01-01T20:25:00+09:00",
-        "status": "coordinator_integration_pending",
-        "integrationStatus": "coordinator PR #89 merged; PR and main-push CI success",
+        "status": "integrated",
+        "integrationStatus": "Coordinator PR #94 merged; PR CI and main-push CI success.",
         "submissionBranch": "pickle/scheduled-2027-01-01-2000",
         "submissionCommit": "cdf7b9a46bf594b6a431e27ddec200faa7a62bd8",
         "submissionPr": 92,
-        "submissionPrStatus": "open_superseded_pending_coordinator_pr_94",
+        "submissionPrStatus": "closed_superseded",
         "historyCounts": {
           "researchHistory": 471,
           "priceHistory": 156,
@@ -2633,10 +2644,10 @@
           "sourceHistoryAppended": 1,
           "changeEventsAppended": 4
         },
-        "note": "Original Pickle PR #92 base was 229ee27; reconciled against newer main with three-way field merging. Existing history IDs retained, only RH-0470..0477, CE-012..015 and src-geunal... appended. Factual conflicts retained as unverified/conflicting; checkout not verified.",
+        "note": "Pickle 2027-01-01 20:00 original PR #92 was superseded after coordinator PR #94 reapplied all 12 changed paths to latest main with three-way reconciliation. Original source branch/commit preserved. PR and main-push CI passed.",
         "integrationPr": 94,
-        "integratedAt": null,
-        "integrationCommit": "dfcc910d6a510967a9c7a1a9c2ccd1957eb669a3",
+        "integratedAt": "2027-01-02T00:52:10+09:00",
+        "integrationCommit": "f64d9b89419681a6ff2270304eab296b3cc3d814",
         "submissionHistory": [
           {
             "surveyId": "2026-12-29-2000",
@@ -2790,11 +2801,11 @@
               "to": "2027-01-01T20:55:00+09:00"
             },
             "submittedAt": "2027-01-01T20:25:00+09:00",
-            "status": "coordinator_integration_pending",
+            "status": "integrated",
             "submissionBranch": "pickle/scheduled-2027-01-01-2000",
             "submissionCommit": "cdf7b9a46bf594b6a431e27ddec200faa7a62bd8",
             "submissionPr": 92,
-            "submissionPrStatus": "open_superseded_pending_coordinator_pr_94",
+            "submissionPrStatus": "closed_superseded",
             "historyCounts": {
               "researchHistory": 471,
               "priceHistory": 156,
@@ -2820,18 +2831,25 @@
             "coordinatorCommit": "9beaccdfc357e882087af1337dcfd24ac0bfa465",
             "coordinatorBaseMainSha": "4b1cdfacb878d74d400fb7cdb4756f7fff5c3c0d",
             "integrationPr": 94,
-            "integrationMainSha": null,
-            "integratedAt": null,
+            "integrationMainSha": "f64d9b89419681a6ff2270304eab296b3cc3d814",
+            "integratedAt": "2027-01-02T00:52:10+09:00",
             "sourceRun": null,
-            "note": "Original Pickle PR #92 base was 229ee27; reconciled against newer main with three-way field merging. Existing history IDs retained, only RH-0470..0477, CE-012..015 and src-geunal... appended. Factual conflicts retained as unverified/conflicting; checkout not verified."
+            "note": "Original Pickle PR #92 base was 229ee27; reconciled against newer main with three-way field merging. Existing history IDs retained, only RH-0470..0477, CE-012..015 and src-geunal... appended. Factual conflicts retained as unverified/conflicting; checkout not verified.",
+            "integrationCommit": "f64d9b89419681a6ff2270304eab296b3cc3d814",
+            "integrationCi": {
+              "prRunId": 53161599750,
+              "prConclusion": "success",
+              "mainPushRunId": 53161638009,
+              "mainPushConclusion": "success"
+            }
           }
         ],
         "pendingSubmission": null,
-        "integrationMainSha": null,
+        "integrationMainSha": "f64d9b89419681a6ff2270304eab296b3cc3d814",
         "integrationCi": {
-          "prRunId": 53083776070,
+          "prRunId": 53161599750,
           "prConclusion": "success",
-          "mainPushRunId": 53083820255,
+          "mainPushRunId": 53161638009,
           "mainPushConclusion": "success"
         },
         "integrationBranch": "coordinator/integrate-2027-01-01-morning-v1",
@@ -2845,11 +2863,11 @@
             "to": "2027-01-01T20:55:00+09:00"
           },
           "submittedAt": "2027-01-01T20:25:00+09:00",
-          "status": "coordinator_integration_pending",
+          "status": "integrated",
           "submissionBranch": "pickle/scheduled-2027-01-01-2000",
           "submissionCommit": "cdf7b9a46bf594b6a431e27ddec200faa7a62bd8",
           "submissionPr": 92,
-          "submissionPrStatus": "open_superseded_pending_coordinator_pr_94",
+          "submissionPrStatus": "closed_superseded",
           "historyCounts": {
             "researchHistory": 471,
             "priceHistory": 156,
@@ -2875,10 +2893,17 @@
           "coordinatorCommit": "9beaccdfc357e882087af1337dcfd24ac0bfa465",
           "coordinatorBaseMainSha": "4b1cdfacb878d74d400fb7cdb4756f7fff5c3c0d",
           "integrationPr": 94,
-          "integrationMainSha": null,
-          "integratedAt": null,
+          "integrationMainSha": "f64d9b89419681a6ff2270304eab296b3cc3d814",
+          "integratedAt": "2027-01-02T00:52:10+09:00",
           "sourceRun": null,
-          "note": "Original Pickle PR #92 base was 229ee27; reconciled against newer main with three-way field merging. Existing history IDs retained, only RH-0470..0477, CE-012..015 and src-geunal... appended. Factual conflicts retained as unverified/conflicting; checkout not verified."
+          "note": "Original Pickle PR #92 base was 229ee27; reconciled against newer main with three-way field merging. Existing history IDs retained, only RH-0470..0477, CE-012..015 and src-geunal... appended. Factual conflicts retained as unverified/conflicting; checkout not verified.",
+          "integrationCommit": "f64d9b89419681a6ff2270304eab296b3cc3d814",
+          "integrationCi": {
+            "prRunId": 53161599750,
+            "prConclusion": "success",
+            "mainPushRunId": 53161638009,
+            "mainPushConclusion": "success"
+          }
         }
       },
       "muse": {
