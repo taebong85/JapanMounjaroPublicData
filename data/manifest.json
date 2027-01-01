@@ -4,7 +4,7 @@
   "dataset": "JapanMounjaroPublicData",
   "repository": "taebong85/JapanMounjaroPublicData",
   "branch": "main",
-  "generatedAt": "2027-01-01T12:39:50+09:00",
+  "generatedAt": "2027-01-01T12:43:47+09:00",
   "chunkRule": {
     "maxBytes": 1048576,
     "strictLessThanMaxBytes": true,
@@ -1550,7 +1550,7 @@
     },
     "latestCandidateCheckedAt": "2026-12-28T10:56:02+09:00"
   },
-  "reportedGeneratedAt": "2027-01-01T12:39:50+09:00",
+  "reportedGeneratedAt": "2027-01-01T12:43:47+09:00",
   "generatedAtPrecision": "second",
   "timestampPolicy": "When an exported clock time is later than the system-verified current time, preserve the originally reported value in reported* and retain only the verified calendar date. Exact times are asserted only when independently checked during this review.",
   "lastCorrection": {
@@ -1778,78 +1778,140 @@
       "mergedAt": "2027-01-01T07:37:20+09:00"
     },
     "latestMorningReconciliation": {
-      "checkedAt": "2026-12-31T13:35:57.311+09:00",
-      "surveyId": "2026-12-31-morning",
-      "integrationBranch": "coordinator/integrate-2026-12-31-morning-v1",
-      "baseMainSha": "83e344d62629908d041b1542871b6c8e9be9735c",
+      "checkedAt": "2027-01-01T12:43:47+09:00",
+      "surveyId": "2027-01-01-morning",
+      "integrationBranch": "coordinator/integrate-2027-01-01-morning-v1",
+      "baseMainSha": "60a1ef4e78f483776cd3e16834b4babafcdfc4b2",
       "sources": {
         "pickle": {
-          "pr": 73,
-          "branch": "pickle/scheduled-2026-12-31-0800",
-          "commit": "8ab30791b614b4ca2a6b99dea9ebd72d330763b9",
-          "checkedAt": "2026-12-31T08:35:00+09:00",
-          "status": "source_pr_ci_success_coordinator_reconciled",
-          "submittedAt": "2026-12-31T08:27:17+09:00"
+          "pr": 88,
+          "branch": "pickle/scheduled-2027-01-01-0800",
+          "commit": "b8daf9e9b2cbf57f3c4f3820de248c5e7be5c385",
+          "checkedAt": null,
+          "checkedAtWindow": "2027-01-01T08:05:00+09:00~2027-01-01T08:45:00+09:00",
+          "submittedAt": "2027-01-01T08:31:22+09:00",
+          "status": "integrated",
+          "integrationPr": 89,
+          "integrationCommit": "dfcc910d6a510967a9c7a1a9c2ccd1957eb669a3",
+          "sourcePrStatus": "closed_superseded",
+          "historyCounts": {
+            "researchHistory": 463,
+            "priceHistory": 156,
+            "sourceHistory": 330,
+            "changeEvents": 281
+          }
         },
         "muse": {
-          "commit": "9d491e44d5cf8b7c2d042fdf841627c3ffc49fd1",
-          "checkedAt": "2026-12-31T09:30:00+09:00",
-          "status": "already_present_in_main_no_duplicate_append",
-          "submittedAt": "2026-12-31T09:53:25+09:00",
-          "integratedAt": "2026-12-31T09:53:25+09:00"
+          "commit": "60a1ef4e78f483776cd3e16834b4babafcdfc4b2",
+          "checkedAt": null,
+          "status": "integrated",
+          "submittedAt": null,
+          "integratedAt": "2027-01-01T09:29:52+09:00",
+          "sourcePr": null,
+          "integrationCommit": "60a1ef4e78f483776cd3e16834b4babafcdfc4b2",
+          "historyCounts": {
+            "researchHistory": 492,
+            "priceHistory": 488,
+            "sourceHistory": 36,
+            "changeEvents": 46
+          }
         },
         "chatgpt": {
-          "surveyId": "2026-12-31-morning",
-          "status": "report_only_no_normalized_json_branch_or_pr"
+          "surveyId": "2027-01-01-morning",
+          "status": "report_only_no_normalized_json_branch_or_pr",
+          "sourceRun": {
+            "automationId": "6b2dc17008c88191a4013fab16e05f70",
+            "runId": "5275f3f8-9c70-8331-8327-f02bd76dba11",
+            "scheduledFor": "2027-01-01T11:59:00+09:00",
+            "startedAt": "2027-01-01T11:57:53.759946+09:00",
+            "completedAt": "2027-01-01T11:58:18.798677+09:00"
+          },
+          "sourceCommit": null,
+          "branch": null,
+          "commit": null,
+          "pr": null,
+          "normalizedByCoordinator": true,
+          "coordinatorRecovery": {
+            "status": "independent_reaudit_integrated",
+            "recoveryType": "independent_reaudit",
+            "checkedAt": "2027-01-01T12:39:50+09:00",
+            "normalizedByCoordinator": true,
+            "normalizedDirectory": "research/4features-v1/chatgpt-normalized/supplement-2027-01-01-morning-recovery",
+            "sourceRun": {
+              "automationId": "6b2dc17008c88191a4013fab16e05f70",
+              "runId": "5275f3f8-9c70-8331-8327-f02bd76dba11",
+              "scheduledFor": "2027-01-01T11:59:00+09:00",
+              "startedAt": "2027-01-01T11:57:53.759946+09:00",
+              "completedAt": "2027-01-01T11:58:18.798677+09:00"
+            },
+            "originalSourceCommit": null,
+            "originalSourcePr": null,
+            "integrationPr": 89,
+            "integrationCommit": "dfcc910d6a510967a9c7a1a9c2ccd1957eb669a3",
+            "integratedAt": "2027-01-01T12:42:53+09:00",
+            "payloadFiles": 4,
+            "reportFiles": 1,
+            "recordCounts": {
+              "aiCrosscheck": 2,
+              "costCompleteness": 3,
+              "feasibilityMatrix": 3,
+              "priceStageVerification": 3
+            }
+          }
         }
       },
       "adopted": {
         "pickleCanonicalFiles": 11,
         "pickleChangeEventsAdded": 11,
         "pickleResearchHistoryAdded": 8,
-        "pickleResearchHistoryReassignedIds": "RH-0446~RH-0453",
-        "pickleSourceHistoryRechecksUpdated": 2,
+        "pickleSourceHistoryAdded": 1,
+        "picklePriceHistoryAdded": 0,
         "museFilesRecopied": 0,
         "duplicateMuseAppend": 0,
-        "chatgptDataFiles": 0
+        "chatgptDataFiles": 0,
+        "chatgptResearchNamespacePayloadFiles": 4,
+        "chatgptResearchNamespaceReportFiles": 1,
+        "chatgptCanonicalDataChanged": false
       },
       "validation": {
         "sourcePrCi": {
-          "runId": 52861972381,
-          "conclusion": "success"
+          "runId": 53055836168,
+          "conclusion": "success",
+          "url": "https://github.com/taebong85/JapanMounjaroPublicData/actions/runs/53055836168"
         },
-        "jsonFilesParsed": 11,
-        "manifestBytesAndSha256Recomputed": true,
-        "historyAppendOnly": true,
-        "olderResearchHistoryOverwritesRejected": [
-          "RH-0326",
-          "RH-0327"
-        ],
-        "maxDataFileBytes": 1048393,
-        "allDataFilesBelow1MiB": true,
-        "coordinatorPrStatus": "pending",
-        "coordinatorPr": 75,
-        "coordinatorPrCi": {
-          "runId": 52902319716,
-          "conclusion": "success"
+        "coordinatorPr": 89,
+        "coordinatorPrStatus": "merged",
+        "pullRequestCi": {
+          "runId": 53083776070,
+          "conclusion": "success",
+          "event": "pull_request",
+          "headSha": "20972ce67352f3b9f2d1f4dd669d5a679e871010",
+          "url": "https://github.com/taebong85/JapanMounjaroPublicData/actions/runs/53083776070"
         },
         "mainPushCi": {
-          "runId": 52902374062,
-          "conclusion": "success"
+          "runId": 53083820255,
+          "conclusion": "success",
+          "event": "push",
+          "commitSha": "dfcc910d6a510967a9c7a1a9c2ccd1957eb669a3",
+          "url": "https://github.com/taebong85/JapanMounjaroPublicData/actions/runs/53083820255"
         },
-        "mainSha": "14de2922315608d0ba19ed06bde464deef8ab3b9",
-        "status": "merged",
-        "pullRequestCi": {
-          "runId": 52902319716,
-          "conclusion": "success"
-        }
+        "mainSha": "dfcc910d6a510967a9c7a1a9c2ccd1957eb669a3",
+        "manifestReadback": "PASS",
+        "jsonParse": "PASS",
+        "dataFileCount": 60,
+        "totalBytes": 20429627,
+        "maxFileBytes": 1040641,
+        "allFilesBelow1MiB": true,
+        "historyAppendOnly": true,
+        "privacy": "no private identifiers or transaction/medical documents added",
+        "status": "merged"
       },
       "status": "integrated",
-      "decision": "오전 Pickle 이력 충돌을 수정해 야간 이력과 동시 보존. Muse 이미 반영. GPT 실행 보고서에는 정규 파일/branch/PR 미생성으로 기록되어 보고서만 별도 보존하고 임의 데이터 변환은 하지 않음.",
-      "mergedAt": "2026-12-31T13:35:57.311+09:00",
-      "integrationPr": 75,
+      "decision": "Pickle data re-applied onto current main; Muse already present and not recopied; GPT original run recorded as report-only and coordinator independent audit saved in separate GPT namespace. No unverified costs or booking claims promoted.",
+      "integrationPr": 89,
       "prStatus": "merged",
-      "integrationCommit": "14de2922315608d0ba19ed06bde464deef8ab3b9"
+      "integrationCommit": "dfcc910d6a510967a9c7a1a9c2ccd1957eb669a3",
+      "mergedAt": "2027-01-01T12:42:53+09:00"
     },
     "previousNightlyReconciliation": {
       "checkedAt": "2026-12-30T11:30:28+09:00",
@@ -2002,54 +2064,78 @@
       "mergedAt": "2026-12-30T11:24:28+09:00"
     },
     "previousMorningReconciliation": {
-      "checkedAt": "2026-12-30T14:15:30+09:00",
-      "surveyId": "2026-12-30-morning",
+      "checkedAt": "2026-12-31T13:35:57.311+09:00",
+      "surveyId": "2026-12-31-morning",
+      "integrationBranch": "coordinator/integrate-2026-12-31-morning-v1",
+      "baseMainSha": "83e344d62629908d041b1542871b6c8e9be9735c",
       "sources": {
         "pickle": {
-          "pr": 61,
-          "commit": "c51d871f193de0a96d589416f0820b290e99190c",
-          "checkedAt": "2026-12-30T08:35:00+09:00",
-          "submittedAt": "2026-12-30T08:24:04+09:00"
+          "pr": 73,
+          "branch": "pickle/scheduled-2026-12-31-0800",
+          "commit": "8ab30791b614b4ca2a6b99dea9ebd72d330763b9",
+          "checkedAt": "2026-12-31T08:35:00+09:00",
+          "status": "source_pr_ci_success_coordinator_reconciled",
+          "submittedAt": "2026-12-31T08:27:17+09:00"
         },
         "muse": {
-          "commit": "2f86daf275c9d280d5b509223ff19a15812e1f76",
-          "reuploadCommit": "1ce792c1ba11221be85735f61eb5b3f162841898",
-          "checkedAt": "2026-12-30T09:26:00+09:00",
-          "submittedAt": "2026-12-30T09:30:00+09:00",
-          "reuploadCheckedAt": "2026-12-30T13:08:00+09:00"
+          "commit": "9d491e44d5cf8b7c2d042fdf841627c3ffc49fd1",
+          "checkedAt": "2026-12-31T09:30:00+09:00",
+          "status": "already_present_in_main_no_duplicate_append",
+          "submittedAt": "2026-12-31T09:53:25+09:00",
+          "integratedAt": "2026-12-31T09:53:25+09:00"
         },
         "chatgpt": {
-          "pr": 68,
-          "commit": "44005410f595a52522b2e6d14c1492a14fa479dd",
-          "checkedAt": "2026-12-30T12:00:25+09:00"
+          "surveyId": "2026-12-31-morning",
+          "status": "report_only_no_normalized_json_branch_or_pr"
         }
       },
+      "adopted": {
+        "pickleCanonicalFiles": 11,
+        "pickleChangeEventsAdded": 11,
+        "pickleResearchHistoryAdded": 8,
+        "pickleResearchHistoryReassignedIds": "RH-0446~RH-0453",
+        "pickleSourceHistoryRechecksUpdated": 2,
+        "museFilesRecopied": 0,
+        "duplicateMuseAppend": 0,
+        "chatgptDataFiles": 0
+      },
       "validation": {
-        "pickleSourceFiles": "11 canonical files reapplied from original Pickle PR; source branch and archive preserved",
-        "muse": "09:30 original and 13:08 reupload already present on main; no duplicate append",
-        "gpt": "PR #68 merged; isolated GPT research namespace preserved",
-        "manifest": "PASS — 59 files, totalBytes 18,788,201, maxFileBytes 1,045,702; files[] byte sum matches",
-        "status": "merged",
-        "prStatus": "merged",
-        "integrationPr": 69,
-        "integrationCommit": "8cad1f4abc5d240a37057da9e922b03a844eddc4",
-        "mergedAt": "2026-12-30T14:14:12+09:00",
-        "pullRequestCi": {
-          "runId": 52685029267,
-          "conclusion": "success",
-          "url": "https://github.com/taebong85/JapanMounjaroPublicData/actions/runs/52685029267"
+        "sourcePrCi": {
+          "runId": 52861972381,
+          "conclusion": "success"
+        },
+        "jsonFilesParsed": 11,
+        "manifestBytesAndSha256Recomputed": true,
+        "historyAppendOnly": true,
+        "olderResearchHistoryOverwritesRejected": [
+          "RH-0326",
+          "RH-0327"
+        ],
+        "maxDataFileBytes": 1048393,
+        "allDataFilesBelow1MiB": true,
+        "coordinatorPrStatus": "pending",
+        "coordinatorPr": 75,
+        "coordinatorPrCi": {
+          "runId": 52902319716,
+          "conclusion": "success"
         },
         "mainPushCi": {
-          "runId": 52685091287,
-          "conclusion": "success",
-          "url": "https://github.com/taebong85/JapanMounjaroPublicData/actions/runs/52685091287"
+          "runId": 52902374062,
+          "conclusion": "success"
         },
-        "teamSubmissions": "Pickle/Muse/GPT integrated; Muse 13:08 reupload associated to same morning round; no duplicate Muse append"
+        "mainSha": "14de2922315608d0ba19ed06bde464deef8ab3b9",
+        "status": "merged",
+        "pullRequestCi": {
+          "runId": 52902319716,
+          "conclusion": "success"
+        }
       },
-      "integrationPr": 69,
+      "status": "integrated",
+      "decision": "오전 Pickle 이력 충돌을 수정해 야간 이력과 동시 보존. Muse 이미 반영. GPT 실행 보고서에는 정규 파일/branch/PR 미생성으로 기록되어 보고서만 별도 보존하고 임의 데이터 변환은 하지 않음.",
+      "mergedAt": "2026-12-31T13:35:57.311+09:00",
+      "integrationPr": 75,
       "prStatus": "merged",
-      "integrationCommit": "8cad1f4abc5d240a37057da9e922b03a844eddc4",
-      "mergedAt": "2026-12-30T14:14:12+09:00"
+      "integrationCommit": "14de2922315608d0ba19ed06bde464deef8ab3b9"
     },
     "nightlyReconciliationHistory": [
       {
@@ -2110,6 +2196,82 @@
         "integrationPr": 74,
         "prStatus": "merged",
         "integrationCommit": "83e344d62629908d041b1542871b6c8e9be9735c"
+      }
+    ],
+    "morningReconciliationHistory": [
+      {
+        "checkedAt": "2026-12-31T13:35:57.311+09:00",
+        "surveyId": "2026-12-31-morning",
+        "integrationBranch": "coordinator/integrate-2026-12-31-morning-v1",
+        "baseMainSha": "83e344d62629908d041b1542871b6c8e9be9735c",
+        "sources": {
+          "pickle": {
+            "pr": 73,
+            "branch": "pickle/scheduled-2026-12-31-0800",
+            "commit": "8ab30791b614b4ca2a6b99dea9ebd72d330763b9",
+            "checkedAt": "2026-12-31T08:35:00+09:00",
+            "status": "source_pr_ci_success_coordinator_reconciled",
+            "submittedAt": "2026-12-31T08:27:17+09:00"
+          },
+          "muse": {
+            "commit": "9d491e44d5cf8b7c2d042fdf841627c3ffc49fd1",
+            "checkedAt": "2026-12-31T09:30:00+09:00",
+            "status": "already_present_in_main_no_duplicate_append",
+            "submittedAt": "2026-12-31T09:53:25+09:00",
+            "integratedAt": "2026-12-31T09:53:25+09:00"
+          },
+          "chatgpt": {
+            "surveyId": "2026-12-31-morning",
+            "status": "report_only_no_normalized_json_branch_or_pr"
+          }
+        },
+        "adopted": {
+          "pickleCanonicalFiles": 11,
+          "pickleChangeEventsAdded": 11,
+          "pickleResearchHistoryAdded": 8,
+          "pickleResearchHistoryReassignedIds": "RH-0446~RH-0453",
+          "pickleSourceHistoryRechecksUpdated": 2,
+          "museFilesRecopied": 0,
+          "duplicateMuseAppend": 0,
+          "chatgptDataFiles": 0
+        },
+        "validation": {
+          "sourcePrCi": {
+            "runId": 52861972381,
+            "conclusion": "success"
+          },
+          "jsonFilesParsed": 11,
+          "manifestBytesAndSha256Recomputed": true,
+          "historyAppendOnly": true,
+          "olderResearchHistoryOverwritesRejected": [
+            "RH-0326",
+            "RH-0327"
+          ],
+          "maxDataFileBytes": 1048393,
+          "allDataFilesBelow1MiB": true,
+          "coordinatorPrStatus": "pending",
+          "coordinatorPr": 75,
+          "coordinatorPrCi": {
+            "runId": 52902319716,
+            "conclusion": "success"
+          },
+          "mainPushCi": {
+            "runId": 52902374062,
+            "conclusion": "success"
+          },
+          "mainSha": "14de2922315608d0ba19ed06bde464deef8ab3b9",
+          "status": "merged",
+          "pullRequestCi": {
+            "runId": 52902319716,
+            "conclusion": "success"
+          }
+        },
+        "status": "integrated",
+        "decision": "오전 Pickle 이력 충돌을 수정해 야간 이력과 동시 보존. Muse 이미 반영. GPT 실행 보고서에는 정규 파일/branch/PR 미생성으로 기록되어 보고서만 별도 보존하고 임의 데이터 변환은 하지 않음.",
+        "mergedAt": "2026-12-31T13:35:57.311+09:00",
+        "integrationPr": 75,
+        "prStatus": "merged",
+        "integrationCommit": "14de2922315608d0ba19ed06bde464deef8ab3b9"
       }
     ]
   },
@@ -2429,7 +2591,7 @@
   },
   "teamSubmissions": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-01T12:39:50+09:00",
+    "updatedAt": "2027-01-01T12:43:47+09:00",
     "description": "조사팀별 실제 확인 시각(checkedAt), 제출 시각(submittedAt), main 반영 시각(integratedAt)과 원본 누적 이력 건수. submissionCounts는 회차 보고 건수로 원본 이력과 중복 합산하지 않는다.",
     "agents": {
       "pickle": {
@@ -2437,12 +2599,12 @@
         "surveyId": "2027-01-01-morning",
         "checkedAt": null,
         "submittedAt": "2027-01-01T08:31:22+09:00",
-        "status": "coordinator_pr_pending",
-        "integrationStatus": "coordinator PR #89; pending CI and merge",
+        "status": "integrated",
+        "integrationStatus": "coordinator PR #89 merged; PR and main-push CI success",
         "submissionBranch": "pickle/scheduled-2027-01-01-0800",
         "submissionCommit": "b8daf9e9b2cbf57f3c4f3820de248c5e7be5c385",
         "submissionPr": 88,
-        "submissionPrStatus": "source_diff_reapplied_by_coordinator_pr_pending",
+        "submissionPrStatus": "closed_superseded",
         "historyCounts": {
           "researchHistory": 463,
           "priceHistory": 156,
@@ -2462,8 +2624,8 @@
         },
         "note": "Source PR #88 base was behind current main because Muse's 2027-01-01 09:30 commit was already on main. Coordinator reapplies its 11 non-manifest changed payload files from the source commit and combines the manifest with the current Muse state; no source files are edited in place.",
         "integrationPr": 89,
-        "integratedAt": "2027-01-01T07:37:20+09:00",
-        "integrationCommit": "eae561bcf9e5a6ff7c27349b9ca1ca5582270862",
+        "integratedAt": "2027-01-01T12:42:53+09:00",
+        "integrationCommit": "dfcc910d6a510967a9c7a1a9c2ccd1957eb669a3",
         "submissionHistory": [
           {
             "surveyId": "2026-12-29-2000",
@@ -2581,11 +2743,11 @@
             "checkedAt": null,
             "checkedAtWindow": "2027-01-01T08:05:00+09:00~2027-01-01T08:45:00+09:00",
             "submittedAt": "2027-01-01T08:31:22+09:00",
-            "status": "coordinator_pr_pending",
+            "status": "integrated",
             "submissionBranch": "pickle/scheduled-2027-01-01-0800",
             "submissionCommit": "b8daf9e9b2cbf57f3c4f3820de248c5e7be5c385",
             "submissionPr": 88,
-            "submissionPrStatus": "source_diff_reapplied_by_coordinator_pr_pending",
+            "submissionPrStatus": "closed_superseded",
             "historyCounts": {
               "researchHistory": 463,
               "priceHistory": 156,
@@ -2605,27 +2767,29 @@
             },
             "note": "Source PR #88 base was behind current main because Muse's 2027-01-01 09:30 commit was already on main. Coordinator reapplies its 11 non-manifest changed payload files from the source commit and combines the manifest with the current Muse state; no source files are edited in place.",
             "integrationPr": 89,
-            "integrationStatus": "coordinator PR #89; pending CI and merge"
+            "integrationStatus": "coordinator PR #89 merged; PR and main-push CI success",
+            "integratedAt": "2027-01-01T12:42:53+09:00",
+            "integrationCommit": "dfcc910d6a510967a9c7a1a9c2ccd1957eb669a3"
           }
         ],
         "pendingSubmission": null,
-        "integrationMainSha": "eae561bcf9e5a6ff7c27349b9ca1ca5582270862",
+        "integrationMainSha": "dfcc910d6a510967a9c7a1a9c2ccd1957eb669a3",
         "integrationCi": {
-          "prRunId": 52902319716,
+          "prRunId": 53083776070,
           "prConclusion": "success",
-          "mainPushRunId": 52902374062,
+          "mainPushRunId": 53083820255,
           "mainPushConclusion": "success"
         },
-        "integrationBranch": "coordinator/integrate-2026-12-30-morning-v1"
+        "integrationBranch": "coordinator/integrate-2027-01-01-morning-v1"
       },
       "muse": {
         "label": "Muse · 뮤즈",
         "surveyId": "2027-01-01-morning",
         "checkedAt": null,
         "submittedAt": null,
-        "integratedAt": "2027-01-01T07:37:20+09:00",
-        "status": "already_integrated_on_main",
-        "integrationStatus": "기준 main에 이미 포함; 중복 append 없음",
+        "integratedAt": "2027-01-01T09:29:52+09:00",
+        "status": "integrated",
+        "integrationStatus": "already integrated on main; duplicate Muse append 0",
         "submissionCommit": "60a1ef4e78f483776cd3e16834b4babafcdfc4b2",
         "integrationCommit": "60a1ef4e78f483776cd3e16834b4babafcdfc4b2",
         "historyCounts": {
@@ -2706,7 +2870,7 @@
             "surveyId": "2027-01-01-morning",
             "checkedAt": null,
             "submittedAt": null,
-            "status": "already_integrated_on_main",
+            "status": "integrated",
             "submissionCommit": "60a1ef4e78f483776cd3e16834b4babafcdfc4b2",
             "integrationCommit": "60a1ef4e78f483776cd3e16834b4babafcdfc4b2",
             "historyCounts": {
@@ -2723,7 +2887,9 @@
               "sourceHistoryAppended": 1,
               "changeEventsAppended": 2
             },
-            "note": "2027-01-01 09:30 KST Muse report; commit is already an ancestor of current main. No Muse histories were recopied by the coordinator. Exact checkedAt/submittedAt were not asserted from the Git commit timestamp."
+            "note": "Muse 09:30 KST commit was already on PublicData main before coordinator PR #89. No duplicate copy was made.",
+            "integratedAt": "2027-01-01T09:29:52+09:00",
+            "integrationPr": null
           }
         ],
         "submissionCounts": {
@@ -2734,7 +2900,7 @@
         },
         "reuploadCommit": "1ce792c1ba11221be85735f61eb5b3f162841898",
         "reuploadCheckedAt": "2026-12-30T13:08:00+09:00",
-        "integrationPr": 84,
+        "integrationPr": null,
         "integrationMainSha": "eae561bcf9e5a6ff7c27349b9ca1ca5582270862"
       },
       "chatgpt": {
@@ -2742,12 +2908,12 @@
         "surveyId": "2027-01-01-morning",
         "checkedAt": "2027-01-01T12:39:50+09:00",
         "submittedAt": null,
-        "integratedAt": "2027-01-01T07:37:20+09:00",
-        "status": "coordinator_independent_reaudit_pr_pending",
+        "integratedAt": "2027-01-01T12:42:53+09:00",
+        "status": "report_only_coordinator_recovery_integrated",
         "integrationStatus": "coordinator PR #89; pending CI and merge",
         "submissionPr": null,
         "submissionPrStatus": "merged",
-        "integrationCommit": "eae561bcf9e5a6ff7c27349b9ca1ca5582270862",
+        "integrationCommit": "dfcc910d6a510967a9c7a1a9c2ccd1957eb669a3",
         "historyCounts": {
           "clinicVerifications": 63,
           "priceHistory": 38,
@@ -2766,7 +2932,7 @@
           "normalizedJsonFiles": 4,
           "reportFiles": 1
         },
-        "note": "Original scheduled GPT run completed but its report says F1–F4 incomplete and no new files/branch/commit/PR. Coordinator independently rechecked official Ikegawa Clinic and Lilly Japan sources and normalized the recoverable evidence; no synthetic source commit/PR was assigned.",
+        "note": "원 GPT 오전 실행은 F1–F4 불완료 및 원본 정규 파일/PR 미생성으로 기록. 총괄 독립 재검증 보충자료를 별도 namespace에 병합했으며, canonical clinic totals/lowest-cost ranking은 변경하지 않음.",
         "submissionHistory": [
           {
             "surveyId": "2026-12-29-0003-gpt-four-feature-refresh",
@@ -2882,7 +3048,7 @@
             "checkedAt": "2027-01-01T12:39:50+09:00",
             "submittedAt": null,
             "completedAt": "2027-01-01T11:58:18.798677+09:00",
-            "status": "coordinator_independent_reaudit_pr_pending",
+            "status": "report_only",
             "submissionStatus": "run_completed_report_received_original_F1_F4_incomplete",
             "sourceRun": {
               "automationId": "6b2dc17008c88191a4013fab16e05f70",
@@ -2904,9 +3070,38 @@
               "feasibilityMatrix": 3,
               "priceStageVerification": 3
             },
-            "note": "Original scheduled GPT run completed but its report says F1–F4 incomplete and no new files/branch/commit/PR. Coordinator independently rechecked official Ikegawa Clinic and Lilly Japan sources and normalized the recoverable evidence; no synthetic source commit/PR was assigned.",
+            "note": "원 GPT 오전 실행은 F1–F4 불완료 및 원본 정규 파일/PR 미생성으로 기록. 총괄 독립 재검증 보충자료를 별도 namespace에 병합했으며, canonical clinic totals/lowest-cost ranking은 변경하지 않음.",
             "integrationPr": 89,
-            "integrationStatus": "coordinator PR #89; pending CI and merge"
+            "integrationStatus": "coordinator PR #89; pending CI and merge",
+            "integratedAt": "2027-01-01T12:42:53+09:00",
+            "integrationCommit": "dfcc910d6a510967a9c7a1a9c2ccd1957eb669a3",
+            "coordinatorRecovery": {
+              "status": "independent_reaudit_integrated",
+              "recoveryType": "independent_reaudit",
+              "checkedAt": "2027-01-01T12:39:50+09:00",
+              "normalizedByCoordinator": true,
+              "normalizedDirectory": "research/4features-v1/chatgpt-normalized/supplement-2027-01-01-morning-recovery",
+              "sourceRun": {
+                "automationId": "6b2dc17008c88191a4013fab16e05f70",
+                "runId": "5275f3f8-9c70-8331-8327-f02bd76dba11",
+                "scheduledFor": "2027-01-01T11:59:00+09:00",
+                "startedAt": "2027-01-01T11:57:53.759946+09:00",
+                "completedAt": "2027-01-01T11:58:18.798677+09:00"
+              },
+              "originalSourceCommit": null,
+              "originalSourcePr": null,
+              "integrationPr": 89,
+              "integrationCommit": "dfcc910d6a510967a9c7a1a9c2ccd1957eb669a3",
+              "integratedAt": "2027-01-01T12:42:53+09:00",
+              "payloadFiles": 4,
+              "reportFiles": 1,
+              "recordCounts": {
+                "aiCrosscheck": 2,
+                "costCompleteness": 3,
+                "feasibilityMatrix": 3,
+                "priceStageVerification": 3
+              }
+            }
           }
         ],
         "submissionBranch": null,
@@ -2963,7 +3158,34 @@
           "priceStageVerification": 3
         },
         "submissionStatus": "run_completed_report_received_original_F1_F4_incomplete",
-        "recoveryType": "independent_reaudit"
+        "recoveryType": "independent_reaudit",
+        "coordinatorRecovery": {
+          "status": "independent_reaudit_integrated",
+          "recoveryType": "independent_reaudit",
+          "checkedAt": "2027-01-01T12:39:50+09:00",
+          "normalizedByCoordinator": true,
+          "normalizedDirectory": "research/4features-v1/chatgpt-normalized/supplement-2027-01-01-morning-recovery",
+          "sourceRun": {
+            "automationId": "6b2dc17008c88191a4013fab16e05f70",
+            "runId": "5275f3f8-9c70-8331-8327-f02bd76dba11",
+            "scheduledFor": "2027-01-01T11:59:00+09:00",
+            "startedAt": "2027-01-01T11:57:53.759946+09:00",
+            "completedAt": "2027-01-01T11:58:18.798677+09:00"
+          },
+          "originalSourceCommit": null,
+          "originalSourcePr": null,
+          "integrationPr": 89,
+          "integrationCommit": "dfcc910d6a510967a9c7a1a9c2ccd1957eb669a3",
+          "integratedAt": "2027-01-01T12:42:53+09:00",
+          "payloadFiles": 4,
+          "reportFiles": 1,
+          "recordCounts": {
+            "aiCrosscheck": 2,
+            "costCompleteness": 3,
+            "feasibilityMatrix": 3,
+            "priceStageVerification": 3
+          }
+        }
       }
     }
   },
