@@ -4,7 +4,7 @@
   "dataset": "JapanMounjaroPublicData",
   "repository": "taebong85/JapanMounjaroPublicData",
   "branch": "main",
-  "generatedAt": "2027-01-02T03:25:00+09:00",
+  "generatedAt": "2027-01-02T03:40:00+09:00",
   "chunkRule": {
     "maxBytes": 1048576,
     "strictLessThanMaxBytes": true,
@@ -2343,6 +2343,184 @@
         "prStatus": "merged",
         "integrationCommit": "14de2922315608d0ba19ed06bde464deef8ab3b9"
       }
+    ],
+    "latestV2Reconciliation": {
+      "checkedAt": "2027-01-02T03:40:00+09:00",
+      "surveyId": "v2-2027-01-02-round-01",
+      "roundId": "v2-2027-01-02-round-01",
+      "baseMainSha": "c7f1aed3185f53efd5e9cf07b58b7b7b4cb40ef9",
+      "status": "integrated_partial_research",
+      "prStatus": "merged",
+      "mainSha": "a3c9ba0b45b4bc08e4937e7ba6ea515e692f0005",
+      "sources": {
+        "muse": {
+          "pr": 99,
+          "branch": "muse/v2-first-run-20270102",
+          "commit": "4d7205dc88539e0bc9b3b90d62516e4ab7de7b91",
+          "checkedAt": "2027-01-02T02:49:00+09:00",
+          "submittedAt": "2027-01-02T03:03:55+09:00",
+          "status": "integrated",
+          "researchStatus": "partial",
+          "integrationCommit": "2e888d96b5c5e3f28b08976c801fa607e7723c3c",
+          "integrationPr": 99,
+          "prCi": {
+            "runId": 53177595457,
+            "conclusion": "success"
+          },
+          "note": "v2 최초 1회 제출. F1 10단위, F2 병원 3곳×A/B/C 9시나리오, F3 3경로, F4 5가격 관찰. F2/F3/F4는 미확인 교통·예약·최종가가 남아 partial. 확정 총비용/최저가로 승격하지 않음."
+        },
+        "chatgpt": {
+          "pr": 98,
+          "branch": "chatgpt/f2-bao-clinic-cost-audit-20270102",
+          "commit": "a85b358ec464e23acee2f725503817f1833c7371",
+          "checkedAt": "2027-01-02T02:56:32+09:00",
+          "submittedAt": "2027-01-02T03:00:38+09:00",
+          "status": "integrated",
+          "researchStatus": "partial",
+          "integrationCommit": "e58ae82063d5e138b353305c4866c4ed29acce87",
+          "integrationPr": 98,
+          "prCi": {
+            "status": "not_run_path_filter"
+          },
+          "mainPushCi": {
+            "runId": 53179054062,
+            "conclusion": "success"
+          },
+          "note": "GPT 독립 F2 부분 검증: BAO CLINIC 후쿠오카 A/B/C 3시나리오. A 7.5mg 12펜은 4펜 공식 단가 3배 산술환산, B/C는 7.5mg 초과 용량 미취급. 클리닉 비용 일부만 확인했고 여행 총비용은 미완성. F1/F3/F4는 이번 GPT 제출 범위 아님."
+        },
+        "pickle": {
+          "pr": 100,
+          "branch": "pickle/v2-round-2027-01-02-0250",
+          "commit": "ab9c0ac53fc5521234c9ff02473a379cd95789a4",
+          "checkedAt": "2027-01-02T03:05:00+09:00",
+          "submittedAt": "2027-01-02T03:05:00+09:00",
+          "status": "integrated",
+          "researchStatus": "partial",
+          "originalPrStatus": "closed_superseded",
+          "integrationPr": 101,
+          "integrationCommit": "aff51e540b28e2ac4cedec68c8c650c9348e17e1",
+          "prCi": {
+            "runId": 53178977222,
+            "conclusion": "success"
+          },
+          "mainPushCi": {
+            "runId": 53179054062,
+            "conclusion": "success"
+          },
+          "note": "v2 최초 1회 제출. F1 10단위, F2 3개 병원×A/B/C 9시나리오, F3 3경로, F4 5관측. F2는 필수 여행비용 미확인, F3 예약/귀국 연결 일부 partial, F4는 체크아웃 직전 관찰이며 최종 결제·actual expense 미수집. 원본 PR #100은 총괄 재기반 PR #101로 대체됨."
+        }
+      },
+      "adopted": {
+        "museSupplementFiles": 1,
+        "pickleF1": 10,
+        "pickleF2": 9,
+        "pickleF3": 3,
+        "pickleF4": 5,
+        "gptF2": 3,
+        "canonicalClinicTotalsChanged": false,
+        "confirmedTotalCostClinics": 0
+      },
+      "validation": {
+        "publicDataPrCi": "success",
+        "publicDataMainPushCi": {
+          "runId": 53179549445,
+          "conclusion": "success",
+          "commitSha": "a3c9ba0b45b4bc08e4937e7ba6ea515e692f0005"
+        },
+        "manifestReadback": "pending_after_this_metadata_commit",
+        "privacy": "no private identifiers/payment credentials added"
+      },
+      "note": "2027-01-02 v2 최초 1회: 세 팀 결과물 모두 partial 제출로 판정하고 각 namespace에 병합. Muse·GPT·Pickle 최신 제출시각/조사시각/통합시각과 누적 이력수를 teamSubmissions에 반영. F2 필수 여행비용 및 F3 실제 예약 등 미확인 사실은 확정값으로 승격하지 않음."
+    },
+    "v2ReconciliationHistory": [
+      {
+        "checkedAt": "2027-01-02T03:40:00+09:00",
+        "surveyId": "v2-2027-01-02-round-01",
+        "roundId": "v2-2027-01-02-round-01",
+        "baseMainSha": "c7f1aed3185f53efd5e9cf07b58b7b7b4cb40ef9",
+        "status": "integrated_partial_research",
+        "prStatus": "merged",
+        "mainSha": "a3c9ba0b45b4bc08e4937e7ba6ea515e692f0005",
+        "sources": {
+          "muse": {
+            "pr": 99,
+            "branch": "muse/v2-first-run-20270102",
+            "commit": "4d7205dc88539e0bc9b3b90d62516e4ab7de7b91",
+            "checkedAt": "2027-01-02T02:49:00+09:00",
+            "submittedAt": "2027-01-02T03:03:55+09:00",
+            "status": "integrated",
+            "researchStatus": "partial",
+            "integrationCommit": "2e888d96b5c5e3f28b08976c801fa607e7723c3c",
+            "integrationPr": 99,
+            "prCi": {
+              "runId": 53177595457,
+              "conclusion": "success"
+            },
+            "note": "v2 최초 1회 제출. F1 10단위, F2 병원 3곳×A/B/C 9시나리오, F3 3경로, F4 5가격 관찰. F2/F3/F4는 미확인 교통·예약·최종가가 남아 partial. 확정 총비용/최저가로 승격하지 않음."
+          },
+          "chatgpt": {
+            "pr": 98,
+            "branch": "chatgpt/f2-bao-clinic-cost-audit-20270102",
+            "commit": "a85b358ec464e23acee2f725503817f1833c7371",
+            "checkedAt": "2027-01-02T02:56:32+09:00",
+            "submittedAt": "2027-01-02T03:00:38+09:00",
+            "status": "integrated",
+            "researchStatus": "partial",
+            "integrationCommit": "e58ae82063d5e138b353305c4866c4ed29acce87",
+            "integrationPr": 98,
+            "prCi": {
+              "status": "not_run_path_filter"
+            },
+            "mainPushCi": {
+              "runId": 53179054062,
+              "conclusion": "success"
+            },
+            "note": "GPT 독립 F2 부분 검증: BAO CLINIC 후쿠오카 A/B/C 3시나리오. A 7.5mg 12펜은 4펜 공식 단가 3배 산술환산, B/C는 7.5mg 초과 용량 미취급. 클리닉 비용 일부만 확인했고 여행 총비용은 미완성. F1/F3/F4는 이번 GPT 제출 범위 아님."
+          },
+          "pickle": {
+            "pr": 100,
+            "branch": "pickle/v2-round-2027-01-02-0250",
+            "commit": "ab9c0ac53fc5521234c9ff02473a379cd95789a4",
+            "checkedAt": "2027-01-02T03:05:00+09:00",
+            "submittedAt": "2027-01-02T03:05:00+09:00",
+            "status": "integrated",
+            "researchStatus": "partial",
+            "originalPrStatus": "closed_superseded",
+            "integrationPr": 101,
+            "integrationCommit": "aff51e540b28e2ac4cedec68c8c650c9348e17e1",
+            "prCi": {
+              "runId": 53178977222,
+              "conclusion": "success"
+            },
+            "mainPushCi": {
+              "runId": 53179054062,
+              "conclusion": "success"
+            },
+            "note": "v2 최초 1회 제출. F1 10단위, F2 3개 병원×A/B/C 9시나리오, F3 3경로, F4 5관측. F2는 필수 여행비용 미확인, F3 예약/귀국 연결 일부 partial, F4는 체크아웃 직전 관찰이며 최종 결제·actual expense 미수집. 원본 PR #100은 총괄 재기반 PR #101로 대체됨."
+          }
+        },
+        "adopted": {
+          "museSupplementFiles": 1,
+          "pickleF1": 10,
+          "pickleF2": 9,
+          "pickleF3": 3,
+          "pickleF4": 5,
+          "gptF2": 3,
+          "canonicalClinicTotalsChanged": false,
+          "confirmedTotalCostClinics": 0
+        },
+        "validation": {
+          "publicDataPrCi": "success",
+          "publicDataMainPushCi": {
+            "runId": 53179549445,
+            "conclusion": "success",
+            "commitSha": "a3c9ba0b45b4bc08e4937e7ba6ea515e692f0005"
+          },
+          "manifestReadback": "pending_after_this_metadata_commit",
+          "privacy": "no private identifiers/payment credentials added"
+        },
+        "note": "2027-01-02 v2 최초 1회: 세 팀 결과물 모두 partial 제출로 판정하고 각 namespace에 병합. Muse·GPT·Pickle 최신 제출시각/조사시각/통합시각과 누적 이력수를 teamSubmissions에 반영. F2 필수 여행비용 및 F3 실제 예약 등 미확인 사실은 확정값으로 승격하지 않음."
+      }
     ]
   },
   "freshnessSummary": {
@@ -2633,22 +2811,22 @@
   },
   "teamSubmissions": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-02T00:56:55+09:00",
-    "description": "조사팀별 실제 확인 시각(checkedAt), 제출 시각(submittedAt), main 반영 시각(integratedAt)과 원본 누적 이력 건수. submissionCounts는 회차 보고 건수로 원본 이력과 중복 합산하지 않는다.",
+    "updatedAt": "2027-01-02T03:40:00+09:00",
+    "description": "조사팀별 actual checkedAt, 제출 시각, main 반영 시각, executionStatus/submissionStatus/researchStatus를 분리 기록. historyCounts는 현재 누적 원본 이력, submissionCounts는 해당 조사 회차 작업량.",
     "agents": {
       "pickle": {
         "label": "Pickle · 피클",
-        "surveyId": "2027-01-01-night",
-        "checkedAt": null,
-        "submittedAt": "2027-01-01T20:25:00+09:00",
+        "surveyId": "v2-2027-01-02-round-01",
+        "checkedAt": "2027-01-02T03:05:00+09:00",
+        "submittedAt": "2027-01-02T03:05:00+09:00",
         "status": "integrated",
-        "integrationStatus": "Coordinator PR #94 merged; PR CI and main-push CI success.",
-        "submissionBranch": "pickle/scheduled-2027-01-01-2000",
-        "submissionCommit": "cdf7b9a46bf594b6a431e27ddec200faa7a62bd8",
-        "submissionPr": 92,
+        "integrationStatus": "PublicData main 반영 완료 · 총괄 재기반 PR #101 병합. 조사 완성도는 partial이며 미확인 항목은 미확정 유지.",
+        "submissionBranch": "pickle/v2-round-2027-01-02-0250",
+        "submissionCommit": "ab9c0ac53fc5521234c9ff02473a379cd95789a4",
+        "submissionPr": 100,
         "submissionPrStatus": "closed_superseded",
         "historyCounts": {
-          "researchHistory": 471,
+          "researchHistory": 476,
           "priceHistory": 156,
           "sourceHistory": 331,
           "clinics": 193,
@@ -2657,21 +2835,23 @@
           "changeEvents": 285
         },
         "submissionCounts": {
-          "clinicRecordsUpdated": 11,
-          "routeRecordsUpdated": 3,
-          "flightDealRecordsUpdated": 11,
-          "travelScenariosUpdated": 12,
-          "travelPrepRecordsUpdated": 2,
-          "freshnessDomainsUpdated": 8,
-          "researchHistoryAppended": 8,
-          "priceHistoryAppended": 0,
-          "sourceHistoryAppended": 1,
-          "changeEventsAppended": 4
+          "f1Observations": 10,
+          "f2Scenarios": 9,
+          "f2CostComponents": 0,
+          "f3Routes": 3,
+          "f3Scenarios": 3,
+          "f4PriceStages": 5,
+          "clinicChecks": 10,
+          "priceChanges": 0,
+          "transportDeals": 0,
+          "travelScenarios": 3,
+          "researchHistoryAppended": 5,
+          "priceHistoryAppended": 0
         },
-        "note": "Pickle 2027-01-01 20:00 original PR #92 was superseded after coordinator PR #94 reapplied all 12 changed paths to latest main with three-way reconciliation. Original source branch/commit preserved. PR and main-push CI passed.",
-        "integrationPr": 94,
-        "integratedAt": "2027-01-02T00:52:10+09:00",
-        "integrationCommit": "f64d9b89419681a6ff2270304eab296b3cc3d814",
+        "note": "v2 최초 1회 제출. F1 10단위, F2 3개 병원×A/B/C 9시나리오, F3 3경로, F4 5관측. F2는 필수 여행비용 미확인, F3 예약/귀국 연결 일부 partial, F4는 체크아웃 직전 관찰이며 최종 결제·actual expense 미수집. 원본 PR #100은 총괄 재기반 PR #101로 대체됨.",
+        "integrationPr": 101,
+        "integratedAt": "2027-01-02T03:15:38+09:00",
+        "integrationCommit": "aff51e540b28e2ac4cedec68c8c650c9348e17e1",
         "submissionHistory": [
           {
             "surveyId": "2026-12-29-2000",
@@ -2866,10 +3046,61 @@
               "mainPushRunId": 53161638009,
               "mainPushConclusion": "success"
             }
+          },
+          {
+            "surveyId": "v2-2027-01-02-round-01",
+            "surveyDate": "2027-01-02",
+            "roundId": "v2-2027-01-02-round-01",
+            "checkedAt": "2027-01-02T03:05:00+09:00",
+            "submittedAt": "2027-01-02T03:05:00+09:00",
+            "integratedAt": "2027-01-02T03:15:38+09:00",
+            "executionStatus": "completed",
+            "submissionStatus": "submitted_partial_superseded_then_integrated",
+            "researchStatus": "partial",
+            "status": "integrated",
+            "submissionBranch": "pickle/v2-round-2027-01-02-0250",
+            "submissionCommit": "ab9c0ac53fc5521234c9ff02473a379cd95789a4",
+            "submissionPr": 100,
+            "submissionPrStatus": "closed_superseded",
+            "integrationPr": 101,
+            "integrationCommit": "aff51e540b28e2ac4cedec68c8c650c9348e17e1",
+            "integrationMainSha": "aff51e540b28e2ac4cedec68c8c650c9348e17e1",
+            "historyCounts": {
+              "researchHistory": 476,
+              "priceHistory": 156,
+              "sourceHistory": 331,
+              "clinics": 193,
+              "routes": 49,
+              "sources": 49,
+              "changeEvents": 285
+            },
+            "submissionCounts": {
+              "f1Observations": 10,
+              "f2Scenarios": 9,
+              "f2CostComponents": 0,
+              "f3Routes": 3,
+              "f3Scenarios": 3,
+              "f4PriceStages": 5,
+              "clinicChecks": 10,
+              "priceChanges": 0,
+              "transportDeals": 0,
+              "travelScenarios": 3,
+              "researchHistoryAppended": 5,
+              "priceHistoryAppended": 0
+            },
+            "note": "v2 최초 1회 제출. F1 10단위, F2 3개 병원×A/B/C 9시나리오, F3 3경로, F4 5관측. F2는 필수 여행비용 미확인, F3 예약/귀국 연결 일부 partial, F4는 체크아웃 직전 관찰이며 최종 결제·actual expense 미수집. 원본 PR #100은 총괄 재기반 PR #101로 대체됨.",
+            "nextTasks": [
+              "그날 클리닉 12.5mg 공식 가격 미게시 재확인",
+              "바바 10mg 이상 외국인 처방 안내 충돌 해소",
+              "바바 2027-03 예약 슬롯 오픈 여부 확인",
+              "F2 필수 이동·냉장·필수수수료 확인",
+              "F3 예약창·왕복 연결·늦은 체크인 확인",
+              "F4 가격 변동 추적"
+            ]
           }
         ],
         "pendingSubmission": null,
-        "integrationMainSha": "f64d9b89419681a6ff2270304eab296b3cc3d814",
+        "integrationMainSha": "aff51e540b28e2ac4cedec68c8c650c9348e17e1",
         "integrationCi": {
           "prRunId": 53161599750,
           "prConclusion": "success",
@@ -2880,20 +3111,25 @@
         "coordinatorBranch": "coordinator/recover-pickle-2027-01-01-2000",
         "coordinatorCommit": "9beaccdfc357e882087af1337dcfd24ac0bfa465",
         "latestAttempt": {
-          "surveyId": "2027-01-01-night",
-          "checkedAt": null,
-          "checkedAtWindow": {
-            "from": "2027-01-01T20:08:00+09:00",
-            "to": "2027-01-01T20:55:00+09:00"
-          },
-          "submittedAt": "2027-01-01T20:25:00+09:00",
+          "surveyId": "v2-2027-01-02-round-01",
+          "surveyDate": "2027-01-02",
+          "roundId": "v2-2027-01-02-round-01",
+          "checkedAt": "2027-01-02T03:05:00+09:00",
+          "submittedAt": "2027-01-02T03:05:00+09:00",
+          "integratedAt": "2027-01-02T03:15:38+09:00",
+          "executionStatus": "completed",
+          "submissionStatus": "submitted_partial_superseded_then_integrated",
+          "researchStatus": "partial",
           "status": "integrated",
-          "submissionBranch": "pickle/scheduled-2027-01-01-2000",
-          "submissionCommit": "cdf7b9a46bf594b6a431e27ddec200faa7a62bd8",
-          "submissionPr": 92,
+          "submissionBranch": "pickle/v2-round-2027-01-02-0250",
+          "submissionCommit": "ab9c0ac53fc5521234c9ff02473a379cd95789a4",
+          "submissionPr": 100,
           "submissionPrStatus": "closed_superseded",
+          "integrationPr": 101,
+          "integrationCommit": "aff51e540b28e2ac4cedec68c8c650c9348e17e1",
+          "integrationMainSha": "aff51e540b28e2ac4cedec68c8c650c9348e17e1",
           "historyCounts": {
-            "researchHistory": 471,
+            "researchHistory": 476,
             "priceHistory": 156,
             "sourceHistory": 331,
             "clinics": 193,
@@ -2902,53 +3138,60 @@
             "changeEvents": 285
           },
           "submissionCounts": {
-            "clinicRecordsUpdated": 11,
-            "routeRecordsUpdated": 3,
-            "flightDealRecordsUpdated": 11,
-            "travelScenariosUpdated": 12,
-            "travelPrepRecordsUpdated": 2,
-            "freshnessDomainsUpdated": 8,
-            "researchHistoryAppended": 8,
-            "priceHistoryAppended": 0,
-            "sourceHistoryAppended": 1,
-            "changeEventsAppended": 4
+            "f1Observations": 10,
+            "f2Scenarios": 9,
+            "f2CostComponents": 0,
+            "f3Routes": 3,
+            "f3Scenarios": 3,
+            "f4PriceStages": 5,
+            "clinicChecks": 10,
+            "priceChanges": 0,
+            "transportDeals": 0,
+            "travelScenarios": 3,
+            "researchHistoryAppended": 5,
+            "priceHistoryAppended": 0
           },
-          "coordinatorBranch": "coordinator/recover-pickle-2027-01-01-2000",
-          "coordinatorCommit": "9beaccdfc357e882087af1337dcfd24ac0bfa465",
-          "coordinatorBaseMainSha": "4b1cdfacb878d74d400fb7cdb4756f7fff5c3c0d",
-          "integrationPr": 94,
-          "integrationMainSha": "f64d9b89419681a6ff2270304eab296b3cc3d814",
-          "integratedAt": "2027-01-02T00:52:10+09:00",
-          "sourceRun": null,
-          "note": "Original Pickle PR #92 base was 229ee27; reconciled against newer main with three-way field merging. Existing history IDs retained, only RH-0470..0477, CE-012..015 and src-geunal... appended. Factual conflicts retained as unverified/conflicting; checkout not verified.",
-          "integrationCommit": "f64d9b89419681a6ff2270304eab296b3cc3d814",
+          "note": "v2 최초 1회 제출. F1 10단위, F2 3개 병원×A/B/C 9시나리오, F3 3경로, F4 5관측. F2는 필수 여행비용 미확인, F3 예약/귀국 연결 일부 partial, F4는 체크아웃 직전 관찰이며 최종 결제·actual expense 미수집. 원본 PR #100은 총괄 재기반 PR #101로 대체됨.",
+          "nextTasks": [
+            "그날 클리닉 12.5mg 공식 가격 미게시 재확인",
+            "바바 10mg 이상 외국인 처방 안내 충돌 해소",
+            "바바 2027-03 예약 슬롯 오픈 여부 확인",
+            "F2 필수 이동·냉장·필수수수료 확인",
+            "F3 예약창·왕복 연결·늦은 체크인 확인",
+            "F4 가격 변동 추적"
+          ],
+          "integrationStatus": "PublicData main 반영 완료 · 총괄 재기반 PR #101 병합. 조사 완성도는 partial이며 미확인 항목은 미확정 유지.",
           "integrationCi": {
-            "prRunId": 53161599750,
+            "prRunId": 53178977222,
             "prConclusion": "success",
-            "mainPushRunId": 53161638009,
+            "mainPushRunId": 53179054062,
             "mainPushConclusion": "success"
           }
-        }
+        },
+        "roundId": "v2-2027-01-02-round-01",
+        "researchStatus": "partial",
+        "executionStatus": "completed",
+        "submissionStatus": "submitted_partial_superseded_then_integrated"
       },
       "muse": {
         "label": "Muse · 뮤즈",
-        "surveyId": "2027-01-01-night",
-        "checkedAt": "2027-01-01T21:30:00+09:00",
-        "submittedAt": null,
-        "integratedAt": "2027-01-01T22:24:51+09:00",
+        "surveyId": "v2-2027-01-02-round-01",
+        "checkedAt": "2027-01-02T02:49:00+09:00",
+        "submittedAt": "2027-01-02T03:03:55+09:00",
+        "integratedAt": "2027-01-02T03:12:57+09:00",
         "status": "integrated",
-        "integrationStatus": "Source commit already on main ancestry; no duplicate copy. Main push CI 53144723221 success.",
-        "submissionCommit": "a7a1ed8004b1d712b49966fd20a8cb57e74d32f6",
-        "integrationCommit": "a7a1ed8004b1d712b49966fd20a8cb57e74d32f6",
+        "integrationStatus": "PublicData main 반영 완료 · Muse PR #99 병합. 조사 완성도는 partial이며 미확인 항목은 미확정 유지.",
+        "submissionCommit": "4d7205dc88539e0bc9b3b90d62516e4ab7de7b91",
+        "integrationCommit": "2e888d96b5c5e3f28b08976c801fa607e7723c3c",
         "historyCounts": {
-          "researchHistory": 507,
-          "priceHistory": 503,
-          "sourceHistory": 37,
+          "researchHistory": 522,
+          "priceHistory": 518,
+          "sourceHistory": 38,
           "clinics": 36,
           "routes": 21,
-          "changeEvents": 48
+          "changeEvents": 50
         },
-        "note": "Muse's Jan 1 21:30 KST source commit is directly on the main ancestry (parent 229ee27). Verified its diff: manifest plus Muse changeEvents, priceHistory part-02, researchHistory part-04, sourceHistory and legacy price mirror files. All new records checkedAt 21:30 KST. Data was already present; coordinator did not duplicate or reappend it. Exact submittedAt is not recorded, so remains null.",
+        "note": "v2 최초 1회 제출. F1 10단위, F2 병원 3곳×A/B/C 9시나리오, F3 3경로, F4 5가격 관찰. F2/F3/F4는 미확인 교통·예약·최종가가 남아 partial. 확정 총비용/최저가로 승격하지 않음.",
         "submissionHistory": [
           {
             "surveyId": "2026-12-29-2130",
@@ -3075,75 +3318,157 @@
               "mainPushConclusion": "success"
             },
             "note": "Muse's Jan 1 21:30 KST source commit is directly on the main ancestry (parent 229ee27). Verified its diff: manifest plus Muse changeEvents, priceHistory part-02, researchHistory part-04, sourceHistory and legacy price mirror files. All new records checkedAt 21:30 KST. Data was already present; coordinator did not duplicate or reappend it. Exact submittedAt is not recorded, so remains null."
+          },
+          {
+            "surveyId": "v2-2027-01-02-round-01",
+            "surveyDate": "2027-01-02",
+            "roundId": "v2-2027-01-02-round-01",
+            "checkedAt": "2027-01-02T02:49:00+09:00",
+            "submittedAt": "2027-01-02T03:03:55+09:00",
+            "integratedAt": "2027-01-02T03:12:57+09:00",
+            "executionStatus": "completed",
+            "submissionStatus": "submitted_and_integrated",
+            "researchStatus": "partial",
+            "status": "integrated",
+            "submissionBranch": "muse/v2-first-run-20270102",
+            "submissionCommit": "4d7205dc88539e0bc9b3b90d62516e4ab7de7b91",
+            "submissionPr": 99,
+            "submissionPrStatus": "merged",
+            "integrationPr": 99,
+            "integrationCommit": "2e888d96b5c5e3f28b08976c801fa607e7723c3c",
+            "integrationMainSha": "aff51e540b28e2ac4cedec68c8c650c9348e17e1",
+            "historyCounts": {
+              "researchHistory": 522,
+              "priceHistory": 518,
+              "sourceHistory": 38,
+              "clinics": 36,
+              "routes": 21,
+              "changeEvents": 50
+            },
+            "submissionCounts": {
+              "f1Observations": 10,
+              "f2Scenarios": 9,
+              "f2CostComponents": 0,
+              "f3Routes": 3,
+              "f3Scenarios": 3,
+              "f4PriceStages": 5,
+              "clinicPriceChanges": 0,
+              "scenarioPlans": 3,
+              "fxJpyKrw": 8.1658,
+              "researchHistoryAppended": 15,
+              "priceHistoryAppended": 15,
+              "sourceHistoryAppended": 1,
+              "changeEventsAppended": 2
+            },
+            "note": "v2 최초 1회 제출. F1 10단위, F2 병원 3곳×A/B/C 9시나리오, F3 3경로, F4 5가격 관찰. F2/F3/F4는 미확인 교통·예약·최종가가 남아 partial. 확정 총비용/최저가로 승격하지 않음.",
+            "nextTasks": [
+              "후쿠오카 왕복 운임 동일조건 재확인",
+              "슬림 나고야 귀국편 시간 확인",
+              "CKK/마루고토 receipt 및 영문서류 조건 확인",
+              "객실 냉장고 포함 1박 실제 예약가 확인",
+              "병원별 재고·의사 처방 가능 수량 확인"
+            ]
           }
         ],
         "submissionCounts": {
+          "f1Observations": 10,
+          "f2Scenarios": 9,
+          "f2CostComponents": 0,
+          "f3Routes": 3,
+          "f3Scenarios": 3,
+          "f4PriceStages": 5,
+          "clinicPriceChanges": 0,
+          "scenarioPlans": 3,
+          "fxJpyKrw": 8.1658,
           "researchHistoryAppended": 15,
           "priceHistoryAppended": 15,
           "sourceHistoryAppended": 1,
-          "changeEventsAppended": 2,
-          "clinicRecordsUpdated": 0,
-          "routesUpdated": 0
+          "changeEventsAppended": 2
         },
         "reuploadCommit": "1ce792c1ba11221be85735f61eb5b3f162841898",
         "reuploadCheckedAt": "2026-12-30T13:08:00+09:00",
-        "integrationPr": null,
-        "integrationMainSha": "b81e89b2307c241ae8b8359d0b45f926748ede67",
-        "submissionBranch": "main",
-        "submissionPr": null,
+        "integrationPr": 99,
+        "integrationMainSha": "aff51e540b28e2ac4cedec68c8c650c9348e17e1",
+        "submissionBranch": "muse/v2-first-run-20270102",
+        "submissionPr": 99,
         "integrationCi": {
           "mainPushRunId": 53144723221,
           "mainPushConclusion": "success"
         },
         "latestAttempt": {
-          "surveyId": "2027-01-01-night",
-          "checkedAt": "2027-01-01T21:30:00+09:00",
-          "submittedAt": null,
-          "commitTimestamp": "2027-01-01T22:24:51+09:00",
-          "integratedAt": "2027-01-01T22:24:51+09:00",
-          "coordinatorVerifiedAt": "2027-01-02T00:56:55+09:00",
+          "surveyId": "v2-2027-01-02-round-01",
+          "surveyDate": "2027-01-02",
+          "roundId": "v2-2027-01-02-round-01",
+          "checkedAt": "2027-01-02T02:49:00+09:00",
+          "submittedAt": "2027-01-02T03:03:55+09:00",
+          "integratedAt": "2027-01-02T03:12:57+09:00",
+          "executionStatus": "completed",
+          "submissionStatus": "submitted_and_integrated",
+          "researchStatus": "partial",
           "status": "integrated",
-          "submissionCommit": "a7a1ed8004b1d712b49966fd20a8cb57e74d32f6",
-          "submissionBranch": "main",
-          "submissionPr": null,
-          "integrationCommit": "a7a1ed8004b1d712b49966fd20a8cb57e74d32f6",
-          "integrationMainSha": "b81e89b2307c241ae8b8359d0b45f926748ede67",
-          "integrationPr": null,
-          "integrationMethod": "source_commit_already_on_main_ancestor",
+          "submissionBranch": "muse/v2-first-run-20270102",
+          "submissionCommit": "4d7205dc88539e0bc9b3b90d62516e4ab7de7b91",
+          "submissionPr": 99,
+          "submissionPrStatus": "merged",
+          "integrationPr": 99,
+          "integrationCommit": "2e888d96b5c5e3f28b08976c801fa607e7723c3c",
+          "integrationMainSha": "aff51e540b28e2ac4cedec68c8c650c9348e17e1",
           "historyCounts": {
-            "researchHistory": 507,
-            "priceHistory": 503,
-            "sourceHistory": 37,
+            "researchHistory": 522,
+            "priceHistory": 518,
+            "sourceHistory": 38,
             "clinics": 36,
             "routes": 21,
-            "changeEvents": 48
+            "changeEvents": 50
           },
           "submissionCounts": {
+            "f1Observations": 10,
+            "f2Scenarios": 9,
+            "f2CostComponents": 0,
+            "f3Routes": 3,
+            "f3Scenarios": 3,
+            "f4PriceStages": 5,
+            "clinicPriceChanges": 0,
+            "scenarioPlans": 3,
+            "fxJpyKrw": 8.1658,
             "researchHistoryAppended": 15,
             "priceHistoryAppended": 15,
             "sourceHistoryAppended": 1,
-            "changeEventsAppended": 2,
-            "clinicRecordsUpdated": 0,
-            "routesUpdated": 0
+            "changeEventsAppended": 2
           },
+          "note": "v2 최초 1회 제출. F1 10단위, F2 병원 3곳×A/B/C 9시나리오, F3 3경로, F4 5가격 관찰. F2/F3/F4는 미확인 교통·예약·최종가가 남아 partial. 확정 총비용/최저가로 승격하지 않음.",
+          "nextTasks": [
+            "후쿠오카 왕복 운임 동일조건 재확인",
+            "슬림 나고야 귀국편 시간 확인",
+            "CKK/마루고토 receipt 및 영문서류 조건 확인",
+            "객실 냉장고 포함 1박 실제 예약가 확인",
+            "병원별 재고·의사 처방 가능 수량 확인"
+          ],
+          "integrationStatus": "PublicData main 반영 완료 · Muse PR #99 병합. 조사 완성도는 partial이며 미확인 항목은 미확정 유지.",
           "integrationCi": {
-            "mainPushRunId": 53144723221,
+            "prRunId": 53177595457,
+            "prConclusion": "success",
+            "mainPushRunId": 53178712109,
             "mainPushConclusion": "success"
-          },
-          "note": "Muse's Jan 1 21:30 KST source commit is directly on the main ancestry (parent 229ee27). Verified its diff: manifest plus Muse changeEvents, priceHistory part-02, researchHistory part-04, sourceHistory and legacy price mirror files. All new records checkedAt 21:30 KST. Data was already present; coordinator did not duplicate or reappend it. Exact submittedAt is not recorded, so remains null."
-        }
+          }
+        },
+        "roundId": "v2-2027-01-02-round-01",
+        "researchStatus": "partial",
+        "executionStatus": "completed",
+        "submissionStatus": "submitted_and_integrated",
+        "submissionPrStatus": "merged"
       },
       "chatgpt": {
         "label": "GPT · 독립 조사",
-        "surveyId": "2027-01-01-night",
-        "checkedAt": "2027-01-02T00:40:00+09:00",
-        "submittedAt": null,
-        "integratedAt": "2027-01-02T00:44:41+09:00",
-        "status": "report_normalized_partial_integrated",
-        "integrationStatus": "Coordinator PR #93 merged; PR CI and PublicData main-push CI success. F2-F4 remain partial/unverified and no canonical price totals or rankings were promoted.",
-        "submissionPr": null,
-        "submissionPrStatus": "coordinator_recovery_pr_merged",
-        "integrationCommit": "4b1cdfacb878d74d400fb7cdb4756f7fff5c3c0d",
+        "surveyId": "v2-2027-01-02-round-01",
+        "checkedAt": "2027-01-02T02:56:32+09:00",
+        "submittedAt": "2027-01-02T03:00:38+09:00",
+        "integratedAt": "2027-01-02T03:15:22+09:00",
+        "status": "integrated",
+        "integrationStatus": "PublicData main 반영 완료 · GPT PR #98 병합. 조사 완성도는 partial이며 미확인 항목은 미확정 유지.",
+        "submissionPr": 98,
+        "submissionPrStatus": "merged",
+        "integrationCommit": "e58ae82063d5e138b353305c4866c4ed29acce87",
         "historyCounts": {
           "clinicVerifications": 63,
           "priceHistory": 38,
@@ -3154,14 +3479,16 @@
           "featureSupportSnapshots": 6
         },
         "submissionCounts": {
-          "f1Observations": 1,
+          "f1Observations": 0,
           "f2Scenarios": 3,
-          "f3Scenarios": 3,
-          "f4PriceStages": 3,
-          "normalizedJsonFiles": 4,
+          "f2CostComponents": 17,
+          "f3Routes": 0,
+          "f3Scenarios": 0,
+          "f4PriceStages": 0,
+          "normalizedJsonFiles": 2,
           "reportFiles": 1
         },
-        "note": "GPT original 2027-01-01 night run had a completed report but incomplete F2-F4. Coordinator normalized the report plus two official Lilly source checks into the GPT namespace via PR #93. No original source commit was invented; F2 totals, F3 actual booking/eligibility, and F4 checkout/final/actual evidence remain unverified.",
+        "note": "GPT 독립 F2 부분 검증: BAO CLINIC 후쿠오카 A/B/C 3시나리오. A 7.5mg 12펜은 4펜 공식 단가 3배 산술환산, B/C는 7.5mg 초과 용량 미취급. 클리닉 비용 일부만 확인했고 여행 총비용은 미완성. F1/F3/F4는 이번 GPT 제출 범위 아님.",
         "submissionHistory": [
           {
             "surveyId": "2026-12-29-0003-gpt-four-feature-refresh",
@@ -3380,12 +3707,60 @@
               "mainPushRunId": 53160741144,
               "mainPushConclusion": "success"
             }
+          },
+          {
+            "surveyId": "v2-2027-01-02-round-01",
+            "surveyDate": "2027-01-02",
+            "roundId": "v2-2027-01-02-round-01",
+            "checkedAt": "2027-01-02T02:56:32+09:00",
+            "submittedAt": "2027-01-02T03:00:38+09:00",
+            "integratedAt": "2027-01-02T03:15:22+09:00",
+            "executionStatus": "completed",
+            "submissionStatus": "submitted_and_integrated",
+            "researchStatus": "partial",
+            "status": "integrated",
+            "submissionBranch": "chatgpt/f2-bao-clinic-cost-audit-20270102",
+            "submissionCommit": "a85b358ec464e23acee2f725503817f1833c7371",
+            "submissionPr": 98,
+            "submissionPrStatus": "merged",
+            "integrationPr": 98,
+            "integrationCommit": "e58ae82063d5e138b353305c4866c4ed29acce87",
+            "integrationMainSha": "aff51e540b28e2ac4cedec68c8c650c9348e17e1",
+            "historyCounts": {
+              "clinicVerifications": 63,
+              "priceHistory": 38,
+              "researchHistory": 41,
+              "sourceHistory": 68,
+              "featureSupportClinics": 4,
+              "changeEvents": 15,
+              "featureSupportSnapshots": 6
+            },
+            "submissionCounts": {
+              "f1Observations": 0,
+              "f2Scenarios": 3,
+              "f2CostComponents": 17,
+              "f3Routes": 0,
+              "f3Scenarios": 0,
+              "f4PriceStages": 0,
+              "normalizedJsonFiles": 2,
+              "reportFiles": 1
+            },
+            "note": "GPT 독립 F2 부분 검증: BAO CLINIC 후쿠오카 A/B/C 3시나리오. A 7.5mg 12펜은 4펜 공식 단가 3배 산술환산, B/C는 7.5mg 초과 용량 미취급. 클리닉 비용 일부만 확인했고 여행 총비용은 미완성. F1/F3/F4는 이번 GPT 제출 범위 아님.",
+            "nextTasks": [
+              "BAO의 실제 12펜 처방 승인·재고·수령 슬롯 확인",
+              "왕복 항공·수하물·서울↔공항 교통 확인",
+              "후쿠오카 공항↔덴진 및 숙박 비용 확인",
+              "호텔 냉장 배송 수령 조건 확인"
+            ],
+            "reportStatus": "partial",
+            "normalizedByCoordinator": false,
+            "canonicalDataChanged": false
           }
         ],
-        "submissionBranch": null,
-        "submissionCommit": null,
-        "integrationPr": 93,
-        "integrationMainSha": "4b1cdfacb878d74d400fb7cdb4756f7fff5c3c0d",
+        "submissionBranch": "chatgpt/f2-bao-clinic-cost-audit-20270102",
+        "submissionCommit": "a85b358ec464e23acee2f725503817f1833c7371",
+        "integrationPr": 98,
+        "integrationMainSha": "aff51e540b28e2ac4cedec68c8c650c9348e17e1",
         "integrationCi": {
           "prRunId": 53160669809,
           "prConclusion": "success",
@@ -3401,52 +3776,56 @@
           "note": "사용자가 Pickle·Muse·GPT 모두 제출했다고 확인. manifest의 구버전 상태만으로 미제출 처리하지 않음. 임의 SHA/PR을 만들지 않고 원본 참조 연결 대기."
         },
         "latestAttempt": {
-          "surveyId": "2027-01-01-night",
-          "surveyDate": "2027-01-01",
-          "checkedAt": "2027-01-02T00:40:00+09:00",
-          "submittedAt": null,
-          "completedAt": "2027-01-01T23:57:47.739673+09:00",
-          "status": "report_normalized_partial_integrated",
-          "submissionStatus": "automation_run_completed_report_received_f1_evidence_f2_f4_incomplete",
-          "sourceRun": {
-            "automationId": "6b2dc17008c88191a4013fab16e05f70",
-            "runId": "ecb266aa-353c-832b-abe1-c528de62f648",
-            "scheduledFor": "2027-01-01T23:59:00+09:00",
-            "startedAt": "2027-01-01T23:57:17.188813+09:00",
-            "completedAt": "2027-01-01T23:57:47.739673+09:00"
-          },
-          "submissionBranch": null,
-          "submissionCommit": null,
-          "submissionPr": null,
-          "coordinatorBranch": "coordinator/recover-2027-01-01-night-gpt",
-          "coordinatorCommit": "f52e364448bd68aa01008e6e9498a044d726d2d0",
-          "normalizedByCoordinator": true,
-          "recoveryType": "coordinator_report_normalization",
-          "normalizedDirectory": "research/4features-v1/chatgpt-normalized/supplement-2027-01-01-night-recovery",
-          "recordCounts": {
-            "aiCrosscheck": 1,
-            "costCompleteness": 3,
-            "feasibilityMatrix": 3,
-            "priceStageVerification": 3
+          "surveyId": "v2-2027-01-02-round-01",
+          "surveyDate": "2027-01-02",
+          "roundId": "v2-2027-01-02-round-01",
+          "checkedAt": "2027-01-02T02:56:32+09:00",
+          "submittedAt": "2027-01-02T03:00:38+09:00",
+          "integratedAt": "2027-01-02T03:15:22+09:00",
+          "executionStatus": "completed",
+          "submissionStatus": "submitted_and_integrated",
+          "researchStatus": "partial",
+          "status": "integrated",
+          "submissionBranch": "chatgpt/f2-bao-clinic-cost-audit-20270102",
+          "submissionCommit": "a85b358ec464e23acee2f725503817f1833c7371",
+          "submissionPr": 98,
+          "submissionPrStatus": "merged",
+          "integrationPr": 98,
+          "integrationCommit": "e58ae82063d5e138b353305c4866c4ed29acce87",
+          "integrationMainSha": "aff51e540b28e2ac4cedec68c8c650c9348e17e1",
+          "historyCounts": {
+            "clinicVerifications": 63,
+            "priceHistory": 38,
+            "researchHistory": 41,
+            "sourceHistory": 68,
+            "featureSupportClinics": 4,
+            "changeEvents": 15,
+            "featureSupportSnapshots": 6
           },
           "submissionCounts": {
-            "f1Observations": 1,
+            "f1Observations": 0,
             "f2Scenarios": 3,
-            "f3Scenarios": 3,
-            "f4PriceStages": 3,
-            "normalizedJsonFiles": 4,
+            "f2CostComponents": 17,
+            "f3Routes": 0,
+            "f3Scenarios": 0,
+            "f4PriceStages": 0,
+            "normalizedJsonFiles": 2,
             "reportFiles": 1
           },
-          "note": "GPT run report was normalized into its own namespace. Manufacturer-label facts rechecked against official Lilly sources. F2 cost totals, F3 actual booking/eligibility, and F4 checkout/final/actual prices remain unverified; no canonical clinic totals or rankings changed.",
-          "integrationStatus": "Coordinator PR #93 merged; PR CI and PublicData main-push CI success. F2-F4 remain partial/unverified and no canonical price totals or rankings were promoted.",
-          "integrationPr": 93,
-          "integrationCommit": "4b1cdfacb878d74d400fb7cdb4756f7fff5c3c0d",
-          "integrationMainSha": "4b1cdfacb878d74d400fb7cdb4756f7fff5c3c0d",
-          "integratedAt": "2027-01-02T00:44:41+09:00",
+          "note": "GPT 독립 F2 부분 검증: BAO CLINIC 후쿠오카 A/B/C 3시나리오. A 7.5mg 12펜은 4펜 공식 단가 3배 산술환산, B/C는 7.5mg 초과 용량 미취급. 클리닉 비용 일부만 확인했고 여행 총비용은 미완성. F1/F3/F4는 이번 GPT 제출 범위 아님.",
+          "nextTasks": [
+            "BAO의 실제 12펜 처방 승인·재고·수령 슬롯 확인",
+            "왕복 항공·수하물·서울↔공항 교통 확인",
+            "후쿠오카 공항↔덴진 및 숙박 비용 확인",
+            "호텔 냉장 배송 수령 조건 확인"
+          ],
+          "reportStatus": "partial",
+          "normalizedByCoordinator": false,
+          "canonicalDataChanged": false,
+          "integrationStatus": "PublicData main 반영 완료 · GPT PR #98 병합. 조사 완성도는 partial이며 미확인 항목은 미확정 유지.",
           "integrationCi": {
-            "prRunId": 53160669809,
-            "prConclusion": "success",
-            "mainPushRunId": 53160741144,
+            "prConclusion": "not_run_path_filter",
+            "mainPushRunId": 53179054062,
             "mainPushConclusion": "success"
           }
         },
@@ -3466,7 +3845,7 @@
           "feasibilityMatrix": 3,
           "priceStageVerification": 3
         },
-        "submissionStatus": "run_completed_report_received_original_F1_F4_incomplete",
+        "submissionStatus": "submitted_and_integrated",
         "recoveryType": "coordinator_report_normalization",
         "coordinatorRecovery": {
           "status": "independent_reaudit_integrated",
@@ -3496,7 +3875,10 @@
           }
         },
         "coordinatorBranch": "coordinator/recover-2027-01-01-night-gpt",
-        "coordinatorCommit": "f52e364448bd68aa01008e6e9498a044d726d2d0"
+        "coordinatorCommit": "f52e364448bd68aa01008e6e9498a044d726d2d0",
+        "roundId": "v2-2027-01-02-round-01",
+        "researchStatus": "partial",
+        "executionStatus": "completed"
       }
     }
   },
