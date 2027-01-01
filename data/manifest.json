@@ -4,7 +4,7 @@
   "dataset": "JapanMounjaroPublicData",
   "repository": "taebong85/JapanMounjaroPublicData",
   "branch": "main",
-  "generatedAt": "2027-01-02T00:52:10+09:00",
+  "generatedAt": "2027-01-02T00:53:35+09:00",
   "chunkRule": {
     "maxBytes": 1048576,
     "strictLessThanMaxBytes": true,
@@ -2487,7 +2487,17 @@
     "originalSourcePr": null,
     "coordinatorBranch": "coordinator/recover-2027-01-01-night-gpt",
     "coordinatorCommit": "f52e364448bd68aa01008e6e9498a044d726d2d0",
-    "integrationStatus": "PR pending; no main integration or CI claim"
+    "integrationStatus": "report_normalized_partial_integrated",
+    "integrationPr": 93,
+    "integrationCommit": "4b1cdfacb878d74d400fb7cdb4756f7fff5c3c0d",
+    "integrationMainSha": "4b1cdfacb878d74d400fb7cdb4756f7fff5c3c0d",
+    "integratedAt": "2027-01-02T00:44:41+09:00",
+    "ci": {
+      "prRunId": 53160669809,
+      "prConclusion": "success",
+      "mainPushRunId": 53160741144,
+      "mainPushConclusion": "success"
+    }
   },
   "fourFeatures": {
     "aiObservations": {
@@ -2609,7 +2619,7 @@
   },
   "teamSubmissions": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-02T00:52:10+09:00",
+    "updatedAt": "2027-01-02T00:53:35+09:00",
     "description": "조사팀별 실제 확인 시각(checkedAt), 제출 시각(submittedAt), main 반영 시각(integratedAt)과 원본 누적 이력 건수. submissionCounts는 회차 보고 건수로 원본 이력과 중복 합산하지 않는다.",
     "agents": {
       "pickle": {
@@ -3032,12 +3042,12 @@
         "surveyId": "2027-01-01-night",
         "checkedAt": "2027-01-02T00:40:00+09:00",
         "submittedAt": null,
-        "integratedAt": "2027-01-01T12:42:53+09:00",
-        "status": "report_normalized_partial_pending_integration",
-        "integrationStatus": "Coordinator PR #89 merged with PR CI and main-push CI success; independent re-audit supplement integrated in GPT namespace (not promoted to canonical cost totals).",
+        "integratedAt": "2027-01-02T00:44:41+09:00",
+        "status": "report_normalized_partial_integrated",
+        "integrationStatus": "Coordinator PR #93 merged; PR CI and PublicData main-push CI success. F2-F4 remain partial/unverified and no canonical price totals or rankings were promoted.",
         "submissionPr": null,
-        "submissionPrStatus": "merged",
-        "integrationCommit": "dfcc910d6a510967a9c7a1a9c2ccd1957eb669a3",
+        "submissionPrStatus": "coordinator_recovery_pr_merged",
+        "integrationCommit": "4b1cdfacb878d74d400fb7cdb4756f7fff5c3c0d",
         "historyCounts": {
           "clinicVerifications": 63,
           "priceHistory": 38,
@@ -3055,7 +3065,7 @@
           "normalizedJsonFiles": 4,
           "reportFiles": 1
         },
-        "note": "GPT run report was normalized into its own namespace. Manufacturer-label facts rechecked against official Lilly sources. F2 cost totals, F3 actual booking/eligibility, and F4 checkout/final/actual prices remain unverified; no canonical clinic totals or rankings changed.",
+        "note": "GPT original 2027-01-01 night run had a completed report but incomplete F2-F4. Coordinator normalized the report plus two official Lilly source checks into the GPT namespace via PR #93. No original source commit was invented; F2 totals, F3 actual booking/eligibility, and F4 checkout/final/actual evidence remain unverified.",
         "submissionHistory": [
           {
             "surveyId": "2026-12-29-0003-gpt-four-feature-refresh",
@@ -3232,7 +3242,7 @@
             "checkedAt": "2027-01-02T00:40:00+09:00",
             "submittedAt": null,
             "completedAt": "2027-01-01T23:57:47.739673+09:00",
-            "status": "report_normalized_partial_pending_integration",
+            "status": "report_normalized_partial_integrated",
             "submissionStatus": "automation_run_completed_report_received_f1_evidence_f2_f4_incomplete",
             "sourceRun": {
               "automationId": "6b2dc17008c88191a4013fab16e05f70",
@@ -3263,17 +3273,27 @@
               "normalizedJsonFiles": 4,
               "reportFiles": 1
             },
-            "note": "GPT run report was normalized into its own namespace. Manufacturer-label facts rechecked against official Lilly sources. F2 cost totals, F3 actual booking/eligibility, and F4 checkout/final/actual prices remain unverified; no canonical clinic totals or rankings changed."
+            "note": "GPT run report was normalized into its own namespace. Manufacturer-label facts rechecked against official Lilly sources. F2 cost totals, F3 actual booking/eligibility, and F4 checkout/final/actual prices remain unverified; no canonical clinic totals or rankings changed.",
+            "integrationPr": 93,
+            "integrationCommit": "4b1cdfacb878d74d400fb7cdb4756f7fff5c3c0d",
+            "integrationMainSha": "4b1cdfacb878d74d400fb7cdb4756f7fff5c3c0d",
+            "integratedAt": "2027-01-02T00:44:41+09:00",
+            "integrationCi": {
+              "prRunId": 53160669809,
+              "prConclusion": "success",
+              "mainPushRunId": 53160741144,
+              "mainPushConclusion": "success"
+            }
           }
         ],
         "submissionBranch": null,
         "submissionCommit": null,
-        "integrationPr": 89,
-        "integrationMainSha": "eae561bcf9e5a6ff7c27349b9ca1ca5582270862",
+        "integrationPr": 93,
+        "integrationMainSha": "4b1cdfacb878d74d400fb7cdb4756f7fff5c3c0d",
         "integrationCi": {
-          "prRunId": 53083776070,
+          "prRunId": 53160669809,
           "prConclusion": "success",
-          "mainPushRunId": 53083820255,
+          "mainPushRunId": 53160741144,
           "mainPushConclusion": "success"
         },
         "latestUserConfirmedSubmission": {
@@ -3290,7 +3310,7 @@
           "checkedAt": "2027-01-02T00:40:00+09:00",
           "submittedAt": null,
           "completedAt": "2027-01-01T23:57:47.739673+09:00",
-          "status": "report_normalized_partial_pending_integration",
+          "status": "report_normalized_partial_integrated",
           "submissionStatus": "automation_run_completed_report_received_f1_evidence_f2_f4_incomplete",
           "sourceRun": {
             "automationId": "6b2dc17008c88191a4013fab16e05f70",
@@ -3321,7 +3341,18 @@
             "normalizedJsonFiles": 4,
             "reportFiles": 1
           },
-          "note": "GPT run report was normalized into its own namespace. Manufacturer-label facts rechecked against official Lilly sources. F2 cost totals, F3 actual booking/eligibility, and F4 checkout/final/actual prices remain unverified; no canonical clinic totals or rankings changed."
+          "note": "GPT run report was normalized into its own namespace. Manufacturer-label facts rechecked against official Lilly sources. F2 cost totals, F3 actual booking/eligibility, and F4 checkout/final/actual prices remain unverified; no canonical clinic totals or rankings changed.",
+          "integrationStatus": "Coordinator PR #93 merged; PR CI and PublicData main-push CI success. F2-F4 remain partial/unverified and no canonical price totals or rankings were promoted.",
+          "integrationPr": 93,
+          "integrationCommit": "4b1cdfacb878d74d400fb7cdb4756f7fff5c3c0d",
+          "integrationMainSha": "4b1cdfacb878d74d400fb7cdb4756f7fff5c3c0d",
+          "integratedAt": "2027-01-02T00:44:41+09:00",
+          "integrationCi": {
+            "prRunId": 53160669809,
+            "prConclusion": "success",
+            "mainPushRunId": 53160741144,
+            "mainPushConclusion": "success"
+          }
         },
         "sourceRun": {
           "automationId": "6b2dc17008c88191a4013fab16e05f70",
