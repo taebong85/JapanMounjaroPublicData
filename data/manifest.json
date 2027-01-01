@@ -4,7 +4,7 @@
   "dataset": "JapanMounjaroPublicData",
   "repository": "taebong85/JapanMounjaroPublicData",
   "branch": "main",
-  "generatedAt": "2027-01-01T12:45:04+09:00",
+  "generatedAt": "2027-01-01T21:31:22+09:00",
   "chunkRule": {
     "maxBytes": 1048576,
     "strictLessThanMaxBytes": true,
@@ -45,18 +45,18 @@
         "changeEvents": 281
       },
       "muse": {
-        "researchHistory": 492,
-        "priceHistory": 488,
-        "sourceHistory": 36,
+        "researchHistory": 507,
+        "priceHistory": 503,
+        "sourceHistory": 37,
         "clinics": 36,
         "routes": 21,
-        "changeEvents": 46
+        "changeEvents": 48
       },
       "topLevelMuseMirror": {
-        "researchHistory": 492,
-        "priceHistory": 488,
-        "sourceHistory": 36,
-        "changeEvents": 46
+        "researchHistory": 507,
+        "priceHistory": 503,
+        "sourceHistory": 37,
+        "changeEvents": 48
       },
       "chatgpt": {
         "clinicVerifications": 63,
@@ -107,7 +107,8 @@
         "data/prices/pickle-priceHistory/part-01.json"
       ],
       "muse": [
-        "data/prices/muse-priceHistory/part-01.json"
+        "data/prices/muse-priceHistory/part-01.json",
+        "data/prices/muse-priceHistory/part-02.json"
       ]
     },
     "pickleHistory": [
@@ -130,7 +131,8 @@
       "data/muse-history/changeEvents/part-01.json",
       "data/muse-history/researchHistory/part-02.json",
       "data/muse-history/researchHistory/part-03.json",
-      "data/muse-history/researchHistory/part-04.json"
+      "data/muse-history/researchHistory/part-04.json",
+      "data/muse-history/priceHistory/part-02.json"
     ],
     "archive": [
       "data/archive/chatgpt/part-01.json",
@@ -424,9 +426,9 @@
       "recordType": "array",
       "part": 1,
       "totalParts": 1,
-      "recordCount": 46,
-      "bytes": 32966,
-      "sha256": "2f62438f35d8281686f5bfc268a12d2fdf37be4a902e68a0961d0e91adaafb94",
+      "recordCount": 48,
+      "bytes": 34515,
+      "sha256": "00bd489ee72370133387217ab475e388e0f696016e3f93f1486c69d9f777a35d",
       "note": "Muse 전용 append-only changeEvents (v1.1 신설)."
     },
     {
@@ -460,10 +462,10 @@
       "sourcePath": "archive.muse.priceHistory",
       "recordType": "array",
       "part": 1,
-      "totalParts": 1,
+      "totalParts": 2,
       "recordCount": 488,
       "bytes": 1008824,
-      "sha256": "f8dfaf7255c1dba6ffb2fdf20fde068829bffa04b5616c8729b5f2000b8ce199",
+      "sha256": "1727275aa4c79aff56e9b64c3eebf24ce370c9257e4db40ea9f179716c45cda8",
       "mirrors": [
         {
           "sourcePath": "priceHistory"
@@ -509,9 +511,9 @@
       "recordType": "array",
       "part": 1,
       "totalParts": 1,
-      "recordCount": 36,
-      "bytes": 64085,
-      "sha256": "1b4987f23897dc9a1b4f5577fcaae9ef2a97fed993a63fbec5072d86d6aeed6f",
+      "recordCount": 37,
+      "bytes": 65826,
+      "sha256": "3dc267f46c1907c1436f1de1838fed6fc10be31077c0c2018404dfbb7d8e77aa",
       "mirrors": [
         {
           "sourcePath": "sourceHistory"
@@ -634,10 +636,10 @@
       "sourcePath": "priceHistory",
       "recordType": "array",
       "part": 1,
-      "totalParts": 1,
+      "totalParts": 2,
       "recordCount": 488,
       "bytes": 1008825,
-      "sha256": "cecfb4f4fedbe3bb5e7ad7a25a22e319d8ab1fc48cdd2959ffb72df14a58a769",
+      "sha256": "7f1b6544bcb88f5308e0f876e2912b770452dc364f65a4f01ea7e46c75065e9b",
       "mirrors": [
         {
           "sourcePath": "archive.muse.priceHistory",
@@ -896,14 +898,51 @@
       "recordType": "array",
       "part": 4,
       "totalParts": 4,
-      "recordCount": 57,
-      "bytes": 791403,
-      "sha256": "21ebed842f6ca6985af0b07233b245342cbe65f8c5e80fdbb3011ccff96a3401",
+      "recordCount": 72,
+      "bytes": 999420,
+      "sha256": "8847f71d17bafbc176e8c79b5b1c92ea69d3f612ef27cc7759572ad55dd22108",
       "note": "Muse researchHistory part-04 (1MiB split 2026-12-31 21:30)."
+    },
+    {
+      "path": "data/muse-history/priceHistory/part-02.json",
+      "collection": "muse.priceHistory",
+      "datasetId": "muse-history",
+      "sourcePath": "archive.muse.priceHistory",
+      "recordType": "array",
+      "part": 2,
+      "totalParts": 2,
+      "recordCount": 15,
+      "bytes": 79930,
+      "sha256": "d4b27574be8c2789b82b0ca1f4295d0be636602a8390680349c36c54c07f0fa8",
+      "mirrors": [
+        {
+          "sourcePath": "priceHistory"
+        }
+      ],
+      "note": "Muse priceHistory part-02 (1MiB split 2027-01-01 21:30)."
+    },
+    {
+      "path": "data/prices/muse-priceHistory/part-02.json",
+      "collection": "prices.muse.priceHistory",
+      "datasetId": "prices",
+      "sourcePath": "priceHistory",
+      "recordType": "array",
+      "part": 2,
+      "totalParts": 2,
+      "recordCount": 15,
+      "bytes": 79931,
+      "sha256": "eba098afa51bce2e04326d626314018c46c2747bfcc525f2ed6e82f3bffd3594",
+      "mirrors": [
+        {
+          "sourcePath": "archive.muse.priceHistory",
+          "canonicalSha256": "4f10609466c8f5bd890201c85db1e7c7e2d998d7c7837965ee4d4eb8b7a42137"
+        }
+      ],
+      "note": "Muse priceHistory part-02 (1MiB split 2027-01-01 21:30)."
     }
   ],
-  "fileCount": 60,
-  "totalBytes": 20429627,
+  "fileCount": 62,
+  "totalBytes": 20800795,
   "maxFileBytes": 1040641,
   "maxFilePath": "data/muse-history/researchHistory/part-01.json",
   "museRecheck": {
@@ -1417,10 +1456,10 @@
       "changeEvents": 281
     },
     "museHistoryCounts": {
-      "researchHistory": 492,
-      "priceHistory": 488,
-      "sourceHistory": 36,
-      "changeEvents": 46
+      "researchHistory": 507,
+      "priceHistory": 503,
+      "sourceHistory": 37,
+      "changeEvents": 48
     },
     "archiveCounts": {
       "pickleClinics": 193,
@@ -1550,7 +1589,7 @@
     },
     "latestCandidateCheckedAt": "2026-12-28T10:56:02+09:00"
   },
-  "reportedGeneratedAt": "2027-01-01T12:45:04+09:00",
+  "reportedGeneratedAt": "2027-01-01T21:31:22+09:00",
   "generatedAtPrecision": "second",
   "timestampPolicy": "When an exported clock time is later than the system-verified current time, preserve the originally reported value in reported* and retain only the verified calendar date. Exact times are asserted only when independently checked during this review.",
   "lastCorrection": {
