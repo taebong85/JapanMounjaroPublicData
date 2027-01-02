@@ -13,8 +13,8 @@
   "fileCount": 3,
   "payloadFileCount": 2,
   "recordCount": 3,
-  "payloadBytes": 19605,
-  "totalBytes": 21477,
+  "payloadBytes": 19594,
+  "totalBytes": 21466,
   "chunkRule": {"maxBytes":1048576,"strictLessThanMaxBytes":true,"encoding":"utf-8"},
   "recordCounts": {"costScenarios":3,"newClinics":0,"revalidatedClinics":1,"completedComparableTotals":0,"routeCostObservations":1},
   "files": [
