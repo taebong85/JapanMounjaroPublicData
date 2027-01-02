@@ -14,12 +14,12 @@
   "payloadFileCount": 2,
   "recordCount": 3,
   "payloadBytes": 18962,
-  "totalBytes": 20834,
+  "totalBytes": 20838,
   "chunkRule": {"maxBytes":1048576,"strictLessThanMaxBytes":true,"encoding":"utf-8"},
   "recordCounts": {"costScenarios":3,"newClinics":0,"revalidatedClinics":1,"completedComparableTotals":0,"routeCostObservations":1},
   "files": [
-    {"path":"cost-completeness.json","bytes":13073,"sha256":"74a705657e99639c59b443ac30c1c53ecb1014e2cccff58b256de5bab8f3c26d","recordCount":3,"jsonValid":true},
-    {"path":"report.md","bytes":5889,"sha256":"41aeb8906f9d4dca6f9932b9e78a6cbbb31fd24d5dea12cda10718c2aef8e8bd","recordCount":null}
+    {"path":"cost-completeness.json","bytes":13073,"sha256":"de931ff91e2ac663db4fa5015bba176999816c0a14a23fce0a2704aa6da96fc3","recordCount":3,"jsonValid":true},
+    {"path":"report.md","bytes":5889,"sha256":"02584d6b9490d2f2d787136acded58891c59fa086dacc038fc0d84de753af007","recordCount":null}
   ],
   "notes": [
     "manifest.json is the third file and is not self-listed in files[].",
