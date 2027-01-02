@@ -4,7 +4,7 @@
   "dataset": "JapanMounjaroPublicData",
   "repository": "taebong85/JapanMounjaroPublicData",
   "branch": "main",
-  "generatedAt": "2027-01-02T17:15:00+09:00",
+  "generatedAt": "2027-01-02T17:22:02+09:00",
   "chunkRule": {
     "maxBytes": 1048576,
     "strictLessThanMaxBytes": true,
@@ -2522,8 +2522,226 @@
           "privacy": "no private identifiers/payment credentials added"
         },
         "note": "2027-01-02 v2 최초 1회: 세 팀 결과물 모두 partial 제출로 판정하고 각 namespace에 병합. Muse·GPT·Pickle 최신 제출시각/조사시각/통합시각과 누적 이력수를 teamSubmissions에 반영. F2 필수 여행비용 및 F3 실제 예약 등 미확인 사실은 확정값으로 승격하지 않음."
+      },
+      {
+        "checkedAt": "2027-01-02T17:22:02+09:00",
+        "surveyId": "v2-2027-01-02-round-02",
+        "roundId": "v2-2027-01-02-round-02",
+        "baseMainSha": "aeec063e55834420f4be351885e7b26bd1203df8",
+        "status": "integrated_partial_research",
+        "prStatus": "merged",
+        "mainSha": "342c32a95c7c8fe8fb8ba85e6360572b3de3afc8",
+        "mergedAt": "2027-01-02T17:22:02+09:00",
+        "integrationPrs": {
+          "pickle": 104,
+          "muse": 107,
+          "chatgpt": 109
+        },
+        "integrationCommits": {
+          "pickle": "5cad77efafadd72ca095e1c7ca8318229e17aa8a",
+          "muse": "6781a0e22933e46bb05a22146a763f2b38a25519",
+          "chatgpt": "342c32a95c7c8fe8fb8ba85e6360572b3de3afc8"
+        },
+        "sources": {
+          "pickle": {
+            "pr": 104,
+            "branch": "pickle/v2-round-2027-01-02-0800",
+            "commit": "a019a87149473a778750acc0b39368954b48cf8e",
+            "checkedAt": null,
+            "checkedAtWindow": {
+              "from": "2027-01-02T08:04:00+09:00",
+              "to": "2027-01-02T08:18:00+09:00"
+            },
+            "submittedAt": "2027-01-02T08:18:00+09:00",
+            "status": "integrated",
+            "researchStatus": "partial",
+            "integrationPr": 104,
+            "integrationCommit": "5cad77efafadd72ca095e1c7ca8318229e17aa8a"
+          },
+          "muse": {
+            "pr": 106,
+            "branch": "muse/regular-20270102-0930",
+            "commit": "5ac47cb644e7a376c70ad6359344382db0a94b4a",
+            "checkedAt": "2027-01-02T09:27:00+09:00",
+            "submittedAt": "2027-01-02T12:27:41+09:00",
+            "status": "integrated",
+            "researchStatus": "partial",
+            "integrationPr": 107,
+            "integrationCommit": "6781a0e22933e46bb05a22146a763f2b38a25519",
+            "prCi": {
+              "runId": 53271315399,
+              "conclusion": "success"
+            },
+            "mainPushCi": {
+              "runId": 53271380175,
+              "conclusion": "success"
+            }
+          },
+          "chatgpt": {
+            "pr": 105,
+            "branch": "chatgpt/f2-bao-fukuoka-travel-costs-20270102-1203",
+            "commit": "c94e037de6780267709239ad22b68aa4a45b6b49",
+            "checkedAt": "2027-01-02T12:03:43+09:00",
+            "submittedAt": "2027-01-02T12:07:16+09:00",
+            "status": "integrated",
+            "researchStatus": "partial",
+            "integrationPr": 109,
+            "integrationCommit": "342c32a95c7c8fe8fb8ba85e6360572b3de3afc8",
+            "sourceRun": "gpt-automation-2027-01-02T12:03:43+09:00",
+            "prCi": {
+              "runId": 53271503029,
+              "conclusion": "success"
+            },
+            "mainPushCi": {
+              "runId": 53271651866,
+              "conclusion": "success"
+            }
+          }
+        },
+        "adopted": {
+          "pickleResearchHistoryAppended": 5,
+          "museResearchHistoryAppended": 15,
+          "musePriceHistoryAppended": 15,
+          "museSourceHistoryAppended": 1,
+          "museChangeEventsAppended": 2,
+          "gptSupplementFiles": 3,
+          "gptCostScenarios": 3,
+          "canonicalClinicTotalsChanged": false,
+          "confirmedTotalCostClinics": 0
+        },
+        "validation": {
+          "pr107Ci": {
+            "runId": 53271315399,
+            "conclusion": "success"
+          },
+          "mainAfterMuse": {
+            "runId": 53271380175,
+            "conclusion": "success",
+            "commitSha": "6781a0e22933e46bb05a22146a763f2b38a25519"
+          },
+          "pr109Ci": {
+            "runId": 53271503029,
+            "conclusion": "success"
+          },
+          "mainAfterGpt": {
+            "runId": 53271651866,
+            "conclusion": "success",
+            "commitSha": "342c32a95c7c8fe8fb8ba85e6360572b3de3afc8"
+          },
+          "manifestReadback": "verified",
+          "privacy": "sensitive keys checked in GPT supplement: 0"
+        }
       }
-    ]
+    ],
+    "latestV2Round02Reconciliation": {
+      "checkedAt": "2027-01-02T17:22:02+09:00",
+      "surveyId": "v2-2027-01-02-round-02",
+      "roundId": "v2-2027-01-02-round-02",
+      "baseMainSha": "aeec063e55834420f4be351885e7b26bd1203df8",
+      "status": "integrated_partial_research",
+      "prStatus": "merged",
+      "mainSha": "342c32a95c7c8fe8fb8ba85e6360572b3de3afc8",
+      "mergedAt": "2027-01-02T17:22:02+09:00",
+      "integrationPrs": {
+        "pickle": 104,
+        "muse": 107,
+        "chatgpt": 109
+      },
+      "integrationCommits": {
+        "pickle": "5cad77efafadd72ca095e1c7ca8318229e17aa8a",
+        "muse": "6781a0e22933e46bb05a22146a763f2b38a25519",
+        "chatgpt": "342c32a95c7c8fe8fb8ba85e6360572b3de3afc8"
+      },
+      "sources": {
+        "pickle": {
+          "pr": 104,
+          "branch": "pickle/v2-round-2027-01-02-0800",
+          "commit": "a019a87149473a778750acc0b39368954b48cf8e",
+          "checkedAt": null,
+          "checkedAtWindow": {
+            "from": "2027-01-02T08:04:00+09:00",
+            "to": "2027-01-02T08:18:00+09:00"
+          },
+          "submittedAt": "2027-01-02T08:18:00+09:00",
+          "status": "integrated",
+          "researchStatus": "partial",
+          "integrationPr": 104,
+          "integrationCommit": "5cad77efafadd72ca095e1c7ca8318229e17aa8a"
+        },
+        "muse": {
+          "pr": 106,
+          "branch": "muse/regular-20270102-0930",
+          "commit": "5ac47cb644e7a376c70ad6359344382db0a94b4a",
+          "checkedAt": "2027-01-02T09:27:00+09:00",
+          "submittedAt": "2027-01-02T12:27:41+09:00",
+          "status": "integrated",
+          "researchStatus": "partial",
+          "integrationPr": 107,
+          "integrationCommit": "6781a0e22933e46bb05a22146a763f2b38a25519",
+          "prCi": {
+            "runId": 53271315399,
+            "conclusion": "success"
+          },
+          "mainPushCi": {
+            "runId": 53271380175,
+            "conclusion": "success"
+          }
+        },
+        "chatgpt": {
+          "pr": 105,
+          "branch": "chatgpt/f2-bao-fukuoka-travel-costs-20270102-1203",
+          "commit": "c94e037de6780267709239ad22b68aa4a45b6b49",
+          "checkedAt": "2027-01-02T12:03:43+09:00",
+          "submittedAt": "2027-01-02T12:07:16+09:00",
+          "status": "integrated",
+          "researchStatus": "partial",
+          "integrationPr": 109,
+          "integrationCommit": "342c32a95c7c8fe8fb8ba85e6360572b3de3afc8",
+          "sourceRun": "gpt-automation-2027-01-02T12:03:43+09:00",
+          "prCi": {
+            "runId": 53271503029,
+            "conclusion": "success"
+          },
+          "mainPushCi": {
+            "runId": 53271651866,
+            "conclusion": "success"
+          }
+        }
+      },
+      "adopted": {
+        "pickleResearchHistoryAppended": 5,
+        "museResearchHistoryAppended": 15,
+        "musePriceHistoryAppended": 15,
+        "museSourceHistoryAppended": 1,
+        "museChangeEventsAppended": 2,
+        "gptSupplementFiles": 3,
+        "gptCostScenarios": 3,
+        "canonicalClinicTotalsChanged": false,
+        "confirmedTotalCostClinics": 0
+      },
+      "validation": {
+        "pr107Ci": {
+          "runId": 53271315399,
+          "conclusion": "success"
+        },
+        "mainAfterMuse": {
+          "runId": 53271380175,
+          "conclusion": "success",
+          "commitSha": "6781a0e22933e46bb05a22146a763f2b38a25519"
+        },
+        "pr109Ci": {
+          "runId": 53271503029,
+          "conclusion": "success"
+        },
+        "mainAfterGpt": {
+          "runId": 53271651866,
+          "conclusion": "success",
+          "commitSha": "342c32a95c7c8fe8fb8ba85e6360572b3de3afc8"
+        },
+        "manifestReadback": "verified",
+        "privacy": "sensitive keys checked in GPT supplement: 0"
+      }
+    }
   },
   "freshnessSummary": {
     "file": "data/freshness-summary/part-01.json",
@@ -2813,7 +3031,7 @@
   },
   "teamSubmissions": {
     "schemaVersion": 1,
-    "updatedAt": "2027-01-02T17:15:00+09:00",
+    "updatedAt": "2027-01-02T17:22:02+09:00",
     "description": "조사팀별 actual checkedAt, 제출 시각, main 반영 시각, executionStatus/submissionStatus/researchStatus를 분리 기록. historyCounts는 현재 누적 원본 이력, submissionCounts는 해당 조사 회차 작업량.",
     "agents": {
       "pickle": {
@@ -3205,18 +3423,18 @@
         "surveyId": "v2-2027-01-02-0930",
         "checkedAt": "2027-01-02T09:27:00+09:00",
         "submittedAt": "2027-01-02T12:27:41+09:00",
-        "integratedAt": "2027-01-02T03:12:57+09:00",
-        "status": "submitted",
-        "integrationStatus": "최신 main 기준 보충 PR #107 재정합. Pickle 기록 보존 및 manifest totals 수정 후 CI 검증 대기.",
+        "integratedAt": "2027-01-02T17:19:30+09:00",
+        "status": "integrated",
+        "integrationStatus": "PublicData main 반영 완료 · 총괄 PR #107 병합 및 PR/main CI SUCCESS. 조사 완성도 partial; 미확인 비용·예약 가능성은 확정값으로 승격하지 않음.",
         "submissionCommit": "5ac47cb644e7a376c70ad6359344382db0a94b4a",
-        "integrationCommit": "2e888d96b5c5e3f28b08976c801fa607e7723c3c",
+        "integrationCommit": "6781a0e22933e46bb05a22146a763f2b38a25519",
         "historyCounts": {
-          "researchHistory": 522,
-          "priceHistory": 518,
-          "sourceHistory": 38,
+          "researchHistory": 537,
+          "priceHistory": 533,
+          "sourceHistory": 39,
           "clinics": 36,
           "routes": 21,
-          "changeEvents": 50
+          "changeEvents": 52
         },
         "note": "v2 최초 1회 제출. F1 10단위, F2 병원 3곳×A/B/C 9시나리오, F3 3경로, F4 5가격 관찰. F2/F3/F4는 미확인 교통·예약·최종가가 남아 partial. 확정 총비용/최저가로 승격하지 않음.",
         "submissionHistory": [
@@ -3402,23 +3620,23 @@
             "checkedAt": "2027-01-02T09:27:00+09:00",
             "submittedAt": "2027-01-02T12:27:41+09:00",
             "executionStatus": "completed",
-            "submissionStatus": "submitted_partial_pending_integration",
+            "submissionStatus": "submitted_partial_then_integrated",
             "researchStatus": "partial",
-            "status": "submitted",
+            "status": "integrated",
             "submissionBranch": "muse/regular-20270102-0930",
             "submissionCommit": "5ac47cb644e7a376c70ad6359344382db0a94b4a",
             "submissionPr": 106,
-            "submissionPrStatus": "open_stale_base",
+            "submissionPrStatus": "closed_superseded_by_107",
             "coordinatorBranch": "integration/muse-2027-01-02-rebased-main-5cad77e",
             "coordinatorPr": 107,
             "coordinatorBaseMainSha": "5cad77efafadd72ca095e1c7ca8318229e17aa8a",
             "historyCounts": {
-              "researchHistory": 522,
-              "priceHistory": 518,
-              "sourceHistory": 38,
+              "researchHistory": 537,
+              "priceHistory": 533,
+              "sourceHistory": 39,
               "clinics": 36,
               "routes": 21,
-              "changeEvents": 50
+              "changeEvents": 52
             },
             "submissionCounts": {
               "f1Observations": 10,
@@ -3431,8 +3649,19 @@
               "sourceHistoryAppended": 1,
               "changeEventsAppended": 2
             },
-            "integrationStatus": "최신 main 기준 보충 PR #107 재정합. Pickle 기록 보존 및 manifest totals 수정 후 CI 검증 대기.",
-            "note": "Muse v2 정기조사 09:30 회차. 실제 checkedAt 09:27. 원본 PR #106은 이전 main 기준이며 총괄 보충 PR #107에서 Muse 전용 5개 데이터 파일과 조사 요약을 재적용. 조사 완성도 partial."
+            "integrationStatus": "PublicData main 반영 완료 · 총괄 PR #107 병합 및 PR/main CI SUCCESS. 조사 완성도 partial; 미확인 비용·예약 가능성은 확정값으로 승격하지 않음.",
+            "note": "Muse v2 2027-01-02 09:30 제출. 총괄 PR #107에서 Muse 전용 6개 payload 변경을 최신 main 기준 append-only 반영. Pickle round-02 기록·파일 SHA 유지. 원본 PR #106은 모든 payload 재적용 확인 후 superseded로 종료. 연구 완성도 partial.",
+            "roundId": "v2-2027-01-02-round-02",
+            "integratedAt": "2027-01-02T17:19:30+09:00",
+            "integrationPr": 107,
+            "integrationCommit": "6781a0e22933e46bb05a22146a763f2b38a25519",
+            "integrationMainSha": "6781a0e22933e46bb05a22146a763f2b38a25519",
+            "integrationCi": {
+              "prRunId": 53271315399,
+              "prConclusion": "success",
+              "mainPushRunId": 53271380175,
+              "mainPushConclusion": "success"
+            }
           }
         ],
         "submissionCounts": {
@@ -3449,11 +3678,13 @@
         "reuploadCommit": "1ce792c1ba11221be85735f61eb5b3f162841898",
         "reuploadCheckedAt": "2026-12-30T13:08:00+09:00",
         "integrationPr": 107,
-        "integrationMainSha": "aff51e540b28e2ac4cedec68c8c650c9348e17e1",
+        "integrationMainSha": "6781a0e22933e46bb05a22146a763f2b38a25519",
         "submissionBranch": "muse/regular-20270102-0930",
         "submissionPr": 106,
         "integrationCi": {
-          "mainPushRunId": 53144723221,
+          "prRunId": 53271315399,
+          "prConclusion": "success",
+          "mainPushRunId": 53271380175,
           "mainPushConclusion": "success"
         },
         "latestAttempt": {
@@ -3462,23 +3693,23 @@
           "checkedAt": "2027-01-02T09:27:00+09:00",
           "submittedAt": "2027-01-02T12:27:41+09:00",
           "executionStatus": "completed",
-          "submissionStatus": "submitted_partial_pending_integration",
+          "submissionStatus": "submitted_partial_then_integrated",
           "researchStatus": "partial",
-          "status": "submitted",
+          "status": "integrated",
           "submissionBranch": "muse/regular-20270102-0930",
           "submissionCommit": "5ac47cb644e7a376c70ad6359344382db0a94b4a",
           "submissionPr": 106,
-          "submissionPrStatus": "open_stale_base",
+          "submissionPrStatus": "closed_superseded_by_107",
           "coordinatorBranch": "integration/muse-2027-01-02-rebased-main-5cad77e",
           "coordinatorPr": 107,
           "coordinatorBaseMainSha": "5cad77efafadd72ca095e1c7ca8318229e17aa8a",
           "historyCounts": {
-            "researchHistory": 522,
-            "priceHistory": 518,
-            "sourceHistory": 38,
+            "researchHistory": 537,
+            "priceHistory": 533,
+            "sourceHistory": 39,
             "clinics": 36,
             "routes": 21,
-            "changeEvents": 50
+            "changeEvents": 52
           },
           "submissionCounts": {
             "f1Observations": 10,
@@ -3491,28 +3722,40 @@
             "sourceHistoryAppended": 1,
             "changeEventsAppended": 2
           },
-          "integrationStatus": "최신 main 기준 보충 PR #107 재정합. Pickle 기록 보존 및 manifest totals 수정 후 CI 검증 대기.",
-          "note": "Muse v2 정기조사 09:30 회차. 실제 checkedAt 09:27. 원본 PR #106은 이전 main 기준이며 총괄 보충 PR #107에서 Muse 전용 5개 데이터 파일과 조사 요약을 재적용. 조사 완성도 partial."
+          "integrationStatus": "PublicData main 반영 완료 · 총괄 PR #107 병합 및 PR/main CI SUCCESS. 조사 완성도 partial; 미확인 비용·예약 가능성은 확정값으로 승격하지 않음.",
+          "note": "Muse v2 2027-01-02 09:30 제출. 총괄 PR #107에서 Muse 전용 6개 payload 변경을 최신 main 기준 append-only 반영. Pickle round-02 기록·파일 SHA 유지. 원본 PR #106은 모든 payload 재적용 확인 후 superseded로 종료. 연구 완성도 partial.",
+          "roundId": "v2-2027-01-02-round-02",
+          "integratedAt": "2027-01-02T17:19:30+09:00",
+          "integrationPr": 107,
+          "integrationCommit": "6781a0e22933e46bb05a22146a763f2b38a25519",
+          "integrationMainSha": "6781a0e22933e46bb05a22146a763f2b38a25519",
+          "integrationCi": {
+            "prRunId": 53271315399,
+            "prConclusion": "success",
+            "mainPushRunId": 53271380175,
+            "mainPushConclusion": "success"
+          }
         },
         "roundId": "v2-2027-01-02-round-01",
         "researchStatus": "partial",
         "executionStatus": "completed",
-        "submissionStatus": "submitted_partial_pending_integration",
-        "submissionPrStatus": "open_stale_base",
+        "submissionStatus": "submitted_partial_then_integrated",
+        "submissionPrStatus": "closed_superseded_by_107",
         "coordinatorBranch": "integration/muse-2027-01-02-rebased-main-5cad77e",
-        "coordinatorBaseMainSha": "5cad77efafadd72ca095e1c7ca8318229e17aa8a"
+        "coordinatorBaseMainSha": "5cad77efafadd72ca095e1c7ca8318229e17aa8a",
+        "coordinatorPr": 107
       },
       "chatgpt": {
         "label": "GPT · 독립 조사",
         "surveyId": "GPT-F2-20270102-BAO-FUKUOKA-TRAVEL-COSTS",
         "checkedAt": "2027-01-02T12:03:43+09:00",
         "submittedAt": "2027-01-02T12:07:16+09:00",
-        "integratedAt": "2027-01-02T03:15:22+09:00",
-        "status": "submitted",
-        "integrationStatus": "최신 main 기준 총괄 보충 PR #109 생성. 수동 파일/JSON/개인정보 검증 완료; PublicData CI 대기.",
+        "integratedAt": "2027-01-02T17:22:02+09:00",
+        "status": "integrated",
+        "integrationStatus": "PublicData main 반영 완료 · 총괄 PR #109 병합 및 PR/main CI SUCCESS. 조사 완성도 partial; 미확인 비용·예약 가능성은 확정값으로 승격하지 않음.",
         "submissionPr": 105,
-        "submissionPrStatus": "open_stale_base",
-        "integrationCommit": "e58ae82063d5e138b353305c4866c4ed29acce87",
+        "submissionPrStatus": "closed_superseded_by_109",
+        "integrationCommit": "342c32a95c7c8fe8fb8ba85e6360572b3de3afc8",
         "historyCounts": {
           "clinicVerifications": 63,
           "priceHistory": 38,
@@ -3802,14 +4045,14 @@
             "checkedAt": "2027-01-02T12:03:43+09:00",
             "submittedAt": "2027-01-02T12:07:16+09:00",
             "executionStatus": "completed",
-            "submissionStatus": "submitted_partial_pending_integration",
+            "submissionStatus": "submitted_partial_then_integrated",
             "researchStatus": "partial",
-            "status": "submitted",
+            "status": "integrated",
             "sourceRun": "gpt-automation-2027-01-02T12:03:43+09:00",
             "submissionBranch": "chatgpt/f2-bao-fukuoka-travel-costs-20270102-1203",
             "submissionCommit": "c94e037de6780267709239ad22b68aa4a45b6b49",
             "submissionPr": 105,
-            "submissionPrStatus": "open_stale_base",
+            "submissionPrStatus": "closed_superseded_by_109",
             "coordinatorBranch": "integration/gpt-bao-2027-01-02-rebased-main-6781a0",
             "coordinatorPr": 109,
             "coordinatorBaseMainSha": "6781a0e22933e46bb05a22146a763f2b38a25519",
@@ -3828,17 +4071,33 @@
               "normalizedJsonFiles": 2,
               "reportFiles": 1
             },
-            "integrationStatus": "최신 main 기준 총괄 보충 PR #109 생성. 수동 파일/JSON/개인정보 검증 완료; PublicData CI 대기."
+            "integrationStatus": "PublicData main 반영 완료 · 총괄 PR #109 병합 및 PR/main CI SUCCESS. 조사 완성도 partial; 미확인 비용·예약 가능성은 확정값으로 승격하지 않음.",
+            "normalizedByCoordinator": true,
+            "normalizedDirectory": "research/4features-v1/chatgpt-normalized/supplement-2027-01-02-1203",
+            "recordCounts": {
+              "costCompleteness": 3
+            },
+            "note": "GPT 독립 F2 BAO CLINIC 후쿠오카 비용 보충. 원본 PR #105의 3개 파일을 최신 main 기준 PR #109로 재적용하고 SHA 일치 검증 후 병합. A totalCost null/partial, B/C unpriced, 최저가 순위 제외. 민감정보 0건.",
+            "integratedAt": "2027-01-02T17:22:02+09:00",
+            "integrationPr": 109,
+            "integrationCommit": "342c32a95c7c8fe8fb8ba85e6360572b3de3afc8",
+            "integrationMainSha": "342c32a95c7c8fe8fb8ba85e6360572b3de3afc8",
+            "integrationCi": {
+              "prRunId": 53271503029,
+              "prConclusion": "success",
+              "mainPushRunId": 53271651866,
+              "mainPushConclusion": "success"
+            }
           }
         ],
         "submissionBranch": "chatgpt/f2-bao-fukuoka-travel-costs-20270102-1203",
         "submissionCommit": "c94e037de6780267709239ad22b68aa4a45b6b49",
         "integrationPr": 109,
-        "integrationMainSha": "aff51e540b28e2ac4cedec68c8c650c9348e17e1",
+        "integrationMainSha": "342c32a95c7c8fe8fb8ba85e6360572b3de3afc8",
         "integrationCi": {
-          "prRunId": 53160669809,
+          "prRunId": 53271503029,
           "prConclusion": "success",
-          "mainPushRunId": 53160741144,
+          "mainPushRunId": 53271651866,
           "mainPushConclusion": "success"
         },
         "latestUserConfirmedSubmission": {
@@ -3855,14 +4114,14 @@
           "checkedAt": "2027-01-02T12:03:43+09:00",
           "submittedAt": "2027-01-02T12:07:16+09:00",
           "executionStatus": "completed",
-          "submissionStatus": "submitted_partial_pending_integration",
+          "submissionStatus": "submitted_partial_then_integrated",
           "researchStatus": "partial",
-          "status": "submitted",
+          "status": "integrated",
           "sourceRun": "gpt-automation-2027-01-02T12:03:43+09:00",
           "submissionBranch": "chatgpt/f2-bao-fukuoka-travel-costs-20270102-1203",
           "submissionCommit": "c94e037de6780267709239ad22b68aa4a45b6b49",
           "submissionPr": 105,
-          "submissionPrStatus": "open_stale_base",
+          "submissionPrStatus": "closed_superseded_by_109",
           "coordinatorBranch": "integration/gpt-bao-2027-01-02-rebased-main-6781a0",
           "coordinatorPr": 109,
           "coordinatorBaseMainSha": "6781a0e22933e46bb05a22146a763f2b38a25519",
@@ -3881,7 +4140,23 @@
             "normalizedJsonFiles": 2,
             "reportFiles": 1
           },
-          "integrationStatus": "최신 main 기준 총괄 보충 PR #109 생성. 수동 파일/JSON/개인정보 검증 완료; PublicData CI 대기."
+          "integrationStatus": "PublicData main 반영 완료 · 총괄 PR #109 병합 및 PR/main CI SUCCESS. 조사 완성도 partial; 미확인 비용·예약 가능성은 확정값으로 승격하지 않음.",
+          "normalizedByCoordinator": true,
+          "normalizedDirectory": "research/4features-v1/chatgpt-normalized/supplement-2027-01-02-1203",
+          "recordCounts": {
+            "costCompleteness": 3
+          },
+          "note": "GPT 독립 F2 BAO CLINIC 후쿠오카 비용 보충. 원본 PR #105의 3개 파일을 최신 main 기준 PR #109로 재적용하고 SHA 일치 검증 후 병합. A totalCost null/partial, B/C unpriced, 최저가 순위 제외. 민감정보 0건.",
+          "integratedAt": "2027-01-02T17:22:02+09:00",
+          "integrationPr": 109,
+          "integrationCommit": "342c32a95c7c8fe8fb8ba85e6360572b3de3afc8",
+          "integrationMainSha": "342c32a95c7c8fe8fb8ba85e6360572b3de3afc8",
+          "integrationCi": {
+            "prRunId": 53271503029,
+            "prConclusion": "success",
+            "mainPushRunId": 53271651866,
+            "mainPushConclusion": "success"
+          }
         },
         "sourceRun": "gpt-automation-2027-01-02T12:03:43+09:00",
         "normalizedByCoordinator": true,
@@ -3892,7 +4167,7 @@
           "feasibilityMatrix": 3,
           "priceStageVerification": 3
         },
-        "submissionStatus": "submitted_partial_pending_integration",
+        "submissionStatus": "submitted_partial_then_integrated",
         "recoveryType": "coordinator_report_normalization",
         "coordinatorRecovery": {
           "status": "independent_reaudit_integrated",
@@ -3926,7 +4201,8 @@
         "roundId": "v2-2027-01-02-round-01",
         "researchStatus": "partial",
         "executionStatus": "completed",
-        "coordinatorBaseMainSha": "6781a0e22933e46bb05a22146a763f2b38a25519"
+        "coordinatorBaseMainSha": "6781a0e22933e46bb05a22146a763f2b38a25519",
+        "coordinatorPr": 109
       }
     }
   },
