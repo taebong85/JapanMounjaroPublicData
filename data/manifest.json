@@ -590,9 +590,9 @@
       "recordType": "array",
       "part": 1,
       "totalParts": 1,
-      "recordCount": 476,
-      "bytes": 610990,
-      "sha256": "1feba2389428c351df2cdda18cbf9e1628f8f7db08520647c316b12214f08516"
+      "recordCount": 481,
+      "bytes": 624913,
+      "sha256": "7f426de16bbf98efdbbb1b67d4566b7925997cdb1ea22c24d7d4e739913cfa47"
     },
     {
       "path": "data/pickle-history/routes/part-01.json",
@@ -956,7 +956,7 @@
     }
   ],
   "fileCount": 63,
-  "totalBytes": 21248967,
+  "totalBytes": 21262890,
   "maxFileBytes": 1040641,
   "maxFilePath": "data/muse-history/researchHistory/part-01.json",
   "museRecheck": {
@@ -1481,7 +1481,7 @@
       "병원 약값 미확인": 102
     },
     "pickleHistoryCounts": {
-      "researchHistory": 471,
+      "researchHistory": 481,
       "priceHistory": 156,
       "sourceHistory": 331,
       "changeEvents": 285
@@ -3926,5 +3926,22 @@
     "researchHistoryAppended": 5,
     "researchHistoryRecordCountAfter": 476,
     "note": "v2 지침 첫 회차. append-only(기존 레코드 변경·삭제 0). clinics·transport-deals 등 v1 핵심 컬렉션은 이번 회차에서 수정하지 않음."
+  },
+  "v2RoundSubmissionRound02": {
+    "roundId": "v2-2027-01-02-round-02",
+    "submittedAt": "2027-01-02T08:18:00+09:00",
+    "sourceAgent": "pickle:v2-round-2027-01-02-0800",
+    "baseMainSha": "aeec063e55834420f4be351885e7b26bd1203df8",
+    "branch": "pickle/v2-round-2027-01-02-0800",
+    "researchDirectory": "research/4features-v1/pickle/v2-2027-01-02-round-02/",
+    "changedFiles": [
+      "research/4features-v1/pickle/manifest.json",
+      "research/4features-v1/pickle/v2-2027-01-02-round-02/* (신규 6개)",
+      "data/pickle-history/researchHistory/part-01.json",
+      "data/manifest.json"
+    ],
+    "researchHistoryAppended": 5,
+    "researchHistoryRecordCountAfter": 481,
+    "note": "v2 운영 개선 2회차. append-only(기존 레코드 변경·삭제 0). 1회차 v2RoundSubmission·teamSubmissions는 보존하고 2회차 제출 기록을 별도 키로 추가했다(총괄 대시보드 갱신 대상)."
   }
 }
