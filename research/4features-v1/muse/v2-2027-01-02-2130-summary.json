@@ -1,0 +1,39 @@
+{
+  "version": "ops-v2",
+  "surveyDate": "2027-01-02",
+  "checkedAt": "2027-01-02T21:29:00+09:00",
+  "baseMainSha": "c3f211256bcd4e1ff9f364e90c46bdeff2dc9f73",
+  "sourceAgent": "muse",
+  "run": "2027-01-02 21:30 regular",
+  "exchangeRateJpyKrw": 8.165,
+  "clinicPriceChange": 0,
+  "totalsUnchangedFromPreviousRun": true,
+  "workStatus": "partial",
+  "verificationResult": "single_source_except_slim_certificate_conflicting",
+  "caps": {
+    "F1": "<=10",
+    "F2": "3 clinics Baba/Lapis/MIL",
+    "F3": "3 routes Fukuoka/Osaka/Tsushima",
+    "F4": "<=5"
+  },
+  "freshCrawl": [
+    "lapis",
+    "slim",
+    "ckk",
+    "marugoto"
+  ],
+  "staleCrawl": {
+    "baba": "2026-12-27",
+    "mil": "2026-12-30"
+  },
+  "fares": "carry-forward unverified, totals partial",
+  "finalPrice": null,
+  "nextQueue": [
+    "Baba/MIL fresh official crawl",
+    "Fukuoka fare re-verify",
+    "Slim Nagoya return time",
+    "CKK/Marugoto receipt fields",
+    "lodging travel-date price",
+    "stock/prescribable quantity"
+  ]
+}
