@@ -143,17 +143,18 @@
           "notes": "Clinic pickup has no shipping fee, but exact pickup appointment and any additional transport are not established. Hotel delivery route has no separate clinic-to-hotel fare because it is a delivery service; hotel acceptance is unconfirmed."
         },
         {
+          {
           "costType": "hotel_one_night_lodging",
           "required": true,
-          "amount": null,
+          "amount": 13500,
           "currency": "JPY",
-          "status": "partial",
-          "sourceUrl": "https://www.jtb.co.jp/kokunai-hotel/htl/8115A77/?area=4013007&dateunspecified=1&multiarea=4013007&room=1&roomassign=m1&staynight=1&suggestkeyword=%E5%A4%A9%E7%A5%9E%E3%83%BB%E5%A4%A7%E5%90%8D&tycode=family_p",
+          "status": "single_source",
+          "sourceUrl": "https://www.booking.com/hotel/jp/mystays-fukuoka-tenjin.html?aid=2438770&checkin=2027-03-02&checkout=2027-03-03&no_rooms=1&group_adults=1&label=mcp_rid-d7f7ba2ed190fbaa&highlighted_blocks=25786211_394121240_2_2_0",
           "checkedAt": "2027-01-02T12:03:43+09:00",
-          "priceRange": {"minimum": 13960, "maximum": 29660, "currency": "JPY"},
-          "priceBasis": "JTB displayed 2027-03-02 date range for Hotel MyStays Fukuoka Tenjin; exact room, guest count, plan and bookability not confirmed",
-          "notes": "Range retained as a candidate only; not included in any total. Exact room/occupancy, tax inclusion, cancellation terms and live checkout availability remain unverified."
-        },
+          "priceBasis": "Booking.com live available rate for 1 adult, 1 room, 2027-03-02 to 2027-03-03; Standard Double Room - Non-Smoking, 15m2; JPY 13,500 total, VAT JPY 1,227 included, city tax excluded; free cancellation until 2027-02-01 23:59 JST; 10 rooms shown available at search",
+          "roomDetails": {"name":"Standard Double Room - Non-Smoking","sizeSqm":15,"occupancy":1,"availabilityCount":10,"vatIncluded":true,"cityTaxIncluded":false,"freeCancellationUntil":"2027-02-01T23:59:59+09:00"},
+          "notes": "Room rate is available at search time, not a completed booking. City tax remains payable separately at the property. The room includes a refrigerator, but exact 2-8C temperature and hotel front-desk acceptance of refrigerated medication are not confirmed."
+        }
         {
           "costType": "hotel_refrigerated_delivery",
           "required": false,
@@ -182,7 +183,8 @@
         "localSubwayJPY": 520,
         "clinicMedicineDerivedJPY": 98400,
         "hotelDeliveryJPY": 2200,
-        "lodgingCandidateRangeJPY": [13960, 29660]
+        "lodgingAvailableRateJPY": 13500,
+        "lodgingCityTaxExcluded": true
       },
       "optionalCostItems": [
         {
@@ -199,7 +201,7 @@
       "totalCost": null,
       "status": "partial",
       "lowestCostRankEligible": false,
-      "notes": "No complete trip total: Seoul home-to-airport cost, exact lodging checkout, airfare final charges/baggage and pickup/hotel acceptance remain unverified. A 0-night assumption is not appropriate for this selected itinerary because arrival is 19:35 local time on 2027-03-02 and the return flight departs 11:30 on 2027-03-03."
+      "notes": "No complete trip total: Seoul home-to-airport cost, airfare final charges/baggage, city tax and pickup/hotel acceptance remain unverified. A 0-night assumption is not appropriate for this selected itinerary because arrival is 19:35 local time on 2027-03-02 and the return flight departs 11:30 on 2027-03-03."
     },
     {
       "id": "GPT-20270102-F2-BAO-B-TRAVEL",
