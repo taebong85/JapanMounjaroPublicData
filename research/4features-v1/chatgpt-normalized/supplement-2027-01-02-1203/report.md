@@ -27,12 +27,12 @@
 | 영문 처방 증명서 | 포함 | BAO 공식 가격에 포함; 별도 비용 ¥0 |
 | 클리닉 결제 수수료 | ¥0 | BAO 공식 no payment fee 확인 |
 | 호텔 냉장배송 | ¥2,200 | BAO 공식 고정요금 재확인; 호텔 프런트 수령 동의 필요, 클리닉 픽업과 택일 |
-| 덴진 1박 숙박 후보 | ¥13,960–¥29,660 | JTB 표시 범위, 객실/인원/실예약가 미확인 |
+| 덴진 1박 숙박 | ¥13,500 | Booking.com 실시간 가능 객실: 1인·1실·스탠다드 더블 금연 15㎡, VAT 포함·도시세 별도, 10실 표시 |
 | 선택 냉장 아이스팩 | ¥400 | BAO 공식 선택 추가품; 기본 필수 합계 제외 |
 | 서울 자택↔인천공항 | 미확인 | 자택 출발 정류장 기준 경로·요금 미검증 |
 | 항공 필수 세금·수하물 추가비 | 미확인 | 체크아웃 미검증 |
 
-환산 가능한 서로 다른 통화의 항목을 합쳐 확정 총액으로 만들지 않았다. A의 여행 총액은 `null`, B/C는 BAO가 7.5mg 초과 용량을 취급하지 않는다는 기존 공식 근거 때문에 `unpriced` 유지.
+환산 가능한 서로 다른 통화의 항목을 합쳐 확정 총액으로 만들지 않았다. A의 여행 총액은 `null`, B/C는 BAO가 7.5mg 초과 용량을 취급하지 않는다는 기존 공식 근거 때문에 `unpriced` 유지. Booking.com에서 1인 1실 비흡연 더블룸 ¥13,500(부가세 ¥1,227 포함, 도시세 별도)을 확인했으나 예약은 실행하지 않았다.
 
 ## 실행성 및 반대검증
 
@@ -45,7 +45,7 @@
 1. BAO CLINIC 공식 영문 진료·수령·가격 안내(최종 업데이트 2026-12-25): https://bao-clinic.com/mounjaro-lp/en/
 2. BAO CLINIC 공식 한국어 가격·수령 안내: https://bao-clinic.com/mounjaro-lp/ko/
 3. 후쿠오카시 지하철 공식 운임표: https://subway.city.fukuoka.lg.jp/fare/futuken/?lan=en
-4. JTB 호텔 마이스테이즈 후쿠오카 덴진 날짜별 요금표: https://www.jtb.co.jp/kokunai-hotel/htl/8115A77/?area=4013007&dateunspecified=1&multiarea=4013007&room=1&roomassign=m1&staynight=1&suggestkeyword=%E5%A4%A9%E7%A5%9E%E3%83%BB%E5%A4%A7%E5%90%8D&tycode=family_p
+4. Booking.com 호텔 마이스테이즈 후쿠오카 덴진 2027-03-02~03-03, 1인 1실 실제 객실 요금: https://www.booking.com/hotel/jp/mystays-fukuoka-tenjin.html?aid=2438770&checkin=2027-03-02&checkout=2027-03-03&no_rooms=1&group_adults=1&label=mcp_rid-d7f7ba2ed190fbaa&highlighted_blocks=25786211_394121240_2_2_0
 5. 일본 후생노동성 2026-12-08 장관 회견: https://www.mhlw.go.jp/stf/kaiken/daijin/0000194708_01002.html
 6. Trip.com 실시간 왕복 검색(1인, 2027-03-02~03): https://kr.trip.com/flights/showfarefirst?dcity=SEL&acity=FUK&ddate=2027-03-02&class=Y&triptype=RT&quantity=1&childqty=0&babyqty=0&topflightno=ZE649%2CZE646&rdate=2027-03-03&sort=price&locale=ko-KR&curr=KRW&from=chatgpt&allianceid=8006699&sid=302809151&ouid=v1%2FpLEeWEwIAjgDgIhtle4pH7s1wxH0LjX9B4Tbro32SKTYYFZwtbEgYz
 
