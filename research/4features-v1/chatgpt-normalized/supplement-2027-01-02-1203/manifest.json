@@ -13,12 +13,12 @@
   "fileCount": 3,
   "payloadFileCount": 2,
   "recordCount": 3,
-  "payloadBytes": 14414,
-  "totalBytes": 16216,
+  "payloadBytes": 14389,
+  "totalBytes": 16001,
   "chunkRule": {"maxBytes":1048576,"strictLessThanMaxBytes":true,"encoding":"utf-8"},
   "recordCounts": {"costScenarios":3,"newClinics":0,"revalidatedClinics":1,"completedComparableTotals":0,"routeCostObservations":1},
   "files": [
-    {"path":"cost-completeness.json","bytes":9644,"sha256":"7b0b43e39f00c5b4756d7f78eff300443ad618f08aba92f80001f35a2cd9c45d","recordCount":3,"jsonValid":true},
+    {"path":"cost-completeness.json","bytes":9619,"sha256":"85f046ed1960bc0194859e7491a30c81a363b10b4ba3ececfaf45c7858478c03","recordCount":3,"jsonValid":true},
     {"path":"report.md","bytes":4770,"sha256":"a9b4a5f6fb5f37a8cf7971840947798251d8bc1b0cb4e59abca9b9e106fd286b","recordCount":null}
   ],
   "notes": [
