@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.2.0",
+  "kind": "gpt-research-submission-manifest",
+  "dataset": "JapanMounjaroPublicData",
+  "task": "GPT-F2-20270102-BAO-FUKUOKA-TRAVEL-COSTS",
+  "namespace": "chatgpt",
+  "sourceAgent": "chatgpt",
+  "surveyDate": "2027-01-02",
+  "checkedAt": "2027-01-02T12:03:43+09:00",
+  "baseMainSha": "aeec063e55834420f4be351885e7b26bd1203df8",
+  "workState": "partial",
+  "workUnit": {"feature":"F2","clinicCount":1,"scenarios":["A","B","C"],"routeCount":1},
+  "fileCount": 3,
+  "payloadFileCount": 2,
+  "recordCount": 3,
+  "payloadBytes": 20471,
+  "totalBytes": 22347,
+  "chunkRule": {"maxBytes":1048576,"strictLessThanMaxBytes":true,"encoding":"utf-8"},
+  "recordCounts": {"costScenarios":3,"newClinics":0,"revalidatedClinics":1,"completedComparableTotals":0,"routeCostObservations":1},
+  "files": [
+    {"path":"cost-completeness.json","bytes":14105,"sha256":"509aacb2d2c026fd6e36d4b388d7a963402cd559597a4cbd393fc6274cbd258d","recordCount":3,"jsonValid":true},
+    {"path":"report.md","bytes":6366,"sha256":"68cd922f2ca203ea33e6e9ba7159faf1fba81cefa6754cf3f587dd97062a97ea","recordCount":null}
+  ],
+  "notes": [
+    "manifest.json is the third file and is not self-listed in files[].",
+    "The flight amount is a live displayed Trip.com fare, not a verified final checkout amount.",
+    "The lodging price is a date-specific candidate range, not confirmed bookability.",
+    "No totalCost is complete; no A/B/C scenario is eligible for confirmed lowest-cost ranking.",
+    "Hotel refrigerated delivery and clinic pickup are mutually exclusive alternatives, not additive costs.",
+    "The BAO official page was rechecked this run; current 7.5mg price, zero consultation fee, certificate inclusion and delivery policy are recorded.",
+    "Only GPT-owned supplement files are included; no Pickle/Muse namespace, canonical data, main, app or APK changes."
+  ]
+}
