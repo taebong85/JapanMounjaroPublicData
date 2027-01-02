@@ -13,13 +13,13 @@
   "fileCount": 3,
   "payloadFileCount": 2,
   "recordCount": 3,
-  "payloadBytes": 16448,
-  "totalBytes": 18284,
+  "payloadBytes": 18962,
+  "totalBytes": 20834,
   "chunkRule": {"maxBytes":1048576,"strictLessThanMaxBytes":true,"encoding":"utf-8"},
   "recordCounts": {"costScenarios":3,"newClinics":0,"revalidatedClinics":1,"completedComparableTotals":0,"routeCostObservations":1},
   "files": [
-    {"path":"cost-completeness.json","bytes":10991,"sha256":"c1695fc58a38a815159086000b32835a07cae86cd0342e60e3555bfcccd8e33b","recordCount":3,"jsonValid":true},
-    {"path":"report.md","bytes":5457,"sha256":"9faa5915162212038fe169a096683ffd0ad70263584355fa98d642393ba9ced7","recordCount":null}
+    {"path":"cost-completeness.json","bytes":13073,"sha256":"74a705657e99639c59b443ac30c1c53ecb1014e2cccff58b256de5bab8f3c26d","recordCount":3,"jsonValid":true},
+    {"path":"report.md","bytes":5889,"sha256":"41aeb8906f9d4dca6f9932b9e78a6cbbb31fd24d5dea12cda10718c2aef8e8bd","recordCount":null}
   ],
   "notes": [
     "manifest.json is the third file and is not self-listed in files[].",
@@ -27,7 +27,7 @@
     "The lodging price is a date-specific candidate range, not confirmed bookability.",
     "No totalCost is complete; no A/B/C scenario is eligible for confirmed lowest-cost ranking.",
     "Hotel refrigerated delivery and clinic pickup are mutually exclusive alternatives, not additive costs.",
-    "The BAO official page was rechecked this run; 7.5mg 4-pen price and delivery policy are current observations.",
+    "The BAO official page was rechecked this run; current 7.5mg price, zero consultation fee, certificate inclusion and delivery policy are recorded.",
     "Only GPT-owned supplement files are included; no Pickle/Muse namespace, canonical data, main, app or APK changes."
   ]
 }
