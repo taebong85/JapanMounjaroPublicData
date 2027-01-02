@@ -41,7 +41,10 @@
       "durationMonths": 3,
       "medicineAmount": 98400,
       "medicineCurrency": "JPY",
-      "medicinePriceBasis": "derived_arithmetic_3x_official_4pen_price; carried forward from GPT PR #98, not rechecked in this run",
+      "medicinePriceBasis": "derived_arithmetic_3x_official_4pen_price; BAO official English page rechecked this run; no official 12-pen package",
+      "medicineSourceUrl": "https://bao-clinic.com/mounjaro-lp/en/",
+      "medicineEvidenceTier": "official_primary",
+      "medicineCheckedAt": "2027-01-02T12:03:43+09:00",
       "costItems": [
         {
           "costType": "international_round_trip_flight",
@@ -106,9 +109,10 @@
           "currency": "JPY",
           "status": "single_source",
           "sourceUrl": "https://bao-clinic.com/mounjaro-lp/ko/",
-          "checkedAt": "2027-01-02T02:56:32+09:00",
-          "priceBasis": "carried forward from GPT PR #98; official fixed refrigerated delivery price, not rechecked in this run",
-          "notes": "Alternative to clinic pickup, not additive to it. Delivery timing is stated as 1-2 business days after payment; exact arrival date and hotel front-desk acceptance are not confirmed."
+          "checkedAt": "2027-01-02T12:03:43+09:00",
+          "evidenceTier": "official_primary",
+          "priceBasis": "BAO official English page rechecked this run; flat refrigerated delivery fee JPY 2,200 anywhere in Japan",
+          "notes": "Alternative to clinic pickup, not additive to it. The clinic recommends booking at least one week before desired receipt; shipment is within 1-2 business days after payment. Delivery is to hotel front desk only; the hotel must agree in advance and delivery date must be after check-in. Exact delivery time is not guaranteed."
         },
         {
           "costType": "taxes_fuel_port_baggage_payment_fees",
@@ -128,6 +132,18 @@
         "hotelDeliveryJPY": 2200,
         "lodgingCandidateRangeJPY": [13960, 29660]
       },
+      "optionalCostItems": [
+        {
+          "costType": "optional_ice_packs",
+          "required": false,
+          "amount": 400,
+          "currency": "JPY",
+          "status": "official_optional",
+          "sourceUrl": "https://bao-clinic.com/mounjaro-lp/en/",
+          "checkedAt": "2027-01-02T12:03:43+09:00",
+          "notes": "BAO official page lists optional ice packs at JPY 400; not included in base required total. A cooling bag is included free." 
+        }
+      ],
       "totalCost": null,
       "status": "partial",
       "lowestCostRankEligible": false,
@@ -158,7 +174,7 @@
   ],
   "executionNotes": {
     "outboundReturnScheduleSource": "Trip.com live flight search for 2027-03-02/2027-03-03; one adult, economy, nonstop",
-    "officialClinicPickupPolicy": "BAO official English page says clinic pickup at Fukuoka Hakata is available from 2027-01-04, arranged via LINE after payment, passport required; hotel delivery is dispatched 1-2 business days after payment.",
+    "officialClinicPickupPolicy": "BAO official English page (last updated 2026-12-25) says the online consultation can be taken from abroad; the doctor decides dose and pen quantity based on stay and health, up to 3 months and may prescribe less. Fukuoka Hakata clinic pickup is available from 2027-01-04, with date/time arranged via LINE after payment and passport shown at pickup. Hotel delivery is refrigerated to hotel front desk only; hotel must agree in advance, delivery date must be after check-in, and BAO recommends booking at least one week before desired receipt. Shipment is within 1-2 business days after payment; delivery time slot is not guaranteed. Free cooling bag, optional ice packs JPY 400; clinic states no payment fee.",
     "visitorPolicyCaution": "Japan MHLW guidance says foreign visitors should be prescribed only the amount needed during their stay and returnees should consult their home-country physician. This is safety guidance, not a fixed statutory pen cap. The clinic's up-to-three-month statement is not proof that 12 pens will be approved for a one-night visit.",
     "verdict": "partial; not a complete total and not a confirmed feasible treatment trip"
   },
