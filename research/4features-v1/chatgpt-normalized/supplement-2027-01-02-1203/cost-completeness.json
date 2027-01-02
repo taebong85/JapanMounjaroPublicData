@@ -143,7 +143,6 @@
           "notes": "Clinic pickup has no shipping fee, but exact pickup appointment and any additional transport are not established. Hotel delivery route has no separate clinic-to-hotel fare because it is a delivery service; hotel acceptance is unconfirmed."
         },
         {
-          {
           "costType": "hotel_one_night_lodging",
           "required": true,
           "amount": 13500,
