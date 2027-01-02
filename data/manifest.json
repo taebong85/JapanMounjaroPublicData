@@ -591,8 +591,8 @@
       "part": 1,
       "totalParts": 1,
       "recordCount": 476,
-      "bytes": 610990,
-      "sha256": "1feba2389428c351df2cdda18cbf9e1628f8f7db08520647c316b12214f08516"
+      "bytes": 624913,
+      "sha256": "7f426de16bbf98efdbbb1b67d4566b7925997cdb1ea22c24d7d4e739913cfa47"
     },
     {
       "path": "data/pickle-history/routes/part-01.json",
