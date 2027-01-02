@@ -1,0 +1,684 @@
+{
+  "schemaVersion": "1.2.0",
+  "sourceAgent": "chatgpt",
+  "checkedAt": "2027-01-01T08:01:57.190+09:00",
+  "feature": "F2_cost_completeness",
+  "recordCount": 3,
+  "summary": {
+    "complete": 0,
+    "partial": 3,
+    "unpriced": 0,
+    "requiredCostItems": 30
+  },
+  "records": [
+    {
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2027-01-01T08:01:57.190+09:00",
+      "comparisonKey": {
+        "clinicId": "ikegawa_clinic",
+        "canonicalProviderId": "ikegawa_clinic",
+        "branch": "Toon clinic / nationwide English online care",
+        "city": "Toon, Ehime / nationwide Japan delivery",
+        "feature": "F2",
+        "domain": "total_cost",
+        "fieldName": "requiredCostCompleteness",
+        "dose": "7.5mg",
+        "pens": 12,
+        "prescriptionDuration": "3 months",
+        "consultationMode": "online",
+        "pickupMode": "hotel_cool_delivery",
+        "travelDate": "2027-02-15/2027-03-03",
+        "routeId": null,
+        "currency": "JPY",
+        "priceBasis": "official_monthly_four_dose_price_plus_derived_12_pen_arithmetic",
+        "checkedAt": "2027-01-01T08:01:57.190+09:00"
+      },
+      "scenario": "A",
+      "clinicId": "ikegawa_clinic",
+      "clinicName": "Ikegawa Clinic",
+      "dose": "7.5mg",
+      "pens": 12,
+      "durationMonths": 3,
+      "status": "partial",
+      "requiredCosts": [
+        {
+          "costType": "medicine",
+          "required": true,
+          "amount": 112500,
+          "currency": "JPY",
+          "status": "derived_arithmetic_from_official_monthly_four_dose_prices",
+          "sourceUrl": "https://ikegawa-clinic.com/en/price/",
+          "checkedAt": "2027-01-01T08:01:57.190+09:00",
+          "notes": "12펜 금액은 월 4회분 가격에서 산술환산. 공식 12펜 패키지 아님."
+        },
+        {
+          "costType": "initialConsultation",
+          "required": true,
+          "amount": 5500,
+          "currency": "JPY",
+          "status": "official_first_english_consultation_fee",
+          "sourceUrl": "https://ikegawa-clinic.com/en/price/",
+          "checkedAt": "2027-01-01T08:01:57.190+09:00",
+          "notes": "Mounjaro 영어 초진료. 본 시나리오는 초진 가정."
+        },
+        {
+          "costType": "mandatoryClinicPrescriptionOrServiceFee",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_verified_for_scenario",
+          "sourceUrl": "https://ikegawa-clinic.com/en/price/",
+          "checkedAt": "2027-01-01T08:01:57.190+09:00",
+          "notes": "별도 필수 처방·검사 수수료가 이 시나리오에 적용되는지 미확인. 0원 처리 금지."
+        },
+        {
+          "costType": "internationalRoundTripFlightOrFerry",
+          "required": true,
+          "amount": null,
+          "currency": "KRW",
+          "status": "not_verified_no_same_condition_return_booking",
+          "sourceUrl": null,
+          "checkedAt": "2027-01-01T08:01:57.190+09:00",
+          "notes": "동일 날짜·인원·수하물 조건의 실제 왕복 예약/결제 직전가 미확인."
+        },
+        {
+          "costType": "taxFuelPortAndMandatoryPaymentFees",
+          "required": true,
+          "amount": null,
+          "currency": "KRW",
+          "status": "not_verified",
+          "sourceUrl": null,
+          "checkedAt": "2027-01-01T08:01:57.190+09:00",
+          "notes": "선택한 운항편 기준 세금·유류·항만·필수 결제비 미확인."
+        },
+        {
+          "costType": "mandatoryBaggage",
+          "required": true,
+          "amount": null,
+          "currency": "KRW",
+          "status": "not_verified",
+          "sourceUrl": null,
+          "checkedAt": "2027-01-01T08:01:57.190+09:00",
+          "notes": "선택한 예약 건의 필수 수하물 포함 여부 및 추가요금 미확인."
+        },
+        {
+          "costType": "seoulHomeToAirportOrPortRoundTrip",
+          "required": true,
+          "amount": null,
+          "currency": "KRW",
+          "status": "not_verified",
+          "sourceUrl": null,
+          "checkedAt": "2027-01-01T08:01:57.190+09:00",
+          "notes": "서울 자택↔선택 공항/항만 대중교통 왕복 미확인."
+        },
+        {
+          "costType": "japanAirportOrPortToHotelLocalTransport",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_verified",
+          "sourceUrl": null,
+          "checkedAt": "2027-01-01T08:01:57.190+09:00",
+          "notes": "선택 공항/항만↔호텔 현지 이동 미확인."
+        },
+        {
+          "costType": "deliveryColdChainPickup",
+          "required": true,
+          "amount": {
+            "min": 1000,
+            "max": 2500
+          },
+          "currency": "JPY",
+          "status": "official_destination_dependent_cool_delivery_range",
+          "sourceUrl": "https://www.ikegawa-clinic.com/en/flow/",
+          "checkedAt": "2027-01-01T08:01:57.190+09:00",
+          "notes": "지역별 공식 냉장배송 범위. 정확한 호텔 주소 금액은 미확인. 1회 배송으로 계산하며 3개월분으로 곱하지 않음."
+        },
+        {
+          "costType": "lodgingAndMandatoryTaxes",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "one_night_unpriced_daytrip_zero_nights_only",
+          "sourceUrl": null,
+          "checkedAt": "2027-01-01T08:01:57.190+09:00",
+          "notes": "0박은 숙박 ¥0 확정. 1박 숙박료·세금은 미확인."
+        }
+      ],
+      "optionalCosts": [
+        {
+          "costType": "followupConsultation",
+          "required": false,
+          "amount": 2200,
+          "currency": "JPY",
+          "status": "conditional_within_three_calendar_months",
+          "sourceUrl": "https://ikegawa-clinic.com/en/price/",
+          "checkedAt": "2027-01-01T08:01:57.190+09:00",
+          "notes": "3개월 이내 재진은 ¥2,200, 초과 시 ¥5,500. 초진 기본 소계에 포함하지 않음."
+        },
+        {
+          "costType": "englishMedicalCertificate",
+          "required": false,
+          "amount": 3300,
+          "currency": "JPY",
+          "status": "optional_issued_on_request",
+          "sourceUrl": "https://www.ikegawa-clinic.com/en/flow/",
+          "checkedAt": "2027-01-01T08:01:57.190+09:00",
+          "notes": "선택 영문증명서. 요청 시만 발생하고 기본 최저가 제외."
+        },
+        {
+          "costType": "bookingFee",
+          "required": false,
+          "amount": 1000,
+          "currency": "JPY",
+          "status": "credited_against_final_bill_not_incremental",
+          "sourceUrl": "https://www.ikegawa-clinic.com/en/flow/",
+          "checkedAt": "2027-01-01T08:01:57.190+09:00",
+          "notes": "예약 시 청구 후 최종 청구액에서 차감. 추가비용으로 중복 계산 금지."
+        },
+        {
+          "costType": "out_of_hours_specific_appointment_surcharge",
+          "required": false,
+          "amount": null,
+          "currency": "JPY",
+          "status": "conditional_not_selected",
+          "sourceUrl": "https://www.ikegawa-clinic.com/en/flow/",
+          "checkedAt": "2027-01-01T08:01:57.190+09:00",
+          "notes": "정규 일정 외 요청은 익일 이후 ¥5,500, 당일 요청 ¥33,000 추가 가능. 해당 슬롯 미선택."
+        }
+      ],
+      "knownCostSummary": {
+        "medicineAndFirstConsultation": {
+          "amount": 118000,
+          "currency": "JPY"
+        },
+        "withOneOfficialCoolDeliveryRange": {
+          "min": 119000,
+          "max": 120500,
+          "currency": "JPY"
+        },
+        "excludes": [
+          "왕복 국제운임",
+          "필수 세금/수하물",
+          "서울 공항·항만 이동",
+          "일본 현지 이동",
+          "1박 숙박 및 세금",
+          "미확인 필수 진료/처방 비용"
+        ]
+      },
+      "travelVariants": {
+        "dayTrip": {
+          "lodging": {
+            "amount": 0,
+            "currency": "JPY",
+            "status": "confirmed_zero_nights"
+          },
+          "totalAmount": null,
+          "totalCurrency": null,
+          "status": "partial"
+        },
+        "oneNight": {
+          "lodging": {
+            "amount": null,
+            "currency": "JPY",
+            "status": "unpriced"
+          },
+          "totalAmount": null,
+          "totalCurrency": null,
+          "status": "partial"
+        }
+      },
+      "totalAmount": null,
+      "totalCurrency": null,
+      "notes": "필수 여행비 및 일부 진료·수령 항목이 미확인되어 전체 totalAmount=null. 부분 소계는 확정 최저가 순위에 포함하지 않는다."
+    },
+    {
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2027-01-01T08:01:57.190+09:00",
+      "comparisonKey": {
+        "clinicId": "ikegawa_clinic",
+        "canonicalProviderId": "ikegawa_clinic",
+        "branch": "Toon clinic / nationwide English online care",
+        "city": "Toon, Ehime / nationwide Japan delivery",
+        "feature": "F2",
+        "domain": "total_cost",
+        "fieldName": "requiredCostCompleteness",
+        "dose": "10mg",
+        "pens": 12,
+        "prescriptionDuration": "3 months",
+        "consultationMode": "online",
+        "pickupMode": "hotel_cool_delivery",
+        "travelDate": "2027-02-15/2027-03-03",
+        "routeId": null,
+        "currency": "JPY",
+        "priceBasis": "official_monthly_four_dose_price_plus_derived_12_pen_arithmetic",
+        "checkedAt": "2027-01-01T08:01:57.190+09:00"
+      },
+      "scenario": "B",
+      "clinicId": "ikegawa_clinic",
+      "clinicName": "Ikegawa Clinic",
+      "dose": "10mg",
+      "pens": 12,
+      "durationMonths": 3,
+      "status": "partial",
+      "requiredCosts": [
+        {
+          "costType": "medicine",
+          "required": true,
+          "amount": 126000,
+          "currency": "JPY",
+          "status": "derived_arithmetic_from_official_monthly_four_dose_prices",
+          "sourceUrl": "https://ikegawa-clinic.com/en/price/",
+          "checkedAt": "2027-01-01T08:01:57.190+09:00",
+          "notes": "12펜 금액은 월 4회분 가격에서 산술환산. 공식 12펜 패키지 아님."
+        },
+        {
+          "costType": "initialConsultation",
+          "required": true,
+          "amount": 5500,
+          "currency": "JPY",
+          "status": "official_first_english_consultation_fee",
+          "sourceUrl": "https://ikegawa-clinic.com/en/price/",
+          "checkedAt": "2027-01-01T08:01:57.190+09:00",
+          "notes": "Mounjaro 영어 초진료. 본 시나리오는 초진 가정."
+        },
+        {
+          "costType": "mandatoryClinicPrescriptionOrServiceFee",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_verified_for_scenario",
+          "sourceUrl": "https://ikegawa-clinic.com/en/price/",
+          "checkedAt": "2027-01-01T08:01:57.190+09:00",
+          "notes": "별도 필수 처방·검사 수수료가 이 시나리오에 적용되는지 미확인. 0원 처리 금지."
+        },
+        {
+          "costType": "internationalRoundTripFlightOrFerry",
+          "required": true,
+          "amount": null,
+          "currency": "KRW",
+          "status": "not_verified_no_same_condition_return_booking",
+          "sourceUrl": null,
+          "checkedAt": "2027-01-01T08:01:57.190+09:00",
+          "notes": "동일 날짜·인원·수하물 조건의 실제 왕복 예약/결제 직전가 미확인."
+        },
+        {
+          "costType": "taxFuelPortAndMandatoryPaymentFees",
+          "required": true,
+          "amount": null,
+          "currency": "KRW",
+          "status": "not_verified",
+          "sourceUrl": null,
+          "checkedAt": "2027-01-01T08:01:57.190+09:00",
+          "notes": "선택한 운항편 기준 세금·유류·항만·필수 결제비 미확인."
+        },
+        {
+          "costType": "mandatoryBaggage",
+          "required": true,
+          "amount": null,
+          "currency": "KRW",
+          "status": "not_verified",
+          "sourceUrl": null,
+          "checkedAt": "2027-01-01T08:01:57.190+09:00",
+          "notes": "선택한 예약 건의 필수 수하물 포함 여부 및 추가요금 미확인."
+        },
+        {
+          "costType": "seoulHomeToAirportOrPortRoundTrip",
+          "required": true,
+          "amount": null,
+          "currency": "KRW",
+          "status": "not_verified",
+          "sourceUrl": null,
+          "checkedAt": "2027-01-01T08:01:57.190+09:00",
+          "notes": "서울 자택↔선택 공항/항만 대중교통 왕복 미확인."
+        },
+        {
+          "costType": "japanAirportOrPortToHotelLocalTransport",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_verified",
+          "sourceUrl": null,
+          "checkedAt": "2027-01-01T08:01:57.190+09:00",
+          "notes": "선택 공항/항만↔호텔 현지 이동 미확인."
+        },
+        {
+          "costType": "deliveryColdChainPickup",
+          "required": true,
+          "amount": {
+            "min": 1000,
+            "max": 2500
+          },
+          "currency": "JPY",
+          "status": "official_destination_dependent_cool_delivery_range",
+          "sourceUrl": "https://www.ikegawa-clinic.com/en/flow/",
+          "checkedAt": "2027-01-01T08:01:57.190+09:00",
+          "notes": "지역별 공식 냉장배송 범위. 정확한 호텔 주소 금액은 미확인. 1회 배송으로 계산하며 3개월분으로 곱하지 않음."
+        },
+        {
+          "costType": "lodgingAndMandatoryTaxes",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "one_night_unpriced_daytrip_zero_nights_only",
+          "sourceUrl": null,
+          "checkedAt": "2027-01-01T08:01:57.190+09:00",
+          "notes": "0박은 숙박 ¥0 확정. 1박 숙박료·세금은 미확인."
+        }
+      ],
+      "optionalCosts": [
+        {
+          "costType": "followupConsultation",
+          "required": false,
+          "amount": 2200,
+          "currency": "JPY",
+          "status": "conditional_within_three_calendar_months",
+          "sourceUrl": "https://ikegawa-clinic.com/en/price/",
+          "checkedAt": "2027-01-01T08:01:57.190+09:00",
+          "notes": "3개월 이내 재진은 ¥2,200, 초과 시 ¥5,500. 초진 기본 소계에 포함하지 않음."
+        },
+        {
+          "costType": "englishMedicalCertificate",
+          "required": false,
+          "amount": 3300,
+          "currency": "JPY",
+          "status": "optional_issued_on_request",
+          "sourceUrl": "https://www.ikegawa-clinic.com/en/flow/",
+          "checkedAt": "2027-01-01T08:01:57.190+09:00",
+          "notes": "선택 영문증명서. 요청 시만 발생하고 기본 최저가 제외."
+        },
+        {
+          "costType": "bookingFee",
+          "required": false,
+          "amount": 1000,
+          "currency": "JPY",
+          "status": "credited_against_final_bill_not_incremental",
+          "sourceUrl": "https://www.ikegawa-clinic.com/en/flow/",
+          "checkedAt": "2027-01-01T08:01:57.190+09:00",
+          "notes": "예약 시 청구 후 최종 청구액에서 차감. 추가비용으로 중복 계산 금지."
+        },
+        {
+          "costType": "out_of_hours_specific_appointment_surcharge",
+          "required": false,
+          "amount": null,
+          "currency": "JPY",
+          "status": "conditional_not_selected",
+          "sourceUrl": "https://www.ikegawa-clinic.com/en/flow/",
+          "checkedAt": "2027-01-01T08:01:57.190+09:00",
+          "notes": "정규 일정 외 요청은 익일 이후 ¥5,500, 당일 요청 ¥33,000 추가 가능. 해당 슬롯 미선택."
+        }
+      ],
+      "knownCostSummary": {
+        "medicineAndFirstConsultation": {
+          "amount": 131500,
+          "currency": "JPY"
+        },
+        "withOneOfficialCoolDeliveryRange": {
+          "min": 132500,
+          "max": 134000,
+          "currency": "JPY"
+        },
+        "excludes": [
+          "왕복 국제운임",
+          "필수 세금/수하물",
+          "서울 공항·항만 이동",
+          "일본 현지 이동",
+          "1박 숙박 및 세금",
+          "미확인 필수 진료/처방 비용"
+        ]
+      },
+      "travelVariants": {
+        "dayTrip": {
+          "lodging": {
+            "amount": 0,
+            "currency": "JPY",
+            "status": "confirmed_zero_nights"
+          },
+          "totalAmount": null,
+          "totalCurrency": null,
+          "status": "partial"
+        },
+        "oneNight": {
+          "lodging": {
+            "amount": null,
+            "currency": "JPY",
+            "status": "unpriced"
+          },
+          "totalAmount": null,
+          "totalCurrency": null,
+          "status": "partial"
+        }
+      },
+      "totalAmount": null,
+      "totalCurrency": null,
+      "notes": "필수 여행비 및 일부 진료·수령 항목이 미확인되어 전체 totalAmount=null. 부분 소계는 확정 최저가 순위에 포함하지 않는다."
+    },
+    {
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2027-01-01T08:01:57.190+09:00",
+      "comparisonKey": {
+        "clinicId": "ikegawa_clinic",
+        "canonicalProviderId": "ikegawa_clinic",
+        "branch": "Toon clinic / nationwide English online care",
+        "city": "Toon, Ehime / nationwide Japan delivery",
+        "feature": "F2",
+        "domain": "total_cost",
+        "fieldName": "requiredCostCompleteness",
+        "dose": "10mg 1 month + 12.5mg 2 months",
+        "pens": 12,
+        "prescriptionDuration": "3 months",
+        "consultationMode": "online",
+        "pickupMode": "hotel_cool_delivery",
+        "travelDate": "2027-02-15/2027-03-03",
+        "routeId": null,
+        "currency": "JPY",
+        "priceBasis": "official_monthly_four_dose_price_plus_derived_12_pen_arithmetic",
+        "checkedAt": "2027-01-01T08:01:57.190+09:00"
+      },
+      "scenario": "C",
+      "clinicId": "ikegawa_clinic",
+      "clinicName": "Ikegawa Clinic",
+      "dose": "10mg 1 month + 12.5mg 2 months",
+      "pens": 12,
+      "durationMonths": 3,
+      "status": "partial",
+      "requiredCosts": [
+        {
+          "costType": "medicine",
+          "required": true,
+          "amount": 152000,
+          "currency": "JPY",
+          "status": "derived_arithmetic_from_official_monthly_four_dose_prices",
+          "sourceUrl": "https://ikegawa-clinic.com/en/price/",
+          "checkedAt": "2027-01-01T08:01:57.190+09:00",
+          "notes": "12펜 금액은 월 4회분 가격에서 산술환산. 공식 12펜 패키지 아님."
+        },
+        {
+          "costType": "initialConsultation",
+          "required": true,
+          "amount": 5500,
+          "currency": "JPY",
+          "status": "official_first_english_consultation_fee",
+          "sourceUrl": "https://ikegawa-clinic.com/en/price/",
+          "checkedAt": "2027-01-01T08:01:57.190+09:00",
+          "notes": "Mounjaro 영어 초진료. 본 시나리오는 초진 가정."
+        },
+        {
+          "costType": "mandatoryClinicPrescriptionOrServiceFee",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_verified_for_scenario",
+          "sourceUrl": "https://ikegawa-clinic.com/en/price/",
+          "checkedAt": "2027-01-01T08:01:57.190+09:00",
+          "notes": "별도 필수 처방·검사 수수료가 이 시나리오에 적용되는지 미확인. 0원 처리 금지."
+        },
+        {
+          "costType": "internationalRoundTripFlightOrFerry",
+          "required": true,
+          "amount": null,
+          "currency": "KRW",
+          "status": "not_verified_no_same_condition_return_booking",
+          "sourceUrl": null,
+          "checkedAt": "2027-01-01T08:01:57.190+09:00",
+          "notes": "동일 날짜·인원·수하물 조건의 실제 왕복 예약/결제 직전가 미확인."
+        },
+        {
+          "costType": "taxFuelPortAndMandatoryPaymentFees",
+          "required": true,
+          "amount": null,
+          "currency": "KRW",
+          "status": "not_verified",
+          "sourceUrl": null,
+          "checkedAt": "2027-01-01T08:01:57.190+09:00",
+          "notes": "선택한 운항편 기준 세금·유류·항만·필수 결제비 미확인."
+        },
+        {
+          "costType": "mandatoryBaggage",
+          "required": true,
+          "amount": null,
+          "currency": "KRW",
+          "status": "not_verified",
+          "sourceUrl": null,
+          "checkedAt": "2027-01-01T08:01:57.190+09:00",
+          "notes": "선택한 예약 건의 필수 수하물 포함 여부 및 추가요금 미확인."
+        },
+        {
+          "costType": "seoulHomeToAirportOrPortRoundTrip",
+          "required": true,
+          "amount": null,
+          "currency": "KRW",
+          "status": "not_verified",
+          "sourceUrl": null,
+          "checkedAt": "2027-01-01T08:01:57.190+09:00",
+          "notes": "서울 자택↔선택 공항/항만 대중교통 왕복 미확인."
+        },
+        {
+          "costType": "japanAirportOrPortToHotelLocalTransport",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "not_verified",
+          "sourceUrl": null,
+          "checkedAt": "2027-01-01T08:01:57.190+09:00",
+          "notes": "선택 공항/항만↔호텔 현지 이동 미확인."
+        },
+        {
+          "costType": "deliveryColdChainPickup",
+          "required": true,
+          "amount": {
+            "min": 1000,
+            "max": 2500
+          },
+          "currency": "JPY",
+          "status": "official_destination_dependent_cool_delivery_range",
+          "sourceUrl": "https://www.ikegawa-clinic.com/en/flow/",
+          "checkedAt": "2027-01-01T08:01:57.190+09:00",
+          "notes": "지역별 공식 냉장배송 범위. 정확한 호텔 주소 금액은 미확인. 1회 배송으로 계산하며 3개월분으로 곱하지 않음."
+        },
+        {
+          "costType": "lodgingAndMandatoryTaxes",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "one_night_unpriced_daytrip_zero_nights_only",
+          "sourceUrl": null,
+          "checkedAt": "2027-01-01T08:01:57.190+09:00",
+          "notes": "0박은 숙박 ¥0 확정. 1박 숙박료·세금은 미확인."
+        }
+      ],
+      "optionalCosts": [
+        {
+          "costType": "followupConsultation",
+          "required": false,
+          "amount": 2200,
+          "currency": "JPY",
+          "status": "conditional_within_three_calendar_months",
+          "sourceUrl": "https://ikegawa-clinic.com/en/price/",
+          "checkedAt": "2027-01-01T08:01:57.190+09:00",
+          "notes": "3개월 이내 재진은 ¥2,200, 초과 시 ¥5,500. 초진 기본 소계에 포함하지 않음."
+        },
+        {
+          "costType": "englishMedicalCertificate",
+          "required": false,
+          "amount": 3300,
+          "currency": "JPY",
+          "status": "optional_issued_on_request",
+          "sourceUrl": "https://www.ikegawa-clinic.com/en/flow/",
+          "checkedAt": "2027-01-01T08:01:57.190+09:00",
+          "notes": "선택 영문증명서. 요청 시만 발생하고 기본 최저가 제외."
+        },
+        {
+          "costType": "bookingFee",
+          "required": false,
+          "amount": 1000,
+          "currency": "JPY",
+          "status": "credited_against_final_bill_not_incremental",
+          "sourceUrl": "https://www.ikegawa-clinic.com/en/flow/",
+          "checkedAt": "2027-01-01T08:01:57.190+09:00",
+          "notes": "예약 시 청구 후 최종 청구액에서 차감. 추가비용으로 중복 계산 금지."
+        },
+        {
+          "costType": "out_of_hours_specific_appointment_surcharge",
+          "required": false,
+          "amount": null,
+          "currency": "JPY",
+          "status": "conditional_not_selected",
+          "sourceUrl": "https://www.ikegawa-clinic.com/en/flow/",
+          "checkedAt": "2027-01-01T08:01:57.190+09:00",
+          "notes": "정규 일정 외 요청은 익일 이후 ¥5,500, 당일 요청 ¥33,000 추가 가능. 해당 슬롯 미선택."
+        }
+      ],
+      "knownCostSummary": {
+        "medicineAndFirstConsultation": {
+          "amount": 157500,
+          "currency": "JPY"
+        },
+        "withOneOfficialCoolDeliveryRange": {
+          "min": 158500,
+          "max": 160000,
+          "currency": "JPY"
+        },
+        "excludes": [
+          "왕복 국제운임",
+          "필수 세금/수하물",
+          "서울 공항·항만 이동",
+          "일본 현지 이동",
+          "1박 숙박 및 세금",
+          "미확인 필수 진료/처방 비용"
+        ]
+      },
+      "travelVariants": {
+        "dayTrip": {
+          "lodging": {
+            "amount": 0,
+            "currency": "JPY",
+            "status": "confirmed_zero_nights"
+          },
+          "totalAmount": null,
+          "totalCurrency": null,
+          "status": "partial"
+        },
+        "oneNight": {
+          "lodging": {
+            "amount": null,
+            "currency": "JPY",
+            "status": "unpriced"
+          },
+          "totalAmount": null,
+          "totalCurrency": null,
+          "status": "partial"
+        }
+      },
+      "totalAmount": null,
+      "totalCurrency": null,
+      "notes": "필수 여행비 및 일부 진료·수령 항목이 미확인되어 전체 totalAmount=null. 부분 소계는 확정 최저가 순위에 포함하지 않는다."
+    }
+  ],
+  "dataQualityNotes": [
+    "서로 다른 통화의 부분소계를 단일 완성 총액으로 합산하지 않았다.",
+    "0원은 0박 숙박에만 확정적으로 사용했다.",
+    "증명서 선택비와 상계되는 예약료는 기본 필수비용에서 제외했다.",
+    "A/B/C 수량은 비교 산술 기준이며 의사 처방 승인이나 재고 보장을 뜻하지 않는다."
+  ]
+}

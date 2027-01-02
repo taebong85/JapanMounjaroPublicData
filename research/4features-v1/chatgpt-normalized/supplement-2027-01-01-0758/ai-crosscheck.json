@@ -1,0 +1,197 @@
+{
+  "schemaVersion": "1.2.0",
+  "sourceAgent": "chatgpt",
+  "checkedAt": "2027-01-01T08:01:57.190+09:00",
+  "feature": "F1_ai_crosscheck",
+  "recordCount": 4,
+  "summary": {
+    "consistent": 0,
+    "conflicting": 0,
+    "single_source": 4,
+    "unverified": 0,
+    "not_checked": 0
+  },
+  "records": [
+    {
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2027-01-01T08:01:57.190+09:00",
+      "comparisonKey": {
+        "clinicId": "ikegawa_clinic",
+        "canonicalProviderId": "ikegawa_clinic",
+        "branch": "Toon clinic / nationwide English online care",
+        "city": "Toon, Ehime / nationwide Japan delivery",
+        "feature": "F1",
+        "domain": "clinic_price",
+        "fieldName": "advertisedMonthlyFourDosePrice",
+        "dose": "7.5mg",
+        "pens": 4,
+        "prescriptionDuration": 1,
+        "consultationMode": "online",
+        "pickupMode": "japanese_domestic_cool_delivery",
+        "travelDate": "2027-02-15/2027-03-03",
+        "routeId": null,
+        "currency": "JPY",
+        "priceBasis": "official_monthly_4_doses",
+        "checkedAt": "2027-01-01T08:01:57.190+09:00"
+      },
+      "value": {
+        "amount": 37500,
+        "currency": "JPY",
+        "taxIncluded": true,
+        "unit": "4 weekly doses / 1 month",
+        "perDoseEquivalent": 9375,
+        "minimumOrderPens": 2,
+        "singlePenSale": false,
+        "twelvePenBundlePublished": false
+      },
+      "currency": "JPY",
+      "status": "single_source",
+      "sourceUrl": "https://ikegawa-clinic.com/en/price/",
+      "evidenceTier": "official_primary",
+      "notes": "공식 영문 가격표의 월 4회분 가격. 같은 운영자의 영문·일문 페이지는 독립된 2개 출처로 계산하지 않음."
+    },
+    {
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2027-01-01T08:01:57.190+09:00",
+      "comparisonKey": {
+        "clinicId": "ikegawa_clinic",
+        "canonicalProviderId": "ikegawa_clinic",
+        "branch": "Toon clinic / nationwide English online care",
+        "city": "Toon, Ehime / nationwide Japan delivery",
+        "feature": "F1",
+        "domain": "clinic_price",
+        "fieldName": "advertisedMonthlyFourDosePrice",
+        "dose": "10mg",
+        "pens": 4,
+        "prescriptionDuration": 1,
+        "consultationMode": "online",
+        "pickupMode": "japanese_domestic_cool_delivery",
+        "travelDate": "2027-02-15/2027-03-03",
+        "routeId": null,
+        "currency": "JPY",
+        "priceBasis": "official_monthly_4_doses",
+        "checkedAt": "2027-01-01T08:01:57.190+09:00"
+      },
+      "value": {
+        "amount": 42000,
+        "currency": "JPY",
+        "taxIncluded": true,
+        "unit": "4 weekly doses / 1 month",
+        "perDoseEquivalent": 10500,
+        "minimumOrderPens": 2,
+        "singlePenSale": false,
+        "twelvePenBundlePublished": false
+      },
+      "currency": "JPY",
+      "status": "single_source",
+      "sourceUrl": "https://ikegawa-clinic.com/en/price/",
+      "evidenceTier": "official_primary",
+      "notes": "공식 월 4회분 가격. 12펜 금액은 3개월 산술환산이며 공식 패키지 게시가 아님."
+    },
+    {
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2027-01-01T08:01:57.190+09:00",
+      "comparisonKey": {
+        "clinicId": "ikegawa_clinic",
+        "canonicalProviderId": "ikegawa_clinic",
+        "branch": "Toon clinic / nationwide English online care",
+        "city": "Toon, Ehime / nationwide Japan delivery",
+        "feature": "F1",
+        "domain": "clinic_price",
+        "fieldName": "advertisedMonthlyFourDosePrice",
+        "dose": "12.5mg",
+        "pens": 4,
+        "prescriptionDuration": 1,
+        "consultationMode": "online",
+        "pickupMode": "japanese_domestic_cool_delivery",
+        "travelDate": "2027-02-15/2027-03-03",
+        "routeId": null,
+        "currency": "JPY",
+        "priceBasis": "official_monthly_4_doses",
+        "checkedAt": "2027-01-01T08:01:57.190+09:00"
+      },
+      "value": {
+        "amount": 55000,
+        "currency": "JPY",
+        "taxIncluded": true,
+        "unit": "4 weekly doses / 1 month",
+        "perDoseEquivalent": 13750,
+        "minimumOrderPens": 2,
+        "singlePenSale": false,
+        "twelvePenBundlePublished": false
+      },
+      "currency": "JPY",
+      "status": "single_source",
+      "sourceUrl": "https://ikegawa-clinic.com/en/price/",
+      "evidenceTier": "official_primary",
+      "notes": "공식 월 4회분 가격. 혼합 C의 공식 12펜 패키지 가격은 게시되지 않음."
+    },
+    {
+      "sourceAgent": "chatgpt",
+      "checkedAt": "2027-01-01T08:01:57.190+09:00",
+      "comparisonKey": {
+        "clinicId": "ikegawa_clinic",
+        "canonicalProviderId": "ikegawa_clinic",
+        "branch": "Toon clinic / nationwide English online care",
+        "city": "Toon, Ehime / nationwide Japan delivery",
+        "feature": "F1",
+        "domain": "clinic_policy",
+        "fieldName": "foreignVisitorOnlinePrescriptionAndDomesticColdDeliveryPolicy",
+        "dose": null,
+        "pens": null,
+        "prescriptionDuration": null,
+        "consultationMode": "online",
+        "pickupMode": "japanese_domestic_cool_delivery",
+        "travelDate": "2027-02-15/2027-03-03",
+        "routeId": null,
+        "currency": "JPY",
+        "priceBasis": null,
+        "checkedAt": "2027-01-01T08:01:57.190+09:00"
+      },
+      "value": {
+        "visitorScope": "temporarily visiting and staying in Japan; policy does not apply to people who live in Japan",
+        "mounjaroAtFirstVisitWithoutHomeCountryPrescription": true,
+        "onlineConsultationCanBeJoinedFromOverseas": true,
+        "medicineDeliveryOutsideJapan": false,
+        "requiredFirstVisitPassportPhotoPage": true,
+        "japanReachablePhoneRequired": true,
+        "japaneseDeliveryAddressRequired": true,
+        "acceptedPaymentCards": [
+          "Visa",
+          "JCB",
+          "Mastercard",
+          "American Express",
+          "Diners Club"
+        ],
+        "conditionalMaximumSupplyMonths": 3,
+        "maximumSupplyConditions": [
+          "condition is stable",
+          "patient can access medical care promptly when needed",
+          "physician confirms conditions during consultation"
+        ],
+        "physicianDeterminesDoseAndQuantity": true,
+        "prescriptionGuaranteed": false,
+        "hotelDelivery": true,
+        "hotelMustAcceptAndRefrigerate": true,
+        "coolDelivery": true,
+        "usualDispatch": "next business day or later after payment confirmation",
+        "yamatoTypicalDelivery": "1-3 days from shipment"
+      },
+      "currency": "JPY",
+      "status": "single_source",
+      "sourceUrl": "https://www.ikegawa-clinic.com/en/our-approach/",
+      "evidenceTier": "official_primary",
+      "additionalSourceUrls": [
+        "https://www.ikegawa-clinic.com/en/flow/",
+        "https://ikegawa-clinic.com/2026-10-12/"
+      ],
+      "notes": "상담은 해외에서 참석 가능하나 약 배송은 일본 국내 주소로만 가능. 방문객 정책은 일본에 일시 체류하는 외국인 대상. 최대 3개월은 안정성·신속한 의료 접근성·의사 판단에 따른 조건부 상한이며 12펜 처방 보장이 아님."
+    }
+  ],
+  "dataQualityNotes": [
+    "이번 회차에 이케가와 공식 페이지를 직접 다시 열어 확인한 관찰이다.",
+    "동일 운영자의 영문·일문 페이지는 서로 독립된 근거 2개로 중복 계산하지 않았다.",
+    "Pickle/Muse 원본 레코드와 전체 비교키 기준 교차 대조를 수행하지 않았으므로 consistent/conflicting을 주장하지 않는다.",
+    "기존 supplement-2027-01-01-0000을 변경하지 않고 새 체크시각의 보완 관찰로 append한다."
+  ]
+}
