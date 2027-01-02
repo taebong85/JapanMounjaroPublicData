@@ -13,13 +13,13 @@
   "fileCount": 3,
   "payloadFileCount": 2,
   "recordCount": 3,
-  "payloadBytes": 19653,
-  "totalBytes": 21529,
+  "payloadBytes": 20471,
+  "totalBytes": 22343,
   "chunkRule": {"maxBytes":1048576,"strictLessThanMaxBytes":true,"encoding":"utf-8"},
   "recordCounts": {"costScenarios":3,"newClinics":0,"revalidatedClinics":1,"completedComparableTotals":0,"routeCostObservations":1},
   "files": [
-    {"path":"cost-completeness.json","bytes":13516,"sha256":"a43677cd969bf8eb5f1fc354d74d17b941d519563311af98a31bd50d2321cb6a","recordCount":3,"jsonValid":true},
-    {"path":"report.md","bytes":6137,"sha256":"ec743a615f7be2b821e1912f30b5c7c7e70c349b0b214097f19cb923a7b46a89","recordCount":null}
+    {"path":"cost-completeness.json","bytes":13516,"sha256":"509aacb2d2c026fd6e36d4b388d7a963402cd559597a4cbd393fc6274cbd258d","recordCount":3,"jsonValid":true},
+    {"path":"report.md","bytes":6137,"sha256":"68cd922f2ca203ea33e6e9ba7159faf1fba81cefa6754cf3f587dd97062a97ea","recordCount":null}
   ],
   "notes": [
     "manifest.json is the third file and is not self-listed in files[].",
