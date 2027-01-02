@@ -1,0 +1,176 @@
+{
+  "schemaVersion": "1.2.0",
+  "kind": "gpt-independent-f2-travel-cost-supplement",
+  "dataset": "JapanMounjaroPublicData",
+  "surveyDate": "2027-01-02",
+  "checkedAt": "2027-01-02T12:03:43+09:00",
+  "sourceAgent": "chatgpt",
+  "taskId": "GPT-F2-20270102-BAO-FUKUOKA-TRAVEL-COSTS",
+  "taskStatus": "partial",
+  "baseMainSha": "aeec063e55834420f4be351885e7b26bd1203df8",
+  "clinic": {
+    "clinicId": "bao_clinic",
+    "canonicalProviderId": null,
+    "branch": "BAO CLINIC Fukuoka Hakata (official branch label)",
+    "physicalAddress": "Tenjin Daisan Bldg. 3F, 3-3-5 Tenjin, Chuo-ku, Fukuoka 810-0001, Japan",
+    "priorGptTask": "GPT-F2-20270102-BAO-FUKUOKA-HAKATA",
+    "priorTaskPr": 98,
+    "priorClinicPriceEvidenceCheckedAt": "2027-01-02T02:56:32+09:00"
+  },
+  "comparisonKey": {
+    "clinicId": "bao_clinic",
+    "canonicalProviderId": null,
+    "branch": "Fukuoka Hakata official label / Tenjin physical address",
+    "city": "Fukuoka, Japan",
+    "feature": "F2",
+    "fieldName": "travel_cost_components_for_A_B_C",
+    "dosePlans": ["A:7.5mg/12 pens/3 months", "B:10mg/12 pens/3 months", "C:10mg/4 pens+12.5mg/8 pens/3 months"],
+    "consultationMode": "online video consultation before travel",
+    "pickupMode": "hotel_refrigerated_delivery_or_clinic_pickup",
+    "travelDate": "2027-03-02/2027-03-03",
+    "routeId": "ICN-FUK-20270302-20270303",
+    "currency": "KRW+JPY",
+    "priceBasis": "live_trip_search_and_published_local_fares; not_final_checkout"
+  },
+  "scenarios": [
+    {
+      "id": "GPT-20270102-F2-BAO-A-TRAVEL",
+      "scenario": "A",
+      "dose": "7.5mg",
+      "pens": 12,
+      "durationMonths": 3,
+      "medicineAmount": 98400,
+      "medicineCurrency": "JPY",
+      "medicinePriceBasis": "derived_arithmetic_3x_official_4pen_price; carried forward from GPT PR #98, not rechecked in this run",
+      "costItems": [
+        {
+          "costType": "international_round_trip_flight",
+          "required": true,
+          "amount": 255100,
+          "currency": "KRW",
+          "status": "single_source",
+          "sourceUrl": "https://kr.trip.com/flights/showfarefirst?dcity=SEL&acity=FUK&ddate=2027-03-02&class=Y&triptype=RT&quantity=1&childqty=0&babyqty=0&topflightno=ZE649%2CZE646&rdate=2027-03-03&sort=price&locale=ko-KR&curr=KRW&from=chatgpt&allianceid=8006699&sid=302809151&ouid=v1%2FpLEeWEwIAjgDgIhtle4pH7s1wxH0LjX9B4Tbro32SKTYYFZwtbEgYz",
+          "checkedAt": "2027-01-02T12:03:43+09:00",
+          "priceBasis": "Trip.com live search result; one adult economy; Eastar Jet ZE649/ZE646; fare taxes and checkout total not independently inspected",
+          "outbound": "2027-03-02 ICN T1 18:15 -> FUK International 19:35, ZE649, nonstop, 80 minutes; no checked baggage shown",
+          "return": "2027-03-03 FUK International 11:30 -> ICN T1 12:50, ZE646, nonstop, 80 minutes; checked baggage shown but quantity/conditions not shown",
+          "notes": "Search result price is a live displayed fare, not a confirmed final payable checkout price. Baggage inclusion is asymmetric in the returned fare summary; verify exact allowance, taxes, payment fees and cancellation terms before purchase."
+        },
+        {
+          "costType": "seoul_home_to_incheon_airport_round_trip",
+          "required": true,
+          "amount": null,
+          "currency": "KRW",
+          "status": "unknown",
+          "sourceUrl": null,
+          "checkedAt": "2027-01-02T12:03:43+09:00",
+          "notes": "Exact home-to-airport public-transport route and fare not verified in this work unit; Seoul Station AREX reference fare is not a substitute for home-to-airport cost."
+        },
+        {
+          "costType": "japan_airport_to_tenjin_local_transport_round_trip",
+          "required": true,
+          "amount": 520,
+          "currency": "JPY",
+          "status": "single_source",
+          "sourceUrl": "https://subway.city.fukuoka.lg.jp/fare/futuken/?lan=en",
+          "checkedAt": "2027-01-02T12:03:43+09:00",
+          "priceBasis": "derived 260 JPY x 2 one-way rides; airport station to Tenjin fare band 3-7 km",
+          "notes": "Official Fukuoka City Subway standard ticket fare table lists adult 2-zone fare at JPY 260. The station fare does not include walking/terminal access or clinic/hotel-specific last-mile travel."
+        },
+        {
+          "costType": "clinic_to_pickup_location_transfer",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "unknown",
+          "sourceUrl": "https://bao-clinic.com/mounjaro-lp/en/",
+          "checkedAt": "2027-01-02T12:03:43+09:00",
+          "notes": "Clinic pickup has no shipping fee, but exact pickup appointment and any additional transport are not established. Hotel delivery route has no separate clinic-to-hotel fare because it is a delivery service; hotel acceptance is unconfirmed."
+        },
+        {
+          "costType": "hotel_one_night_lodging",
+          "required": true,
+          "amount": null,
+          "currency": "JPY",
+          "status": "partial",
+          "sourceUrl": "https://www.jtb.co.jp/kokunai-hotel/htl/8115A77/?area=4013007&dateunspecified=1&multiarea=4013007&room=1&roomassign=m1&staynight=1&suggestkeyword=%E5%A4%A9%E7%A5%9E%E3%83%BB%E5%A4%A7%E5%90%8D&tycode=family_p",
+          "checkedAt": "2027-01-02T12:03:43+09:00",
+          "priceRange": {"minimum": 13960, "maximum": 29660, "currency": "JPY"},
+          "priceBasis": "JTB displayed 2027-03-02 date range for Hotel MyStays Fukuoka Tenjin; exact room, guest count, plan and bookability not confirmed",
+          "notes": "Range retained as a candidate only; not included in any total. Exact room/occupancy, tax inclusion, cancellation terms and live checkout availability remain unverified."
+        },
+        {
+          "costType": "hotel_refrigerated_delivery",
+          "required": true,
+          "amount": 2200,
+          "currency": "JPY",
+          "status": "single_source",
+          "sourceUrl": "https://bao-clinic.com/mounjaro-lp/ko/",
+          "checkedAt": "2027-01-02T02:56:32+09:00",
+          "priceBasis": "carried forward from GPT PR #98; official fixed refrigerated delivery price, not rechecked in this run",
+          "notes": "Alternative to clinic pickup, not additive to it. Delivery timing is stated as 1-2 business days after payment; exact arrival date and hotel front-desk acceptance are not confirmed."
+        },
+        {
+          "costType": "taxes_fuel_port_baggage_payment_fees",
+          "required": true,
+          "amount": null,
+          "currency": null,
+          "status": "unknown",
+          "sourceUrl": null,
+          "checkedAt": "2027-01-02T12:03:43+09:00",
+          "notes": "Airfare final checkout breakdown, baggage fees, card FX fee and any other mandatory charges not independently confirmed."
+        }
+      ],
+      "confirmedSubtotals": {
+        "flightKRW": 255100,
+        "localSubwayJPY": 520,
+        "clinicMedicineDerivedJPY": 98400,
+        "hotelDeliveryJPY": 2200,
+        "lodgingCandidateRangeJPY": [13960, 29660]
+      },
+      "totalCost": null,
+      "status": "partial",
+      "lowestCostRankEligible": false,
+      "notes": "No complete trip total: Seoul home-to-airport cost, exact lodging checkout, airfare final charges/baggage and pickup/hotel acceptance remain unverified. A 0-night assumption is not appropriate for this selected itinerary because arrival is 19:35 local time on 2027-03-02 and the return flight departs 11:30 on 2027-03-03."
+    },
+    {
+      "id": "GPT-20270102-F2-BAO-B-TRAVEL",
+      "scenario": "B",
+      "dose": "10mg",
+      "pens": 12,
+      "durationMonths": 3,
+      "medicineAmount": null,
+      "currency": "JPY",
+      "status": "unpriced",
+      "reason": "BAO CLINIC official page in prior GPT PR #98 says doses above 7.5mg are not handled; no 10mg official price was published. Shared travel costs above do not make the medicine scenario applicable."
+    },
+    {
+      "id": "GPT-20270102-F2-BAO-C-TRAVEL",
+      "scenario": "C",
+      "dose": "10mg 4 pens + 12.5mg 8 pens",
+      "pens": 12,
+      "durationMonths": 3,
+      "medicineAmount": null,
+      "currency": "JPY",
+      "status": "unpriced",
+      "reason": "BAO CLINIC official page in prior GPT PR #98 says doses above 7.5mg are not handled; no official mixed C package exists. No arithmetic mixed C price is created."
+    }
+  ],
+  "executionNotes": {
+    "outboundReturnScheduleSource": "Trip.com live flight search for 2027-03-02/2027-03-03; one adult, economy, nonstop",
+    "officialClinicPickupPolicy": "BAO official English page says clinic pickup at Fukuoka Hakata is available from 2027-01-04, arranged via LINE after payment, passport required; hotel delivery is dispatched 1-2 business days after payment.",
+    "visitorPolicyCaution": "Japan MHLW guidance says foreign visitors should be prescribed only the amount needed during their stay and returnees should consult their home-country physician. This is safety guidance, not a fixed statutory pen cap. The clinic's up-to-three-month statement is not proof that 12 pens will be approved for a one-night visit.",
+    "verdict": "partial; not a complete total and not a confirmed feasible treatment trip"
+  },
+  "validation": {
+    "recordCount": 3,
+    "newClinicCount": 0,
+    "revalidatedClinicCount": 1,
+    "completedComparableTotals": 0,
+    "privacyReview": "no personal identifiers, payment data, booking numbers, medical records, credentials or tokens included",
+    "otherNamespacesModified": false,
+    "canonicalDataModified": false,
+    "appRepositoryModified": false,
+    "mainModified": false
+  }
+}
