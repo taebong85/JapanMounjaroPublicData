@@ -3509,7 +3509,7 @@
         "submittedAt": "2027-01-02T12:07:16+09:00",
         "integratedAt": "2027-01-02T03:15:22+09:00",
         "status": "submitted",
-        "integrationStatus": "최신 main 기준 보충 PR #108 생성. CI는 research/** 경로 필터로 미실행; 수동 JSON 검증과 CI 미실행을 구분.",
+        "integrationStatus": "최신 main 기준 총괄 보충 PR #109 생성. 수동 파일/JSON/개인정보 검증 완료; PublicData CI 대기.",
         "submissionPr": 105,
         "submissionPrStatus": "open_stale_base",
         "integrationCommit": "e58ae82063d5e138b353305c4866c4ed29acce87",
@@ -3810,9 +3810,9 @@
             "submissionCommit": "c94e037de6780267709239ad22b68aa4a45b6b49",
             "submissionPr": 105,
             "submissionPrStatus": "open_stale_base",
-            "coordinatorBranch": "integration/gpt-f2-bao-2027-01-02-rebased-main-5cad77e",
-            "coordinatorPr": 108,
-            "coordinatorBaseMainSha": "5cad77efafadd72ca095e1c7ca8318229e17aa8a",
+            "coordinatorBranch": "integration/gpt-bao-2027-01-02-rebased-main-6781a0",
+            "coordinatorPr": 109,
+            "coordinatorBaseMainSha": "6781a0e22933e46bb05a22146a763f2b38a25519",
             "historyCounts": {
               "clinicVerifications": 63,
               "priceHistory": 38,
@@ -3828,12 +3828,12 @@
               "normalizedJsonFiles": 2,
               "reportFiles": 1
             },
-            "integrationStatus": "최신 main 기준 보충 PR #108 생성. CI는 research/** 경로 필터로 미실행; 수동 JSON 검증과 CI 미실행을 구분."
+            "integrationStatus": "최신 main 기준 총괄 보충 PR #109 생성. 수동 파일/JSON/개인정보 검증 완료; PublicData CI 대기."
           }
         ],
         "submissionBranch": "chatgpt/f2-bao-fukuoka-travel-costs-20270102-1203",
         "submissionCommit": "c94e037de6780267709239ad22b68aa4a45b6b49",
-        "integrationPr": 108,
+        "integrationPr": 109,
         "integrationMainSha": "aff51e540b28e2ac4cedec68c8c650c9348e17e1",
         "integrationCi": {
           "prRunId": 53160669809,
@@ -3863,9 +3863,9 @@
           "submissionCommit": "c94e037de6780267709239ad22b68aa4a45b6b49",
           "submissionPr": 105,
           "submissionPrStatus": "open_stale_base",
-          "coordinatorBranch": "integration/gpt-f2-bao-2027-01-02-rebased-main-5cad77e",
-          "coordinatorPr": 108,
-          "coordinatorBaseMainSha": "5cad77efafadd72ca095e1c7ca8318229e17aa8a",
+          "coordinatorBranch": "integration/gpt-bao-2027-01-02-rebased-main-6781a0",
+          "coordinatorPr": 109,
+          "coordinatorBaseMainSha": "6781a0e22933e46bb05a22146a763f2b38a25519",
           "historyCounts": {
             "clinicVerifications": 63,
             "priceHistory": 38,
@@ -3881,7 +3881,7 @@
             "normalizedJsonFiles": 2,
             "reportFiles": 1
           },
-          "integrationStatus": "최신 main 기준 보충 PR #108 생성. CI는 research/** 경로 필터로 미실행; 수동 JSON 검증과 CI 미실행을 구분."
+          "integrationStatus": "최신 main 기준 총괄 보충 PR #109 생성. 수동 파일/JSON/개인정보 검증 완료; PublicData CI 대기."
         },
         "sourceRun": "gpt-automation-2027-01-02T12:03:43+09:00",
         "normalizedByCoordinator": true,
@@ -3921,12 +3921,12 @@
             "priceStageVerification": 3
           }
         },
-        "coordinatorBranch": "integration/gpt-f2-bao-2027-01-02-rebased-main-5cad77e",
+        "coordinatorBranch": "integration/gpt-bao-2027-01-02-rebased-main-6781a0",
         "coordinatorCommit": "f52e364448bd68aa01008e6e9498a044d726d2d0",
         "roundId": "v2-2027-01-02-round-01",
         "researchStatus": "partial",
         "executionStatus": "completed",
-        "coordinatorBaseMainSha": "5cad77efafadd72ca095e1c7ca8318229e17aa8a"
+        "coordinatorBaseMainSha": "6781a0e22933e46bb05a22146a763f2b38a25519"
       }
     }
   },
