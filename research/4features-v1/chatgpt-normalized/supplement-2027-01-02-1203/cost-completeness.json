@@ -41,6 +41,7 @@
       "durationMonths": 3,
       "medicineAmount": 98400,
       "medicineCurrency": "JPY",
+      "medicineTaxIncluded": true,
       "medicinePriceBasis": "derived_arithmetic_3x_official_4pen_price; BAO official English page rechecked this run; no official 12-pen package",
       "medicineSourceUrl": "https://bao-clinic.com/mounjaro-lp/en/",
       "medicineEvidenceTier": "official_primary",
@@ -58,6 +59,57 @@
           "outbound": "2027-03-02 ICN T1 18:15 -> FUK International 19:35, ZE649, nonstop, 80 minutes; no checked baggage shown",
           "return": "2027-03-03 FUK International 11:30 -> ICN T1 12:50, ZE646, nonstop, 80 minutes; checked baggage shown but quantity/conditions not shown",
           "notes": "Search result price is a live displayed fare, not a confirmed final payable checkout price. Baggage inclusion is asymmetric in the returned fare summary; verify exact allowance, taxes, payment fees and cancellation terms before purchase."
+        },
+        {
+          "costType": "initial_consultation_fee",
+          "required": true,
+          "amount": 0,
+          "currency": "JPY",
+          "status": "official",
+          "sourceUrl": "https://bao-clinic.com/mounjaro-lp/en/",
+          "checkedAt": "2027-01-02T12:03:43+09:00",
+          "notes": "BAO official page lists consultation fee, including follow-ups, as JPY 0; all prices tax included."
+        },
+        {
+          "costType": "followup_consultation_fee",
+          "required": false,
+          "amount": 0,
+          "currency": "JPY",
+          "status": "official",
+          "sourceUrl": "https://bao-clinic.com/mounjaro-lp/en/",
+          "checkedAt": "2027-01-02T12:03:43+09:00",
+          "notes": "Follow-up consultation included in the official JPY 0 consultation fee."
+        },
+        {
+          "costType": "other_mandatory_clinic_fees",
+          "required": true,
+          "amount": 0,
+          "currency": "JPY",
+          "status": "official",
+          "sourceUrl": "https://bao-clinic.com/mounjaro-lp/en/",
+          "checkedAt": "2027-01-02T12:03:43+09:00",
+          "notes": "BAO official page states there are no costs other than medication and shipping."
+        },
+        {
+          "costType": "english_prescription_certificate",
+          "required": false,
+          "amount": 0,
+          "currency": "JPY",
+          "status": "included",
+          "sourceUrl": "https://bao-clinic.com/mounjaro-lp/en/",
+          "checkedAt": "2027-01-02T12:03:43+09:00",
+          "certificatePolicy": "included",
+          "notes": "English prescription certificate is included in the price and issued with medication."
+        },
+        {
+          "costType": "clinic_payment_fee",
+          "required": true,
+          "amount": 0,
+          "currency": "JPY",
+          "status": "official",
+          "sourceUrl": "https://bao-clinic.com/mounjaro-lp/en/",
+          "checkedAt": "2027-01-02T12:03:43+09:00",
+          "notes": "BAO states no payment fee; payment is charged in JPY."
         },
         {
           "costType": "seoul_home_to_incheon_airport_round_trip",
