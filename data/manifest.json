@@ -590,9 +590,9 @@
       "recordType": "array",
       "part": 1,
       "totalParts": 1,
-      "recordCount": 481,
-      "bytes": 624913,
-      "sha256": "7f426de16bbf98efdbbb1b67d4566b7925997cdb1ea22c24d7d4e739913cfa47"
+      "recordCount": 486,
+      "bytes": 640294,
+      "sha256": "172a4c49b2c091c2ae5bf341bde5a9260e5ce6df079fd94b9c61a943477e17ed"
     },
     {
       "path": "data/pickle-history/routes/part-01.json",
@@ -614,9 +614,9 @@
       "recordType": "array",
       "part": 1,
       "totalParts": 1,
-      "recordCount": 331,
-      "bytes": 187696,
-      "sha256": "eaeaeb94fe2757ae49fa29f8f2d8dbbb6988e8696e43ffa163751b8545a35588"
+      "recordCount": 339,
+      "bytes": 193871,
+      "sha256": "0072eafee39742e7be5c4f682c13fff51f315a9ae80ab1039c60c310e4c15700"
     },
     {
       "path": "data/pickle-history/sources/part-01.json",
@@ -657,9 +657,9 @@
       "recordType": "array",
       "part": 1,
       "totalParts": 1,
-      "recordCount": 156,
-      "bytes": 153484,
-      "sha256": "75390a5049c9fb2b00e8a2edef63989fc403f7155e7145abf4943a712d6d7847"
+      "recordCount": 161,
+      "bytes": 158393,
+      "sha256": "ed6142f65ca67be4b6a4375a9db4fedfc72209727206bf83b2823e53734a79cb"
     },
     {
       "path": "data/routes/part-01.json",
@@ -956,7 +956,7 @@
     }
   ],
   "fileCount": 63,
-  "totalBytes": 21652085,
+  "totalBytes": 21678550,
   "maxFileBytes": 1040641,
   "maxFilePath": "data/muse-history/researchHistory/part-01.json",
   "museRecheck": {
@@ -1481,9 +1481,9 @@
       "병원 약값 미확인": 102
     },
     "pickleHistoryCounts": {
-      "researchHistory": 481,
-      "priceHistory": 156,
-      "sourceHistory": 331,
+      "researchHistory": 486,
+      "priceHistory": 161,
+      "sourceHistory": 339,
       "changeEvents": 285
     },
     "museHistoryCounts": {
@@ -4267,5 +4267,37 @@
     "researchHistoryAppended": 5,
     "researchHistoryRecordCountAfter": 481,
     "note": "v2 운영 개선 2회차. append-only(기존 레코드 변경·삭제 0). 1회차 v2RoundSubmission·teamSubmissions는 보존하고 2회차 제출 기록을 별도 키로 추가했다(총괄 대시보드 갱신 대상)."
+  },
+  "v2RoundSubmissionRound03": {
+    "roundId": "v2-2027-01-02-round-03",
+    "submittedAt": "2027-01-02T20:18:00+09:00",
+    "sourceAgent": "pickle:v2-round-2027-01-02-2000",
+    "baseMainSha": "c3f211256bcd4e1ff9f364e90c46bdeff2dc9f73",
+    "branch": "pickle/v2-round-2027-01-02-2000",
+    "researchDirectory": "research/4features-v1/pickle/v2-2027-01-02-round-03/",
+    "changedFiles": [
+      "research/4features-v1/pickle/manifest.json",
+      "research/4features-v1/pickle/v2-2027-01-02-round-03/* (신규 6개)",
+      "data/pickle-history/researchHistory/part-01.json (RH-0488~0492 append)",
+      "data/pickle-history/sourceHistory/part-01.json (+8)",
+      "data/prices/pickle-priceHistory/part-01.json (+5)",
+      "data/manifest.json"
+    ],
+    "appendedRecords": {
+      "researchHistory": [
+        "RH-0488",
+        "RH-0489",
+        "RH-0490",
+        "RH-0491",
+        "RH-0492"
+      ],
+      "researchHistoryBefore": 481,
+      "researchHistoryAfter": 486,
+      "sourceHistoryAdded": 8,
+      "sourceHistoryAfter": 339,
+      "priceHistoryAdded": 5,
+      "priceHistoryAfter": 161
+    },
+    "note": "v2 운영 개선 3회차 append-only 제출. 기존 레코드 수정·삭제 없음. 기존 v2RoundSubmission·v2RoundSubmissionRound02 키 보존."
   }
 }
