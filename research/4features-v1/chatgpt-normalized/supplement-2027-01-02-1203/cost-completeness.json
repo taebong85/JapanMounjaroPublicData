@@ -6,6 +6,7 @@
   "checkedAt": "2027-01-02T12:03:43+09:00",
   "sourceAgent": "chatgpt",
   "taskId": "GPT-F2-20270102-BAO-FUKUOKA-TRAVEL-COSTS",
+  "sourceRun": "gpt-automation-2027-01-02T12:03:43+09:00",
   "taskStatus": "partial",
   "baseMainSha": "aeec063e55834420f4be351885e7b26bd1203df8",
   "clinic": {
