@@ -153,7 +153,7 @@
           "priceBasis": "Booking.com live available rate for 1 adult, 1 room, 2027-03-02 to 2027-03-03; Standard Double Room - Non-Smoking, 15m2; JPY 13,500 total, VAT JPY 1,227 included, city tax excluded; free cancellation until 2027-02-01 23:59 JST; 10 rooms shown available at search",
           "roomDetails": {"name":"Standard Double Room - Non-Smoking","sizeSqm":15,"occupancy":1,"availabilityCount":10,"vatIncluded":true,"cityTaxIncluded":false,"freeCancellationUntil":"2027-02-01T23:59:59+09:00"},
           "notes": "Room rate is available at search time, not a completed booking. City tax remains payable separately at the property. The room includes a refrigerator, but exact 2-8C temperature and hotel front-desk acceptance of refrigerated medication are not confirmed."
-        }
+        },
         {
           "costType": "hotel_refrigerated_delivery",
           "required": false,
