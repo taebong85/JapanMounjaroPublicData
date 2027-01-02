@@ -79,7 +79,7 @@
         },
         {
           "costType": "clinic_to_pickup_location_transfer",
-          "required": true,
+          "required": false,
           "amount": null,
           "currency": "JPY",
           "status": "unknown",
@@ -101,7 +101,7 @@
         },
         {
           "costType": "hotel_refrigerated_delivery",
-          "required": true,
+          "required": false,
           "amount": 2200,
           "currency": "JPY",
           "status": "single_source",
