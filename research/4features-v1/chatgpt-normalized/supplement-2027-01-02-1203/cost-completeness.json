@@ -156,6 +156,16 @@
           "notes": "Room rate is available at search time, not a completed booking. City tax remains payable separately at the property. The room includes a refrigerator, but exact 2-8C temperature and hotel front-desk acceptance of refrigerated medication are not confirmed."
         },
         {
+          "costType": "hotel_city_accommodation_tax",
+          "required": true,
+          "amount": 200,
+          "currency": "JPY",
+          "status": "official",
+          "sourceUrl": "https://www.city.fukuoka.lg.jp/zaisei/zeisei/life/syuku001.html",
+          "checkedAt": "2027-01-02T12:03:43+09:00",
+          "notes": "Fukuoka City official tax page: JPY 200 per person per night when lodging fee is under JPY 20,000. Booking.com room rate JPY 13,500 is below this threshold."
+        },
+        {
           "costType": "hotel_refrigerated_delivery",
           "required": false,
           "amount": 2200,
@@ -184,7 +194,9 @@
         "clinicMedicineDerivedJPY": 98400,
         "hotelDeliveryJPY": 2200,
         "lodgingAvailableRateJPY": 13500,
-        "lodgingCityTaxExcluded": true
+        "lodgingCityTaxJPY": 200,
+        "lodgingTotalJPY": 13700,
+        "lodgingCityTaxExcluded": false
       },
       "optionalCostItems": [
         {
@@ -201,7 +213,7 @@
       "totalCost": null,
       "status": "partial",
       "lowestCostRankEligible": false,
-      "notes": "No complete trip total: Seoul home-to-airport cost, airfare final charges/baggage, city tax and pickup/hotel acceptance remain unverified. A 0-night assumption is not appropriate for this selected itinerary because arrival is 19:35 local time on 2027-03-02 and the return flight departs 11:30 on 2027-03-03."
+      "notes": "No complete trip total: Seoul home-to-airport cost, airfare final charges/baggage, exact room checkout and pickup/hotel acceptance remain unverified. A 0-night assumption is not appropriate for this selected itinerary because arrival is 19:35 local time on 2027-03-02 and the return flight departs 11:30 on 2027-03-03."
     },
     {
       "id": "GPT-20270102-F2-BAO-B-TRAVEL",
