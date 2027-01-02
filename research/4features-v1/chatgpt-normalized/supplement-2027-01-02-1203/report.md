@@ -27,7 +27,8 @@
 | 영문 처방 증명서 | 포함 | BAO 공식 가격에 포함; 별도 비용 ¥0 |
 | 클리닉 결제 수수료 | ¥0 | BAO 공식 no payment fee 확인 |
 | 호텔 냉장배송 | ¥2,200 | BAO 공식 고정요금 재확인; 호텔 프런트 수령 동의 필요, 클리닉 픽업과 택일 |
-| 덴진 1박 숙박 | ¥13,500 | Booking.com 실시간 가능 객실: 1인·1실·스탠다드 더블 금연 15㎡, VAT 포함·도시세 별도, 10실 표시 |
+| 덴진 1박 숙박 | ¥13,500 | Booking.com 실시간 가능 객실: 1인·1실·스탠다드 더블 금연 15㎡, VAT 포함, 10실 표시 |
+| 후쿠오카 숙박세 | ¥200 | 후쿠오카시 공식 요율: 1인 1박 숙박료 ¥20,000 미만 구간 |
 | 선택 냉장 아이스팩 | ¥400 | BAO 공식 선택 추가품; 기본 필수 합계 제외 |
 | 서울 자택↔인천공항 | 미확인 | 자택 출발 정류장 기준 경로·요금 미검증 |
 | 항공 필수 세금·수하물 추가비 | 미확인 | 체크아웃 미검증 |
@@ -45,9 +46,10 @@
 1. BAO CLINIC 공식 영문 진료·수령·가격 안내(최종 업데이트 2026-12-25): https://bao-clinic.com/mounjaro-lp/en/
 2. BAO CLINIC 공식 한국어 가격·수령 안내: https://bao-clinic.com/mounjaro-lp/ko/
 3. 후쿠오카시 지하철 공식 운임표: https://subway.city.fukuoka.lg.jp/fare/futuken/?lan=en
-4. Booking.com 호텔 마이스테이즈 후쿠오카 덴진 2027-03-02~03-03, 1인 1실 실제 객실 요금: https://www.booking.com/hotel/jp/mystays-fukuoka-tenjin.html?aid=2438770&checkin=2027-03-02&checkout=2027-03-03&no_rooms=1&group_adults=1&label=mcp_rid-d7f7ba2ed190fbaa&highlighted_blocks=25786211_394121240_2_2_0
-5. 일본 후생노동성 2026-12-08 장관 회견: https://www.mhlw.go.jp/stf/kaiken/daijin/0000194708_01002.html
-6. Trip.com 실시간 왕복 검색(1인, 2027-03-02~03): https://kr.trip.com/flights/showfarefirst?dcity=SEL&acity=FUK&ddate=2027-03-02&class=Y&triptype=RT&quantity=1&childqty=0&babyqty=0&topflightno=ZE649%2CZE646&rdate=2027-03-03&sort=price&locale=ko-KR&curr=KRW&from=chatgpt&allianceid=8006699&sid=302809151&ouid=v1%2FpLEeWEwIAjgDgIhtle4pH7s1wxH0LjX9B4Tbro32SKTYYFZwtbEgYz
+4. Booking.com 호텔 마이스테이즈 후쿠오카 덴진 2027-03-02~03-03, 1인 1실 실시간 객실 요금: https://www.booking.com/hotel/jp/mystays-fukuoka-tenjin.html?aid=2438770&checkin=2027-03-02&checkout=2027-03-03&no_rooms=1&group_adults=1&label=mcp_rid-d7f7ba2ed190fbaa&highlighted_blocks=25786211_394121240_2_2_0
+5. 후쿠오카시 숙박세 공식 안내(2024-04-01 업데이트): https://www.city.fukuoka.lg.jp/zaisei/zeisei/life/syuku001.html
+6. 일본 후생노동성 2026-12-08 장관 회견: https://www.mhlw.go.jp/stf/kaiken/daijin/0000194708_01002.html
+7. Trip.com 실시간 왕복 검색(1인, 2027-03-02~03): https://kr.trip.com/flights/showfarefirst?dcity=SEL&acity=FUK&ddate=2027-03-02&class=Y&triptype=RT&quantity=1&childqty=0&babyqty=0&topflightno=ZE649%2CZE646&rdate=2027-03-03&sort=price&locale=ko-KR&curr=KRW&from=chatgpt&allianceid=8006699&sid=302809151&ouid=v1%2FpLEeWEwIAjgDgIhtle4pH7s1wxH0LjX9B4Tbro32SKTYYFZwtbEgYz
 
 ## 다음 작업
 
